@@ -1,5 +1,6 @@
 import { CategoryType, StudyModule } from '@/types/skd';
 import { twk01Nasionalisme } from './twk/twk-01-nasionalisme';
+import { twk02Integritas } from './twk/twk-02-integritas';
 import { twk04Pancasila } from './twk/twk-04-pancasila';
 import { tiuN02Deret } from './tiu/tiu-n02-deret';
 import { tiuF01AnalogiGambar } from './tiu/tiu-f01-analogi-gambar';
@@ -301,6 +302,7 @@ export const CURRICULUM_CATALOG: CurriculumCatalogItem[] = [
 
 export const ALL_MODULES: StudyModule[] = [
   twk01Nasionalisme,
+  twk02Integritas,
   twk04Pancasila,
   tiuN02Deret,
   tiuF01AnalogiGambar,
