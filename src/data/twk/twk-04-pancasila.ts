@@ -132,6 +132,47 @@ export const twk04Pancasila: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Matriks Lengkap Sila 1–5, Lambang Perisai Garuda & Ringkasan 45 Butir Pengamalan Pancasila (TAP MPR No. I/MPR/2003)',
+      headers: [
+        'Sila / Atribut Garuda',
+        'Lambang Perisai & Filosofi Makna (UU No. 24/2009 & PP 66/1951)',
+        'Ringkasan Lengkap 45 Butir Pengamalan (TAP MPR No. I/MPR/2003)',
+      ],
+      rows: [
+        [
+          'Arsitektur Utuh Garuda Pancasila',
+          'Burung Garuda berwarna keemasan (kejayaan) menoleh ke kanan (kebaikan). Jumlah bulu melambangkan Proklamasi 17-8-1945: 17 helai sayap kanan/kiri, 8 helai ekor, 19 helai pangkal ekor di bawah perisai, dan 45 helai leher. Garis hitam tebal melintang di tengah perisai melambangkan garis khatulistiwa yang melintasi Indonesia; cakar mencengkeram pita putih bertuliskan Bhinneka Tunggal Ika.',
+          'Menggambarkan Pancasila sebagai satu kesatuan organis yang tak terpisahkan (hierarkis-piramidal) sekaligus simbol pemersatu bangsa dalam keberagaman NKRI.',
+        ],
+        [
+          'Sila 1: Ketuhanan Yang Maha Esa (7 Butir)',
+          'Bintang Tunggal bersudut lima berwarna kuning emas di atas perisai dasar hitam (ruang tengah perisai). Bintang melambangkan cahaya kerohanian dari Tuhan YME bagi setiap manusia, sedangkan latar hitam melambangkan warna alam yang abadi dan berkah Tuhan.',
+          '(1) Bangsa Indonesia menyatakan kepercayaan & ketakwaan kepada Tuhan YME; (2) Percaya & takwa sesuai agama/kepercayaan masing-masing menurut kemanusiaan yang adil & beradab; (3) Hormat-menghormati & bekerja sama antar-pemeluk agama/kepercayaan berbeda; (4) Membina kerukunan hidup sesama umat beragama; (5) Agama & kepercayaan adalah masalah hubungan pribadi manusia dengan Tuhan YME; (6) Saling menghormati kebebasan menjalankan ibadah sesuai agama/kepercayaan; (7) Tidak memaksakan suatu agama & kepercayaan kepada orang lain.',
+        ],
+        [
+          'Sila 2: Kemanusiaan yang Adil dan Beradab (10 Butir)',
+          'Rantai Emas bermata persegi dan bulatan yang saling berkait di atas latar merah (kuadran kanan bawah perisai dari sudut pandang pengamat). Mata rantai persegi melambangkan laki-laki dan mata rantai bulatan melambangkan perempuan yang saling terhubung, setara, dan menguatkan generasi manusia.',
+          '(1) Mengakui & memperlakukan manusia sesuai harkat martabat makhluk Tuhan YME; (2) Mengakui persamaan derajat, hak, & kewajiban asasi tanpa membeda-bedakan suku, keturunan, agama, jenis kelamin, kedudukan sosial, warna kulit, dsb.; (3) Saling mencintai sesama manusia; (4) Tenggang rasa & tepa selira; (5) Tidak semena-mena terhadap orang lain; (6) Menjunjung tinggi nilai kemanusiaan; (7) Gemar melakukan kegiatan kemanusiaan; (8) Berani membela kebenaran & keadilan; (9) Merasa diri sebagai bagian dari seluruh umat manusia; (10) Hormat-menghormati & bekerja sama dengan bangsa lain.',
+        ],
+        [
+          'Sila 3: Persatuan Indonesia (7 Butir)',
+          'Pohon Beringin berdaun rindang, berakar tunjang tunggal kokoh dan berakar gantung (sulur) pada latar putih (kuadran kanan atas perisai dari sudut pandang pengamat). Melambangkan NKRI sebagai tempat berteduh seluruh rakyat yang berakar kuat pada persatuan, dengan sulur beragam yang menyatu dalam kebinekaan.',
+          '(1) Menempatkan persatuan, kesatuan, kepentingan, & keselamatan bangsa/negara di atas kepentingan pribadi dan golongan; (2) Sanggup & rela berkorban untuk kepentingan negara dan bangsa apabila diperlukan; (3) Mengembangkan rasa cinta tanah air & bangsa; (4) Mengembangkan rasa kebanggaan berkebangsaan & bertanah air Indonesia; (5) Memelihara ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, & keadilan sosial; (6) Mengembangkan persatuan Indonesia atas dasar Bhinneka Tunggal Ika; (7) Memajukan pergaulan demi persatuan dan kesatuan bangsa.',
+        ],
+        [
+          'Sila 4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan (10 Butir)',
+          'Kepala Banteng hitam di atas latar merah (kuadran kiri atas perisai dari sudut pandang pengamat). Banteng adalah satwa sosial yang gemar berkumpul dan bergerak kolektif, melambangkan rakyat Indonesia yang mengutamakan musyawarah untuk mufakat dengan hikmat kebijaksanaan.',
+          '(1) Setiap WNI & warga masyarakat punya kedudukan, hak, dan kewajiban sama; (2) Tidak memaksakan kehendak kepada orang lain; (3) Mengutamakan musyawarah dalam mengambil keputusan bersama; (4) Musyawarah untuk mufakat diliputi semangat kekeluargaan; (5) Menghormati & menjunjung tinggi setiap keputusan musyawarah; (6) Dengan itikad baik & tanggung jawab menerima serta melaksanakan hasil keputusan musyawarah; (7) Mengutamakan kepentingan bersama di atas pribadi/golongan dalam musyawarah; (8) Musyawarah dilakukan dengan akal sehat & sesuai hati nurani luhur; (9) Keputusan dipertanggungjawabkan secara moral kepada Tuhan YME, menjunjung martabat manusia, kebenaran, keadilan, serta persatuan; (10) Memberi kepercayaan kepada wakil-wakil yang dipercayai melaksanakan permusyawaratan.',
+        ],
+        [
+          'Sila 5: Keadilan Sosial bagi Seluruh Rakyat Indonesia (11 Butir)',
+          'Padi (kuning) dan Kapas (hijau-putih) di atas latar putih (kuadran kiri bawah perisai dari sudut pandang pengamat). Padi melambangkan kebutuhan pangan dan kapas melambangkan kebutuhan sandang sebagai simbol kesejahteraan dan kemakmuran yang merata bagi seluruh rakyat Indonesia tanpa diskriminasi.',
+          '(1) Mengembangkan perbuatan luhur mencerminkan kekeluargaan & kegotongroyongan; (2) Bersikap adil terhadap sesama; (3) Menjaga keseimbangan hak & kewajiban; (4) Menghormati hak orang lain; (5) Suka menolong orang lain agar dapat berdiri sendiri; (6) Tidak memakai hak milik untuk pemerasan terhadap orang lain; (7) Tidak memakai hak milik untuk pemborosan & gaya hidup mewah; (8) Tidak memakai hak milik untuk hal yang bertentangan/merugikan kepentingan umum; (9) Suka bekerja keras; (10) Menghargai hasil karya orang lain yang bermanfaat bagi kemajuan bersama; (11) Melakukan kegiatan untuk mewujudkan kemajuan merata & berkeadilan sosial.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

@@ -125,6 +125,42 @@ export const twk01Nasionalisme: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Matriks Regulasi & Tonggak Nasionalisme (Sumpah Pemuda, UU Kewarganegaraan, UU Kebudayaan & Wawasan Nusantara)',
+      headers: [
+        'Tonggak / Regulasi',
+        'Landasan Hukum & Pokok Pengaturan',
+        'Ketentuan Kunci, Angka Penting & Anti-Jebakan TWK',
+      ],
+      rows: [
+        [
+          'Sumpah Pemuda (28 Oktober 1928)',
+          'Hasil Kongres Pemuda II di Jakarta (Ketua: Soegondo Djojopoespito; Sekretaris: Mohammad Yamin; diperdengarkannya lagu Indonesia Raya karya W.R. Supratman secara instrumental).',
+          'Memuat 3 ikrar pemersatu: (1) Bertumpah darah yang satu, Tanah Air Indonesia; (2) Berbangsa yang satu, Bangsa Indonesia; (3) Menjunjung bahasa persatuan, Bahasa Indonesia. Melebur organisasi pemuda kedaerahan (Jong Java, Jong Sumatranen Bond, Jong Celebes, dll.) ke dalam kesadaran nasional Indonesia.',
+        ],
+        [
+          'UU No. 12 Tahun 2006 tentang Kewarganegaraan RI',
+          'Undang-undang pelaksana Pasal 26 UUD 1945 (menggantikan UU No. 62 Tahun 1958). Menganut 4 asas utama: Ius Sanguinis (keturunan), Ius Soli terbatas (kelahiran di RI untuk cegah stateless), kewarganegaraan tunggal, dan kewarganegaraan ganda terbatas.',
+          'Anak berkewarganegaraan ganda terbatas wajib memilih satu kewarganegaraan pada usia 18 tahun atau sudah kawin, dengan batas tenggang maksimal 3 tahun (usia 21 tahun — Pasal 6). Syarat naturalisasi biasa (Pasal 9): usia >= 18 tahun/sudah kawin, tinggal di RI min. 5 tahun berturut-turut atau 10 tahun tidak berturut-turut, berbahasa Indonesia & mengakui Pancasila/UUD 1945. Naturalisasi istimewa diberikan Presiden dengan pertimbangan DPR (Pasal 20).',
+        ],
+        [
+          'UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan',
+          'Turunan Pasal 32 UUD 1945: negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dan menghormati serta memelihara bahasa daerah sebagai kekayaan budaya nasional.',
+          'Menetapkan 10 Objek Pemajuan Kebudayaan (Tradisi Lisan, Manuskrip, Adat Istiadat, Ritus, Pengetahuan Tradisional, Teknologi Tradisional, Seni, Bahasa, Permainan Rakyat, Olahraga Tradisional) serta 4 langkah strategis: Pelindungan, Pengembangan, Pemanfaatan, dan Pembinaan.',
+        ],
+        [
+          'Wawasan Nusantara & Kedaulatan Wilayah (Pasal 25A UUD 1945 & UU No. 43/2008)',
+          'Berakar dari Deklarasi Djuanda 13 Desember 1957, UU No. 4/Prp/1960, UNCLOS 1982 (diratifikasi via UU No. 17/1985), Pasal 25A UUD 1945 (NKRI negara kepulauan berciri Nusantara), dan UU No. 43 Tahun 2008 tentang Wilayah Negara.',
+          'Laut teritorial ditarik 12 mil laut dari garis pangkal lurus kepulauan (mengakhiri batas kolonial TZMKO 1939 yang hanya 3 mil tiap pulau). Zona Tambahan hingga 24 mil (pengawasan bea cukai, fiskal, imigrasi, sanitasi); ZEE hingga 200 mil (hak berdaulat sumber daya air); Landas Kontinen hingga 200–350 mil (dasar laut & tanah di bawahnya).',
+        ],
+        [
+          'UU No. 24 Tahun 2009 tentang Identitas & Simbol Pemersatu Bangsa',
+          'Pelaksanaan Pasal 35–36C UUD 1945 mengenai Bendera Sang Merah Putih, Bahasa Indonesia, Lambang Negara Garuda Pancasila (Bhinneka Tunggal Ika), dan Lagu Kebangsaan Indonesia Raya.',
+          'Bendera berasio 2:3; Bahasa Indonesia wajib dalam peraturan perundang-undangan, dokumen resmi negara, perjanjian pihak Indonesia, dan nama lembaga/tempat umum; Garuda Pancasila memiliki 17 bulu sayap, 8 ekor, 19 pangkal ekor, dan 45 bulu leher (17-8-1945); Indonesia Raya ciptaan W.R. Supratman terdiri atas 3 stanza.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

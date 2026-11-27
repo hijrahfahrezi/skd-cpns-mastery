@@ -133,6 +133,42 @@ export const twk02Integritas: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Matriks Undang-Undang Anti-Korupsi & Kode Etik ASN (Tipikor, 9 Nilai KPK, Delik Utama & UU ASN 2023)',
+      headers: [
+        'Instrumen Hukum / Kerangka Etik',
+        'Substansi & Klasifikasi Norma Utama',
+        'Pasal Kunci, Sanksi & Implikasi Praktis bagi ASN',
+      ],
+      rows: [
+        [
+          'UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 (UU Tipikor)',
+          'Mengatur 30 bentuk tindak pidana korupsi yang diringkas menjadi 7 klaster delik: (1) Kerugian keuangan negara (Pasal 2 & 3), (2) Suap-menyuap (Pasal 5, 6, 11, 12a–d, 13), (3) Penggelapan dalam jabatan (Pasal 8–10), (4) Pemerasan (Pasal 12e–g), (5) Perbuatan curang (Pasal 7 & 12h), (6) Benturan kepentingan dalam pengadaan (Pasal 12i), (7) Gratifikasi (Pasal 12B & 12C).',
+          'Pasal 4 menegaskan pengembalian kerugian keuangan negara TIDAK menghapuskan dipidananya pelaku. Pembuktian terbalik terbatas berlaku bagi terdakwa penerima gratifikasi bernilai Rp10.000.000 atau lebih (Pasal 12B ayat 1 huruf a).',
+        ],
+        [
+          '9 Nilai Integritas KPK (3 Klaster: JUMAT BERSEPEDA KK)',
+          'Klaster Nilai Inti: Jujur, Tanggung Jawab, Disiplin. Klaster Etos Kerja: Mandiri, Kerja Keras, Sederhana. Klaster Sikap: Berani, Peduli, Adil.',
+          'Menjadi tolok ukur perilaku anti-korupsi harian: menolak kecurangan/manipulasi laporan (Jujur), menolak gaya hidup mewah/hedonisme (Sederhana), berani melapor pelanggaran/whistleblowing (Berani), dan memberi layanan publik tanpa pilih kasih (Adil).',
+        ],
+        [
+          'Pembeda Tegas Delik: Suap vs Gratifikasi vs Pemerasan',
+          'Suap: ada kesepakatan transaksional awal (meeting of minds/quid pro quo) antara pemberi dan penerima. Gratifikasi: pemberian dalam arti luas tanpa kesepakatan awal namun berhubungan dengan jabatan. Pemerasan: pejabat memaksa/mengancam meminta sesuatu dengan menyalahgunakan kekuasaan.',
+          'Pada Suap, pemberi & penerima sama-sama dipidana. Pada Pemerasan, pemberi berstatus KORBAN dan tidak dipidana. Pada Gratifikasi, ancaman pidana Pasal 12B GUGUR bila penerima melapor ke KPK paling lambat 30 hari kerja sejak diterima (Pasal 12C ayat 2).',
+        ],
+        [
+          'UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara (UU ASN)',
+          'Menggantikan UU No. 5/2014. Menyatukan PNS & PPPK dalam manajemen berbasis Sistem Merit, menetapkan Core Values BerAKHLAK (Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif), serta kewajiban menjaga netralitas politik dan rahasia jabatan.',
+          'Pasal 24 mewajibkan ASN setia pada Pancasila, UUD NRI 1945, NKRI, dan pemerintahan sah, menaati kode etik/perilaku, serta bersedia ditempatkan di seluruh wilayah NKRI. Pelanggaran netralitas atau penyalahgunaan wewenang berujung sanksi disiplin hingga pemberhentian.',
+        ],
+        [
+          'UU No. 28 Tahun 1999 & PP No. 94 Tahun 2021 (Disiplin PNS)',
+          'UU No. 28/1999 menetapkan Asas Umum Pemerintahan yang Baik (AUPB) dan kewajiban LHKPN bagi penyelenggara negara bebas KKN. PP No. 94/2021 membagi hukuman disiplin PNS menjadi Ringan (teguran lisan/tertulis/pernyataan tidak puas), Sedang (potong tukin 25% selama 6/9/12 bulan), dan Berat (penurunan/pembebasan jabatan 12 bulan hingga pemberhentian).',
+          'Jebakan PP 94/2021: Tidak masuk kerja tanpa alasan sah selama 3 hari = teguran lisan; 4–6 hari = teguran tertulis; 7–10 hari = pernyataan tidak puas; 11–20 hari = hukuman sedang; 28 hari kumulatif dalam 1 tahun atau 10 hari kerja berturut-turut = pemberhentian dengan hormat tidak atas permintaan sendiri.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

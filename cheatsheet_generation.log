@@ -263,3 +263,64 @@ Route (app)
 ◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
 
 INTEGRITY_OK: 27 modul + 540 soal + 324 flashcard + halaman cheatsheet valid.
+[main 8d6d9f5] feat(cheatsheet): complete CS-04-TIU-VF via gemini-4-hydrogen-high
+ 7 files changed, 279 insertions(+)
+[✓] Tahap CS-04-TIU-VF SUKSES tervalidasi & di-commit ke Git.
+Jeda 8 detik sebelum tahap berikutnya...
+
+>>> [5/7] [06:49:06] Memulai CS-05-TWK-14: Integrasi Daftar Undang-Undang, 45 Butir Pancasila & Pilar Kebangsaan ke TWK-01 s.d. TWK-04
+   -> Mencoba model: gemini-4-hydrogen-high
+root agent idle; waiting for 1 background task(s) to finish
+Keempat file TWK (`TWK-01` s.d. `TWK-04`) telah diperkaya dengan section `comparison_table` baru, dan jumlah `microDrills` (5), `hotsQuestions` (15), serta `flashcards` (12) tetap terjaga. Saat ini proses `npm run build` sedang berjalan dan hampir selesai; saya menunggu notifikasi penyelesaiannya.
+Keempat modul TWK telah diperkaya dengan menambahkan section `comparison_table` pada masing-masing `blueprint` tanpa mengubah jumlah soal dan kartu hafalan:
+
+1. **`TWK-01`** — [twk-01-nasionalisme.ts](file:///home/hijet/skd-cpns-mastery/src/data/twk/twk-01-nasionalisme.ts#L128-L163)
+   - Menambahkan section `5. Matriks Regulasi & Tonggak Nasionalisme (Sumpah Pemuda, UU Kewarganegaraan, UU Kebudayaan & Wawasan Nusantara)` yang merangkum Sumpah Pemuda (28 Oktober 1928), UU No. 12 Tahun 2006 (asas kewarganegaraan, batas usia 18/21 tahun kewarganegaraan ganda terbatas, syarat naturalisasi Pasal 9 & Pasal 20), UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan (10 objek & 4 langkah strategis), Wawasan Nusantara/UNCLOS/UU No. 43 Tahun 2008 (Pasal 25A UUD 1945 & rezim jarak laut 12/24/200/350 mil), serta UU No. 24 Tahun 2009.
+2. **`TWK-02`** — [twk-02-integritas.ts](file:///home/hijet/skd-cpns-mastery/src/data/twk/twk-02-integritas.ts#L136-L171)
+   - Menambahkan section `5. Matriks Undang-Undang Anti-Korupsi & Kode Etik ASN (Tipikor, 9 Nilai KPK, Delik Utama & UU ASN 2023)` yang mencakup UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 (7 klaster delik dari 30 bentuk Tipikor, Pasal 4, pembuktian terbalik terbatas Rp10 juta), 9 Nilai Integritas KPK (3 klaster *JUMAT BERSEPEDA KK*), pembeda tegas Suap vs Gratifikasi (batas lapor 30 hari kerja KPK Pasal 12C) vs Pemerasan, UU No. 20 Tahun 2023 (Sistem Merit, BerAKHLAK, netralitas & Pasal 24), serta UU No. 28 Tahun 1999 & PP No. 94 Tahun 2021 (jenjang hukuman disiplin & aturan ketidakhadiran).
+3. **`TWK-03`** — [twk-03-bela-negara.ts](file:///home/hijet/skd-cpns-mastery/src/data/twk/twk-03-bela-negara.ts#L132-L167)
+   - Menambahkan section `5. Matriks Dasar Hukum Bela Negara & Pertahanan Negara (UUD 1945, UU Pertahanan, UU PSDN & 5 Nilai Dasar)` yang merangkum Pasal 27 Ayat (3) dan Pasal 30 Ayat (1)–(5) UUD NRI 1945 (beserta Tap MPR VI & VII/MPR/2000), UU No. 3 Tahun 2002 (Pasal 7 & 4 saluran bela negara Pasal 9 ayat 2), UU No. 23 Tahun 2019 PSDN (PKBN, Komduk, Komcad sukarela usia 18–35 tahun, mobilisasi oleh Presiden dengan persetujuan DPR), serta 5 Nilai Dasar Bela Negara (Pasal 7 Ayat 3 UU No. 23/2019).
+4. **`TWK-04`** — [twk-04-pancasila.ts](file:///home/hijet/skd-cpns-mastery/src/data/twk/twk-04-pancasila.ts#L135-L175)
+   - Menambahkan section `5. Matriks Lengkap Sila 1–5, Lambang Perisai Garuda & Ringkasan 45 Butir Pengamalan Pancasila (TAP MPR No. I/MPR/2003)` yang memetakan arsitektur utuh Garuda Pancasila (UU No. 24/2009 & PP No. 66/1951: jumlah bulu 17-8-19-45, garis khatulistiwa, pita Bhinneka Tunggal Ika), lambang & warna ruang perisai tiap sila, serta ringkasan seluruh 45 butir (Sila 1: 7 butir, Sila 2: 10 butir, Sila 3: 7 butir, Sila 4: 10 butir, Sila 5: 11 butir).
+
+### Hasil Verifikasi
+- **Jumlah item tetap utuh** di `twk-01-nasionalisme.ts`, `twk-02-integritas.ts`, `twk-03-bela-negara.ts`, dan `twk-04-pancasila.ts`: masing-masing `microDrills: 5`, `hotsQuestions: 15`, dan `flashcards: 12`.
+- **`npm run build`**: selesai dengan exit code `0` (TypeScript lolos, kompilasi berhasil, `35/35` halaman statis berhasil di-generate tanpa error).
+
+> skd-cpns-mastery@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 55ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1034ms
+  Running TypeScript ...
+  Finished TypeScript in 3.8s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/35) ...
+  Generating static pages using 7 workers (8/35) 
+  Generating static pages using 7 workers (17/35) 
+  Generating static pages using 7 workers (26/35) 
+✓ Generating static pages using 7 workers (35/35) in 4.1s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /cheatsheet
+├ ○ /flashcards
+├ ○ /simulator
+└   /study/[moduleId]
+  ├ ◐ /study/[moduleId]
+  ├ ○ /study/TWK-01
+  ├ ○ /study/TWK-02
+  └ ◐ [+25 more paths]
+
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+
+INTEGRITY_OK: 27 modul + 540 soal + 324 flashcard + halaman cheatsheet valid.

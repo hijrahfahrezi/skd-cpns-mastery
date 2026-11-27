@@ -129,6 +129,42 @@ export const twk03BelaNegara: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Matriks Dasar Hukum Bela Negara & Pertahanan Negara (UUD 1945, UU Pertahanan, UU PSDN & 5 Nilai Dasar)',
+      headers: [
+        'Dasar Hukum / Norma',
+        'Rumusan & Muatan Ketentuan Hukum',
+        'Mandat Kelembagaan & Batas Kewenangan',
+      ],
+      rows: [
+        [
+          'Pasal 27 Ayat (3) UUD NRI 1945',
+          '"Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara." (Hasil Amandemen II Tahun 2000 pada Bab X Warga Negara dan Penduduk).',
+          'Bersifat hak sekaligus kewajiban asasi bagi seluruh WNI dalam spektrum luas (ideologi, politik, ekonomi, sosial budaya, profesi, hingga pertahanan fisik), bukan hanya kalangan militer.',
+        ],
+        [
+          'Pasal 30 Ayat (1)–(5) UUD NRI 1945',
+          'Ayat (1): Hak & kewajiban WNI dalam usaha pertahanan dan keamanan negara. Ayat (2): Sistem pertahanan dan keamanan rakyat semesta (Sishankamrata) oleh TNI & Polri (kekuatan utama) dan rakyat (kekuatan pendukung). Ayat (3): TNI (AD, AL, AU) mempertahankan, melindungi, dan memelihara keutuhan & kedaulatan negara. Ayat (4): Polri menjaga kamtibmas, melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum. Ayat (5): Susunan, kedudukan, hubungan kewenangan TNI–Polri, dan syarat keikutsertaan WNI diatur dengan UU.',
+          'Menegaskan pemisahan tegas fungsi pertahanan (TNI) dan keamanan/penegakan hukum (Polri) yang sebelumnya dijabarkan dalam Tap MPR No. VI/MPR/2000 dan Tap MPR No. VII/MPR/2000.',
+        ],
+        [
+          'UU No. 3 Tahun 2002 tentang Pertahanan Negara',
+          'Mengatur hakikat pertahanan negara yang bersifat semesta dengan sistem Komponen Utama (TNI), Komponen Cadangan, dan Komponen Pendukung (Pasal 7). Menetapkan 4 saluran keikutsertaan bela negara (Pasal 9 ayat 2): (1) Pendidikan Kewarganegaraan, (2) Pelatihan dasar kemiliteran secara wajib, (3) Pengabdian sebagai prajurit TNI sukarela/wajib, (4) Pengabdian sesuai profesi.',
+          'Membedakan respons ancaman: menghadapi ancaman militer TNI bertindak sebagai Komponen Utama; menghadapi ancaman nonmiliter, kementerian/lembaga pemerintah di luar bidang pertahanan menjadi unsur utama dibantu unsur lain kekuatan bangsa.',
+        ],
+        [
+          'UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara (PSDN)',
+          'Mengatur 3 pilar pengelolaan sumber daya nasional: (1) Pembinaan Kesadaran Bela Negara (PKBN, Pasal 6–15), (2) Penataan Komponen Pendukung (Komduk, Pasal 17–27), (3) Pembentukan Komponen Cadangan (Komcad, Pasal 28–46) serta Mobilisasi & Demobilisasi (Pasal 48–54).',
+          'Keikutsertaan warga negara dalam Komcad bersifat SUKARELA (usia 18–35 tahun, seleksi, latsarmil 3 bulan). Komcad hanya dapat dimobilisasi oleh Presiden dengan persetujuan DPR saat negara dalam keadaan darurat militer atau perang untuk memperbesar kekuatan TNI.',
+        ],
+        [
+          '5 Nilai Dasar Bela Negara (Pasal 7 Ayat 3 UU No. 23/2019)',
+          'Mencakup 5 pilar sikap patriotik: (1) Cinta tanah air, (2) Sadar berbangsa dan bernegara, (3) Setia pada Pancasila sebagai ideologi negara, (4) Rela berkorban untuk bangsa dan negara, dan (5) Kemampuan awal bela negara (secara fisik dan psikis).',
+          'Wajib ditanamkan di lingkungan pendidikan, masyarakat, dan pekerjaan (termasuk dalam orientasi Latsar CPNS/ASN) melalui aktualisasi profesi yang jujur, taat hukum, dan melindungi kepentingan umum.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {
