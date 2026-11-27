@@ -1,0 +1,652 @@
+import { StudyModule } from '@/types/skd';
+
+export const tiuN02Deret: StudyModule = {
+  id: 'TIU-N02',
+  category: 'TIU',
+  order: 13,
+  title: 'Numerik: Deret Angka & Deret Tabel',
+  subtitle:
+    'Pola 1–3 larik, Fibonacci, deret bertingkat, serta 3 model Deret Tabel terbaru (indeks melompat, kuadrat vertikal, dan matriks 3x3).',
+  estimatedMinutes: 60,
+  blueprint: [
+    {
+      type: 'formula_derivation',
+      title: '1. Konsep Fondasional Barisan vs Trik Pembacaan Cepat',
+      fundamentalConcept:
+        'Setiap barisan bilangan pada dasarnya adalah fungsi diskret $f: \\mathbb{N} \\to \\mathbb{R}$ yang memetakan nomor urut suku ($n$) ke nilainya ($U_n$). Jika selisih antarsuku berurutan konstan ($b$), barisan tersebut berbentuk fungsi linear $U_n = bn + c$. Jika selisih tingkat kedua konstan ($c_2$), barisan tersebut berbentuk fungsi kuadrat $U_n = an^2 + bn + c$ dengan $2a = c_2$. Memahami struktur fungsi ini membuat kamu kebal terhadap manipulasi indeks melompat.',
+      fastTrick:
+        'Gunakan algoritma 10 detik: (1) Cek selisih antarsuku berdekatan; (2) Jika rasio loncatan ekstrem ($> 3\\times$), langsung uji operasi perkalian/pangkat ($\\times k + m$ atau $n^2 \\pm k$); (3) Jika angka naik-turun tidak beraturan, pecah menjadi **2 larik** (ganjil-genap) atau **3 larik** (lompat 2 angka).',
+      commonTrap:
+        'Jebakan terbesar adalah menganggap selisih yang membesar ($+2, +3, +5, +7$) sebagai deret aritmetika biasa ($+9$), padahal polanya adalah **barisan bilangan prima** ($+11$). Selalu verifikasi minimal 3 transisi berurutan sebelum menyimpulkan pola.',
+    },
+    {
+      type: 'comparison_table',
+      title: '2. Peta 3 Model Deret Angka Bentuk Tabel (Format Terbaru SKD)',
+      headers: [
+        'Model Tabel',
+        'Ciri Visual di Soal',
+        'Strategi Pengerjaan Fondasional & Cepat',
+      ],
+      rows: [
+        [
+          'Model 1: Tabel Indeks $n$ Melompat',
+          'Baris atas berlabel $n$ (posisi suku) dengan angka tidak berurutan (mis. $2, 5, 9, 14, 40$), baris bawah berlabel $U_n$.',
+          'Hitung laju perubahan per satu indeks: $b = \\frac{\\Delta U_n}{\\Delta n}$. Jika $b$ konstan, langsung lompat dari suku terdekat: $U_{\\text{target}} = U_{\\text{dekat}} + (n_{\\text{target}} - n_{\\text{dekat}}) \\times b$.',
+        ],
+        [
+          'Model 2: Tabel Hubungan Vertikal Non-Linear',
+          'Laju $\\frac{\\Delta U_n}{\\Delta n}$ tidak konstan karena $U_n$ merupakan fungsi kuadrat/kubik dari kolom $n$ di atasnya.',
+          'Baca secara vertikal (atas ke bawah) pada tiap kolom: uji pola $U_n = n^2 \\pm k$, $U_n = n(n+1)$, atau $U_n = an^2 + b$.',
+        ],
+        [
+          'Model 3: Matriks Angka ($3 \\times 3$ atau $3 \\times 4$)',
+          'Kotak angka tanpa label $n$ dan $U_n$, satu sel kosong berisi tanda tanya (?).',
+          'Uji operasi aritmetika konsisten antar-baris (kiri ke kanan) atau antar-kolom (atas ke bawah), misalnya $(A \\times B) - C = \\text{konstan}$ atau $(A \\div B) + C = D$.',
+        ],
+      ],
+    },
+    {
+      type: 'summary',
+      title: '3. Katalog Arketipe Pola Deret Wajib Hafal',
+      content:
+        'Seluruh soal deret pada SKD CPNS, Sekolah Kedinasan, dan TKD BUMN merupakan kombinasi dari enam arketipe dasar berikut:',
+      keyPoints: [
+        'Deret Bertingkat (Multi-level Difference): Selisih baru terlihat konstan pada tingkat ke-2 atau ke-3 (misal: $+2, +4, +6, +8$).',
+        'Deret Fibonacci & Modifikasinya: Suku ke-$n$ merupakan penjumlahan dua suku sebelumnya ($U_n = U_{n-1} + U_{n-2}$) atau ditambah konstanta ($U_n = U_{n-1} + U_{n-2} \\pm c$).',
+        'Deret Larik Ganda (2–3 Larik): Dua atau tiga barisan independen yang disisipkan secara bergantian.',
+        'Deret Operasi Campuran: Pola operasi yang berganti secara periodik, seperti $\\times 2, -1, \\times 2, -1$ atau $\\times 1 + 1, \\times 2 + 2, \\times 3 + 3$.',
+        'Deret Bilangan Spesial: Barisan bilangan prima ($2, 3, 5, 7, 11, 13, 17, 19$), bilangan kuadrat ($n^2 \\pm 1$), dan bilangan kubik ($n^3 \\pm 1$).',
+      ],
+    },
+  ],
+  microDrills: [
+    {
+      id: 'TIU-N02-MD-01',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Deret 1 Larik Bertingkat',
+      stem: 'Tentukan bilangan yang tepat untuk melengkapi deret berikut: $3, 5, 9, 15, 23, \\dots$',
+      options: [
+        { key: 'A', text: '$30$', optionAnalysis: 'Salah. Penambahan terakhir adalah $+10$, bukan $+7$.' },
+        { key: 'B', text: '$31$', optionAnalysis: 'Salah. $23 + 8 = 31$ mengulang beda sebelumnya.' },
+        { key: 'C', text: '$33$', optionAnalysis: 'Benar. Selisih bertingkat $+2, +4, +6, +8$, sehingga beda berikutnya adalah $+10$ dan $23 + 10 = 33$.' },
+        { key: 'D', text: '$35$', optionAnalysis: 'Salah. $23 + 12 = 35$ melompati pola bilangan genap.' },
+        { key: 'E', text: '$37$', optionAnalysis: 'Salah. Tidak sesuai dengan laju pertambahan selisih.' },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Hitung selisih tingkat pertama antarsuku berurutan:\n- $5 - 3 = +2$\n- $9 - 5 = +4$\n- $15 - 9 = +6$\n- $23 - 15 = +8$\nTerlihat selisih tingkat kedua konstan sebesar $+2$. Maka selisih berikutnya adalah $8 + 2 = +10$, sehingga suku selanjutnya adalah $23 + 10 = 33$.',
+        fastTrick:
+          'Pola selisih bilangan genap berurutan ($+2, +4, +6, +8 \\rightarrow +10$). Langsung jumlahkan $23 + 10 = 33$.',
+      },
+    },
+    {
+      id: 'TIU-N02-MD-02',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Deret 2 Larik Selang-Seling',
+      stem: 'Tentukan dua bilangan berikutnya pada barisan: $4, 20, 7, 17, 10, 14, \\dots, \\dots$',
+      options: [
+        { key: 'A', text: '$11$ dan $13$', optionAnalysis: 'Salah. Urutan larik ganjil dan larik genap terbalik.' },
+        { key: 'B', text: '$13$ dan $11$', optionAnalysis: 'Benar. Larik ganjil bertambah $+3$ ($4, 7, 10 \\to 13$) dan larik genap berkurang $-3$ ($20, 17, 14 \\to 11$).' },
+        { key: 'C', text: '$13$ dan $12$', optionAnalysis: 'Salah. Larik genap berkurang $3$, bukan $2$.' },
+        { key: 'D', text: '$14$ dan $11$', optionAnalysis: 'Salah. Larik ganjil bertambah $3$, bukan $4$.' },
+        { key: 'E', text: '$15$ dan $10$', optionAnalysis: 'Salah. Tidak sesuai dengan beda masing-masing larik.' },
+      ],
+      correctAnswer: 'B',
+      explanation: {
+        fundamentalApproach:
+          'Karena barisan bergerak naik-turun secara bergantian, pisahkan suku berindeks ganjil dan genap:\n- **Larik Ganjil ($U_1, U_3, U_5, U_7$):** $4, 7, 10, \\dots$ memiliki beda konstan $+3$, sehingga $U_7 = 10 + 3 = 13$.\n- **Larik Genap ($U_2, U_4, U_6, U_8$):** $20, 17, 14, \\dots$ memiliki beda konstan $-3$, sehingga $U_8 = 14 - 3 = 11$.',
+        fastTrick:
+          'Tandai posisi ke-7 milik kelompok pertama ($10 + 3 = 13$) dan posisi ke-8 milik kelompok kedua ($14 - 3 = 11$).',
+      },
+    },
+    {
+      id: 'TIU-N02-MD-03',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Deret Fibonacci Dasar',
+      stem: 'Bilangan yang tepat untuk melanjutkan deret $2, 3, 5, 8, 13, 21, \\dots$ adalah ....',
+      options: [
+        { key: 'A', text: '$29$', optionAnalysis: 'Salah. $21 + 8 = 29$ bukan penjumlahan dua suku terakhir.' },
+        { key: 'B', text: '$31$', optionAnalysis: 'Salah. Merupakan bilangan prima berikutnya, bukan pola Fibonacci.' },
+        { key: 'C', text: '$33$', optionAnalysis: 'Salah. Kurang $1$ dari hasil penjumlahan $13 + 21$.' },
+        { key: 'D', text: '$34$', optionAnalysis: 'Benar. Pola Fibonacci ($U_n = U_{n-1} + U_{n-2}$), sehingga $13 + 21 = 34$.' },
+        { key: 'E', text: '$35$', optionAnalysis: 'Salah. Lebih $1$ dari hasil penjumlahan yang benar.' },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Barisan rekursif Fibonacci didefinisikan sebagai $U_n = U_{n-1} + U_{n-2}$ untuk $n \\ge 3$:\n- $2 + 3 = 5$\n- $3 + 5 = 8$\n- $5 + 8 = 13$\n- $8 + 13 = 21$\nMaka suku berikutnya adalah $13 + 21 = 34$.',
+        fastTrick:
+          'Begitu melihat $2, 3, 5, 8, 13$, langsung kenali deret Fibonacci klasik dan jumlahkan dua angka paling kanan ($13 + 21 = 34$).',
+      },
+    },
+    {
+      id: 'TIU-N02-MD-04',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Operasi Campuran Periodik',
+      stem: 'Nilai yang tepat untuk menggantikan tanda tanya pada deret $3, 6, 5, 10, 9, 18, ?$ adalah ....',
+      options: [
+        { key: 'A', text: '$17$', optionAnalysis: 'Benar. Pola bergantian $\\times 2$ lalu $- 1$, sehingga setelah $9 \\times 2 = 18$ langkah berikutnya adalah $18 - 1 = 17$.' },
+        { key: 'B', text: '$19$', optionAnalysis: 'Salah. Langkah setelah perkalian $2$ adalah pengurangan $1$, bukan penjumlahan $1$.' },
+        { key: 'C', text: '$27$', optionAnalysis: 'Salah. Tidak ada pola penambahan $9$.' },
+        { key: 'D', text: '$36$', optionAnalysis: 'Salah. Mengulang operasi $\\times 2$ dua kali berturut-turut.' },
+        { key: 'E', text: '$16$', optionAnalysis: 'Salah. Pengurangannya adalah $-1$, bukan $-2$.' },
+      ],
+      correctAnswer: 'A',
+      explanation: {
+        fundamentalApproach:
+          'Amati transisi tiap pasangan suku:\n- $3 \\xrightarrow{\\times 2} 6$\n- $6 \\xrightarrow{-1} 5$\n- $5 \\xrightarrow{\\times 2} 10$\n- $10 \\xrightarrow{-1} 9$\n- $9 \\xrightarrow{\\times 2} 18$\nKarena transisi terakhir adalah $\\times 2$, maka transisi berikutnya adalah $-1$, sehingga $18 - 1 = 17$.',
+        fastTrick:
+          'Kelompokkan berpasangan: $(3, 6), (5, 10), (9, 18)$. Tiap pasangan dikali $2$, lalu turun $1$ untuk memulai pasangan baru ($18 - 1 = 17$).',
+      },
+    },
+    {
+      id: 'TIU-N02-MD-05',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Deret Tabel Indeks Dasar',
+      stem: 'Perhatikan tabel hubungan posisi suku ($n$) dan nilainya ($U_n$) berikut. Nilai yang tepat untuk mengisi tanda tanya adalah ....',
+      tableData: {
+        headers: ['$n$', '$1$', '$2$', '$3$', '$4$', '$10$'],
+        rows: [['$U_n$', '$5$', '$8$', '$11$', '$14$', '$?$']],
+      },
+      options: [
+        { key: 'A', text: '$17$', optionAnalysis: 'Salah. $17$ adalah nilai untuk $n=5$, padahal kolom terakhir melompat ke $n=10$.' },
+        { key: 'B', text: '$27$', optionAnalysis: 'Salah. Lupa menambahkan suku awal saat menghitung $3 \\times 9$.' },
+        { key: 'C', text: '$30$', optionAnalysis: 'Salah. Hanya mengalikan $3 \\times 10$ tanpa konstanta $+2$.' },
+        { key: 'D', text: '$31$', optionAnalysis: 'Salah. Kesalahan hitung $30 + 1$.' },
+        { key: 'E', text: '$32$', optionAnalysis: 'Benar. Rumus umum $U_n = 3n + 2$, sehingga $U_{10} = 3(10) + 2 = 32$.' },
+      ],
+      correctAnswer: 'E',
+      explanation: {
+        fundamentalApproach:
+          'Untuk $n = 1, 2, 3, 4$, nilai $U_n$ berturut-turut adalah $5, 8, 11, 14$ dengan beda konstan $b = 3$. Menggunakan rumus barisan aritmetika $U_n = a + (n - 1)b$:\n$$U_{10} = 5 + (10 - 1) \\times 3 = 5 + 27 = 32$$',
+        fastTrick:
+          'Langsung lompat dari suku terdekat $U_4 = 14$: selisih indeks $10 - 4 = 6$ langkah, maka $U_{10} = 14 + (6 \\times 3) = 32$.',
+        trapWarning:
+          'Jangan langsung menjawab $14 + 3 = 17$ tanpa memeriksa baris indeks $n$ di atasnya!',
+      },
+    },
+  ],
+  hotsQuestions: [
+    {
+      id: 'TIU-N02-HOTS-01',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Kubik Tersembunyi (n^3 + 1)',
+      stem: 'Tentukan bilangan yang tepat untuk melengkapi deret berikut: $2, 9, 28, 65, 126, \\dots$',
+      options: [
+        { key: 'A', text: '$189$', optionAnalysis: 'Salah. Penjumlahan selisih tingkat kedua yang keliru.' },
+        { key: 'B', text: '$217$', optionAnalysis: 'Benar. Pola $U_n = n^3 + 1$, sehingga untuk $n = 6$ diperoleh $6^3 + 1 = 216 + 1 = 217$.' },
+        { key: 'C', text: '$216$', optionAnalysis: 'Salah. $216 = 6^3$, lupa menambahkan konstanta $+1$.' },
+        { key: 'D', text: '$215$', optionAnalysis: 'Salah. Pola deret ini adalah $n^3 + 1$, bukan $n^3 - 1$.' },
+        { key: 'E', text: '$257$', optionAnalysis: 'Salah. Tidak sesuai dengan pertumbuhan pangkat tiga.' },
+      ],
+      correctAnswer: 'B',
+      explanation: {
+        fundamentalApproach:
+          'Jika diuji dengan selisih bertingkat: tingkat 1 adalah $+7, +19, +37, +61$; tingkat 2 adalah $+12, +18, +24$; tingkat 3 konstan $+6$. Karena tingkat 3 konstan sebesar $6 = 3!$, maka fungsi pembangkitnya adalah polinomial berderajat 3 ($n^3 + c$):\n- $n=1 \\Rightarrow 1^3 + 1 = 2$\n- $n=2 \\Rightarrow 2^3 + 1 = 9$\n- $n=3 \\Rightarrow 3^3 + 1 = 28$\n- $n=4 \\Rightarrow 4^3 + 1 = 65$\n- $n=5 \\Rightarrow 5^3 + 1 = 126$\n- $n=6 \\Rightarrow 6^3 + 1 = 216 + 1 = 217$.',
+        fastTrick:
+          'Hafalkan bilangan kubik dasar ($1, 8, 27, 64, 125, 216$). Begitu melihat angka-angka yang semuanya tepat $+1$ di atas bilangan kubik, langsung jawab $216 + 1 = 217$.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-02',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret 3 Larik Melompat',
+      stem: 'Tentukan dua bilangan berikutnya dari barisan: $5, 100, 2, 10, 90, 4, 15, 80, 8, \\dots, \\dots$',
+      options: [
+        { key: 'A', text: '$16$ dan $20$', optionAnalysis: 'Salah. $16$ adalah lanjutan larik ketiga (posisi ke-12), bukan posisi ke-10 dan ke-11.' },
+        { key: 'B', text: '$20$ dan $16$', optionAnalysis: 'Salah. Posisi ke-11 adalah milik larik kedua ($80 - 10 = 70$).' },
+        { key: 'C', text: '$20$ dan $70$', optionAnalysis: 'Benar. Posisi ke-10 milik larik pertama ($15 + 5 = 20$) dan posisi ke-11 milik larik kedua ($80 - 10 = 70$).' },
+        { key: 'D', text: '$70$ dan $20$', optionAnalysis: 'Salah. Urutan kedua suku terbalik.' },
+        { key: 'E', text: '$25$ dan $70$', optionAnalysis: 'Salah. Larik pertama bertambah $+5$, bukan $+10$.' },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Barisan terdiri atas 9 suku yang terbagi menjadi 3 kelompok berulang (3 larik):\n- **Larik 1 ($U_1, U_4, U_7, U_{10}$):** $5, 10, 15 \\xrightarrow{+5} 20$\n- **Larik 2 ($U_2, U_5, U_8, U_{11}$):** $100, 90, 80 \\xrightarrow{-10} 70$\n- **Larik 3 ($U_3, U_6, U_9, U_{12}$):** $2, 4, 8 \\xrightarrow{\\times 2} 16$\nDua titik kosong berada pada posisi $U_{10}$ dan $U_{11}$, yaitu $20$ dan $70$.',
+        fastTrick:
+          'Kelompokkan per 3 angka: $[5, 100, 2] \\mid [10, 90, 4] \\mid [15, 80, 8]$. Maka blok ke-4 dimulai dengan $20$ dan $70$.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-03',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Fibonacci Modifikasi',
+      stem: 'Bilangan yang tepat untuk melanjutkan barisan $3, 4, 6, 9, 14, 22, \\dots$ adalah ....',
+      options: [
+        { key: 'A', text: '$33$', optionAnalysis: 'Salah. Jika menggunakan selisih bertingkat $+1, +2, +3, +5, +8$, selisih berikutnya adalah $+13$ (Fibonacci), bukan $+11$.' },
+        { key: 'B', text: '$34$', optionAnalysis: 'Salah. Kurang $1$ dari pola yang sebenarnya.' },
+        { key: 'C', text: '$36$', optionAnalysis: 'Salah. $14 + 22 = 36$ lupa dikurangi $1$.' },
+        { key: 'D', text: '$35$', optionAnalysis: 'Benar. Pola $U_n = U_{n-1} + U_{n-2} - 1$, sehingga $14 + 22 - 1 = 35$.' },
+        { key: 'E', text: '$37$', optionAnalysis: 'Salah. Menggunakan $+1$ alih-alih $-1$.' },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Uji hubungan rekursif dua suku sebelumnya:\n- $3 + 4 - 1 = 6$\n- $4 + 6 - 1 = 9$\n- $6 + 9 - 1 = 14$\n- $9 + 14 - 1 = 22$\nMaka suku berikutnya adalah $14 + 22 - 1 = 35$.\n*(Catatan: Jika dilihat dari selisih antarsuku, bedanya adalah $+1, +2, +3, +5, +8$ yang membentuk deret Fibonacci, sehingga beda berikutnya $+13$ dan $22 + 13 = 35$).*',
+        fastTrick:
+          'Dua cara sama cepatnya: jumlahkan dua angka terakhir lalu kurangi $1$ ($14 + 22 - 1 = 35$), atau lihat selisihnya yang membentuk Fibonacci ($8 + 5 = 13 \\Rightarrow 22 + 13 = 35$).',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-04',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Pecahan Dua Pola Terpisah',
+      stem: 'Tentukan pecahan yang tepat untuk melengkapi deret berikut: $\\frac{1}{2}, \\frac{3}{5}, \\frac{6}{10}, \\frac{10}{17}, \\frac{15}{26}, \\dots$',
+      options: [
+        { key: 'A', text: '$\\frac{21}{37}$', optionAnalysis: 'Benar. Pembilang bertambah $+2, +3, +4, +5 \\to +6 = 21$, sedangkan penyebut berpola $n^2 + 1 \\to 6^2 + 1 = 37$.' },
+        { key: 'B', text: '$\\frac{20}{37}$', optionAnalysis: 'Salah. Pembilang seharusnya $15 + 6 = 21$, bukan $20$.' },
+        { key: 'C', text: '$\\frac{21}{35}$', optionAnalysis: 'Salah. Penyebut bertambah $+3, +5, +7, +9 \\to +11$, sehingga $26 + 11 = 37$.' },
+        { key: 'D', text: '$\\frac{21}{36}$', optionAnalysis: 'Salah. $36 = 6^2$, lupa menambahkan $+1$.' },
+        { key: 'E', text: '$\\frac{22}{39}$', optionAnalysis: 'Salah. Kesalahan pada perhitungan selisih pembilang dan penyebut.' },
+      ],
+      correctAnswer: 'A',
+      explanation: {
+        fundamentalApproach:
+          'Pada deret pecahan, pisahkan analisis pembilang dan penyebut secara independen:\n- **Pembilang:** $1, 3, 6, 10, 15$ memiliki beda $+2, +3, +4, +5$. Beda berikutnya $+6 \\Rightarrow 15 + 6 = 21$.\n- **Penyebut:** $2, 5, 10, 17, 26$ memiliki beda bilangan ganjil $+3, +5, +7, +9$ (atau fungsi $n^2 + 1$). Beda berikutnya $+11 \\Rightarrow 26 + 11 = 37$.\nJadi pecahan berikutnya adalah $\\frac{21}{37}$.',
+        fastTrick:
+          'Cek pembilang dulu ($15 + 6 = 21$) untuk langsung mengeliminasi opsi B dan E, lalu cek penyebut ($26 + 11 = 37$).',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-05',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Jebakan Selisih Bilangan Prima',
+      stem: 'Nilai yang tepat untuk melanjutkan barisan $11, 13, 16, 21, 28, 39, \\dots$ adalah ....',
+      options: [
+        { key: 'A', text: '$50$', optionAnalysis: 'Salah. Menganggap selisihnya bilangan ganjil biasa ($+11$ lagi).' },
+        { key: 'B', text: '$54$', optionAnalysis: 'Salah. Menganggap selisihnya $+15$, padahal $9$ dan $15$ bukan bilangan prima.' },
+        { key: 'C', text: '$56$', optionAnalysis: 'Salah. Menggunakan beda $+17$ dengan melompati bilangan prima $13$.' },
+        { key: 'D', text: '$51$', optionAnalysis: 'Salah. Kesalahan penjumlahan $39 + 12$.' },
+        { key: 'E', text: '$52$', optionAnalysis: 'Benar. Selisih antarsuku adalah barisan bilangan prima ($+2, +3, +5, +7, +11$), sehingga beda berikutnya $+13$ dan $39 + 13 = 52$.' },
+      ],
+      correctAnswer: 'E',
+      explanation: {
+        fundamentalApproach:
+          'Periksa selisih antarsuku secara teliti:\n- $13 - 11 = +2$\n- $16 - 13 = +3$\n- $21 - 16 = +5$\n- $28 - 21 = +7$\n- $39 - 28 = +11$\nPerhatikan bahwa angka $9$ dilewati setelah $7$! Ini membuktikan polanya bukan bilangan ganjil, melainkan **barisan bilangan prima** ($2, 3, 5, 7, 11, 13, 17, \\dots$). Bilangan prima setelah $11$ adalah $13$, maka $39 + 13 = 52$.',
+        trapWarning:
+          'Jebakan klasik SKD: selisih $+2, +3, +5, +7$ sering mengecoh peserta menjadi $+9$. Selalu cek suku ke-5 ($28 + 11 = 39$) untuk memastikan apakah $9$ dilewati.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-06',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Operasi Campuran Bertumbuh (x n + n)',
+      stem: 'Bilangan yang tepat untuk melengkapi deret $1, 2, 6, 21, 88, \\dots$ adalah ....',
+      options: [
+        { key: 'A', text: '$357$', optionAnalysis: 'Salah. Masih mengalikan dengan $4$, padahal pengalinya naik menjadi $5$.' },
+        { key: 'B', text: '$445$', optionAnalysis: 'Benar. Pola $U_{n+1} = U_n \\times n + n$, sehingga $88 \\times 5 + 5 = 440 + 5 = 445$.' },
+        { key: 'C', text: '$440$', optionAnalysis: 'Salah. Hanya mengalikan $88 \\times 5$ tanpa menambahkan $5$.' },
+        { key: 'D', text: '$444$', optionAnalysis: 'Salah. Menambahkan $4$ alih-alih $5$.' },
+        { key: 'E', text: '$534$', optionAnalysis: 'Salah. Mengalikan dengan $6$ terlalu dini.' },
+      ],
+      correctAnswer: 'B',
+      explanation: {
+        fundamentalApproach:
+          'Lonjakan angka yang sangat cepat ($21 \\to 88$) menandakan operasi perkalian:\n- $1 \\times 1 + 1 = 2$\n- $2 \\times 2 + 2 = 6$\n- $6 \\times 3 + 3 = 21$\n- $21 \\times 4 + 4 = 88$\nPola umum pada langkah ke-$k$ adalah dikali $k$ lalu ditambah $k$. Untuk langkah ke-5: $88 \\times 5 + 5 = 440 + 5 = 445$.',
+        fastTrick:
+          'Lihat digit satuan: $88 \\times 5$ pasti berakhiran $0$, lalu $+ 5$ menghasilkan digit satuan **$5$**. Satu-satunya opsi berakhiran $5$ adalah $445$.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-07',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Dua Titik Kosong di Tengah Deret',
+      stem: 'Tentukan dua bilangan yang tepat untuk mengisi bagian yang kosong pada barisan: $4, 8, \\dots, 22, 32, \\dots, 58$',
+      options: [
+        { key: 'A', text: '$12$ dan $42$', optionAnalysis: 'Salah. Jika titik pertama $12$, maka $12 + 10 = 22$, sehingga polanya menjadi $+4, +4, +10$ yang tidak konsisten.' },
+        { key: 'B', text: '$15$ dan $45$', optionAnalysis: 'Salah. $15 + 7 = 22$ merusak pola kenaikan selisih genap.' },
+        { key: 'C', text: '$14$ dan $44$', optionAnalysis: 'Benar. Selisih bertingkat $+4, +6, +8, +10, +12, +14$ menghubungkan seluruh suku dari $4$ hingga $58$ secara presisi.' },
+        { key: 'D', text: '$16$ dan $46$', optionAnalysis: 'Salah. $8 + 8 = 16$, lalu $16 + 6 = 22$ berbalik turun.' },
+        { key: 'E', text: '$14$ dan $42$', optionAnalysis: 'Salah. Bilangan pertama benar ($14$), tetapi bilangan kedua seharusnya $32 + 12 = 44$.' },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Gunakan jangkar suku yang berdekatan di tengah ($22$ dan $32$):\n- Selisih $32 - 22 = +10$\n- Selisih awal $8 - 4 = +4$\nAgar transisi dari $+4$ menuju $+10$ terbagi dalam dua langkah yang simetris, bedanya adalah $+6$ dan $+8$:\n- $8 + 6 = 14$, lalu cek $14 + 8 = 22$ (cocok).\n- Lanjutkan setelah $+10$ dengan $+12$: $32 + 12 = 44$, lalu cek $44 + 14 = 58$ (cocok sempurna).',
+        fastTrick:
+          'Jadikan selisih tengah ($32 - 22 = 10$) dan selisih awal ($8 - 4 = 4$) sebagai patokan untuk langsung menebak kenaikan $+2$ tiap langkah.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-08',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Geometri Rasio Negatif',
+      stem: 'Bilangan yang tepat untuk melanjutkan barisan $64, -32, 16, -8, 4, -2, \\dots$ adalah ....',
+      options: [
+        { key: 'A', text: '$1$', optionAnalysis: 'Benar. Barisan geometri dengan rasio $r = -\\frac{1}{2}$, sehingga $-2 \\times \\left(-\\frac{1}{2}\\right) = 1$.' },
+        { key: 'B', text: '$-1$', optionAnalysis: 'Salah. Tanda suku bergantian positif-negatif; setelah $-2$ (negatif) harus positif.' },
+        { key: 'C', text: '$0$', optionAnalysis: 'Salah. Barisan geometri tidak pernah mencapai nol dari suku tak nol.' },
+        { key: 'D', text: '$\\frac{1}{2}$', optionAnalysis: 'Salah. $-2$ dibagi $-2$ menghasilkan $1$, bukan $\\frac{1}{2}$.' },
+        { key: 'E', text: '$-\\frac{1}{2}$', optionAnalysis: 'Salah. Baik nilai maupun tandanya keliru.' },
+      ],
+      correctAnswer: 'A',
+      explanation: {
+        fundamentalApproach:
+          'Hitung rasio antarsuku berurutan:\n$$r = \\frac{-32}{64} = \\frac{16}{-32} = \\frac{-8}{16} = -\\frac{1}{2}$$\nMaka suku ketujuh adalah:\n$$U_7 = (-2) \\times \\left(-\\frac{1}{2}\\right) = +1$$',
+        fastTrick:
+          'Abaikan tanda dulu: tiap langkah dibagi $2$ ($64 \\to 32 \\to 16 \\to 8 \\to 4 \\to 2 \\to 1$). Lalu cek tanda selang-seling ($+, -, +, -, +, -, +$), hasilnya $+1$.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-09',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Tabel Model 1A (Indeks n Melompat Linear)',
+      stem: 'Perhatikan tabel barisan bilangan berikut. Nilai yang tepat untuk menggantikan tanda tanya pada kolom terakhir adalah ....',
+      tableData: {
+        headers: ['$n$', '$2$', '$5$', '$9$', '$14$', '$30$'],
+        rows: [['$U_n$', '$3$', '$18$', '$38$', '$63$', '$?$']],
+      },
+      options: [
+        { key: 'A', text: '$88$', optionAnalysis: 'Salah. Hanya menambahkan selisih sebelumnya ($63 + 25 = 88$) tanpa memperhatikan lompatan $n$ dari $14$ ke $30$.' },
+        { key: 'B', text: '$93$', optionAnalysis: 'Salah. Menambahkan $30$ langsung ke $63$.' },
+        { key: 'C', text: '$138$', optionAnalysis: 'Salah. Menghitung $30 \\times 5 - 12$.' },
+        { key: 'D', text: '$143$', optionAnalysis: 'Benar. Laju perubahan per indeks konstan $b = 5$, sehingga $U_{30} = 63 + (30 - 14) \\times 5 = 63 + 80 = 143$.' },
+        { key: 'E', text: '$150$', optionAnalysis: 'Salah. Hanya menghitung $30 \\times 5$ tanpa konstanta pengurang.' },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Periksa laju perubahan nilai terhadap perubahan indeks $\\left(\\frac{\\Delta U_n}{\\Delta n}\\right)$:\n- Kolom 1 ke 2: $\\frac{18 - 3}{5 - 2} = \\frac{15}{3} = 5$\n- Kolom 2 ke 3: $\\frac{38 - 18}{9 - 5} = \\frac{20}{4} = 5$\n- Kolom 3 ke 4: $\\frac{63 - 38}{14 - 9} = \\frac{25}{5} = 5$\nKarena laju per satu langkah indeks konstan ($b = 5$), persamaan fungsinya adalah $U_n = 5n + c$. Substitusi $n=2, U_2=3 \\Rightarrow 3 = 10 + c \\Rightarrow c = -7$. Maka $U_{30} = 5(30) - 7 = 143$.',
+        fastTrick:
+          'Begitu tahu bedanya $5$ per langkah indeks, langsung lompat dari kolom terdekat ($n=14, U_{14}=63$): jaraknya $30 - 14 = 16$ langkah, jadi $63 + (16 \\times 5) = 143$.',
+        trapWarning:
+          'Jangan terkecoh dengan selisih baris bawah ($+15, +20, +25$) lalu menebak $+30$ ($63 + 30 = 93$). Itu jebakan utama soal Deret Tabel!',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-10',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Tabel Model 1B (Indeks Melompat & Nilai Negatif)',
+      stem: 'Diketahui data barisan aritmetika dalam bentuk tabel sebagai berikut. Nilai $U_{50}$ yang tepat adalah ....',
+      tableData: {
+        headers: ['$n$', '$3$', '$7$', '$12$', '$20$', '$50$'],
+        rows: [['$U_n$', '$-5$', '$7$', '$22$', '$46$', '$?$']],
+      },
+      options: [
+        { key: 'A', text: '$130$', optionAnalysis: 'Salah. Kesalahan menghitung $(50 - 20) \\times 3 + 40$.' },
+        { key: 'B', text: '$136$', optionAnalysis: 'Benar. Beda per indeks adalah $b = 3$, sehingga $U_{50} = 46 + (50 - 20) \\times 3 = 46 + 90 = 136$.' },
+        { key: 'C', text: '$146$', optionAnalysis: 'Salah. Menganggap $b = 3,33$ atau menambah $100$.' },
+        { key: 'D', text: '$150$', optionAnalysis: 'Salah. Hanya mengalikan $50 \\times 3$.' },
+        { key: 'E', text: '$70$', optionAnalysis: 'Salah. Menambahkan selisih kolom sebelumnya ($+24$) tanpa melihat lompatan $n$ ke $50$.' },
+      ],
+      correctAnswer: 'B',
+      explanation: {
+        fundamentalApproach:
+          'Hitung beda per satu satuan indeks:\n- $\\frac{7 - (-5)}{7 - 3} = \\frac{12}{4} = 3$\n- $\\frac{22 - 7}{12 - 7} = \\frac{15}{5} = 3$\n- $\\frac{46 - 22}{20 - 12} = \\frac{24}{8} = 3$\nRumus umum: $U_n = 3n - 14$. Untuk $n = 50$: $U_{50} = 3(50) - 14 = 150 - 14 = 136$.',
+        fastTrick:
+          'Lompat langsung dari $n = 20$ ($U_{20} = 46$) ke $n = 50$ ($30$ langkah): $46 + (30 \\times 3) = 46 + 90 = 136$.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-11',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Tabel Model 2A (Hubungan Vertikal Kuadrat)',
+      stem: 'Perhatikan pola hubungan antara $n$ dan $U_n$ pada tabel berikut. Bilangan yang tepat untuk mengisi tanda tanya adalah ....',
+      tableData: {
+        headers: ['Suku ke-$n$', '$2$', '$4$', '$7$', '$10$', '$14$'],
+        rows: [['Nilai ($U_n$)', '$6$', '$20$', '$56$', '$110$', '$?$']],
+      },
+      options: [
+        { key: 'A', text: '$164$', optionAnalysis: 'Salah. Menambahkan $+54$ secara linear tanpa melihat hubungan kuadrat dengan $n$.' },
+        { key: 'B', text: '$196$', optionAnalysis: 'Salah. $196 = 14^2$, lupa menambahkan $14$.' },
+        { key: 'C', text: '$210$', optionAnalysis: 'Benar. Pola vertikal $U_n = n(n + 1) = n^2 + n$, sehingga untuk $n = 14$ diperoleh $14 \\times 15 = 210$.' },
+        { key: 'D', text: '$224$', optionAnalysis: 'Salah. Menghitung $14 \\times 16$.' },
+        { key: 'E', text: '$182$', optionAnalysis: 'Salah. Menghitung $14 \\times 13 = n(n - 1)$.' },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Jika diuji laju linear $\\frac{\\Delta U_n}{\\Delta n}$, hasilnya berubah ($\\frac{14}{2}=7$, $\\frac{36}{3}=12$, $\\frac{54}{3}=18$), artinya polanya bukan linear melainkan **hubungan vertikal langsung** antara $n$ dan $U_n$:\n- $n = 2 \\Rightarrow 2 \\times 3 = 6$\n- $n = 4 \\Rightarrow 4 \\times 5 = 20$\n- $n = 7 \\Rightarrow 7 \\times 8 = 56$\n- $n = 10 \\Rightarrow 10 \\times 11 = 110$\nRumus umumnya adalah $U_n = n(n + 1)$, sehingga untuk $n = 14$: $14 \\times 15 = 210$.',
+        fastTrick:
+          'Uji langsung kolom mudah $n = 10 \\to 110 = 10 \\times 11$. Langsung terapkan ke $n = 14 \\to 14 \\times 15 = 210$.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-12',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Tabel Model 2B (Fungsi Kuadrat 2n^2 - 1)',
+      stem: 'Tentukan nilai yang tepat untuk melengkapi tabel barisan non-linear berikut:',
+      tableData: {
+        headers: ['$n$', '$1$', '$3$', '$5$', '$6$', '$9$'],
+        rows: [['$U_n$', '$1$', '$17$', '$49$', '$71$', '$?$']],
+      },
+      options: [
+        { key: 'A', text: '$80$', optionAnalysis: 'Salah. Menggunakan $n^2 - 1$ tanpa faktor pengali $2$.' },
+        { key: 'B', text: '$115$', optionAnalysis: 'Salah. Kesalahan ekstrapolasi linear.' },
+        { key: 'C', text: '$162$', optionAnalysis: 'Salah. Menghitung $2(9^2) = 162$ tanpa dikurangi $1$.' },
+        { key: 'D', text: '$163$', optionAnalysis: 'Salah. Menggunakan $+1$ alih-alih $-1$.' },
+        { key: 'E', text: '$161$', optionAnalysis: 'Benar. Pola vertikal $U_n = 2n^2 - 1$, sehingga untuk $n = 9$ diperoleh $2(81) - 1 = 161$.' },
+      ],
+      correctAnswer: 'E',
+      explanation: {
+        fundamentalApproach:
+          'Bandingkan setiap nilai $U_n$ terhadap kuadrat dari $n$ ($n^2$):\n- $n = 1 \\ (n^2=1) \\Rightarrow 2(1) - 1 = 1$\n- $n = 3 \\ (n^2=9) \\Rightarrow 2(9) - 1 = 17$\n- $n = 5 \\ (n^2=25) \\Rightarrow 2(25) - 1 = 49$\n- $n = 6 \\ (n^2=36) \\Rightarrow 2(36) - 1 = 71$\nMaka untuk $n = 9 \\ (n^2=81)$: $U_9 = 2(81) - 1 = 162 - 1 = 161$.',
+        fastTrick:
+          'Cek kolom $n = 5 \\to 49$ (dekat $2 \\times 25 = 50$) dan $n = 6 \\to 71$ (dekat $2 \\times 36 = 72$). Polanya jelas $2n^2 - 1$.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-13',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Tabel Model 3A (Matriks 3x3 Horizontal)',
+      stem: 'Perhatikan pola bilangan dalam tabel matriks $3 \\times 3$ berikut. Bilangan yang tepat untuk mengisi tanda tanya adalah ....',
+      tableData: {
+        headers: ['Kolom 1', 'Kolom 2', 'Kolom 3'],
+        rows: [
+          ['$4$', '$7$', '$25$'],
+          ['$6$', '$5$', '$27$'],
+          ['$8$', '$9$', '$?$'],
+        ],
+      },
+      options: [
+        { key: 'A', text: '$69$', optionAnalysis: 'Benar. Pola tiap baris adalah $(\\text{Kolom } 1 \\times \\text{Kolom } 2) - 3 = \\text{Kolom } 3$, sehingga $(8 \\times 9) - 3 = 69$.' },
+        { key: 'B', text: '$72$', optionAnalysis: 'Salah. Hanya mengalikan $8 \\times 9$ tanpa dikurangi $3$.' },
+        { key: 'C', text: '$75$', optionAnalysis: 'Salah. Menambahkan $3$ alih-alih mengurangi $3$.' },
+        { key: 'D', text: '$29$', optionAnalysis: 'Salah. Menganggap Kolom 3 bertambah $+2$ ($25, 27, 29$) tanpa relasi dengan Kolom 1 dan 2.' },
+        { key: 'E', text: '$66$', optionAnalysis: 'Salah. Mengurangi $6$ alih-alih $3$.' },
+      ],
+      correctAnswer: 'A',
+      explanation: {
+        fundamentalApproach:
+          'Pada matriks $3 \\times 3$ tanpa label $n$, uji relasi aritmetika antar-elemen pada setiap baris:\n- **Baris 1:** $(4 \\times 7) - 3 = 28 - 3 = 25$\n- **Baris 2:** $(6 \\times 5) - 3 = 30 - 3 = 27$\nKarena operasi $(\\text{Kolom } 1 \\times \\text{Kolom } 2) - 3$ konsisten pada dua baris pertama, terapkan pada Baris 3:\n- **Baris 3:** $(8 \\times 9) - 3 = 72 - 3 = 69$.',
+        fastTrick:
+          'Kalikan dua angka di kiri ($4 \\times 7 = 28$, $6 \\times 5 = 30$), lalu lihat selisihnya dengan angka kanan (selalu $-3$).',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-14',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Tabel Model 3B (Matriks 3x3 Vertikal)',
+      stem: 'Tentukan bilangan yang tepat untuk melengkapi sel kosong pada matriks bilangan berikut:',
+      tableData: {
+        headers: ['A', 'B', 'C'],
+        rows: [
+          ['$3$', '$5$', '$4$'],
+          ['$7$', '$6$', '$9$'],
+          ['$22$', '$31$', '$?$'],
+        ],
+      },
+      options: [
+        { key: 'A', text: '$35$', optionAnalysis: 'Salah. Menghitung $(4 \\times 9) - 1$, padahal pola kolom adalah $+1$.' },
+        { key: 'B', text: '$36$', optionAnalysis: 'Salah. Hanya mengalikan $4 \\times 9$ tanpa menambahkan $1$.' },
+        { key: 'C', text: '$40$', optionAnalysis: 'Salah. Menghitung $(4 \\times 9) + 4$.' },
+        { key: 'D', text: '$37$', optionAnalysis: 'Benar. Pola vertikal $(\\text{Baris } 1 \\times \\text{Baris } 2) + 1 = \\text{Baris } 3$, sehingga $(4 \\times 9) + 1 = 37$.' },
+        { key: 'E', text: '$14$', optionAnalysis: 'Salah. Menjumlahkan $4 + 9 + 1$, tidak berlaku untuk kolom A ($3 + 7 + 1 \\ne 22$).' },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Jika pembacaan mendatar (baris) tidak menghasilkan pola yang konsisten, ubah arah analisis menjadi **vertikal (per kolom)**:\n- **Kolom A:** $(3 \\times 7) + 1 = 21 + 1 = 22$\n- **Kolom B:** $(5 \\times 6) + 1 = 30 + 1 = 31$\nTerapkan aturan yang sama pada Kolom C:\n- **Kolom C:** $(4 \\times 9) + 1 = 36 + 1 = 37$.',
+        fastTrick:
+          'Angka di baris paling bawah jauh lebih besar daripada dua baris di atasnya—ini sinyal kuat bahwa operasi berlangsung dari **atas ke bawah**.',
+      },
+    },
+    {
+      id: 'TIU-N02-HOTS-15',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Deret Tabel Model 3C (Matriks 3x4 Operasi Campuran)',
+      stem: 'Perhatikan tabel matriks $3 \\times 4$ berikut. Bilangan yang tepat untuk mengisi tanda tanya adalah ....',
+      tableData: {
+        headers: ['K1', 'K2', 'K3', 'K4'],
+        rows: [
+          ['$12$', '$4$', '$5$', '$8$'],
+          ['$18$', '$6$', '$7$', '$10$'],
+          ['$24$', '$3$', '$4$', '$?$'],
+        ],
+      },
+      options: [
+        { key: 'A', text: '$11$', optionAnalysis: 'Salah. Kesalahan hitung $(24 \\div 3) + 3$.' },
+        { key: 'B', text: '$12$', optionAnalysis: 'Benar. Pola horizontal $(\\text{K1} \\div \\text{K2}) + \\text{K3} = \\text{K4}$, sehingga $(24 \\div 3) + 4 = 8 + 4 = 12$.' },
+        { key: 'C', text: '$14$', optionAnalysis: 'Salah. Menganggap K4 bertambah $+2$ ($8, 10, 12$) lalu menambah lagi.' },
+        { key: 'D', text: '$25$', optionAnalysis: 'Salah. Menghitung $24 - 3 + 4$.' },
+        { key: 'E', text: '$31$', optionAnalysis: 'Salah. Menjumlahkan $24 + 3 + 4$.' },
+      ],
+      correctAnswer: 'B',
+      explanation: {
+        fundamentalApproach:
+          'Perhatikan bahwa pada setiap baris, bilangan di K1 habis dibagi oleh bilangan di K2:\n- **Baris 1:** $(12 \\div 4) + 5 = 3 + 5 = 8$\n- **Baris 2:** $(18 \\div 6) + 7 = 3 + 7 = 10$\nMaka untuk Baris 3:\n- **Baris 3:** $(24 \\div 3) + 4 = 8 + 4 = 12$.',
+        fastTrick:
+          'Setiap kali melihat pasangan kolom yang saling habis membagi ($12$ dan $4$, $18$ dan $6$, $24$ dan $3$), langsung uji operasi pembagian terlebih dahulu.',
+      },
+    },
+  ],
+  flashcards: [
+    {
+      id: 'FC-TIU-N02-01',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Bagaimana rumus cepat mengerjakan Deret Tabel dengan indeks $n$ yang melompat secara linear?',
+      back: '1. Hitung beda per indeks: $b = \\frac{\\Delta U_n}{\\Delta n}$\n2. Lompat langsung dari suku terdekat: $U_{\\text{target}} = U_{\\text{dekat}} + (n_{\\text{target}} - n_{\\text{dekat}}) \\times b$',
+      memoryHook: 'Jangan cari U1! Langsung lompat dari suku terdekat yang sudah ada di tabel.',
+    },
+    {
+      id: 'FC-TIU-N02-02',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Apa yang harus dilakukan jika pada Deret Tabel nilai $\\frac{\\Delta U_n}{\\Delta n}$ tidak konstan?',
+      back: 'Ubah arah pembacaan menjadi vertikal (dari $n$ atas ke $U_n$ bawah) dan uji pola kuadrat/kubik seperti $U_n = n^2 \\pm k$ atau $U_n = n(n+1)$.',
+      memoryHook: 'Horizontal gagal -> Vertikal kuadrat!',
+    },
+    {
+      id: 'FC-TIU-N02-03',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Sebutkan 8 bilangan prima pertama yang sering dijadikan selisih jebakan pada soal deret!',
+      back: '$2, 3, 5, 7, 11, 13, 17, 19$',
+      memoryHook: 'Ingat: setelah 2, 3, 5, 7 angka berikutnya 11 (angka 9 BUKAN prima!).',
+    },
+    {
+      id: 'FC-TIU-N02-04',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Hafalkan bilangan kubik ($n^3$) dari $1^3$ sampai $7^3$!',
+      back: '$1^3=1, \\ 2^3=8, \\ 3^3=27, \\ 4^3=64, \\ 5^3=125, \\ 6^3=216, \\ 7^3=343$',
+      memoryHook: '1 - 8 - 27 - 64 - 125 - 216 - 343.',
+    },
+    {
+      id: 'FC-TIU-N02-05',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Apa ciri utama barisan yang harus dipecah menjadi 2 larik atau 3 larik?',
+      back: 'Angka bergerak naik-turun secara bergantian atau memiliki dua sub-pola yang bertentangan (misal satu naik pelan, satu turun cepat).',
+      memoryHook: 'Naik-turun zig-zag = Pecah larik!',
+    },
+    {
+      id: 'FC-TIU-N02-06',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Tuliskan rumus umum Deret Fibonacci Dasar dan Fibonacci Modifikasi!',
+      back: 'Dasar: $U_n = U_{n-1} + U_{n-2}$\nModifikasi: $U_n = U_{n-1} + U_{n-2} \\pm c$',
+      memoryHook: 'Jumlahkan dua suku di kirinya (lalu cek apakah ditambah/dikurangi konstanta kecil).',
+    },
+    {
+      id: 'FC-TIU-N02-07',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Bagaimana strategi menyelesaikan soal deret berbentuk pecahan $\\frac{a}{b}, \\frac{c}{d}, \\frac{e}{f}$?',
+      back: 'Jangan disamakan penyebutnya! Pisahkan pembilang dan penyebut menjadi dua deret bilangan bulat yang berdiri sendiri.',
+      memoryHook: 'Atas urus atas, bawah urus bawah.',
+    },
+    {
+      id: 'FC-TIU-N02-08',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Jika selisih tingkat kedua konstan sebesar $c_2$, bagaimana menentukan koefisien $a$ pada fungsi kuadrat $U_n = an^2 + bn + c$?',
+      back: '$2a = c_2 \\Rightarrow a = \\frac{c_2}{2}$',
+      memoryHook: 'Turunan kedua $an^2$ adalah $2a$.',
+    },
+    {
+      id: 'FC-TIU-N02-09',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Apa tanda khas soal Matriks Tabel $3 \\times 3$ memiliki pola operasi vertikal (atas ke bawah)?',
+      back: 'Angka pada baris paling bawah jauh lebih besar (hasil kali/pangkat) atau jauh lebih kecil (hasil bagi/selisih) dibanding dua baris di atasnya.',
+      memoryHook: 'Baris bawah ekstrem = Operasi dari atas ke bawah.',
+    },
+    {
+      id: 'FC-TIU-N02-10',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Bagaimana cara menyederhanakan deret geometri yang tandanya berganti-ganti ($+, -, +, -$)?',
+      back: 'Hitung nilai mutlak angkanya terlebih dahulu tanpa tanda negatif, lalu tentukan tanda akhir berdasarkan posisi genap/ganjil.',
+      memoryHook: 'Pisahkan besar angka dari tanda plus-minusnya.',
+    },
+    {
+      id: 'FC-TIU-N02-11',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Apa langkah pertama saat menghadapi deret dengan dua titik kosong di tengah ($a, b, \\dots, c, d, \\dots, e$)?',
+      back: 'Gunakan pasangan suku berdekatan yang diketahui ($a$ ke $b$, dan $c$ ke $d$) sebagai jangkar untuk menentukan laju selisih.',
+      memoryHook: 'Kunci jangkar pasangan yang bersebelahan dulu.',
+    },
+    {
+      id: 'FC-TIU-N02-12',
+      moduleId: 'TIU-N02',
+      category: 'TIU',
+      front: 'Kapan kita harus langsung menguji operasi perkalian bertumbuh ($\\times 1, \\times 2, \\times 3, \\times 4$)?',
+      back: 'Ketika selisih antarsuku melonjak secara eksponensial (misal $1, 2, 6, 21, 88$) dalam 4–5 langkah saja.',
+      memoryHook: 'Lonjakan 4x lipat dalam sekali langkah = Uji perkalian bertumbuh.',
+    },
+  ],
+};

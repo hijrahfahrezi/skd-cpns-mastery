@@ -1,0 +1,36 @@
+# Roadmap 27 Modul SKD CPNS 2027
+
+Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
+
+## A. TWK — Tes Wawasan Kebangsaan (Model: Gemini 3.8 Flash | Effort: medium)
+- [ ] `TWK-01` -> `src/data/twk/twk-01-nasionalisme.ts` (Nasionalisme, Wawasan Nusantara, Ketahanan Nasional, Politik Bebas Aktif)
+- [ ] `TWK-02` -> `src/data/twk/twk-02-integritas.ts` (9 Nilai Integritas KPK, Suap vs Gratifikasi vs Pemerasan, BerAKHLAK & UU ASN)
+- [ ] `TWK-03` -> `src/data/twk/twk-03-bela-negara.ts` (Pasal 27(3) & 30 UUD 1945, UU PSDN, 5 Nilai Bela Negara, Sishankamrata)
+- [x] `TWK-04` -> `src/data/twk/twk-04-pancasila.ts` (Perumusan, Kedudukan Ideologi, 45 Butir Pengamalan Sila 1–5)
+- [ ] `TWK-05` -> `src/data/twk/twk-05-uud1945.ts` (Pembukaan, Sejarah Konstitusi, Amandemen I–IV, Lembaga Negara, Pasal Krusial & HAM)
+- [ ] `TWK-06` -> `src/data/twk/twk-06-nkri-bhinneka.ts` (Sistem Presidensial, Otonomi Daerah, Hukum Laut/ZEE, Bhinneka Tunggal Ika)
+- [ ] `TWK-07` -> `src/data/twk/twk-07-bahasa-negara.ts` (Kedudukan Bahasa, EYD V, Kata Baku, Kalimat Efektif, Ide Pokok, Tata Naskah Dinas)
+- [ ] `TWK-08` -> `src/data/twk/twk-08-sejarah.ts` (Politik Etis, Pergerakan Nasional, Jepang, Proklamasi, Linggarjati–KMB, Orla/Orba/Reformasi)
+
+## B. TIU — Tes Intelegensia Umum (Model: Gemini 4 Hydrogen / Claude Sonnet 4.6 | Effort: high)
+- [ ] `TIU-V01` -> `src/data/tiu/tiu-v01-analogi.ts` (Analogi Kata & Analogi Kalimat Sejajar)
+- [ ] `TIU-V02` -> `src/data/tiu/tiu-v02-silogisme.ts` (Logika Proposisi, Implikasi, Kontraposisi, De Morgan, Kuantor)
+- [ ] `TIU-V03` -> `src/data/tiu/tiu-v03-analitis.ts` (Urutan, Posisi Duduk Sejajar/Melingkar, Jadwal, Kombinasi Syarat)
+- [ ] `TIU-N01` -> `src/data/tiu/tiu-n01-berhitung.ts` (Pecahan Istimewa, Persen, Eksponen, Akar, Identitas Aljabar)
+- [x] `TIU-N02` -> `src/data/tiu/tiu-n02-deret.ts` (Deret 1–3 Larik, Fibonacci, Bertingkat, Deret Tabel Indeks/Kuadrat/Matriks)
+- [ ] `TIU-N03` -> `src/data/tiu/tiu-n03-perbandingan-xy.ts` (Perbandingan Kuantitatif X vs Y & Kecukupan Data / Data Sufficiency)
+- [ ] `TIU-N04` -> `src/data/tiu/tiu-n04-rasio-pekerja.ts` (Perbandingan Senilai, Berbalik Nilai, Subjek-Waktu-Objek)
+- [ ] `TIU-N05` -> `src/data/tiu/tiu-n05-jarak-kecepatan.ts` (Berpapasan, Susul-Menyusul, Kecepatan Rata-Rata Harmonik)
+- [ ] `TIU-N06` -> `src/data/tiu/tiu-n06-aritmetika-tabel.ts` (Untung-Rugi, Diskon Ganda, Bruto-Netto-Tara, Bunga, Analisis Tabel Data)
+- [ ] `TIU-N07` -> `src/data/tiu/tiu-n07-statistika-peluang.ts` (Rata-Rata Gabungan, Diagram Venn, Permutasi, Kombinasi, Peluang)
+- [x] `TIU-F01` -> `src/data/tiu/tiu-f01-analogi-gambar.ts` (Figural Analogi A:B = C:D via Parametric SVG)
+- [ ] `TIU-F02` -> `src/data/tiu/tiu-f02-ketidaksamaan.ts` (Figural Ketidaksamaan / Odd-One-Out Rotasi vs Refleksi via SVG)
+- [ ] `TIU-F03` -> `src/data/tiu/tiu-f03-serial-matriks.ts` (Figural Serial & Matriks 3x3 Overlay/XOR via SVG)
+
+## C. TKP — Tes Karakteristik Pribadi (Model: Gemini 3.8 Flash | Effort: medium)
+- [x] `TKP-01` -> `src/data/tkp/tkp-01-pelayanan.ts` (Pelayanan Publik — Bedah Skor 1–5)
+- [ ] `TKP-02` -> `src/data/tkp/tkp-02-jejaring-kerja.ts` (Jejaring Kerja & Kolaborasi — Bedah Skor 1–5)
+- [ ] `TKP-03` -> `src/data/tkp/tkp-03-sosial-budaya.ts` (Sosial Budaya & Keberagaman — Bedah Skor 1–5)
+- [ ] `TKP-04` -> `src/data/tkp/tkp-04-tik.ts` (Teknologi Informasi & Komunikasi — Bedah Skor 1–5)
+- [ ] `TKP-05` -> `src/data/tkp/tkp-05-profesionalisme.ts` (Profesionalisme & Integritas Kerja — Bedah Skor 1–5)
+- [ ] `TKP-06` -> `src/data/tkp/tkp-06-antiradikalisme.ts` (Anti Radikalisme — Bedah Skor 1–5)
