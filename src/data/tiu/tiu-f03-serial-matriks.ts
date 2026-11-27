@@ -77,6 +77,42 @@ export const tiuF03SerialMatriks: StudyModule = {
         'Langkah 3 (13–20 detik) — Verifikasi Silang: Pada matriks 3×3, selalu cocokkan aturan yang ditemukan dengan baris lain maupun kolom (banyak matriks SKD konsisten secara baris sekaligus kolom) sebelum mengklik jawaban.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      headers: [
+        'Tipe Soal SVG',
+        'Aturan / Operator Matematis Kunci',
+        'Protokol Eliminasi 15 Detik & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'Serial: Rotasi & Translasi Elemen',
+          'Lacak **tiap elemen secara terpisah**: konstan ($+45^\\circ/+90^\\circ$), bertingkat ($+45^\\circ, +90^\\circ, +135^\\circ$), atau berlawanan arah (Elemen 1 CW, Elemen 2 CCW).',
+          'Kunci satu elemen tercepat dulu untuk mencoret 3 opsi; wajib cek selisih $P_2 \\to P_3$ agar tidak tertipu pola bertingkat atau alternasi.',
+        ],
+        [
+          'Serial: Lapisan In–Out & Siklus Arsiran',
+          'Efek *ripple* (lapisan terdalam $P_k$ membesar menjadi bingkai luar $P_{k+1}$) dan siklus warna periodik (`none` $\\to$ `gray` $\\to$ `solid`).',
+          'Tentukan warna bingkai terluar di `?` dalam 3 detik berdasarkan elemen terdalam panel sebelumnya, lalu eliminasi opsi yang warnanya meleset.',
+        ],
+        [
+          'Matriks $3 \\times 3$: Hukum Sudoku (3-Variabel)',
+          'Setiap baris dan kolom memuat tepat $1$ kemunculan untuk masing-masing $3$ bentuk, $3$ isian (`none`/`striped`/`solid`), dan $3$ orientasi.',
+          'Daftar atribut yang sudah muncul di Baris 3 & Kolom 3, lalu pilih kombinasi yang hilang dalam $<10$ detik tanpa perlu menghitung rotasi rumit.',
+        ],
+        [
+          'Matriks $3 \\times 3$: Overlay ($\\cup$) vs Irisan ($\\cap$)',
+          '**Overlay**: semua elemen Sel 1 dan Sel 2 digabung ke Sel 3; **Intersection**: hanya elemen yang sama persis di Sel 1 & Sel 2 yang bertahan.',
+          'Hitung jumlah elemen di Sel 3: jika bertambah/penuh berarti Overlay; jika menyusut hanya menyisakan bagian beririsan berarti Intersection.',
+        ],
+        [
+          'Matriks $3 \\times 3$: Operator XOR ($\\oplus$)',
+          'Elemen/garis/titik yang muncul di koordinat sama pada Sel 1 dan Sel 2 **saling menghilangkan (hilang di Sel 3)**; elemen tunggal tetap bertahan.',
+          'Aturan **Verifikasi 2-Baris**: jika Baris 1 tidak punya elemen bertumpuk, wajib uji **Baris 2** agar tidak keliru membedakan XOR dari Overlay!',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

@@ -128,6 +128,47 @@ export const tiuV02Silogisme: StudyModule = {
         'Selalu periksa ruang irisan Diagram Euler pada soal kuantor: jika *middle term* tidak pernah dinyatakan "semua" (universal) pada salah satu premis, waspadai kemungkinan irisan kosong ("Tidak dapat ditarik kesimpulan").',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      headers: [
+        'Hukum Logika / Pola Kuantor',
+        'Rumus Ekuivalensi & Simpulan Sah',
+        'Jebakan Fatal & Protokol Eliminasi Cepat',
+      ],
+      rows: [
+        [
+          'Ekuivalensi Implikasi (Kontraposisi & Disjungsi)',
+          '$p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p \\equiv \\neg p \\lor q$',
+          'Coret opsi **Konvers** ($q \\Rightarrow p$) dan **Invers** ($\\neg p \\Rightarrow \\neg q$); keduanya TIDAK ekuivalen dengan $p \\Rightarrow q$.',
+        ],
+        [
+          'Negasi Implikasi & Hukum De Morgan',
+          '$\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$; $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$; $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$',
+          'Negasi implikasi BUKAN implikasi lagi, melainkan **$p$ terjadi TETAPI $q$ tidak terjadi**; pastikan operator $\\land \\leftrightarrow \\lor$ ikut berbalik.',
+        ],
+        [
+          'Negasi Kuantor Universal & Eksistensial',
+          '$\\neg(\\forall x, P(x)) \\equiv \\exists x, \\neg P(x)$; $\\neg(\\exists x, P(x)) \\equiv \\forall x, \\neg P(x)$',
+          'Ingkaran "Semua $A$ adalah $B$" adalah **"Ada/Sebagian $A$ bukan $B$"** (BUKAN "Semua $A$ bukan $B$").',
+        ],
+        [
+          'Silogisme Kuantor (Semua + Sebagian)',
+          '$(\\forall x, A \\to B) \\land (\\exists x, C \\land A) \\implies \\exists x, C \\land B$; kata **Sementara/Sebagian/Ada** bermakna sama ($\\exists$)',
+          'Jika 1 premis memuat "Sebagian/Ada", langsung coret semua opsi berawalan **"Semua"**; jika kedua premis "Sebagian", jawab **"Tidak dapat ditarik kesimpulan"**.',
+        ],
+        [
+          'Kaidah Sah: Ponens, Tollens, Hipotetis, Disjungtif',
+          'Ponens: $(p \\Rightarrow q, p) \\vdash q$; Tollens: $(p \\Rightarrow q, \\neg q) \\vdash \\neg p$; Disjungtif: $(p \\lor q, \\neg p) \\vdash q$',
+          'Waspadai **Affirming Consequent** ($p \\Rightarrow q, q \\not\\vdash p$) dan **Denying Antecedent** ($p \\Rightarrow q, \\neg p \\not\\vdash \\neg q$).',
+        ],
+        [
+          'Operator Jebakan ("Hanya Jika" & "Kecuali")',
+          '"$p$ hanya jika $q$" $\\equiv p \\Rightarrow q$; "Semua $A$ wajib $B$ kecuali $C$" $\\equiv (A \\land \\neg C) \\Rightarrow B$',
+          'Jika muncul fakta $A$ dan $\\neg B$, langsung tarik simpulan bahwa subjek pasti masuk kelompok pengecualian $C$.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

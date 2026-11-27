@@ -205,3 +205,61 @@ Route (app)
 ◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
 
 INTEGRITY_OK: 27 modul + 540 soal + 324 flashcard + halaman cheatsheet valid.
+[main 7504a80] feat(cheatsheet): complete CS-03-TIU-N37 via gemini-4-hydrogen-high
+ 6 files changed, 307 insertions(+)
+[✓] Tahap CS-03-TIU-N37 SUKSES tervalidasi & di-commit ke Git.
+Jeda 8 detik sebelum tahap berikutnya...
+
+>>> [4/7] [06:46:54] Memulai CS-04-TIU-VF: Integrasi Tabel Ekuivalensi Logika, Matriks Analitis & Transformasi SVG ke TIU-V01..V03 & TIU-F01..F03
+   -> Mencoba model: gemini-4-hydrogen-high
+Menunggu `npm run build` selesai memverifikasi kompilasi dan generasi halaman statis setelah pembaruan keenam modul TIU.
+Section `blueprint` baru bertipe `comparison_table` telah ditambahkan pada keenam modul TIU berdasarkan acuan materi di [cheatsheet.ts](file:///home/hijet/skd-cpns-mastery/src/data/cheatsheet.ts):
+
+- [tiu-v01-analogi.ts](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-v01-analogi.ts#L142-L181) — menambahkan `5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik` (filter vektor relasi $A \to B$, kelas kata & spesifik–umum, asosiasi tematik semu, preventif vs kuratif, gradasi & morfologi, serta operator analogi kalimat sejajar).
+- [tiu-v02-silogisme.ts](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-v02-silogisme.ts#L131-L170) — menambahkan `5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik` (ekuivalensi kontraposisi/disjungtif, negasi implikasi & De Morgan, negasi kuantor universal/eksistensial, silogisme kuantor *Semua + Sebagian*, kaidah sah vs kesesatan formal, dan operator *hanya jika*/*kecuali*).
+- [tiu-v03-analitis.ts](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-v03-analitis.ts#L106-L145) — menambahkan `5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik` (urutan linear, meja bundar $n/2$ dengan perspektif pusat meja, duduk berhadapan $2 \times k$, matriks $\checkmark / \times$ mulai dari premis negatif, syarat implikasi & kontraposisi, serta verifikasi target PASTI BENAR vs MUNGKIN BENAR vs PASTI SALAH).
+- [tiu-f01-analogi-gambar.ts](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-f01-analogi-gambar.ts#L91-L120) — menambahkan `4. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik` (protokol eliminasi bertahap 15 detik: isolasi 1 elemen mencolok, pemisahan rotasi vs refleksi `flipX`/`flipY`, audit sisi poligon & titik isi/kosong, serta inversi warna & lapisan *in–out*).
+- [tiu-f02-ketidaksamaan.ts](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-f02-ketidaksamaan.ts#L80-L109) — menambahkan `5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik` (pindai 0–3 detik kuantitatif, 3–8 detik relasi internal & sudut, 8–15 detik uji kiralitas rotasi $\det=+1$ vs refleksi $\det=-1$ dengan aturan putar kepala/CW, serta anti-jebakan sudut miring).
+- [tiu-f03-serial-matriks.ts](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-f03-serial-matriks.ts#L80-L114) — menambahkan `5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik` (pelacakan terpisah rotasi/translasi serial, efek *ripple* lapisan & siklus arsiran, Hukum Sudoku 3-variabel, Overlay $\cup$ vs Intersection $\cap$, dan operator XOR $\oplus$ dengan aturan verifikasi 2-baris).
+
+### Verifikasi
+- Jumlah item tiap modul tetap utuh (`microDrills`: 5, `hotsQuestions`: 15, `flashcards`: 12 di seluruh 6 file).
+- `npm run build` selesai dengan exit code `0` (`✓ Compiled successfully`, `✓ Finished TypeScript`, `✓ Generating static pages using 7 workers (35/35)`).
+
+> skd-cpns-mastery@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 78ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1010ms
+  Running TypeScript ...
+  Finished TypeScript in 4.0s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/35) ...
+  Generating static pages using 7 workers (8/35) 
+  Generating static pages using 7 workers (17/35) 
+  Generating static pages using 7 workers (26/35) 
+✓ Generating static pages using 7 workers (35/35) in 3.2s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /cheatsheet
+├ ○ /flashcards
+├ ○ /simulator
+└   /study/[moduleId]
+  ├ ◐ /study/[moduleId]
+  ├ ○ /study/TWK-01
+  ├ ○ /study/TWK-02
+  └ ◐ [+25 more paths]
+
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+
+INTEGRITY_OK: 27 modul + 540 soal + 324 flashcard + halaman cheatsheet valid.

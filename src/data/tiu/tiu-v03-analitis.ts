@@ -103,6 +103,47 @@ export const tiuV03Analitis: StudyModule = {
         'Langkah 4 — Audit Kontraposisi & Cek Opsi: Sebelum memilih jawaban, pastikan setiap opsi tidak melanggar syarat implikasi terbalik ($\\neg q \\Rightarrow \\neg p$) dan periksa apakah pertanyaan menanyakan kondisi PASTI BENAR, MUNGKIN BENAR, atau PASTI SALAH.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      headers: [
+        'Tipe Kendala Analitis',
+        'Aturan Matriks & Posisi Kunci',
+        'Protokol Eliminasi Cepat & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'Urutan Linear ($1 \\dots n$ & Ranking)',
+          'Gunakan tanda `>` atau slot bernomor; kunci **jangkar absolut** (ujung/tengah/nomor pasti) lalu ikat blok menempel ($[AB]$).',
+          'Frasa "$A$ di antara $B$ dan $C$" atau "$A$ di depan $B$" TIDAK wajib menempel kecuali ada kata **"tepat/langsung"**.',
+        ],
+        [
+          'Meja Bundar (Permutasi Siklis)',
+          'Gambar lingkaran berindeks jam; posisi **berhadapan** pada $n$ kursi genap berselisih tepat $\\frac{n}{2}$ ($+3$ untuk 6 kursi, $+4$ untuk 8 kursi).',
+          'Kiri/kanan dihitung dari **perspektif orang yang menghadap pusat meja** (dari jam 6: kanan = berlawanan jarum jam, kiri = searah jarum jam).',
+        ],
+        [
+          'Duduk Berhadapan ($2 \\times k$ Baris)',
+          'Gambar 2 baris paralel lengkap dengan panah arah hadap (Utara vs Selatan) sebelum menempatkan satu pun nama.',
+          'Penghuni yang menghadap Selatan memiliki arah kanan = Barat (berlawanan dengan baris yang menghadap Utara).',
+        ],
+        [
+          'Jadwal & Penugasan Kombinasi',
+          'Buat matriks baris $\\times$ kolom; beri tanda $\\checkmark$ untuk pasti dan $\\times$ untuk larangan mutlak.',
+          'Eksekusi **premis negatif** lebih dulu ("bukan Senin", "tidak boleh satu tim") untuk mencoret kandidat terbanyak dalam $<10$ detik.',
+        ],
+        [
+          'Syarat Implikasi & Pengecualian Tim',
+          'Ubah "$A$ hanya jika $B$" $\\equiv A \\Rightarrow B$ dan langsung tulis kontraposisinya ($\\neg B \\Rightarrow \\neg A$); "tidak bersamaan" $\\equiv \\neg(A \\land B)$.',
+          '"Tidak bersamaan" mengizinkan **keduanya tidak dipilih** ($0$); coret opsi yang memaksa salah satu wajib hadir tanpa premis pendukung.',
+        ],
+        [
+          'Verifikasi Kalimat Tanya HOTS',
+          'Pisahkan target pertanyaan: **PASTI BENAR** (wajib di semua cabang) vs **MUNGKIN BENAR** (cukup 1 cabang sah) vs **PASTI SALAH**.',
+          'Jangan berhenti di cabang pertama! Jika pertanyaan menanyakan kondisi PASTI BENAR, uji apakah ada konfigurasi sah lain yang menggugurkan opsi.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

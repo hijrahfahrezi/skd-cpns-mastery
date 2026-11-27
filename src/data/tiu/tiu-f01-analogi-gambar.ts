@@ -88,6 +88,37 @@ export const tiuF01AnalogiGambar: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      headers: [
+        'Langkah / Parameter Audit SVG',
+        'Protokol Eliminasi 15 Detik ($A : B = C : D$)',
+        'Jebakan Visual & Cara Cek Cepat',
+      ],
+      rows: [
+        [
+          'Detik 1–4: Isolasi 1 Elemen Mencolok',
+          'Pilih atribut paling kontras di $A \\to B$ (mis. arah kepala panah atau warna `fill`: `none` $\\leftrightarrow$ `solid`), terapkan ke $C$, lalu coret 2–3 opsi salah.',
+          'Jangan menganalisis semua elemen bersamaan; mengunci warna atau arah utama langsung memangkas separuh opsi pengecoh.',
+        ],
+        [
+          'Detik 5–9: Bedakan Rotasi vs Refleksi',
+          'Uji apakah $A \\to B$ berupa putaran $\\theta$ ($45^\\circ, 90^\\circ, 180^\\circ$ CW/CCW) atau pencerminan (`flipX` kiri–kanan / `flipY` atas–bawah).',
+          'Jebakan klasik: mengira **rotasi $180^\\circ$** sama dengan **refleksi vertikal/horizontal**—pada bentuk asimetris, titik penanda kiri–kanan hanya berbalik pada refleksi.',
+        ],
+        [
+          'Detik 10–12: Cek Sisi Poligon & Titik',
+          'Hitung selisih jumlah sisi ($n \\pm k$) serta jumlah titik isi (`filled: true`) vs titik kosong (`filled: false`) secara terpisah.',
+          'Sering kali jumlah sisi bertambah $+1$ sementara titik berkurang $-1$ atau bertukar status isi–kosong secara berlawanan.',
+        ],
+        [
+          'Detik 13–15: Inversi Warna & Lapisan In–Out',
+          'Pastikan apakah isian (`none`, `striped`, `gray`, `solid`) bertukar serentak dan apakah bangun dalam membesar ke luar menggantikan bingkai luar.',
+          'Saat bangun dalam–luar bertukar lapisan, cek apakah sudut rotasi masing-masing elemen ikut dipertahankan atau ikut berputar.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

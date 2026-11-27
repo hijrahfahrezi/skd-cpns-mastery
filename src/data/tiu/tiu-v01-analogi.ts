@@ -139,6 +139,47 @@ export const tiuV01Analogi: StudyModule = {
         'Uji Substitusi Terbalik: Jika hubungan $A \\to B$ dibaca terbalik $B \\to A$ masih lebih masuk akal pada opsi tertentu, berarti arah opsi tersebut terbalik dari soal.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      headers: [
+        'Pola Relasi / Filter Uji',
+        'Aturan Jembatan Verbal & Eliminasi Cepat',
+        'Jebakan Klasik & Cara Menghindarinya',
+      ],
+      rows: [
+        [
+          'Filter 1: Arah Vektor Relasi ($A \\to B$)',
+          'Kunci urutan **Kiri $\\to$ Kanan** dengan verba aktif spesifik ($A$ mengukur/memicu/menyusun $B$), lalu terapkan arah identik pada $C \\to D$.',
+          'Opsi pengecoh memakai pasangan kata tepat tetapi arahnya terbalik ($B \\to A$), misal $\\text{Termometer}:\\text{Suhu}$ dijawab $\\text{Kilogram}:\\text{Timbangan}$.',
+        ],
+        [
+          'Filter 2: Kelas Kata & Spesifik–Umum',
+          'Setarakan kelas kata (**Nomina : Adjektiva**, **Verba : Adjektiva**, dst.) dan samakan level taksonomi (spesialis vs umum).',
+          'Tertukar antara **Besaran vs Satuan** ($\\text{Suhu}$ vs $\\text{Celcius}$), atau **Bagian Penyusun** ($\\text{Bait}:\\text{Puisi}$) vs **Wadah Simpan** ($\\text{Buku}:\\text{Perpustakaan}$).',
+        ],
+        [
+          'Filter 3: Asosiasi Tematik Semu',
+          'Eliminasi instan opsi yang sekadar satu bidang ilmu jika verba jembatannya tidak cocok saat disubstitusi.',
+          'Memilih $\\text{Dokter}:\\text{Stetoskop}$ sebagai padanan $\\text{Kuas}:\\text{Pelukis}$ hanya karena sama-sama profesi–alat, padahal arahnya terbalik.',
+        ],
+        [
+          'Jembatan Pencegahan vs Pemulihan',
+          'Pisahkan tegas relasi **Preventif** ($A$ mencegah terjadinya $B$, mis. $\\text{Karantina}:\\text{Penularan}$) dari **Kuratif** (mengobati setelah terjadi).',
+          'Jebakan mencampur tindakan pencegahan dengan tindakan rehabilitasi pasca-bencana atau pemulihan pasca-sakit.',
+        ],
+        [
+          'Jembatan Gradasi & Morfologi',
+          'Cek arah intensitas (**naik** vs **turun**, mis. $\\text{Hangat} \\to \\text{Panas}$) serta imbuhan sengaja ($me-$) vs tidak sengaja ($ter-$).',
+          'Tertukar dengan sinonim setara ($\\text{Cerdas}:\\text{Pintar}$) atau bentuk pasif disengaja ($\\text{di-}$) pada pola morfologi kesengajaan.',
+        ],
+        [
+          'Analogi Kalimat Sejajar (Operator Logika)',
+          'Petakan kerangka $[S_1, P_1, O_1]$ dan kunci konjungsi (**apabila**, **sebelum**, **semakin**, **kecuali**, **dan** vs **atau**).',
+          'Mengabaikan pembalikan hubungan **senilai vs berbalik nilai** atau tertukar antara syarat pemicu dan klausa pengecualian (**kecuali**).',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

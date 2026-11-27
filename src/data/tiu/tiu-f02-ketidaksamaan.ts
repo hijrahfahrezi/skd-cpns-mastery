@@ -77,6 +77,37 @@ export const tiuF02Ketidaksamaan: StudyModule = {
       commonTrap:
         'Jangan hanya menghafal posisi mutlak ("lingkaran selalu di atas") karena rotasi $90^\\circ$ atau $180^\\circ$ pasti memindahkan lingkaran ke samping atau ke bawah. Yang wajib dipertahankan oleh rotasi adalah **urutan relatif antar-elemen**, bukan koordinat absolutnya.',
     },
+    {
+      type: 'comparison_table',
+      title: '5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      headers: [
+        'Fase Pindai (Target Waktu)',
+        'Parameter SVG yang Diaudit',
+        'Kriteria Coret Cepat & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'Fase 1 (0–3 Detik): Audit Kuantitatif',
+          'Jumlah elemen, jumlah sisi poligon ($n$ ganjil vs genap), jumlah titik hitam/putih, dan tipe isian (`none`, `solid`, `gray`, `striped`).',
+          'Jika 4 panel bersisi ganjil ($3, 5$) dan 1 genap ($4$), atau 4 berarsir `striped` dan 1 `gray`, langsung pilih tanpa memutar gambar.',
+        ],
+        [
+          'Fase 2 (3–8 Detik): Relasi Internal & Sudut',
+          'Sudut antar-dua garis/panah ($90^\\circ$ vs $180^\\circ$), posisi titik (di dalam vs luar irisan), serta tempelan pada sudut vs sisi datar.',
+          'Cek korelasi bersyarat: misal poligon ganjil wajib `solid` dan genap wajib `none`—satu pelanggar korelasi adalah anomali.',
+        ],
+        [
+          'Fase 3 (8–15 Detik): Uji Kiralitas (Rotasi vs Refleksi)',
+          'Aturan **Putar Kepala / Jalan Searah Jarum Jam (CW)**: tentukan vektor ekor $\\to$ kepala lalu cek sisi **kiri/kanan** penanda atau urutan siklis $P \\to Q \\to R$.',
+          'Semua rotasi 2D murni ($\\det=+1$) menjaga sisi penanda dan urutan CW/CCW identik; hanya refleksi (`flipX`/`flipY`, $\\det=-1$) yang membalik sisi.',
+        ],
+        [
+          'Anti-Jebakan Sudut Miring',
+          'Panel berotasi miring ($45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ$) vs panel tegak ($0^\\circ, 180^\\circ$).',
+          'Jangan pernah menebak gambar miring sebagai anomali! Sering kali 4 gambar rotasi berada pada sudut miring sedangkan gambar cerminan justru tampil tegak.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {
