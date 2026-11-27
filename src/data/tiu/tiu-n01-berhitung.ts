@@ -15,13 +15,187 @@ export const tiuN01Berhitung: StudyModule = {
       fundamentalConcept:
         'Setiap pecahan dapat direpresentasikan sebagai bilangan desimal dan persentase. Hubungan fundamentalnya adalah $\\frac{p}{q} = p \\div q$. Namun untuk pecahan *istimewa* yang sering muncul di SKD, proses pembagian panjang itu kontraproduktif. Daripada menghitung $\\frac{3}{8} = 3 \\div 8$, ingatlah bahwa $\\frac{1}{8} = 0{,}125$, sehingga $\\frac{3}{8} = 3 \\times 0{,}125 = 0{,}375$. Strategi ini berangkat dari fakta bahwa seluruh konversi bermuara pada faktor prima $2$ dan $5$: pecahan dengan penyebut hanya memuat faktor $2$ dan/atau $5$ selalu menghasilkan desimal berhingga. Konversi persen dirumuskan sebagai $\\% = \\frac{p}{q} \\times 100$. Untuk meningkatkan nilai $x\\%$ dari bilangan $A$: hasil akhir $= A \\times \\left(1 + \\frac{x}{100}\\right)$. Untuk menurunkan: hasil akhir $= A \\times \\left(1 - \\frac{x}{100}\\right)$.',
       fastTrick:
-        'Hafalkan tabel ini — tidak perlu menghitung ulang di ujian:\n- $\\frac{1}{2} = 50\\%$, $\\frac{1}{3} \\approx 33{,}3\\%$, $\\frac{1}{4} = 25\\%$, $\\frac{1}{5} = 20\\%$\n- $\\frac{1}{6} \\approx 16{,}7\\%$, $\\frac{1}{7} \\approx 14{,}3\\%$, $\\frac{1}{8} = 12{,}5\\%$, $\\frac{1}{9} \\approx 11{,}1\\%$\n- $\\frac{1}{11} \\approx 9{,}1\\%$, $\\frac{1}{12} \\approx 8{,}3\\%$\n\nTrik persen cepat: $x\\%$ dari $A$ = $\\frac{x}{100} \\times A$. Gunakan pertukarannya: $15\\%$ dari $80 = 80\\%$ dari $15 = 12$.',
+        'Hafalkan tabel pecahan istimewa ($\\frac{1}{2}$ s.d. $\\frac{1}{25}$) pada bagian di bawah agar tidak perlu membagi ulang di ujian:\n- Trik Komutatif Persen: $a\\%$ dari $b$ = $b\\%$ dari $a$. Contoh: $16\\% \\times 25 = 25\\% \\times 16 = \\frac{1}{4} \\times 16 = 4$; $15\\% \\times 80 = 80\\% \\times 15 = 12$.\n- Trik Dekomposisi Persen: $37{,}5\\% \\times 64 = \\frac{3}{8} \\times 64 = 24$; $14{,}28\\% \\times 49 = \\frac{1}{7} \\times 49 = 7$; $83{,}33\\% \\times 36 = \\frac{5}{6} \\times 36 = 30$.\n- Trik Persen $> 100\\%$: $112{,}5\\% = 1 + \\frac{1}{8} = \\frac{9}{8}$; $133{,}33\\% = \\frac{4}{3}$; $166{,}67\\% = \\frac{5}{3}$.',
       commonTrap:
         'Jebakan umum: mengalikan terlebih dahulu sebelum mengonversi ke persen. Contoh: soal menanyakan berapa persen $\\frac{3}{7}$ dari $\\frac{6}{7}$. Peserta sering menghitung $\\frac{3}{7} \\div \\frac{6}{7} = \\frac{3}{6} = \\frac{1}{2} = 50\\%$, tetapi kemudian langsung menjawab $50\\%$ tanpa memastikan arahnya (apakah ditanya "berapa persen A dari B" atau "berapa persen B dari A").',
     },
     {
+      type: 'comparison_table',
+      title: '2. Tabel Lengkap Pecahan Istimewa (1/2 s.d. 1/25), Kelipatan Kunci & Pola Berulang',
+      headers: [
+        'Pecahan / Kelompok',
+        'Desimal',
+        'Persentase',
+        'Kelipatan Penting, Pola Berulang & Trik Konversi Cepat',
+      ],
+      rows: [
+        [
+          '$\\frac{1}{2}$',
+          '$0{,}5$',
+          '$50\\%$',
+          'Setengah; acuan pembagian $2$ ($\\frac{2}{2} = 100\\%$).',
+        ],
+        [
+          '$\\frac{1}{3}$',
+          '$0{,}333\\dots$',
+          '$33{,}33\\%$',
+          'Persis $\\frac{100}{3}\\%$. Kelipatan penting: $\\frac{2}{3} = 0{,}6667 = 66{,}67\\%$.',
+        ],
+        [
+          '$\\frac{1}{4}$',
+          '$0{,}25$',
+          '$25\\%$',
+          'Seperempat ($\\frac{1}{2}$ dari $\\frac{1}{2}$). Kelipatan penting: $\\frac{3}{4} = 0{,}75 = 75\\%$.',
+        ],
+        [
+          '$\\frac{1}{5}$',
+          '$0{,}2$',
+          '$20\\%$',
+          'Kalikan pembilang dengan $20\\%$: $\\frac{2}{5}=40\\%$ ($0{,}4$); $\\frac{3}{5}=60\\%$ ($0{,}6$); $\\frac{4}{5}=80\\%$ ($0{,}8$).',
+        ],
+        [
+          '$\\frac{1}{6}$',
+          '$0{,}1667$',
+          '$16{,}67\\%$',
+          'Setengah dari $\\frac{1}{3}$ ($33{,}33\\% \\div 2$). Kelipatan kunci: $\\frac{5}{6} = 0{,}8333 = 83{,}33\\%$ ($100\\% - 16{,}67\\%$).',
+        ],
+        [
+          '$\\frac{1}{7}$ (Siklus $142857$)',
+          '$0{,}\\overline{142857}$',
+          '$14{,}29\\%$ ($14{,}2857\\%$)',
+          'Pola rotasi digit `1-2-4-5-7-8` abadi: $\\frac{2}{7}=28{,}57\\%$ ($0{,}\\overline{285714}$); $\\frac{3}{7}=42{,}86\\%$ ($0{,}\\overline{428571}$); $\\frac{4}{7}=57{,}14\\%$ ($0{,}\\overline{571428}$); $\\frac{5}{7}=71{,}43\\%$ ($0{,}\\overline{714285}$); $\\frac{6}{7}=85{,}71\\%$ ($0{,}\\overline{857142}$).',
+        ],
+        [
+          '$\\frac{1}{8}$',
+          '$0{,}125$',
+          '$12{,}5\\%$',
+          'Setengah dari $\\frac{1}{4}$. Kelipatan ganjil wajib hafal: $\\frac{3}{8}=37{,}5\\%$ ($0{,}375$); $\\frac{5}{8}=62{,}5\\%$ ($0{,}625$); $\\frac{7}{8}=87{,}5\\%$ ($0{,}875$).',
+        ],
+        [
+          '$\\frac{1}{9}$ (Digit Kembar)',
+          '$0{,}1111\\dots$',
+          '$11{,}11\\%$',
+          'Pola digit berulang $\\frac{n}{9} = 0{,}\\overline{n} \\approx (11n){,}(11n)\\%$: $\\frac{2}{9}=22{,}22\\%$; $\\frac{4}{9}=44{,}44\\%$; $\\frac{5}{9}=55{,}56\\%$; $\\frac{7}{9}=77{,}78\\%$; $\\frac{8}{9}=88{,}89\\%$.',
+        ],
+        [
+          '$\\frac{1}{10}$',
+          '$0{,}1$',
+          '$10\\%$',
+          'Geser koma $1$ digit ke kiri. Kelipatan langsung: $\\frac{3}{10}=30\\%$, $\\frac{7}{10}=70\\%$, $\\frac{9}{10}=90\\%$.',
+        ],
+        [
+          '$\\frac{1}{11}$ (Kelipatan $9$)',
+          '$0{,}\\overline{09}$ ($0{,}0909\\dots$)',
+          '$9{,}09\\%$',
+          'Pola berulang $\\frac{n}{11} = 0{,}\\overline{09 \\times n} = (9n){,}(9n)\\%$: $\\frac{2}{11}=18{,}18\\%$; $\\frac{3}{11}=27{,}27\\%$; $\\frac{4}{11}=36{,}36\\%$; $\\frac{5}{11}=45{,}45\\%$; $\\frac{6}{11}=54{,}55\\%$; $\\frac{7}{11}=63{,}64\\%$; $\\frac{8}{11}=72{,}73\\%$; $\\frac{9}{11}=81{,}82\\%$; $\\frac{10}{11}=90{,}91\\%$.',
+        ],
+        [
+          '$\\frac{1}{12}$',
+          '$0{,}0833\\dots$',
+          '$8{,}33\\%$',
+          'Setengah dari $\\frac{1}{6}$ ($16{,}67\\% \\div 2$). Kelipatan kunci: $\\frac{5}{12}=41{,}67\\%$; $\\frac{7}{12}=58{,}33\\%$; $\\frac{11}{12}=91{,}67\\%$.',
+        ],
+        [
+          '$\\frac{1}{13}$',
+          '$0{,}0769$',
+          '$7{,}69\\%$',
+          'Mendekati $7{,}7\\%$ (cek $13 \\times 77 = 1001$). Kelipatan: $\\frac{2}{13} \\approx 15{,}38\\%$; $\\frac{3}{13} \\approx 23{,}08\\%$.',
+        ],
+        [
+          '$\\frac{1}{14}$',
+          '$0{,}0714$',
+          '$7{,}14\\%$',
+          'Setengah dari $\\frac{1}{7}$ ($14{,}28\\% \\div 2$). Kelipatan ganjil: $\\frac{3}{14} \\approx 21{,}43\\%$; $\\frac{5}{14} \\approx 35{,}71\\%$.',
+        ],
+        [
+          '$\\frac{1}{15}$',
+          '$0{,}0667$',
+          '$6{,}67\\%$',
+          'Sepertiga dari $20\\%$ ($\\frac{1}{3} \\times \\frac{1}{5}$). Kelipatan penting: $\\frac{2}{15}=13{,}33\\%$; $\\frac{4}{15}=26{,}67\\%$; $\\frac{7}{15}=46{,}67\\%$; $\\frac{11}{15}=73{,}33\\%$.',
+        ],
+        [
+          '$\\frac{1}{16}$',
+          '$0{,}0625$',
+          '$6{,}25\\%$',
+          'Setengah dari $\\frac{1}{8}$ ($12{,}5\\% \\div 2$). Kelipatan ganjil: $\\frac{3}{16}=18{,}75\\%$; $\\frac{5}{16}=31{,}25\\%$; $\\frac{7}{16}=43{,}75\\%$; $\\frac{9}{16}=56{,}25\\%$.',
+        ],
+        [
+          '$\\frac{1}{17}$',
+          '$0{,}0588$',
+          '$5{,}88\\%$',
+          'Sedikit di bawah $6\\%$ ($17 \\times 5{,}88 \\approx 100$). Kelipatan: $\\frac{2}{17} \\approx 11{,}76\\%$.',
+        ],
+        [
+          '$\\frac{1}{18}$',
+          '$0{,}0556$',
+          '$5{,}56\\%$',
+          'Setengah dari $\\frac{1}{9}$ ($11{,}11\\% \\div 2$). Kelipatan ganjil: $\\frac{5}{18} \\approx 27{,}78\\%$; $\\frac{7}{18} \\approx 38{,}89\\%$.',
+        ],
+        [
+          '$\\frac{1}{19}$',
+          '$0{,}0526$',
+          '$5{,}26\\%$',
+          'Sedikit di atas $5\\%$ ($19 \\times 5{,}26 \\approx 100$). Kelipatan: $\\frac{2}{19} \\approx 10{,}53\\%$.',
+        ],
+        [
+          '$\\frac{1}{20}$',
+          '$0{,}05$',
+          '$5\\%$',
+          'Seperdua puluh ($5\\% \\times 20 = 100\\%$). Kelipatan: $\\frac{n}{20} = (5n)\\%$ (mis. $\\frac{3}{20}=15\\%$, $\\frac{7}{20}=35\\%$, $\\frac{9}{20}=45\\%$).',
+        ],
+        [
+          '$\\frac{1}{21}$',
+          '$0{,}0476$',
+          '$4{,}76\\%$',
+          'Sepertiga dari $\\frac{1}{7}$ ($14{,}28\\% \\div 3$). Kelipatan: $\\frac{2}{21} \\approx 9{,}52\\%$.',
+        ],
+        [
+          '$\\frac{1}{22}$',
+          '$0{,}0455$',
+          '$4{,}55\\%$',
+          'Setengah dari $\\frac{1}{11}$ ($9{,}09\\% \\div 2$). Kelipatan: $\\frac{3}{22} \\approx 13{,}64\\%$.',
+        ],
+        [
+          '$\\frac{1}{23}$',
+          '$0{,}0435$',
+          '$4{,}35\\%$',
+          'Antara $4{,}5\\%$ dan $4{,}17\\%$ ($23 \\times 4{,}35 \\approx 100$).',
+        ],
+        [
+          '$\\frac{1}{24}$',
+          '$0{,}0417$',
+          '$4{,}17\\%$',
+          'Setengah dari $\\frac{1}{12}$ ($8{,}33\\% \\div 2$). Kelipatan ganjil: $\\frac{5}{24} \\approx 20{,}83\\%$.',
+        ],
+        [
+          '$\\frac{1}{25}$',
+          '$0{,}04$',
+          '$4\\%$',
+          'Pas $4\\%$ karena $25 \\times 4 = 100$. Kelipatan: $\\frac{n}{25} = (4n)\\%$ (mis. $\\frac{3}{25}=12\\%$, $\\frac{7}{25}=28\\%$).',
+        ],
+        [
+          'Trik Komutatif Persen',
+          '$a\\% \\times b = b\\% \\times a$',
+          'Tukar posisi pengali',
+          'Contoh: $16\\% \\times 25 = 25\\% \\times 16 = \\frac{1}{4} \\times 16 = 4$; $24\\% \\times 50 = 50\\% \\times 24 = 12$.',
+        ],
+        [
+          'Trik Dekomposisi & Persen $>100\\%$',
+          '$1 + \\frac{p}{q}$ atau $\\frac{k}{q}$',
+          'Pecah ke unit istimewa',
+          '$37{,}5\\% \\times 64 = \\frac{3}{8} \\times 64 = 24$; $112{,}5\\% = 1 + \\frac{1}{8} = \\frac{9}{8}$; $133{,}33\\% = \\frac{4}{3}$; $166{,}67\\% = \\frac{5}{3}$.',
+        ],
+        [
+          'Trik Desimal Berulang $\\to$ Pecahan',
+          '$0{,}\\overline{a} = \\frac{a}{9}$ ; $0{,}\\overline{ab} = \\frac{ab}{99}$',
+          'Konversi balik instan',
+          '$0{,}2727\\dots = \\frac{27}{99} = \\frac{3}{11}$; $0{,}666\\dots = \\frac{6}{9} = \\frac{2}{3}$; $0{,}142857\\dots = \\frac{1}{7}$.',
+        ],
+      ],
+    },
+    {
       type: 'formula_derivation',
-      title: '2. Eksponen & Bentuk Akar — Penyederhanaan Radikal',
+      title: '3. Eksponen & Bentuk Akar — Penyederhanaan Radikal',
       fundamentalConcept:
         'Hukum eksponen bersumber dari definisi perkalian berulang: $a^n = \\underbrace{a \\times a \\times \\cdots \\times a}_{n \\text{ kali}}$. Dari definisi ini diturunkan:\n1. $a^m \\times a^n = a^{m+n}$ (basis sama, eksponen dijumlah)\n2. $\\frac{a^m}{a^n} = a^{m-n}$ (basis sama, eksponen dikurangi)\n3. $(a^m)^n = a^{mn}$ (eksponen dikalikan)\n4. $a^0 = 1$ untuk $a \\ne 0$ (dari kasus $a^n \\div a^n = a^0 = 1$)\n5. $a^{-n} = \\frac{1}{a^n}$ (eksponen negatif)\n6. $a^{\\frac{1}{n}} = \\sqrt[n]{a}$ (eksponen pecahan = akar)\n\nUntuk bentuk akar, perlu dikuasai teknik **rasionalisasi**: mengalikan $\\frac{p}{\\sqrt{a} - \\sqrt{b}}$ dengan konjugat $\\frac{\\sqrt{a} + \\sqrt{b}}{\\sqrt{a} + \\sqrt{b}}$ untuk mendapatkan $\\frac{p(\\sqrt{a} + \\sqrt{b})}{a - b}$.',
       fastTrick:
@@ -31,7 +205,7 @@ export const tiuN01Berhitung: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Identitas Aljabar Wajib — Daftar Pola yang Harus Dikenali Seketika',
+      title: '4. Identitas Aljabar Wajib — Daftar Pola yang Harus Dikenali Seketika',
       headers: [
         'Identitas / Pola',
         'Rumus Ekspansi',
@@ -72,7 +246,7 @@ export const tiuN01Berhitung: StudyModule = {
     },
     {
       type: 'summary',
-      title: '4. Strategi 10 Detik untuk Soal Berhitung SKD',
+      title: '5. Strategi 10 Detik untuk Soal Berhitung SKD',
       content:
         'Sebelum mulai menghitung panjang, lakukan tiga langkah cepat ini secara berurutan untuk menghemat waktu minimal 60 detik per soal:',
       keyPoints: [

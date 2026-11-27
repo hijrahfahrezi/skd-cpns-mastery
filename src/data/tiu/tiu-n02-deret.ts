@@ -46,8 +46,104 @@ export const tiuN02Deret: StudyModule = {
       ],
     },
     {
+      type: 'comparison_table',
+      title: '3. Tabel Referensi Hafalan Kuadrat (1²–30²), Kubik (1³–12³), Pangkat Basis 2 & Basis 3',
+      headers: [
+        'Basis ($n$) / Kelompok',
+        'Kuadrat ($n^2$)',
+        'Kubik ($n^3$) & Pangkat Basis $2, 3$',
+        'Pola Aplikasi Deret & Trik Pengingat',
+      ],
+      rows: [
+        [
+          '$n = 1,\\ 11,\\ 21$',
+          '$1^2 = 1$ ; $11^2 = 121$ ; $21^2 = 441$',
+          '$1^3 = 1$ ; $11^3 = 1331$',
+          'Deret $n^2 + 1$: $2, 5, 10, 17, 26$; $11^3 = 1331$ (simetris Pascal); $12^2 = 144 \\leftrightarrow 21^2 = 441$.',
+        ],
+        [
+          '$n = 2,\\ 12,\\ 22$',
+          '$2^2 = 4$ ; $12^2 = 144$ ; $22^2 = 484$',
+          '$2^3 = 8$ ; $12^3 = 1728$',
+          'Deret $n^3 + 1$: $2, 9, 28, 65, 126, 217$; $12^3 = 1728$ ($1$ lusin kubik).',
+        ],
+        [
+          '$n = 3,\\ 13,\\ 23$',
+          '$3^2 = 9$ ; $13^2 = 169$ ; $23^2 = 529$',
+          '$3^3 = 27$',
+          'Selisih kubik berurutan ($+7, +19, +37, +61$) berujung tingkat ke-3 konstan $+6$.',
+        ],
+        [
+          '$n = 4,\\ 14,\\ 24$',
+          '$4^2 = 16$ ; $14^2 = 196$ ; $24^2 = 576$',
+          '$4^3 = 64$',
+          '$64 = 8^2 = 4^3 = 2^6$ (titik temu kuadrat-kubik-eksponen); hafal pasangan $13^2=169$ vs $14^2=196$.',
+        ],
+        [
+          '$n = 5,\\ 15,\\ 25$',
+          '$5^2 = 25$ ; $15^2 = 225$ ; $25^2 = 625$',
+          '$5^3 = 125$',
+          'Trik kuadrat akhiran $5$: $(a5)^2 = [a(a+1)]25$ (mis. $25^2 = (2\\times 3)25 = 625$, $35^2 = 1225$).',
+        ],
+        [
+          '$n = 6,\\ 16,\\ 26$',
+          '$6^2 = 36$ ; $16^2 = 256$ ; $26^2 = 676$',
+          '$6^3 = 216$',
+          '$256 = 16^2 = 2^8$; $26^2 = 25^2 + (25 + 26) = 625 + 51 = 676$.',
+        ],
+        [
+          '$n = 7,\\ 17,\\ 27$',
+          '$7^2 = 49$ ; $17^2 = 289$ ; $27^2 = 729$',
+          '$7^3 = 343$',
+          '$729 = 27^2 = 9^3 = 3^6$ (angka persimpangan kunci pada deret pangkat campuran); $7^3 = 343$ (palindrom).',
+        ],
+        [
+          '$n = 8,\\ 18,\\ 28$',
+          '$8^2 = 64$ ; $18^2 = 324$ ; $28^2 = 784$',
+          '$8^3 = 512$',
+          '$512 = 8^3 = 2^9$; selisih tingkat ke-2 konstan $+2$ ($+3, +5, +7, +9$) menandakan fungsi kuadrat $n^2 + bn + c$.',
+        ],
+        [
+          '$n = 9,\\ 19,\\ 29$',
+          '$9^2 = 81$ ; $19^2 = 361$ ; $29^2 = 841$',
+          '$9^3 = 729$',
+          'Selisih kuadrat berurutan $(n+1)^2 - n^2 = 2n + 1$: $30^2 - 29^2 = 59 \\Rightarrow 29^2 = 900 - 59 = 841$.',
+        ],
+        [
+          '$n = 10,\\ 20,\\ 30$',
+          '$10^2 = 100$ ; $20^2 = 400$ ; $30^2 = 900$',
+          '$10^3 = 1000$',
+          'Ciri kuadrat sempurna: digit satuan TIDAK PERNAH berakhir pada `2, 3, 7, 8`.',
+        ],
+        [
+          'Basis $2$ ($2^1$–$2^5$)',
+          '—',
+          '$2^1=2,\\ 2^2=4,\\ 2^3=8,\\ 2^4=16,\\ 2^5=32$',
+          'Deret geometri rasio $\\times 2$ serta selisih bertingkat eksponensial ($+2, +4, +8, +16, +32$).',
+        ],
+        [
+          'Basis $2$ ($2^6$–$2^{10}$)',
+          '—',
+          '$2^6=64,\\ 2^7=128,\\ 2^8=256,\\ 2^9=512,\\ 2^{10}=1024$',
+          'Deret geometri $\\times 2$ / $\\div 2$ dan pola geseran $2^n - 1$: $3, 7, 15, 31, 63, 127, 255$.',
+        ],
+        [
+          'Basis $3$ ($3^1$–$3^6$)',
+          '—',
+          '$3^1=3,\\ 3^2=9,\\ 3^3=27,\\ 3^4=81,\\ 3^5=243,\\ 3^6=729$',
+          'Deret geometri rasio $\\times 3$ / $\\div 3$ serta selisih bertingkat pangkat $3$ ($+3, +9, +27, +81, +243$).',
+        ],
+        [
+          'Pola Aplikasi Deret',
+          '$n^2 \\pm k$ ; $n(n+1) = n^2 + n$',
+          '$n^3 \\pm k$ ; $n^3 \\pm n$',
+          'Pola $n^2+n$: $2, 6, 12, 20, 30, 42$; pola $n^3-n$: $0, 6, 24, 60, 120, 210$; cek langsung secara vertikal di Deret Tabel Model 2.',
+        ],
+      ],
+    },
+    {
       type: 'summary',
-      title: '3. Katalog Arketipe Pola Deret Wajib Hafal',
+      title: '4. Katalog Arketipe Pola Deret Wajib Hafal',
       content:
         'Seluruh soal deret pada SKD CPNS, Sekolah Kedinasan, dan TKD BUMN merupakan kombinasi dari enam arketipe dasar berikut:',
       keyPoints: [

@@ -78,3 +78,68 @@ Route (app)
 ◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
 
 INTEGRITY_OK: 27 modul + 540 soal + 324 flashcard + halaman cheatsheet valid.
+[main 3867ffd] feat(cheatsheet): complete CS-01-HUB via gemini-4-hydrogen-high
+ 7 files changed, 1454 insertions(+), 13 deletions(-)
+ create mode 100755 auto_enrich_cheatsheet.sh
+ create mode 100644 cheatsheet_generation.log
+ create mode 100644 failed_stages.log
+ create mode 100644 src/app/cheatsheet/page.tsx
+ create mode 100644 src/data/cheatsheet.ts
+[✓] Tahap CS-01-HUB SUKSES tervalidasi & di-commit ke Git.
+Jeda 8 detik sebelum tahap berikutnya...
+
+>>> [2/7] [06:41:54] Memulai CS-02-TIU-N12: Integrasi Tabel Pecahan Istimewa Lengkap & Pangkat/Akar ke TIU-N01 & TIU-N02
+   -> Mencoba model: gemini-4-hydrogen-high
+Jumlah item pada kedua modul telah diverifikasi tetap (`microDrills`: 5, `hotsQuestions`: 15, `flashcards`: 12), dan saat ini `npm run build` sedang berjalan di latar belakang—menunggu hasil build selesai.
+Pembaruan `blueprint` pada kedua modul TIU telah selesai dan terintegrasi dengan [cheatsheet.ts](file:///home/hijet/skd-cpns-mastery/src/data/cheatsheet.ts) tanpa mengubah jumlah `microDrills` (`5`), `hotsQuestions` (`15`), maupun `flashcards` (`12`):
+
+1. **[tiu-n01-berhitung.ts](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-n01-berhitung.ts#L11-L260)**
+   - Memperkaya `fastTrick` pada bagian 1 agar selaras dengan trik komutatif, dekomposisi, dan persen $>100\%$ di Cheat Sheet.
+   - Menambahkan section `comparison_table` berjudul **`2. Tabel Lengkap Pecahan Istimewa (1/2 s.d. 1/25), Kelipatan Kunci & Pola Berulang`** ([baris 22–194](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-n01-berhitung.ts#L22-L194)) yang memuat seluruh pecahan unit $\frac{1}{2}$ s.d. $\frac{1}{25}$ (desimal, persentase, kelipatan penting seperti per-3, per-4, per-5, per-6, per-8, per-12, per-15, per-16, per-20, per-25), pola digit berulang (siklus `142857` pada per-7, digit kembar per-9, serta kelipatan $9$ pada per-11), hingga trik konversi cepat (komutatif persen, dekomposisi/persen $>100\%$, dan konversi desimal berulang $0{,}\overline{a}$ / $0{,}\overline{ab}$ ke pecahan).
+   - Menyesuaikan penomoran section berikutnya menjadi bagian 3, 4, dan 5.
+
+2. **[tiu-n02-deret.ts](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-n02-deret.ts#L11-L157)**
+   - Menambahkan section `comparison_table` berjudul **`3. Tabel Referensi Hafalan Kuadrat (1²–30²), Kubik (1³–12³), Pangkat Basis 2 & Basis 3`** ([baris 48–143](file:///home/hijet/skd-cpns-mastery/src/data/tiu/tiu-n02-deret.ts#L48-L143)) yang memuat seluruh kuadrat $1^2$–$30^2$, kubik $1^3$–$12^3$, pangkat basis $2$ ($2^1$–$2^{10}$), pangkat basis $3$ ($3^1$–$3^6$), angka persimpangan kunci ($64$, $256$, $512$, $729$), trik kuadrat akhiran $5$, ciri satuan kuadrat sempurna, serta pola aplikasi deret ($n^2 \pm k$, $n^2+n$, $n^3 \pm k$, $n^3-n$, dan $2^n-1$).
+   - Menyesuaikan penomoran section katalog arketipe pola deret menjadi bagian 4.
+
+3. **Verifikasi**
+   - Jumlah item per modul: `tiu-n01-berhitung.ts` (`md: 5, hots: 15, fc: 12`) dan `tiu-n02-deret.ts` (`md: 5, hots: 15, fc: 12`).
+   - `npm run build` selesai dengan exit code `0` (TypeScript dan generasi `35/35` halaman statis berhasil tanpa error).
+
+> skd-cpns-mastery@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 81ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1094ms
+  Running TypeScript ...
+  Finished TypeScript in 3.9s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/35) ...
+  Generating static pages using 7 workers (8/35) 
+  Generating static pages using 7 workers (17/35) 
+  Generating static pages using 7 workers (26/35) 
+✓ Generating static pages using 7 workers (35/35) in 3.0s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /cheatsheet
+├ ○ /flashcards
+├ ○ /simulator
+└   /study/[moduleId]
+  ├ ◐ /study/[moduleId]
+  ├ ○ /study/TWK-01
+  ├ ○ /study/TWK-02
+  └ ◐ [+25 more paths]
+
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+
+INTEGRITY_OK: 27 modul + 540 soal + 324 flashcard + halaman cheatsheet valid.
