@@ -11,6 +11,7 @@ import { tiuV01Analogi } from './tiu/tiu-v01-analogi';
 import { tiuV02Silogisme } from './tiu/tiu-v02-silogisme';
 import { tiuN01Berhitung } from './tiu/tiu-n01-berhitung';
 import { tiuN02Deret } from './tiu/tiu-n02-deret';
+import { tiuN03PerbandinganXy } from './tiu/tiu-n03-perbandingan-xy';
 import { tiuF01AnalogiGambar } from './tiu/tiu-f01-analogi-gambar';
 import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
 
@@ -321,6 +322,7 @@ export const ALL_MODULES: StudyModule[] = [
   tiuV02Silogisme,
   tiuN01Berhitung,
   tiuN02Deret,
+  tiuN03PerbandinganXy,
   tiuF01AnalogiGambar,
   tkp01Pelayanan,
 ];
