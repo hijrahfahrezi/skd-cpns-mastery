@@ -9,6 +9,7 @@ import { twk07BahasaNegara } from './twk/twk-07-bahasa-negara';
 import { twk08Sejarah } from './twk/twk-08-sejarah';
 import { tiuV01Analogi } from './tiu/tiu-v01-analogi';
 import { tiuV02Silogisme } from './tiu/tiu-v02-silogisme';
+import { tiuV03Analitis } from './tiu/tiu-v03-analitis';
 import { tiuN01Berhitung } from './tiu/tiu-n01-berhitung';
 import { tiuN02Deret } from './tiu/tiu-n02-deret';
 import { tiuN03PerbandinganXy } from './tiu/tiu-n03-perbandingan-xy';
@@ -23,6 +24,8 @@ import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
 import { tkp02JejaringKerja } from './tkp/tkp-02-jejaring-kerja';
 import { tkp03SosialBudaya } from './tkp/tkp-03-sosial-budaya';
 import { tkp04Tik } from './tkp/tkp-04-tik';
+import { tkp05Profesionalisme } from './tkp/tkp-05-profesionalisme';
+import { tkp06Antiradikalisme } from './tkp/tkp-06-antiradikalisme';
 
 export interface CurriculumCatalogItem {
   id: string;
@@ -329,6 +332,7 @@ export const ALL_MODULES: StudyModule[] = [
   twk08Sejarah,
   tiuV01Analogi,
   tiuV02Silogisme,
+  tiuV03Analitis,
   tiuN01Berhitung,
   tiuN02Deret,
   tiuN03PerbandinganXy,
@@ -343,6 +347,8 @@ export const ALL_MODULES: StudyModule[] = [
   tkp02JejaringKerja,
   tkp03SosialBudaya,
   tkp04Tik,
+  tkp05Profesionalisme,
+  tkp06Antiradikalisme,
 ];
 
 export function getModuleById(id: string): StudyModule | undefined {
