@@ -3,6 +3,7 @@ import { twk01Nasionalisme } from './twk/twk-01-nasionalisme';
 import { twk02Integritas } from './twk/twk-02-integritas';
 import { twk03BelaNegara } from './twk/twk-03-bela-negara';
 import { twk04Pancasila } from './twk/twk-04-pancasila';
+import { twk05Uud1945 } from './twk/twk-05-uud1945';
 import { tiuN02Deret } from './tiu/tiu-n02-deret';
 import { tiuF01AnalogiGambar } from './tiu/tiu-f01-analogi-gambar';
 import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
@@ -306,6 +307,7 @@ export const ALL_MODULES: StudyModule[] = [
   twk02Integritas,
   twk03BelaNegara,
   twk04Pancasila,
+  twk05Uud1945,
   tiuN02Deret,
   tiuF01AnalogiGambar,
   tkp01Pelayanan,
