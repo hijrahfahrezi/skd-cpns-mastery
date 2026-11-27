@@ -10,7 +10,7 @@ Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 - [x] `TWK-05` -> `src/data/twk/twk-05-uud1945.ts` (Pembukaan, Sejarah Konstitusi, Amandemen I–IV, Lembaga Negara, Pasal Krusial & HAM)
 - [x] `TWK-06` -> `src/data/twk/twk-06-nkri-bhinneka.ts` (Sistem Presidensial, Otonomi Daerah, Hukum Laut/ZEE, Bhinneka Tunggal Ika)
 - [x] `TWK-07` -> `src/data/twk/twk-07-bahasa-negara.ts` (Kedudukan Bahasa, EYD V, Kata Baku, Kalimat Efektif, Ide Pokok, Tata Naskah Dinas)
-- [ ] `TWK-08` -> `src/data/twk/twk-08-sejarah.ts` (Politik Etis, Pergerakan Nasional, Jepang, Proklamasi, Linggarjati–KMB, Orla/Orba/Reformasi)
+- [x] `TWK-08` -> `src/data/twk/twk-08-sejarah.ts` (Politik Etis, Pergerakan Nasional, Jepang, Proklamasi, Linggarjati–KMB, Orla/Orba/Reformasi)
 
 ## B. TIU — Tes Intelegensia Umum (Model: Gemini 4 Hydrogen / Claude Sonnet 4.6 | Effort: high)
 - [ ] `TIU-V01` -> `src/data/tiu/tiu-v01-analogi.ts` (Analogi Kata & Analogi Kalimat Sejajar)

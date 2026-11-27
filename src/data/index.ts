@@ -6,6 +6,7 @@ import { twk04Pancasila } from './twk/twk-04-pancasila';
 import { twk05Uud1945 } from './twk/twk-05-uud1945';
 import { twk06NkriBhinneka } from './twk/twk-06-nkri-bhinneka';
 import { twk07BahasaNegara } from './twk/twk-07-bahasa-negara';
+import { twk08Sejarah } from './twk/twk-08-sejarah';
 import { tiuN02Deret } from './tiu/tiu-n02-deret';
 import { tiuF01AnalogiGambar } from './tiu/tiu-f01-analogi-gambar';
 import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
@@ -312,6 +313,7 @@ export const ALL_MODULES: StudyModule[] = [
   twk05Uud1945,
   twk06NkriBhinneka,
   twk07BahasaNegara,
+  twk08Sejarah,
   tiuN02Deret,
   tiuF01AnalogiGambar,
   tkp01Pelayanan,
