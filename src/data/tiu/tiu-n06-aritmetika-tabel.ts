@@ -74,6 +74,52 @@ export const tiuN06AritmetikaTabel: StudyModule = {
         'Gunakan estimasi pembulatan untuk eliminasi cepat: jika hasil kasar sudah jauh dari opsi A atau E, langsung coret tanpa hitung detail.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
+      headers: [
+        'Topik / Kasus Khusus',
+        'Rumus Pintas & Aturan Kunci',
+        'Jebakan Hitungan & Cara Menghindarinya',
+      ],
+      rows: [
+        [
+          'Untung, Rugi & Mencari Harga Beli ($H_B$)',
+          '$\\%U = \\frac{H_J - H_B}{H_B} \\times 100\\%$; $H_B = \\frac{100}{100 + \\%U} \\times H_J$ (untung) atau $H_B = \\frac{100}{100 - \\%R} \\times H_J$ (rugi)',
+          'Persentase laba/rugi SELALU dibagi $H_B$, bukan $H_J$! Jangan mencari $H_B$ dengan mengalikan $H_J \\times (1 - \\%U)$, gunakan pembagian $(1 + \\%U)$.',
+        ],
+        [
+          'Diskon Ganda & Diskon + Pajak (PPN)',
+          '$D_{\\text{total}} = d_1 + d_2 - \\frac{d_1 d_2}{100}\\%$; $H_{\\text{akhir}} = H_0 (1 - d_1)(1 - d_2)$; dengan PPN $p$: $H_{\\text{akhir}} = H_0(1-d_1)(1-d_2)(1+p)$',
+          'Diskon $50\\% + 20\\% = 60\\%$ (BUKAN $70\\%$!). Diskon $20\\%$ lalu pajak $10\\%$ memberi pengali $0{,}8 \\times 1{,}1 = 0{,}88$ (turun $12\\%$, bukan $10\\%$).',
+        ],
+        [
+          'Harga Bandrol agar Tetap Untung Setelah Diskon',
+          '$H_{\\text{bandrol}} \\times (1 - d) = H_B \\times (1 + u) \\implies H_{\\text{bandrol}} = H_B \\times \\frac{1 + u}{1 - d}$',
+          'Jangan sekadar menjumlahkan persentase untung dan diskon ($u + d$)! Jika modal $100$, ingin untung $20\\%$ setelah diskon $20\\%$, harga bandrol $= 100 \\times \\frac{1{,}2}{0{,}8} = 150$.',
+        ],
+        [
+          'Pecahan Istimewa untuk Persentase Sosial Cepat',
+          '$12{,}5\\%=\\frac{1}{8};\\ 14{,}28\\%=\\frac{1}{7};\\ 16{,}67\\%=\\frac{1}{6};\\ 25\\%=\\frac{1}{4};\\ 33{,}33\\%=\\frac{1}{3};\\ 37{,}5\\%=\\frac{3}{8};\\ 66{,}67\\%=\\frac{2}{3};\\ 83{,}33\\%=\\frac{5}{6}$; komutatif $a\\%\\cdot b = b\\%\\cdot a$',
+          'Laba $\\frac{1}{4}$ dari $H_B$ ($25\\%$) setara dengan $\\frac{1}{5}$ dari $H_J$ ($20\\%$); rugi $\\frac{1}{5}$ dari $H_B$ ($20\\%$) setara $\\frac{1}{4}$ dari $H_J$.',
+        ],
+        [
+          'Bruto, Netto & Tara',
+          '$\\text{Bruto} = \\text{Netto} + \\text{Tara}$; $\\text{Tara} = \\%\\text{Tara} \\times \\text{Bruto}$; $\\text{Netto} = (100\\% - \\%\\text{Tara}) \\times \\text{Bruto}$',
+          'Persentase Tara selalu dihitung dari BRUTO (berat kotor), bukan Netto! Harga jual isi bersih dihitung berdasarkan berat Netto.',
+        ],
+        [
+          'Bunga Tunggal & Angsuran Flat',
+          '$I = M \\times i \\times \\frac{t}{12}$ ($t$ dalam bulan); $M_{\\text{akhir}} = M + I$; angsuran/bln $= \\frac{M}{n} + M \\cdot \\frac{i_{\\text{tahun}}}{12}$; $t(\\text{bln}) = \\frac{I}{M \\cdot i_{\\text{tahun}}} \\times 12$',
+          'Jebakan tersering: lupa membagi suku bunga tahunan dengan $12$ saat lama menabung/angsuran dinyatakan dalam bulan, atau tertukar antara nilai bunga ($I$) dan tabungan akhir ($M+I$).',
+        ],
+        [
+          'Analisis Tabel Data: Perubahan, Kontribusi & Satuan',
+          '$\\Delta\\% = \\frac{\\text{Baru} - \\text{Lama}}{\\text{Lama}} \\times 100\\%$; $\\%\\text{Kontribusi} = \\frac{\\text{Bagian}}{\\text{Total Kolom/Baris}} \\times 100\\%$',
+          'Selalu bagi perubahan dengan nilai LAMA (tahun awal), bukan nilai baru! Periksa catatan satuan di header tabel (ribuan, jutaan, atau persen) sebelum membandingkan dua kolom.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

@@ -67,6 +67,57 @@ export const tiuN03PerbandinganXy: StudyModule = {
         '**Urutan evaluasi wajib:** Selalu evaluasi pernyataan (1) secara **isolasi** dulu (pura-pura tidak tahu pernyataan 2), kemudian evaluasi pernyataan (2) secara **isolasi**, dan baru gabungkan keduanya jika masing-masing tidak cukup.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
+      headers: [
+        'Topik / Kasus Khusus',
+        'Rumus Pintas & Aturan Kunci',
+        'Jebakan Hitungan & Cara Menghindarinya',
+      ],
+      rows: [
+        [
+          'Pecahan Istimewa Unit ($\\frac{1}{2}$ s.d. $\\frac{1}{25}$)',
+          '$\\frac{1}{3}=33{,}33\\%;\\ \\frac{1}{6}=16{,}67\\%;\\ \\frac{1}{7}=14{,}29\\%;\\ \\frac{1}{8}=12{,}5\\%;\\ \\frac{1}{9}=11{,}11\\%;\\ \\frac{1}{11}=9{,}09\\%;\\ \\frac{1}{12}=8{,}33\\%;\\ \\frac{1}{16}=6{,}25\\%;\\ \\frac{1}{20}=5\\%;\\ \\frac{1}{25}=4\\%$',
+          'Jangan mengalikan desimal panjang secara manual! Konversi persen ke pecahan unit atau kelipatannya ($37{,}5\\%=\\frac{3}{8}$, $83{,}33\\%=\\frac{5}{6}$, $112{,}5\\%=\\frac{9}{8}$).',
+        ],
+        [
+          'Trik Komutatif & Dekomposisi Persen',
+          '$a\\% \\text{ dari } b = b\\% \\text{ dari } a$; siklus per-7 ($142857$): $\\frac{1}{7}=14{,}28\\%,\\ \\frac{2}{7}=28{,}57\\%,\\ \\frac{3}{7}=42{,}86\\%,\\ \\frac{4}{7}=57{,}14\\%,\\ \\frac{5}{7}=71{,}43\\%,\\ \\frac{6}{7}=85{,}71\\%$',
+          'Tukar arah persen bila angka lebih ramah (mis. $16\\% \\times 25 = 25\\% \\times 16 = 4$); untuk desimal berulang, gunakan $0{,}\\overline{a}=\\frac{a}{9}$ dan $0{,}\\overline{ab}=\\frac{ab}{99}$.',
+        ],
+        [
+          'Identitas Aljabar untuk X vs Y',
+          '$a^2 - b^2 = (a+b)(a-b)$; $(a \\pm b)^2 = a^2 \\pm 2ab + b^2$; $a^3 \\pm b^3 = (a \\pm b)(a^2 \\mp ab + b^2)$',
+          'Jebakan fatal: mengira $(a+b)^2 = a^2 + b^2$ atau $\\sqrt{a^2+b^2} = a+b$. Selalu pakai selisih kuadrat untuk angka besar seperti $2027^2 - 2025^2$.',
+        ],
+        [
+          'Bilangan Kuadrat ($1^2$–$30^2$), Kubik ($1^3$–$12^3$) & Akar',
+          'Akhiran $5$: $(a5)^2 = [a(a+1)]25$; selisih berurutan: $(n+1)^2 - n^2 = 2n+1$; nilai mutlak akar: $\\sqrt{x^2} = |x|$',
+          'Digit satuan kuadrat sempurna TIDAK PERNAH berakhir pada $2, 3, 7, 8$. Jebakan QC: $\\sqrt{x^2}$ bernilai $-x$ saat $x < 0$ (bukan selalu $x$!).',
+        ],
+        [
+          'Pertidaksamaan & Perkalian/Pembagian Variabel',
+          'Jika $a > b$ dan $c < 0 \\implies ac < bc$ (tanda BERBALIK); uji selisih $X - Y$ terlebih dahulu',
+          'Jangan mengalikan/membagi silang pertidaksamaan dengan variabel $x$ jika tanda $x$ belum pasti positif, karena $x$ bisa negatif atau nol.',
+        ],
+        [
+          'Zona Domain Bilangan ($0 < x < 1$ vs $x > 1$ vs $x < 0$)',
+          '$0 < x < 1$: $x^3 < x^2 < x < \\sqrt{x} < 1$; $x > 1$: $\\sqrt{x} < x < x^2 < x^3$; selalu uji titik $\\{-2, -0{,}5, 0, 0{,}5, 1, 2\\}$',
+          'Asumsi implisit $x > 0$ atau $x$ bilangan bulat adalah jebakan tersering; $x^2 > x$ bisa dipenuhi oleh $x = -1$ maupun $x = 2$, namun gagal di $x = 0{,}5$.',
+        ],
+        [
+          'Regresi ke Tengah pada Perbandingan Pecahan',
+          'Untuk $a, b, k > 0$: jika $\\frac{a}{b} < 1$ maka $\\frac{a+k}{b+k} > \\frac{a}{b}$; jika $\\frac{a}{b} > 1$ maka $\\frac{a+k}{b+k} < \\frac{a}{b}$',
+          'Menambah pembilang dan penyebut dengan bilangan positif sama $k$ selalu menarik pecahan mendekati $1$ (bukan mempertahankan nilainya).',
+        ],
+        [
+          'Kecukupan Data (DS): Nilai Pasti vs Yes/No & PLDV',
+          'Nilai Pasti: harus tepat $1$ nilai unik; Yes/No: pasti Ya ATAU pasti Tidak = Cukup; $2$ PLDV unik jika $\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$',
+          'Selalu uji Pernyataan (1) terisolasi lalu Pernyataan (2) terisolasi sebelum menggabung (1)+(2). Hati-hati persamaan kuadrat $x^2 = 9$ memberi 2 nilai ($\\pm 3$), sehingga TIDAK cukup!',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

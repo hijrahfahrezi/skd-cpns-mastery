@@ -64,6 +64,57 @@ export const tiuN05JarakKecepatan: StudyModule = {
         'Konversi Praktis: Jika kecepatan dalam km/jam dan waktu dalam menit, konversi waktu dulu: $W (\\text{jam}) = \\frac{W (\\text{menit})}{60}$ sebelum menghitung jarak.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
+      headers: [
+        'Topik / Kasus Khusus',
+        'Rumus Pintas & Aturan Kunci',
+        'Jebakan Hitungan & Cara Menghindarinya',
+      ],
+      rows: [
+        [
+          'Konversi Satuan & Rumus Dasar J–K–W',
+          '$J = K \\times W$; $1\\text{ m/s} = 3{,}6\\text{ km/jam}$; $1\\text{ km/jam} = \\frac{5}{18}\\text{ m/s}$; $W(\\text{jam}) = \\frac{\\text{menit}}{60}$',
+          'Jangan langsung mengalikan $\\text{km/jam} \\times \\text{menit}$! Ubah menit ke jam (mis. $45\\text{ menit} = \\frac{3}{4}\\text{ jam}$) atau samakan ke $\\text{m/s}$.',
+        ],
+        [
+          'Berpapasan (Berangkat Sama vs Beda Start)',
+          'Sama: $t_{\\text{papas}} = \\frac{S}{v_1 + v_2}$; Beda Start: $t_{\\text{papas}} = \\frac{S - \\Delta S}{v_1 + v_2}$ dengan $\\Delta S = v_1 \\times \\Delta t$',
+          'Pada Beda Start, $t_{\\text{papas}}$ dihitung sejak orang ke-2 berangkat (bukan orang ke-1!). Untuk jarak titik temu dari kota A: $J_A = v_A (t_{\\text{papas}} + \\Delta t)$.',
+        ],
+        [
+          'Susul-Menyusul (Linear & Melingkar)',
+          '$t_{\\text{susul}} = \\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}}$ ($\\Delta S = v_{\\text{lambat}} \\cdot \\Delta t$); lintasan melingkar searah: $t = \\frac{K_{\\text{lingkaran}}}{|v_1 - v_2|}$',
+          'Syarat menyusul: $v_{\\text{cepat}} > v_{\\text{lambat}}$. Jika bergerak berlawanan arah di lintasan melingkar, kecepatan DIJUMLAHKAN ($\\frac{K_{\\text{lingkaran}}}{v_1 + v_2}$).',
+        ],
+        [
+          'Kecepatan Rata-Rata Harmonik vs Umum',
+          'Jarak sama $2$ segmen: $v_{\\text{rata}} = \\frac{2 v_1 v_2}{v_1 + v_2}$; $3$ segmen sama: $\\frac{3 v_1 v_2 v_3}{v_1 v_2 + v_1 v_3 + v_2 v_3}$; umum: $v_{\\text{rata}} = \\frac{\\sum S}{\\sum t}$',
+          'Jebakan klasik: pergi $40\\text{ km/jam}$ pulang $60\\text{ km/jam}$ jawabannya BUKAN $\\frac{40+60}{2}=50$, melainkan $\\frac{2(40)(60)}{40+60}=48\\text{ km/jam}$!',
+        ],
+        [
+          'Perjalanan dengan Istirahat (Rest Time)',
+          '$W_{\\text{efektif}} = W_{\\text{total}} - t_{\\text{istirahat}}$; $J = K \\times W_{\\text{efektif}}$; jam tiba $= t_{\\text{berangkat}} + W_{\\text{efektif}} + t_{\\text{istirahat}}$',
+          'Jangan memasukkan waktu istirahat ke rumus $J = K \\times W$, dan sebaliknya jangan lupa menambahkan kembali $t_{\\text{istirahat}}$ saat menghitung jam tiba.',
+        ],
+        [
+          'Perbedaan Waktu Tiba / Terlambat–Lebih Awal',
+          'Dua kecepatan di jarak sama: $S = \\frac{v_1 v_2}{|v_1 - v_2|} \\times \\Delta t$; jika $1$ terlambat $t_1$ dan $1$ lebih cepat $t_2$, maka $\\Delta t = t_1 + t_2$',
+          'Jebakan $\\Delta t$: terlambat $15$ menit vs lebih awal $10$ menit memiliki selisih waktu $15 + 10 = 25$ menit (bukan $15 - 10 = 5$ menit!).',
+        ],
+        [
+          'Kecepatan Efektif Arus Air / Angin',
+          'Searah arus: $v_{\\text{ef}} = v_{\\text{perahu}} + v_{\\text{arus}}$; melawan arus: $v_{\\text{ef}} = v_{\\text{perahu}} - v_{\\text{arus}}$; $v_{\\text{perahu}} = \\frac{v_{\\text{searah}} + v_{\\text{lawan}}}{2}$',
+          'Untuk perjalanan bolak-balik sungai dengan arus, gunakan kecepatan efektif masing-masing arah lalu terapkan rata-rata harmonik.',
+        ],
+        [
+          'Tripel Pythagoras untuk Jarak Arah Mata Angin',
+          '$(3,4,5)$; $(5,12,13)$; $(7,24,25)$; $(8,15,17)$; $(9,40,41)$; $(11,60,61)$; $(12,35,37)$; $(20,21,29)$; sudut $45^\\circ \\to 1:1:\\sqrt{2}$, $30^\\circ\\text{-}60^\\circ \\to 1:\\sqrt{3}:2$',
+          'Jika soal menanyakan "jarak terpendek/perpindahan" (Utara-Timur / Selatan-Barat), gunakan Pythagoras $\\sqrt{\\Delta x^2 + \\Delta y^2}$, bukan jumlah jarak tempuh!',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

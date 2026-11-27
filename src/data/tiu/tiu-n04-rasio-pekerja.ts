@@ -74,6 +74,52 @@ export const tiuN04RasioPekerja: StudyModule = {
         '**Arketipe 6 — Target Waktu Diperpendek:** Pekerjaan sedang berjalan, lalu minta selesai lebih cepat. Hitung sisa pekerjaan dan sisa waktu, lalu cari pekerja tambahan yang dibutuhkan: $\\Delta n = \\frac{W_{\\text{sisa}}}{T_{\\text{sisa}} \\cdot r_1} - n_{\\text{sekarang}}$.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
+      headers: [
+        'Topik / Kasus Khusus',
+        'Rumus Pintas & Aturan Kunci',
+        'Jebakan Hitungan & Cara Menghindarinya',
+      ],
+      rows: [
+        [
+          'SWO Universal (Senilai & Berbalik Nilai)',
+          '$\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$ (dengan efisiensi berbeda: $\\frac{S_1 \\cdot W_1 \\cdot E_1}{O_1} = \\frac{S_2 \\cdot W_2 \\cdot E_2}{O_2}$)',
+          'Berbalik nilai ($S_1 W_1 = S_2 W_2$) BUKAN pengurangan selisih! Samakan satuan waktu (hari vs jam/hari) dan jenis objek sebelum substitusi.',
+        ],
+        [
+          'Proyek Terhenti & Tambahan Pekerja',
+          '$P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}}$, dengan $t_{\\text{sisa}} = t_{\\text{target}} - t_{\\text{berjalan}} - t_{\\text{henti}}$',
+          'Jebakan: memakai $t_{\\text{target}} - t_{\\text{berjalan}}$ tanpa mengurangi $t_{\\text{henti}}$, atau lupa membulatkan ke atas (ceiling) jika $P_{\\text{tambahan}}$ berbentuk desimal.',
+        ],
+        [
+          'Target Waktu Dipercepat / Pekerja Berubah di Tengah',
+          'Beban total $= P_{\\text{awal}} \\times t_{\\text{target}}$; hitung beban terselesaikan $= P_1 t_1$, lalu $P_{\\text{baru}} = \\frac{\\text{Sisa Beban}}{t_{\\text{sisa}}}$',
+          'Jangan mencampur pekerja awal dan total pekerja baru: selalu baca apakah soal menanyakan "tambahan pekerja" ($\\Delta P$) atau "jumlah pekerja total" ($P_{\\text{baru}}$).',
+        ],
+        [
+          'Kolaborasi 2 & $n$ Pelaku Paralel',
+          '$2$ pelaku: $t_{\\text{gab}} = \\frac{A \\times B}{A + B}$; $n$ pelaku: $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{t_1} + \\frac{1}{t_2} + \\dots$; cari individu: $\\frac{1}{t_A} = \\frac{1}{t_{\\text{gab}}} - \\frac{1}{t_B}$',
+          'Jangan pernah merata-ratakan waktu ($\\frac{A+B}{2}$)! Untuk 3 pelaku, hitung $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{A} + \\frac{1}{B} + \\frac{1}{C}$ atau pakai KPK beban kerja.',
+        ],
+        [
+          'Pipa Pengisi + Pipa Penguras',
+          '$\\frac{1}{t_{\\text{isi penuh}}} = \\frac{1}{t_{\\text{isi}}} - \\frac{1}{t_{\\text{kuras}}}$; khusus $1$ isi ($A$) & $1$ kuras ($B$): $t = \\frac{A \\times B}{B - A}$ (syarat $A < B$)',
+          'Jika penguras lebih cepat ($B < A$), bak tidak pernah penuh (justru kosong!). Bila bak sudah terisi sebagian (mis. $\\frac{1}{3}$), target sisa volume hanya $\\frac{2}{3}$.',
+        ],
+        [
+          'Kerja Bergantian Harian (Siklus A lalu B)',
+          'Hitung progres $1$ siklus ($2$ hari) $= \\frac{1}{A} + \\frac{1}{B}$; cari jumlah siklus bulat sebelum $1$, lalu simulasi hari terakhir satu per satu',
+          'Jebakan klasik: membagi $1$ langsung dengan laju siklus lalu mengalikan $2$! Jika sisa pekerjaan $< \\frac{1}{A}$, pekerjaan selesai di tengah giliran A tanpa menunggu B.',
+        ],
+        [
+          'Pekerja Berbeda Kapasitas (Dewasa vs Anak / Mesin)',
+          'Konversi ke satu ekuivalensi satuan (mis. $2\\text{ dewasa} = 3\\text{ anak} \\implies 1\\text{ anak} = \\frac{2}{3}\\text{ dewasa}$), baru masuk rumus SWO',
+          'Jangan langsung menjumlahkan kepala pekerja berbeda produktivitas; jika efisiensi dinyatakan persen ($120\\%$ atau $2\\times$ lebih cepat), kalikan faktor efisiensi ke subjek.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

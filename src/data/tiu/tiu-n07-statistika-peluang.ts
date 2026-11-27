@@ -56,6 +56,57 @@ export const tiuN07StatistikaPerluang: StudyModule = {
       commonTrap:
         'Jebakan permutasi melingkar: peserta sering memakai $n!$ alih-alih $(n-1)!$. Ingat: dalam susunan melingkar, satu posisi dijadikan acuan tetap, sehingga $n$ objek hanya punya $(n-1)!$ susunan berbeda. Juga waspada soal "paling sedikit satu" dalam peluang — gunakan komplemen: $P(\\text{paling sedikit 1}) = 1 - P(\\text{tidak ada satu pun})$.',
     },
+    {
+      type: 'comparison_table',
+      title: '4. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
+      headers: [
+        'Topik / Kasus Khusus',
+        'Rumus Pintas & Aturan Kunci',
+        'Jebakan Hitungan & Cara Menghindarinya',
+      ],
+      rows: [
+        [
+          'Statistika Dasar (Mean, Median, Modus, Range)',
+          'Mean $\\bar{x} = \\frac{\\sum x_i}{n}$; Median genap $= \\frac{U_{n/2} + U_{n/2+1}}{2}$; Jangkauan $= x_{\\text{maks}} - x_{\\text{min}}$',
+          'Wajib URUTKAN data dari terkecil ke terbesar sebelum mencari median! Jika tabel frekuensi diberikan, pakai frekuensi kumulatif untuk menemukan posisi $n/2$.',
+        ],
+        [
+          'Rata-Rata Gabungan & Trik Jungkat-Jungkit',
+          '$\\bar{x}_{\\text{gab}} = \\frac{n_1 \\bar{x}_1 + n_2 \\bar{x}_2}{n_1 + n_2}$; Trik Jungkat-Jungkit (Aligasi): $\\frac{n_1}{n_2} = \\frac{|\\bar{x}_{\\text{gab}} - \\bar{x}_2|}{|\\bar{x}_{\\text{gab}} - \\bar{x}_1|}$',
+          'Jangan pernah mengambil rata-rata sederhana $\\frac{\\bar{x}_1 + \\bar{x}_2}{2}$ kecuali $n_1 = n_2$! Pada trik jungkat-jungkit, rasio jumlah anggota BERBANDING TERBALIK dengan jarak ke rata-rata gabungan.',
+        ],
+        [
+          'Diagram Venn 2 & 3 Himpunan',
+          '$2$ himpunan: $S + I = A + B + T$ ($I = n(A\\cap B)$, $T =$ tidak keduanya); $3$ himpunan: $S = \\sum n(X) - \\sum n(X\\cap Y) + n(A\\cap B\\cap C) + T$',
+          'Bedakan "hanya A" ($n(A) - I$) vs "suka A"; pada 3 himpunan, irisan dua himpunan $n(A\\cap B)$ masih mencakup irisan ketiganya—jika soal menyebut "tepat dua", kurangi $n(A\\cap B\\cap C)$.',
+        ],
+        [
+          'Permutasi (Urutan Penting), Siklis & Unsur Sama',
+          '$P(n,r) = \\frac{n!}{(n-r)!}$; Siklis: $P_{\\text{siklis}} = (n-1)!$; Unsur sama: $P = \\frac{n!}{k_1!\\,k_2!\\dots}$; blok $k$ orang berdampingan: ikat jadi $1$ objek lalu $\\times k!$',
+          'Meja bundar wajib pakai $(n-1)!$, bukan $n!$. Jika $k$ orang duduk melingkar dan wajib berdampingan: banyak cara $= (n - k)! \\times k!$ (jangan lupa permutasi internal $k!$).',
+        ],
+        [
+          'Kombinasi (Urutan Diabaikan) & Pembagian Tim',
+          '$C(n,r) = \\frac{n!}{r!\\,(n-r)!}$; jabat tangan: $C(n,2) = \\frac{n(n-1)}{2}$; pembagian $m$ tim setara tak bernama: bagi hasil perkalian kombinasi dengan $m!$',
+          'Bedakan dalam 2 detik: Ketua-Wakil/Sandi = Permutasi; Panitia/Salaman = Kombinasi. Saat membagi $2n$ orang menjadi $2$ tim tanpa nama, wajib bagi $2!$ agar tidak terhitung ganda.',
+        ],
+        [
+          'Kombinasi Syarat "Minimal X" & Pembatasan Posisi',
+          'Syarat wajib terambil $k$ dari $m$: kurangi slot dan pool jadi $C(n-k, r-k)$; syarat "minimal X": jumlahkan kasus valid atau pakai Total $-$ kasus gagal',
+          'Jangan mengalikan kombinasi pemilihan tambahan dengan slot yang sudah dikunci; pada penyusunan angka (ribuan/genap/ganjil), isi slot berkendala (ribuan $\\neq 0$, satuan genap/ganjil) paling awal.',
+        ],
+        [
+          'Peluang Dasar, Komplemen & Frekuensi Harapan',
+          '$P(A) = \\frac{n(A)}{n(S)}$; $P(A^c) = 1 - P(A)$; Frekuensi Harapan: $F_h = P(A) \\times N$',
+          'Untuk soal "paling sedikit 1 berhasil/muncul", hitung $1 - P(\\text{semua gagal})$ jauh lebih cepat dan bebas dari risiko terlewat kasus.',
+        ],
+        [
+          'Saling Lepas, Independen & Tanpa Pengembalian',
+          'Saling lepas: $P(A\\cup B) = P(A)+P(B)$; Tidak saling lepas: $P(A\\cup B) = P(A)+P(B)-P(A\\cap B)$; Bebas: $P(A\\cap B)=P(A)P(B)$',
+          'Pengambilan TANPA pengembalian membuat penyebut (dan pembilang jika sejenis) turun $1$ di langkah kedua, atau gunakan kombinasi $\\frac{C(\\dots)}{C(n_{\\text{total}}, r)}$.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {
