@@ -9,6 +9,7 @@ import { twk07BahasaNegara } from './twk/twk-07-bahasa-negara';
 import { twk08Sejarah } from './twk/twk-08-sejarah';
 import { tiuV01Analogi } from './tiu/tiu-v01-analogi';
 import { tiuV02Silogisme } from './tiu/tiu-v02-silogisme';
+import { tiuN01Berhitung } from './tiu/tiu-n01-berhitung';
 import { tiuN02Deret } from './tiu/tiu-n02-deret';
 import { tiuF01AnalogiGambar } from './tiu/tiu-f01-analogi-gambar';
 import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
@@ -318,6 +319,7 @@ export const ALL_MODULES: StudyModule[] = [
   twk08Sejarah,
   tiuV01Analogi,
   tiuV02Silogisme,
+  tiuN01Berhitung,
   tiuN02Deret,
   tiuF01AnalogiGambar,
   tkp01Pelayanan,
