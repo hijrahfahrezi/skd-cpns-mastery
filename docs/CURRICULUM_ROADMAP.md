@@ -22,7 +22,7 @@ Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 - [x] `TIU-N04` -> `src/data/tiu/tiu-n04-rasio-pekerja.ts` (Perbandingan Senilai, Berbalik Nilai, Subjek-Waktu-Objek)
 - [x] `TIU-N05` -> `src/data/tiu/tiu-n05-jarak-kecepatan.ts` (Berpapasan, Susul-Menyusul, Kecepatan Rata-Rata Harmonik)
 - [x] `TIU-N06` -> `src/data/tiu/tiu-n06-aritmetika-tabel.ts` (Untung-Rugi, Diskon Ganda, Bruto-Netto-Tara, Bunga, Analisis Tabel Data)
-- [ ] `TIU-N07` -> `src/data/tiu/tiu-n07-statistika-peluang.ts` (Rata-Rata Gabungan, Diagram Venn, Permutasi, Kombinasi, Peluang)
+- [x] `TIU-N07` -> `src/data/tiu/tiu-n07-statistika-peluang.ts` (Rata-Rata Gabungan, Diagram Venn, Permutasi, Kombinasi, Peluang)
 - [x] `TIU-F01` -> `src/data/tiu/tiu-f01-analogi-gambar.ts` (Figural Analogi A:B = C:D via Parametric SVG)
 - [ ] `TIU-F02` -> `src/data/tiu/tiu-f02-ketidaksamaan.ts` (Figural Ketidaksamaan / Odd-One-Out Rotasi vs Refleksi via SVG)
 - [ ] `TIU-F03` -> `src/data/tiu/tiu-f03-serial-matriks.ts` (Figural Serial & Matriks 3x3 Overlay/XOR via SVG)
