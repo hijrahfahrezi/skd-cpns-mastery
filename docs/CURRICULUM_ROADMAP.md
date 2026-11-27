@@ -8,7 +8,7 @@ Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 - [x] `TWK-03` -> `src/data/twk/twk-03-bela-negara.ts` (Pasal 27(3) & 30 UUD 1945, UU PSDN, 5 Nilai Bela Negara, Sishankamrata)
 - [x] `TWK-04` -> `src/data/twk/twk-04-pancasila.ts` (Perumusan, Kedudukan Ideologi, 45 Butir Pengamalan Sila 1–5)
 - [x] `TWK-05` -> `src/data/twk/twk-05-uud1945.ts` (Pembukaan, Sejarah Konstitusi, Amandemen I–IV, Lembaga Negara, Pasal Krusial & HAM)
-- [ ] `TWK-06` -> `src/data/twk/twk-06-nkri-bhinneka.ts` (Sistem Presidensial, Otonomi Daerah, Hukum Laut/ZEE, Bhinneka Tunggal Ika)
+- [x] `TWK-06` -> `src/data/twk/twk-06-nkri-bhinneka.ts` (Sistem Presidensial, Otonomi Daerah, Hukum Laut/ZEE, Bhinneka Tunggal Ika)
 - [ ] `TWK-07` -> `src/data/twk/twk-07-bahasa-negara.ts` (Kedudukan Bahasa, EYD V, Kata Baku, Kalimat Efektif, Ide Pokok, Tata Naskah Dinas)
 - [ ] `TWK-08` -> `src/data/twk/twk-08-sejarah.ts` (Politik Etis, Pergerakan Nasional, Jepang, Proklamasi, Linggarjati–KMB, Orla/Orba/Reformasi)
 
