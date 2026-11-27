@@ -14,7 +14,7 @@ Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 
 ## B. TIU — Tes Intelegensia Umum (Model: Gemini 4 Hydrogen / Claude Sonnet 4.6 | Effort: high)
 - [x] `TIU-V01` -> `src/data/tiu/tiu-v01-analogi.ts` (Analogi Kata & Analogi Kalimat Sejajar)
-- [ ] `TIU-V02` -> `src/data/tiu/tiu-v02-silogisme.ts` (Logika Proposisi, Implikasi, Kontraposisi, De Morgan, Kuantor)
+- [x] `TIU-V02` -> `src/data/tiu/tiu-v02-silogisme.ts` (Logika Proposisi, Implikasi, Kontraposisi, De Morgan, Kuantor)
 - [ ] `TIU-V03` -> `src/data/tiu/tiu-v03-analitis.ts` (Urutan, Posisi Duduk Sejajar/Melingkar, Jadwal, Kombinasi Syarat)
 - [ ] `TIU-N01` -> `src/data/tiu/tiu-n01-berhitung.ts` (Pecahan Istimewa, Persen, Eksponen, Akar, Identitas Aljabar)
 - [x] `TIU-N02` -> `src/data/tiu/tiu-n02-deret.ts` (Deret 1–3 Larik, Fibonacci, Bertingkat, Deret Tabel Indeks/Kuadrat/Matriks)
