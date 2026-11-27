@@ -31,6 +31,6 @@ Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 - [x] `TKP-01` -> `src/data/tkp/tkp-01-pelayanan.ts` (Pelayanan Publik — Bedah Skor 1–5)
 - [x] `TKP-02` -> `src/data/tkp/tkp-02-jejaring-kerja.ts` (Jejaring Kerja & Kolaborasi — Bedah Skor 1–5)
 - [x] `TKP-03` -> `src/data/tkp/tkp-03-sosial-budaya.ts` (Sosial Budaya & Keberagaman — Bedah Skor 1–5)
-- [ ] `TKP-04` -> `src/data/tkp/tkp-04-tik.ts` (Teknologi Informasi & Komunikasi — Bedah Skor 1–5)
+- [x] `TKP-04` -> `src/data/tkp/tkp-04-tik.ts` (Teknologi Informasi & Komunikasi — Bedah Skor 1–5)
 - [ ] `TKP-05` -> `src/data/tkp/tkp-05-profesionalisme.ts` (Profesionalisme & Integritas Kerja — Bedah Skor 1–5)
 - [ ] `TKP-06` -> `src/data/tkp/tkp-06-antiradikalisme.ts` (Anti Radikalisme — Bedah Skor 1–5)

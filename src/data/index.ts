@@ -22,6 +22,7 @@ import { tiuF03SerialMatriks } from './tiu/tiu-f03-serial-matriks';
 import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
 import { tkp02JejaringKerja } from './tkp/tkp-02-jejaring-kerja';
 import { tkp03SosialBudaya } from './tkp/tkp-03-sosial-budaya';
+import { tkp04Tik } from './tkp/tkp-04-tik';
 
 export interface CurriculumCatalogItem {
   id: string;
@@ -341,6 +342,7 @@ export const ALL_MODULES: StudyModule[] = [
   tkp01Pelayanan,
   tkp02JejaringKerja,
   tkp03SosialBudaya,
+  tkp04Tik,
 ];
 
 export function getModuleById(id: string): StudyModule | undefined {
