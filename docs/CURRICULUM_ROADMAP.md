@@ -3,7 +3,7 @@
 Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 
 ## A. TWK — Tes Wawasan Kebangsaan (Model: Gemini 3.8 Flash | Effort: medium)
-- [ ] `TWK-01` -> `src/data/twk/twk-01-nasionalisme.ts` (Nasionalisme, Wawasan Nusantara, Ketahanan Nasional, Politik Bebas Aktif)
+- [x] `TWK-01` -> `src/data/twk/twk-01-nasionalisme.ts` (Nasionalisme, Wawasan Nusantara, Ketahanan Nasional, Politik Bebas Aktif)
 - [ ] `TWK-02` -> `src/data/twk/twk-02-integritas.ts` (9 Nilai Integritas KPK, Suap vs Gratifikasi vs Pemerasan, BerAKHLAK & UU ASN)
 - [ ] `TWK-03` -> `src/data/twk/twk-03-bela-negara.ts` (Pasal 27(3) & 30 UUD 1945, UU PSDN, 5 Nilai Bela Negara, Sishankamrata)
 - [x] `TWK-04` -> `src/data/twk/twk-04-pancasila.ts` (Perumusan, Kedudukan Ideologi, 45 Butir Pengamalan Sila 1–5)
