@@ -10,12 +10,14 @@ import {
   Layers,
   Lightbulb,
   RotateCw,
+  ScrollText,
   ShieldAlert,
   Sparkles,
   Target,
   Zap,
 } from 'lucide-react';
 import { BlueprintSection, OptionKey, Question, StudyModule } from '@/types/skd';
+import { getPrimaryCheatSheetAnchor } from '@/data/cheatsheet';
 import { MathText } from './MathText';
 import { ParametricSvgRenderer } from '@/components/figural/ParametricSvgRenderer';
 import { loadProgress, saveProgress, UserProgress } from '@/lib/storage';
@@ -489,6 +491,10 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
   );
 
   const currentCard = module.flashcards[cardIndex];
+  const cheatSheetAnchor = getPrimaryCheatSheetAnchor(module.id);
+  const cheatSheetHref = cheatSheetAnchor
+    ? `/cheatsheet#${cheatSheetAnchor}`
+    : '/cheatsheet';
 
   return (
     <div className="space-y-6">
@@ -513,18 +519,28 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={toggleBlueprintComplete}
-          className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${
-            isBlueprintDone
-              ? 'bg-emerald-600 text-white'
-              : 'border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800'
-          }`}
-        >
-          <BookOpenCheck className="h-4 w-4" />
-          {isBlueprintDone ? 'Modul Selesai Dipelajari' : 'Tandai Materi Selesai'}
-        </button>
+        <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+          <Link
+            href={cheatSheetHref}
+            className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-200 dark:border-indigo-900 bg-indigo-50/70 dark:bg-indigo-950/40 px-3.5 py-2.5 text-xs sm:text-sm font-semibold text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-950/70 transition-colors"
+          >
+            <ScrollText className="h-4 w-4" />
+            Buka Cheat Sheet Terkait
+          </Link>
+
+          <button
+            type="button"
+            onClick={toggleBlueprintComplete}
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors ${
+              isBlueprintDone
+                ? 'bg-emerald-600 text-white'
+                : 'border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800'
+            }`}
+          >
+            <BookOpenCheck className="h-4 w-4" />
+            {isBlueprintDone ? 'Modul Selesai Dipelajari' : 'Tandai Materi Selesai'}
+          </button>
+        </div>
       </div>
 
       {/* 4-Stage Navigation */}

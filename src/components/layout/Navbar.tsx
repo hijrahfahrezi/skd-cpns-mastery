@@ -2,10 +2,11 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { BookOpen, BrainCircuit, LayoutDashboard, Timer } from 'lucide-react';
+import { BookOpen, BrainCircuit, LayoutDashboard, ScrollText, Timer } from 'lucide-react';
 
 const NAV_ITEMS = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
+  { href: '/cheatsheet', label: 'Cheat Sheet', icon: ScrollText },
   { href: '/flashcards', label: 'Flashcard SM-2', icon: BrainCircuit },
   { href: '/simulator', label: 'CAT Simulator', icon: Timer },
 ];

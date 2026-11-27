@@ -1,0 +1,80 @@
+
+>>> [1/7] [06:37:01] Memulai CS-01-HUB: Bangun Pusat Cheat Sheet (/cheatsheet) & Integrasi Navigasi
+   -> Mencoba model: gemini-4-hydrogen-high
+root agent idle; waiting for 1 background task(s) to finish
+Sedang menjalankan verifikasi tipe TypeScript (`tsc --noEmit`) dan `npm run build` untuk memastikan seluruh halaman baru, komponen, dan data Cheat Sheet terkompilasi tanpa error.
+Pusat referensi hafalan cepat (**Cheat Sheet**) untuk SKD CPNS telah dibangun dan diintegrasikan ke navigasi maupun ruang belajar modul:
+
+### 1. Data Terketik Cheat Sheet ([cheatsheet.ts](file:///home/hijet/skd-cpns-mastery/src/data/cheatsheet.ts))
+- Mendefinisikan tipe `CheatSheetSection` dengan `category: CategoryType` (`'TIU' | 'TWK' | 'TKP'`), `moduleIds: string[]`, `recallColumnIndices: number[]`, dan helper `getCheatSheetSectionsForModule` serta `getPrimaryCheatSheetAnchor`.
+- Berisi **15 bagian** yang memetakan seluruh **27 modul** pada `CURRICULUM_CATALOG`:
+  - **TIU**:
+    - `#pecahan-istimewa-dasar` — Pecahan unit $\frac{1}{2}$ s.d. $\frac{1}{25}$ beserta trik konversi persen cepat.
+    - `#pecahan-istimewa-kelipatan` — Kelipatan kunci ($\frac{2}{3}, \frac{3}{4}, \frac{2}{5}$–$\frac{4}{5}, \frac{5}{6}$), pola siklus `142857` ($\frac{1}{7}$–$\frac{6}{7}$), per-8, per-9, per-11, per-12, dan per-15/16.
+    - `#bilangan-kuadrat-kubik` — Bilangan kuadrat $1^2$–$30^2$ dan kubik $1^3$–$12^3$.
+    - `#pangkat-pythagoras` — Pangkat basis 2 ($2^1$–$2^{10}$), basis 3 ($3^1$–$3^6$), tripel Pythagoras, dan segitiga sudut istimewa.
+    - `#rumus-tiu-aljabar-rasio-gerak` — Identitas aljabar, SWO perbandingan senilai/berbalik nilai & proyek terhenti, kolaborasi & pipa penguras, berpapasan & susul-menyusul, serta kecepatan rata-rata harmonik.
+    - `#rumus-tiu-sosial-statistika-peluang` — Diskon ganda, untung/rugi, bruto-netto-tara, bunga tunggal, rata-rata gabungan, diagram Venn 2 & 3 himpunan, permutasi, kombinasi, dan peluang.
+    - `#logika-silogisme` — Hukum logika (Modus Ponens, Modus Tollens, Silogisme Hipotetis/Disjungtif, De Morgan), ekuivalensi kontraposisi/disjungsi, negasi implikasi, ingkaran kuantor, dan kesesatan logika.
+    - `#analitis-figural` — Strategi matriks penalaran analitis dan audit transformasi figural (rotasi vs refleksi, analogi, serial, matriks $3 \times 3$ / XOR).
+  - **TWK**:
+    - `#katalog-uu-twk` — UU No. 24/2009, UU No. 3/2002, UU No. 23/2019 (PSDN), UU No. 31/1999 jo. UU No. 20/2001 (Tipikor), UU No. 23/2014 (Pemda), serta UU No. 12/2011 jo. UU No. 13/2022 (hierarki peraturan).
+    - `#pasal-kunci-uud1945` — Matriks Pasal 1–37 UUD 1945 beserta Aturan Peralihan & Aturan Tambahan dan status amandemennya.
+    - `#amandemen-uud1945` — Rincian 4 kali Amandemen UUD 1945 (1999–2002).
+    - `#butir-pancasila-45` — Seluruh 45 butir pengamalan Pancasila (Tap MPR No. I/MPR/2003) sila 1–5 dan kata kunci pembedanya.
+    - `#kronologi-sejarah-kebangsaan` — Kronologi pergerakan nasional hingga Reformasi (1901–1998).
+  - **TKP**:
+    - `#regulasi-asn-tkp` — UU No. 20/2023 (ASN), Core Values BerAKHLAK, UU No. 25/2009 (Pelayanan Publik), UU No. 27/2022 (PDP), PP No. 94/2021 (Disiplin PNS), dan SKB 11 K/L Penanganan Radikalisme ASN.
+    - `#kamus-skor5-vs-skor4-tkp` — Kamus pembeda jawaban Skor 5 vs jebakan Skor 4 pada `TKP-01` s.d. `TKP-06`.
+
+### 2. Halaman Cheat Sheet & Mode Uji Hafalan ([page.tsx](file:///home/hijet/skd-cpns-mastery/src/app/cheatsheet/page.tsx))
+- UI konsisten tema `slate` + `indigo` dengan dukungan dark mode, anchor `#id` (`scroll-mt-24`) dan pil lompat cepat pada tiap kartu.
+- Pencarian instan (mencocokkan teks biasa maupun bentuk terurai dari ekspresi LaTeX), filter kategori `ALL | TIU | TWK | TKP`, tautan balik ke modul terkait (`/study/<moduleId>`), dan rendering LaTeX via `MathText` melalui helper `RichMathCell`.
+- **Mode Uji Hafalan (Active Recall)** yang menyembunyikan kolom nilai/rumus/pasal (`recallColumnIndices`) dan memungkinkan klik per sel untuk mengintip serta tombol reset intipan.
+
+### 3. Integrasi Navigasi & Ruang Belajar
+- [Navbar.tsx](file:///home/hijet/skd-cpns-mastery/src/components/layout/Navbar.tsx#L7-L12): menambahkan item menu `Cheat Sheet` ke `/cheatsheet`.
+- [StudyRoomClient.tsx](file:///home/hijet/skd-cpns-mastery/src/components/study/StudyRoomClient.tsx#L494-L532): menambahkan tombol pintasan halus **"Buka Cheat Sheet Terkait"** di header modul yang mengarah ke `/cheatsheet#<sectionId>` sesuai `module.id` melalui `getPrimaryCheatSheetAnchor`.
+
+### 4. Verifikasi
+- `npx tsc --noEmit && npm run build`: lulus tanpa error (exit code 0, rute statis `/cheatsheet` dan 35 halaman ter-generate).
+- Validasi KaTeX & cakupan modul pada [cheatsheet.ts](file:///home/hijet/skd-cpns-mastery/src/data/cheatsheet.ts): 27/27 modul katalog tercakup (`missingInCs: []`, `unknownInCs: []`) dan 500/500 ekspresi `$...$` ter-render tanpa error KaTeX.
+- `npx eslint src/data/cheatsheet.ts src/app/cheatsheet/page.tsx src/components/layout/Navbar.tsx`: lulus tanpa error maupun warning (perhatikan `npm run lint` global masih memiliki 7 error pra-ada pada berkas lama `flashcards/page.tsx`, `page.tsx`, `simulator/page.tsx`, dan baris 41 `StudyRoomClient.tsx`).
+
+> skd-cpns-mastery@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 62ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 818ms
+  Running TypeScript ...
+  Finished TypeScript in 3.9s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/35) ...
+  Generating static pages using 7 workers (8/35) 
+  Generating static pages using 7 workers (17/35) 
+  Generating static pages using 7 workers (26/35) 
+✓ Generating static pages using 7 workers (35/35) in 3.1s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /cheatsheet
+├ ○ /flashcards
+├ ○ /simulator
+└   /study/[moduleId]
+  ├ ◐ /study/[moduleId]
+  ├ ○ /study/TWK-01
+  ├ ○ /study/TWK-02
+  └ ◐ [+25 more paths]
+
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+
+INTEGRITY_OK: 27 modul + 540 soal + 324 flashcard + halaman cheatsheet valid.
