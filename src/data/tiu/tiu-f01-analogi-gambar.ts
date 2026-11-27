@@ -56,6 +56,38 @@ export const tiuF01AnalogiGambar: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '3. Peta Dimensi Transformasi Analogi Figural ($A : B = C : D$) & Protokol Eliminasi',
+      headers: ['Dimensi Perubahan', 'Ciri Visual ($A \\rightarrow B$)', 'Jebakan Umum & Cara Cek Cepat'],
+      rows: [
+        [
+          'Rotasi vs Refleksi',
+          'Orientasi bangun berputar searah/berlawanan jarum jam ($45^\\circ, 90^\\circ, 180^\\circ$) atau terbalik secara cermin horizontal/vertikal.',
+          'Elemen asimetris yang dicerminkan tidak akan pernah cocok hanya dengan diputar; kunci satu titik sudut sebagai penanda arah.',
+        ],
+        [
+          'Progresi Jumlah Sisi / Titik',
+          'Jumlah sisi poligon atau titik penanda bertambah/berkurang konstan ($n \\pm k$, misal segitiga $\\rightarrow$ segiempat).',
+          'Hitung terpisah antara titik isi (hitam) dan titik kosong (putih) karena keduanya sering memiliki aturan perubahan berlawanan.',
+        ],
+        [
+          'Inversi Warna & Arsiran',
+          'Isian bangun bertukar pola (hitam pekat $\\leftrightarrow$ putih kosong $\\leftrightarrow$ bergaris/abu-abu) antara elemen luar dan dalam.',
+          'Perhatikan apakah pertukaran warna terjadi pada seluruh bangun atau hanya pada bangun yang berpindah posisi.',
+        ],
+        [
+          'Relasi Posisi Dalam–Luar',
+          'Bangun yang semula berada di dalam berpindah menjadi pembungkus luar dengan ukuran membesar, sementara bangun luar mengecil ke dalam.',
+          'Pastikan orientasi rotasi bangun yang berpindah lapisan tetap dipertahankan sesuai aturan $A \\rightarrow B$.',
+        ],
+        [
+          'Transformasi Komposit (2 Operasi)',
+          'Kombinasi dua perubahan serentak, misalnya rotasi $90^\\circ$ CW sekaligus inversi warna atau penambahan satu elemen baru.',
+          'Eliminasi 2–3 opsi salah menggunakan aturan pertama (rotasi/warna), lalu tentukan jawaban akhir dengan aturan kedua.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

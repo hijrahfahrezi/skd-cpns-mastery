@@ -48,6 +48,38 @@ export const tkp01Pelayanan: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '3. Peta Spektrum Perilaku Pelayanan Publik (Skor 5 hingga Skor 1)',
+      headers: ['Skor', 'Karakteristik Sikap & Tindakan', 'Indikator Kalimat Kunci'],
+      rows: [
+        [
+          'Skor 5',
+          'Responsif, empatik, solutif melampaui ekspektasi, tetap patuh pada SOP/regulasi, dan memprioritaskan kelompok rentan secara adil.',
+          '"Segera membantu sesuai prosedur...", "Memberikan penjelasan ramah dan solusi alternatif...", "Memprioritaskan lansia/disabilitas sesuai ketentuan..."',
+        ],
+        [
+          'Skor 4',
+          'Ramah dan patuh aturan, tetapi masih bersifat normatif/pasif atau kurang memberikan pendampingan solusi lanjutan kepada pemohon.',
+          '"Menjelaskan persyaratan sesuai aturan yang berlaku...", "Meminta pemohon melengkapi berkas terlebih dahulu..."',
+        ],
+        [
+          'Skor 3',
+          'Birokratis kaku atau ragu mengambil inisiatif pelayanan; mengarahkan pemohon ke loket/petugas lain tanpa pendampingan jelas.',
+          '"Menyarankan pemohon bertanya ke bagian informasi...", "Menunggu arahan atasan sebelum melayani..."',
+        ],
+        [
+          'Skor 2',
+          'Kurang sabar, melayani secara tergesa-gesa tanpa empati, atau menunda pelayanan dengan alasan jam istirahat/beban kerja.',
+          '"Meminta pemohon kembali besok...", "Melayani dengan nada ketus karena antrean panjang..."',
+        ],
+        [
+          'Skor 1',
+          'Diskriminatif, melanggar SOP demi kepentingan pribadi/relasi, menerima imbalan percepatan, atau mengabaikan warga yang membutuhkan.',
+          '"Mendahulukan kenalan agar cepat selesai...", "Menolak melayani karena dianggap bukan tugas utama..."',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {
