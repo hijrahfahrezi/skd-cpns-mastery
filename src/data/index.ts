@@ -20,6 +20,7 @@ import { tiuF01AnalogiGambar } from './tiu/tiu-f01-analogi-gambar';
 import { tiuF02Ketidaksamaan } from './tiu/tiu-f02-ketidaksamaan';
 import { tiuF03SerialMatriks } from './tiu/tiu-f03-serial-matriks';
 import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
+import { tkp02JejaringKerja } from './tkp/tkp-02-jejaring-kerja';
 
 export interface CurriculumCatalogItem {
   id: string;
@@ -337,6 +338,7 @@ export const ALL_MODULES: StudyModule[] = [
   tiuF02Ketidaksamaan,
   tiuF03SerialMatriks,
   tkp01Pelayanan,
+  tkp02JejaringKerja,
 ];
 
 export function getModuleById(id: string): StudyModule | undefined {
