@@ -42,3 +42,4 @@ next-env.d.ts
 generation.log
 failed_modules.log
 auto_generate_modules.sh
+generation*.log
