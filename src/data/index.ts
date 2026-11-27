@@ -13,6 +13,7 @@ import { tiuN01Berhitung } from './tiu/tiu-n01-berhitung';
 import { tiuN02Deret } from './tiu/tiu-n02-deret';
 import { tiuN03PerbandinganXy } from './tiu/tiu-n03-perbandingan-xy';
 import { tiuN04RasioPekerja } from './tiu/tiu-n04-rasio-pekerja';
+import { tiuN05JarakKecepatan } from './tiu/tiu-n05-jarak-kecepatan';
 import { tiuF01AnalogiGambar } from './tiu/tiu-f01-analogi-gambar';
 import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
 
@@ -325,6 +326,7 @@ export const ALL_MODULES: StudyModule[] = [
   tiuN02Deret,
   tiuN03PerbandinganXy,
   tiuN04RasioPekerja,
+  tiuN05JarakKecepatan,
   tiuF01AnalogiGambar,
   tkp01Pelayanan,
 ];
