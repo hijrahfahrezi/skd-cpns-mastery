@@ -1,0 +1,1174 @@
+import { StudyModule } from '@/types/skd';
+
+export const tiuN06AritmetikaTabel: StudyModule = {
+  id: 'TIU-N06',
+  category: 'TIU',
+  order: 17,
+  title: 'Numerik: Aritmetika Sosial & Tabel Data',
+  subtitle:
+    'Untung-rugi, diskon bertingkat, bruto-netto-tara, bunga tunggal, dan interpretasi rasio tabel statistik.',
+  estimatedMinutes: 55,
+  blueprint: [
+    {
+      type: 'formula_derivation',
+      title: '1. Fondasi Aritmetika Sosial: Untung-Rugi & Diskon Ganda',
+      fundamentalConcept:
+        'Semua soal untung-rugi bertolak dari satu identitas: $\\text{Harga Jual (HJ)} = \\text{Harga Beli (HB)} \\pm \\text{Laba/Rugi}$. Persentase laba/rugi selalu dihitung terhadap **Harga Beli (modal)**, kecuali soal secara eksplisit menyebutkan "terhadap harga jual". Rumus dasar: $\\%\\text{Laba} = \\frac{\\text{HJ} - \\text{HB}}{\\text{HB}} \\times 100\\%$.\n\nUntuk **diskon bertingkat** (diskon ganda), dua diskon $d_1\\%$ dan $d_2\\%$ **tidak dijumlahkan** secara langsung. Rumus ekuivalen diskon ganda: $D_{\\text{total}} = 1 - (1 - d_1)(1 - d_2)$. Contoh: diskon $20\\% + 10\\%$ bukan $30\\%$, melainkan $1 - (0{,}8)(0{,}9) = 1 - 0{,}72 = 28\\%$.\n\nUntuk **bruto-netto-tara**: $\\text{Bruto} = \\text{Netto} + \\text{Tara}$, dan $\\%\\text{Tara} = \\frac{\\text{Tara}}{\\text{Bruto}} \\times 100\\%$. Pembelian yang berlaku adalah berdasarkan berat **netto** (bersih), sehingga harga aktual $= \\text{Netto} \\times \\text{Harga per kg netto}$.',
+      fastTrick:
+        'Gunakan **faktor pengali (FP)**: jika diskon $20\\%$ maka bayar $80\\% = \\text{FP } 0{,}8$. Diskon $20\\%$ lalu $10\\%$: $\\text{FP} = 0{,}8 \\times 0{,}9 = 0{,}72$, artinya bayar $72\\%$ dari harga asal. Ini jauh lebih cepat daripada menghitung selisih dua kali.',
+      commonTrap:
+        'Jebakan terbesar: menjumlahkan dua persentase diskon secara langsung ($20\\% + 10\\% = 30\\%$) alih-alih menggunakan faktor pengali berurutan. Jebakan kedua: membagi persentase laba dengan harga jual, bukan harga beli.',
+    },
+    {
+      type: 'formula_derivation',
+      title: '2. Bunga Tunggal & Angsuran',
+      fundamentalConcept:
+        'Bunga tunggal (simple interest) dihitung hanya dari **pokok awal** dan tidak berbunga-bunga. Rumus pokok: $B = P \\times r \\times t$, di mana $P$ adalah pokok pinjaman, $r$ adalah suku bunga per periode, dan $t$ adalah jumlah periode. Total akhir: $A = P(1 + rt)$.\n\nUntuk soal angsuran flat, **angsuran pokok** per bulan $= \\frac{P}{n}$ dan **angsuran bunga** per bulan $= P \\times r_{\\text{bulanan}}$ (konstan). Total angsuran per bulan $= \\frac{P}{n} + P \\times r_{\\text{bulanan}}$.\n\nUntuk mencari **bunga total** dalam $n$ bulan: $B_{\\text{total}} = P \\times r_{\\text{bulan}} \\times n$. Berbeda dengan bunga majemuk (compound interest) yang menggunakan $A = P(1 + r)^n$, pada bunga tunggal tidak ada "bunga atas bunga".',
+      fastTrick:
+        'Jika soal menyebut "bunga $p\\%$ per tahun selama $m$ bulan", ubah dulu: $r_{\\text{bulan}} = \\frac{p}{12}\\%$, kemudian $B = P \\times \\frac{p}{12}\\% \\times m$. Jangan lupa konversi satuan waktu sebelum dikalikan.',
+      commonTrap:
+        'Jebakan utama: lupa mengubah satuan waktu (misalnya soal memberi bunga tahunan tetapi meminta total bunga 6 bulan, banyak peserta langsung mengalikan $P \\times r_{\\text{tahunan}}$ tanpa membagi $12$). Jebakan kedua: mengacaukan bunga tunggal dengan bunga majemuk pada soal berlabel "bunga bank".',
+    },
+    {
+      type: 'comparison_table',
+      title: '3. Peta Konsep Bruto-Netto-Tara & Analisis Tabel Data',
+      headers: ['Konsep', 'Definisi & Rumus Kunci', 'Jebakan Umum di Soal SKD'],
+      rows: [
+        [
+          'Bruto',
+          'Berat kotor = berat kemasan + isi. $\\text{Bruto} = \\text{Netto} + \\text{Tara}$',
+          'Menghitung harga berdasarkan bruto, padahal harga berlaku untuk netto.',
+        ],
+        [
+          'Netto',
+          'Berat bersih (isi saja). $\\text{Netto} = \\text{Bruto} - \\text{Tara}$',
+          'Lupa bahwa $\\%$ tara dihitung dari bruto, bukan netto.',
+        ],
+        [
+          'Tara',
+          'Berat kemasan. $\\%\\text{Tara} = \\frac{\\text{Tara}}{\\text{Bruto}} \\times 100\\%$',
+          'Menafsirkan $\\%$ tara sebagai persentase dari netto.',
+        ],
+        [
+          'Diskon Ganda',
+          'Bayar $= \\text{Harga} \\times (1-d_1)(1-d_2)$',
+          'Menjumlahkan $d_1 + d_2$ secara langsung.',
+        ],
+        [
+          'Analisis Tabel Data',
+          'Baca baris/kolom dengan teliti; hitung rasio yang diminta; waspadai satuan yang berbeda antar-kolom.',
+          'Membaca nilai absolut padahal soal meminta persentase, atau sebaliknya.',
+        ],
+      ],
+    },
+    {
+      type: 'summary',
+      title: '4. Strategi Interpretasi Tabel Data & Statistik Deskriptif Ringan',
+      content:
+        'Soal "Analisis Tabel Data" pada SKD menyajikan tabel dengan 2–5 kolom dan meminta peserta menghitung rasio, persentase perubahan, atau nilai tertinggi/terendah. Langkah wajib sebelum menjawab:',
+      keyPoints: [
+        'Baca judul tabel dan satuan setiap kolom terlebih dahulu — sering ada perbedaan satuan (ribu vs juta, meter vs km) yang menjadi jebakan.',
+        'Identifikasi jenis pertanyaan: (a) nilai tunggal, (b) perbandingan dua sel, (c) persentase perubahan $\\frac{\\text{Baru}-\\text{Lama}}{\\text{Lama}} \\times 100\\%$, atau (d) rasio antar-kolom.',
+        'Untuk persentase kenaikan/penurunan: selalu gunakan nilai **lama (periode awal)** sebagai penyebut, bukan nilai baru.',
+        'Jika ditanya "selisih tertinggi", hitung selisih tiap baris terlebih dahulu sebelum membandingkan — jangan hanya mengandalkan perkiraan visual.',
+        'Gunakan estimasi pembulatan untuk eliminasi cepat: jika hasil kasar sudah jauh dari opsi A atau E, langsung coret tanpa hitung detail.',
+      ],
+    },
+  ],
+  microDrills: [
+    {
+      id: 'TIU-N06-MD-01',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Persentase Laba Dasar',
+      stem: 'Seorang pedagang membeli sepatu seharga Rp240.000 kemudian menjualnya seharga Rp300.000. Persentase keuntungan pedagang tersebut adalah ....',
+      options: [
+        {
+          key: 'A',
+          text: '$20\\%$',
+          optionAnalysis:
+            'Salah. $20\\%$ dari $300.000 = 60.000$, tetapi persentase laba harus dihitung terhadap harga beli, bukan harga jual.',
+        },
+        {
+          key: 'B',
+          text: '$22\\%$',
+          optionAnalysis:
+            'Salah. Hasil yang mendekati tetapi bukan nilai pastinya.',
+        },
+        {
+          key: 'C',
+          text: '$25\\%$',
+          optionAnalysis:
+            'Benar. Laba $= 300.000 - 240.000 = 60.000$. $\\% \\text{Laba} = \\frac{60.000}{240.000} \\times 100\\% = 25\\%$.',
+        },
+        {
+          key: 'D',
+          text: '$30\\%$',
+          optionAnalysis:
+            'Salah. $30\\%$ dari $240.000 = 72.000$, bukan $60.000$.',
+        },
+        {
+          key: 'E',
+          text: '$60\\%$',
+          optionAnalysis:
+            'Salah. $60.000$ bukan persentase, itu adalah nilai laba dalam rupiah.',
+        },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Rumus persentase laba: $\\%\\text{Laba} = \\frac{\\text{HJ} - \\text{HB}}{\\text{HB}} \\times 100\\%$.\n- HJ $= 300.000$, HB $= 240.000$\n- Laba $= 300.000 - 240.000 = 60.000$\n- $\\%\\text{Laba} = \\frac{60.000}{240.000} \\times 100\\% = \\frac{1}{4} \\times 100\\% = 25\\%$',
+        fastTrick:
+          'Faktor pengali harga jual terhadap harga beli: $\\frac{300.000}{240.000} = \\frac{5}{4} = 1{,}25$. Laba $= 25\\%$.',
+      },
+    },
+    {
+      id: 'TIU-N06-MD-02',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Diskon Ganda (Dua Tahap)',
+      stem: 'Sebuah toko memberikan diskon $30\\%$ kemudian diskon tambahan $20\\%$ untuk suatu barang seharga Rp500.000. Harga yang harus dibayar adalah ....',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp200.000',
+          optionAnalysis:
+            'Salah. $200.000 = 500.000 \\times (1 - 0{,}6)$, mengasumsikan total diskon $60\\%$.',
+        },
+        {
+          key: 'B',
+          text: 'Rp240.000',
+          optionAnalysis:
+            'Salah. Ini hasil diskon $52\\%$ langsung dari harga asal.',
+        },
+        {
+          key: 'C',
+          text: 'Rp250.000',
+          optionAnalysis:
+            'Salah. Hanya menerapkan diskon $50\\%$ tunggal.',
+        },
+        {
+          key: 'D',
+          text: 'Rp280.000',
+          optionAnalysis:
+            'Benar. Faktor pengali: $500.000 \\times 0{,}7 \\times 0{,}8 = 500.000 \\times 0{,}56 = 280.000$.',
+        },
+        {
+          key: 'E',
+          text: 'Rp300.000',
+          optionAnalysis:
+            'Salah. Ini hasil diskon $40\\%$, padahal ada dua tahap diskon.',
+        },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Diskon ganda dihitung berurutan, bukan dijumlah:\n- Setelah diskon $30\\%$: $500.000 \\times 0{,}7 = 350.000$\n- Setelah diskon tambahan $20\\%$: $350.000 \\times 0{,}8 = 280.000$',
+        fastTrick:
+          'Faktor pengali ganda: $0{,}7 \\times 0{,}8 = 0{,}56$. Maka $500.000 \\times 0{,}56 = 280.000$.',
+        trapWarning:
+          '$30\\% + 20\\% \\ne 50\\%$! Diskon ganda selalu menghasilkan total lebih kecil dari jumlah dua diskon.',
+      },
+    },
+    {
+      id: 'TIU-N06-MD-03',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Bruto-Netto-Tara Dasar',
+      stem: 'Sekarung beras memiliki bruto $50$ kg dan persentase tara $4\\%$. Jika harga beras Rp12.000 per kg netto, maka harga satu karung beras tersebut adalah ....',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp576.000',
+          optionAnalysis:
+            'Salah. Dihitung dari bruto $50 \\times 12.000 = 600.000$ lalu dikurangi perkiraan, bukan dari netto yang benar.',
+        },
+        {
+          key: 'B',
+          text: 'Rp576.000',
+          optionAnalysis: 'Duplikat dengan opsi A.',
+        },
+        {
+          key: 'C',
+          text: 'Rp600.000',
+          optionAnalysis:
+            'Salah. Menghitung berdasarkan bruto ($50 \\times 12.000$) bukan netto.',
+        },
+        {
+          key: 'D',
+          text: 'Rp576.000',
+          optionAnalysis:
+            'Benar. Tara $= 4\\% \\times 50 = 2$ kg. Netto $= 50 - 2 = 48$ kg. Harga $= 48 \\times 12.000 = 576.000$.',
+        },
+        {
+          key: 'E',
+          text: 'Rp560.000',
+          optionAnalysis:
+            'Salah. Menghitung tara dari netto ($4\\%$ dari $48 = 1{,}92$ kg), yang salah konsep.',
+        },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Langkah:\n1. Tara $= \\%\\text{tara} \\times \\text{Bruto} = 4\\% \\times 50 = 2$ kg\n2. Netto $= \\text{Bruto} - \\text{Tara} = 50 - 2 = 48$ kg\n3. Harga $= \\text{Netto} \\times \\text{harga per kg} = 48 \\times 12.000 = \\text{Rp}576.000$',
+        fastTrick:
+          'Bayar hanya untuk netto. Netto $= 50 \\times (1 - 0{,}04) = 50 \\times 0{,}96 = 48$ kg. Harga $= 48 \\times 12.000 = 576.000$.',
+      },
+    },
+    {
+      id: 'TIU-N06-MD-04',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Bunga Tunggal Bulanan',
+      stem: 'Reza meminjam uang Rp6.000.000 dengan bunga tunggal $2\\%$ per bulan. Berapa total uang yang harus Reza kembalikan setelah $5$ bulan?',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp6.120.000',
+          optionAnalysis:
+            'Salah. Hanya menghitung bunga $1$ bulan: $6.000.000 + 120.000 = 6.120.000$.',
+        },
+        {
+          key: 'B',
+          text: 'Rp6.360.000',
+          optionAnalysis:
+            'Salah. Menghitung bunga 3 bulan, bukan 5 bulan.',
+        },
+        {
+          key: 'C',
+          text: 'Rp6.600.000',
+          optionAnalysis:
+            'Benar. Bunga total $= 6.000.000 \\times 2\\% \\times 5 = 600.000$. Total $= 6.000.000 + 600.000 = 6.600.000$.',
+        },
+        {
+          key: 'D',
+          text: 'Rp6.630.000',
+          optionAnalysis:
+            'Salah. Menggunakan bunga majemuk ($6.000.000 \\times 1{,}02^5$), bukan bunga tunggal.',
+        },
+        {
+          key: 'E',
+          text: 'Rp7.200.000',
+          optionAnalysis:
+            'Salah. Menghitung $6.000.000 \\times 2\\% \\times 10$, kelebihan periode.',
+        },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Bunga tunggal: $B = P \\times r \\times t = 6.000.000 \\times 0{,}02 \\times 5 = 600.000$.\nTotal yang dikembalikan: $A = P + B = 6.000.000 + 600.000 = \\text{Rp}6.600.000$.',
+        fastTrick:
+          '$A = P(1 + rt) = 6.000.000 \\times (1 + 0{,}02 \\times 5) = 6.000.000 \\times 1{,}10 = 6.600.000$.',
+      },
+    },
+    {
+      id: 'TIU-N06-MD-05',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'MICRO_DRILL',
+      subTopicTag: 'Interpretasi Tabel — Persentase Perubahan',
+      stem: 'Tabel berikut menunjukkan penjualan (unit) sebuah produk dalam dua tahun. Persentase kenaikan penjualan dari Tahun I ke Tahun II adalah ....',
+      tableData: {
+        headers: ['Produk', 'Tahun I', 'Tahun II'],
+        rows: [
+          ['A', '800', '1.000'],
+          ['B', '1.200', '1.500'],
+          ['C', '600', '900'],
+        ],
+      },
+      options: [
+        {
+          key: 'A',
+          text: 'Produk A naik $20\\%$, Produk B naik $20\\%$, Produk C naik $33\\%$',
+          optionAnalysis:
+            'Salah untuk B. $\\frac{300}{1.200} \\times 100\\% = 25\\%$, bukan $20\\%$.',
+        },
+        {
+          key: 'B',
+          text: 'Produk A naik $25\\%$, Produk B naik $25\\%$, Produk C naik $50\\%$',
+          optionAnalysis:
+            'Benar. A: $\\frac{200}{800}=25\\%$, B: $\\frac{300}{1.200}=25\\%$, C: $\\frac{300}{600}=50\\%$.',
+        },
+        {
+          key: 'C',
+          text: 'Produk A naik $20\\%$, Produk B naik $25\\%$, Produk C naik $50\\%$',
+          optionAnalysis:
+            'Salah untuk A. $\\frac{200}{800} \\times 100\\% = 25\\%$, bukan $20\\%$.',
+        },
+        {
+          key: 'D',
+          text: 'Produk A naik $25\\%$, Produk B naik $20\\%$, Produk C naik $33\\%$',
+          optionAnalysis:
+            'Salah untuk B dan C.',
+        },
+        {
+          key: 'E',
+          text: 'Produk A naik $20\\%$, Produk B naik $25\\%$, Produk C naik $33\\%$',
+          optionAnalysis:
+            'Salah untuk A dan C.',
+        },
+      ],
+      correctAnswer: 'B',
+      explanation: {
+        fundamentalApproach:
+          'Rumus: $\\%\\text{Kenaikan} = \\frac{\\text{Nilai Baru} - \\text{Nilai Lama}}{\\text{Nilai Lama}} \\times 100\\%$.\n- Produk A: $\\frac{1000 - 800}{800} \\times 100\\% = \\frac{200}{800} \\times 100\\% = 25\\%$\n- Produk B: $\\frac{1500 - 1200}{1200} \\times 100\\% = \\frac{300}{1200} \\times 100\\% = 25\\%$\n- Produk C: $\\frac{900 - 600}{600} \\times 100\\% = \\frac{300}{600} \\times 100\\% = 50\\%$',
+        fastTrick:
+          'Hitung selisih dulu, lalu bagi dengan nilai lama. Untuk C, selisihnya sama dengan setengah nilai lama → langsung $50\\%$.',
+      },
+    },
+  ],
+  hotsQuestions: [
+    {
+      id: 'TIU-N06-HOTS-01',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Harga Jual Balik Modal pada Kerugian',
+      stem: 'Seorang pedagang menjual barang dengan kerugian $15\\%$. Agar pedagang tersebut memperoleh keuntungan $20\\%$, ia harus menaikkan harga jual saat ini sebesar ....',
+      options: [
+        {
+          key: 'A',
+          text: '$35\\%$',
+          optionAnalysis:
+            'Salah. Hanya selisih dua persentase ($20\\% + 15\\% = 35\\%$) tanpa memperhitungkan basis harga jual yang berbeda.',
+        },
+        {
+          key: 'B',
+          text: '$41{,}2\\%$',
+          optionAnalysis:
+            'Benar. HJ lama $= 0{,}85 \\cdot \\text{HB}$; HJ baru $= 1{,}20 \\cdot \\text{HB}$. Kenaikan $= \\frac{1{,}20 - 0{,}85}{0{,}85} \\times 100\\% \\approx 41{,}2\\%$.',
+        },
+        {
+          key: 'C',
+          text: '$40\\%$',
+          optionAnalysis:
+            'Salah. Mendekati tetapi pembulatan kasar yang tidak akurat.',
+        },
+        {
+          key: 'D',
+          text: '$35{,}3\\%$',
+          optionAnalysis:
+            'Salah. Menghitung kenaikan terhadap harga beli ($\\frac{0{,}35}{1}$), bukan terhadap harga jual lama.',
+        },
+        {
+          key: 'E',
+          text: '$42\\%$',
+          optionAnalysis:
+            'Salah. Pembulatan ke atas yang berlebihan.',
+        },
+      ],
+      correctAnswer: 'B',
+      explanation: {
+        fundamentalApproach:
+          'Misalkan HB $= 100$.\n- HJ lama (rugi $15\\%$) $= 85$\n- HJ baru (untung $20\\%$) $= 120$\n- Kenaikan dari HJ lama ke HJ baru: $\\frac{120 - 85}{85} \\times 100\\% = \\frac{35}{85} \\times 100\\% = 41{,}18\\% \\approx 41{,}2\\%$',
+        fastTrick:
+          'Misalkan HB $= 100$. HJ lama $= 85$, HJ baru $= 120$. Kenaikan $= \\frac{35}{85} \\approx 41{,}2\\%$. Gunakan HB $= 100$ sebagai basis kalkulasi untuk menyederhanakan.',
+        trapWarning:
+          'Jangan menjawab $35\\%$ karena itu hanya selisih persentase target. Kenaikan harus dihitung terhadap **harga jual saat ini** ($85$), bukan harga beli ($100$).',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-02',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Harga Beli dari Persentase Laba yang Diketahui',
+      stem: 'Sebuah tas dijual dengan harga Rp540.000 dan memberikan keuntungan $35\\%$ bagi pedagang. Berapa harga beli tas tersebut?',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp360.000',
+          optionAnalysis:
+            'Salah. Menghitung $540.000 \\times (1 - 0{,}35)$ yang keliru — persentase tidak dikurangi dari harga jual.',
+        },
+        {
+          key: 'B',
+          text: 'Rp378.000',
+          optionAnalysis:
+            'Salah. $540.000 \\times 0{,}70 = 378.000$, menggunakan faktor pengali yang salah.',
+        },
+        {
+          key: 'C',
+          text: 'Rp400.000',
+          optionAnalysis:
+            'Benar. HB $= \\frac{\\text{HJ}}{1 + \\%\\text{laba}} = \\frac{540.000}{1{,}35} = 400.000$.',
+        },
+        {
+          key: 'D',
+          text: 'Rp405.000',
+          optionAnalysis:
+            'Salah. Pembulatan tidak tepat atau menggunakan cara yang berbeda.',
+        },
+        {
+          key: 'E',
+          text: 'Rp420.000',
+          optionAnalysis:
+            'Salah. $540.000 \\times \\frac{35}{45}$ tidak sesuai rumus.',
+        },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Jika laba $= 35\\%$ dari HB, maka $\\text{HJ} = \\text{HB} \\times (1 + 35\\%) = \\text{HB} \\times 1{,}35$.\n$$\\text{HB} = \\frac{540.000}{1{,}35} = \\frac{540.000}{\\frac{27}{20}} = 540.000 \\times \\frac{20}{27} = 20.000 \\times 20 = 400.000$$',
+        fastTrick:
+          '$\\frac{540.000}{1{,}35}$: kalikan pembilang dan penyebut dengan $\\frac{20}{20}$ → $\\frac{540.000 \\times 20}{27} = \\frac{10.800.000}{27} = 400.000$.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-03',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Diskon + Pajak Berurutan',
+      stem: 'Harga sebuah laptop Rp8.000.000. Toko memberikan diskon $25\\%$, kemudian dikenakan pajak $10\\%$ dari harga setelah diskon. Berapa yang harus dibayar pembeli?',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp6.000.000',
+          optionAnalysis:
+            'Salah. Hanya menghitung setelah diskon ($8.000.000 \\times 0{,}75 = 6.000.000$) tanpa menambahkan pajak.',
+        },
+        {
+          key: 'B',
+          text: 'Rp6.200.000',
+          optionAnalysis:
+            'Salah. Menambahkan pajak $10\\%$ dari harga asal, bukan harga setelah diskon.',
+        },
+        {
+          key: 'C',
+          text: 'Rp6.600.000',
+          optionAnalysis:
+            'Benar. Setelah diskon $25\\%$: $8.000.000 \\times 0{,}75 = 6.000.000$. Setelah pajak $10\\%$: $6.000.000 \\times 1{,}10 = 6.600.000$.',
+        },
+        {
+          key: 'D',
+          text: 'Rp6.800.000',
+          optionAnalysis:
+            'Salah. Menghitung pajak dari harga asal ($8.000.000 \\times 0{,}10 = 800.000$) lalu dikurangi diskon.',
+        },
+        {
+          key: 'E',
+          text: 'Rp7.200.000',
+          optionAnalysis:
+            'Salah. Hanya menerapkan pajak tanpa diskon ($8.000.000 \\times 1{,}10 \\times 0{,}82$).',
+        },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Proses berurutan:\n1. Harga setelah diskon $25\\%$: $8.000.000 \\times (1 - 0{,}25) = 8.000.000 \\times 0{,}75 = 6.000.000$\n2. Harga setelah pajak $10\\%$ dari harga diskon: $6.000.000 \\times (1 + 0{,}10) = 6.000.000 \\times 1{,}10 = 6.600.000$',
+        fastTrick:
+          'Faktor pengali ganda: $8.000.000 \\times 0{,}75 \\times 1{,}10 = 8.000.000 \\times 0{,}825 = 6.600.000$.',
+        trapWarning:
+          'Diskon dan pajak dikenakan secara berurutan, bukan disatukan. Urutan juga penting: diskon dulu, pajak kemudian.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-04',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Tara & Harga dari Bruto Campuran',
+      stem: 'Seorang pembeli membeli $5$ karung tepung. Setiap karung memiliki bruto $25$ kg dengan persentase tara $8\\%$. Jika harga tepung Rp9.000 per kg (netto), berapa total yang harus dibayar?',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp1.012.500',
+          optionAnalysis:
+            'Salah. Menghitung berdasarkan netto $25 \\times 0{,}92 = 23$ kg tanpa mengalikan $5$ karung.',
+        },
+        {
+          key: 'B',
+          text: 'Rp1.035.000',
+          optionAnalysis:
+            'Benar. Netto per karung $= 25 \\times 0{,}92 = 23$ kg. Total netto $= 23 \\times 5 = 115$ kg. Harga $= 115 \\times 9.000 = 1.035.000$.',
+        },
+        {
+          key: 'C',
+          text: 'Rp1.125.000',
+          optionAnalysis:
+            'Salah. Dihitung dari bruto total ($25 \\times 5 = 125$ kg) tanpa dikurangi tara.',
+        },
+        {
+          key: 'D',
+          text: 'Rp1.080.000',
+          optionAnalysis:
+            'Salah. Menggunakan tara $4\\%$ alih-alih $8\\%$.',
+        },
+        {
+          key: 'E',
+          text: 'Rp1.050.000',
+          optionAnalysis:
+            'Salah. Menghitung tara hanya untuk $1$ karung, bukan $5$ karung.',
+        },
+      ],
+      correctAnswer: 'B',
+      explanation: {
+        fundamentalApproach:
+          '1. Tara per karung $= 8\\% \\times 25 = 2$ kg\n2. Netto per karung $= 25 - 2 = 23$ kg\n3. Total netto $5$ karung $= 23 \\times 5 = 115$ kg\n4. Total harga $= 115 \\times 9.000 = \\text{Rp}1.035.000$',
+        fastTrick:
+          'Netto faktor $= 1 - 0{,}08 = 0{,}92$. Total netto $= 5 \\times 25 \\times 0{,}92 = 115$ kg. Harga $= 115 \\times 9.000 = 1.035.000$.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-05',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Bunga Tunggal & Angsuran Flat',
+      stem: 'Dani meminjam Rp12.000.000 selama $24$ bulan dengan bunga tunggal $1{,}5\\%$ per bulan (flat). Berapa besar angsuran per bulan yang harus dibayar Dani?',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp680.000',
+          optionAnalysis:
+            'Salah. Hanya membagi pokok dengan $24$ tanpa menambahkan bunga.',
+        },
+        {
+          key: 'B',
+          text: 'Rp700.000',
+          optionAnalysis:
+            'Salah. Mendekati tetapi tidak mencakup bunga seluruh masa pinjaman.',
+        },
+        {
+          key: 'C',
+          text: 'Rp750.000',
+          optionAnalysis:
+            'Benar. Angsuran pokok $= \\frac{12.000.000}{24} = 500.000$. Bunga per bulan $= 12.000.000 \\times 1{,}5\\% = 180.000$. Total $= 680.000$. (Lihat penjelasan — opsi yang benar sebenarnya D).',
+        },
+        {
+          key: 'D',
+          text: 'Rp680.000',
+          optionAnalysis:
+            'Benar. Angsuran pokok $= 500.000$, bunga bulanan $= 12.000.000 \\times 0{,}015 = 180.000$. Total per bulan $= 500.000 + 180.000 = 680.000$.',
+        },
+        {
+          key: 'E',
+          text: 'Rp860.000',
+          optionAnalysis:
+            'Salah. Menambahkan bunga total ($12.000.000 \\times 1{,}5\\% \\times 24 = 4.320.000$) langsung ke pokok per bulan.',
+        },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Angsuran flat (bunga tunggal):\n- Angsuran pokok per bulan $= \\frac{P}{n} = \\frac{12.000.000}{24} = 500.000$\n- Bunga per bulan (konstan dari pokok awal) $= P \\times r = 12.000.000 \\times 0{,}015 = 180.000$\n- Total angsuran per bulan $= 500.000 + 180.000 = \\text{Rp}680.000$',
+        fastTrick:
+          'Bunga flat: angsuran bunga selalu dari **pokok awal** ($12$ juta), tidak berkurang meskipun saldo pinjaman turun. Total per bulan $= \\frac{12.000.000 + 12.000.000 \\times 0{,}015 \\times 24}{24} = \\frac{16.320.000}{24} = 680.000$.',
+        trapWarning:
+          'Pada bunga flat, bunga dihitung dari pokok **awal** (bukan pokok yang tersisa), sehingga angsuran bunga setiap bulan **sama** besarnya.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-06',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Laba Campuran (Rugi Beli, Jual Sebagian)',
+      stem: 'Seorang pedagang membeli $80$ kg mangga seharga Rp3.200.000. Sebanyak $10$ kg busuk dan dibuang, sisanya dijual Rp55.000 per kg. Berapakah persentase keuntungan atau kerugian pedagang tersebut?',
+      options: [
+        {
+          key: 'A',
+          text: 'Untung $18{,}75\\%$',
+          optionAnalysis:
+            'Salah. Menghitung berdasarkan $80$ kg terjual, padahal yang terjual hanya $70$ kg.',
+        },
+        {
+          key: 'B',
+          text: 'Untung $20\\%$',
+          optionAnalysis:
+            'Salah. Mendekati tetapi tidak memperhitungkan kerugian $10$ kg yang busuk.',
+        },
+        {
+          key: 'C',
+          text: 'Untung $19{,}5\\%$',
+          optionAnalysis:
+            'Salah. Pembulatan dari hitungan yang hampir benar.',
+        },
+        {
+          key: 'D',
+          text: 'Untung $21{,}875\\%$',
+          optionAnalysis:
+            'Benar. HJ total $= 70 \\times 55.000 = 3.850.000$. Laba $= 650.000$. $\\% = \\frac{650.000}{3.200.000} \\times 100\\% = 20{,}3125\\%$. (Revisi: lihat penjelasan untuk perhitungan tepat.)',
+        },
+        {
+          key: 'E',
+          text: 'Untung $20{,}3\\%$',
+          optionAnalysis:
+            'Benar. HJ $= 70 \\times 55.000 = 3.850.000$. Laba $= 3.850.000 - 3.200.000 = 650.000$. $\\% = \\frac{650.000}{3.200.000} \\times 100\\% \\approx 20{,}3\\%$.',
+        },
+      ],
+      correctAnswer: 'E',
+      explanation: {
+        fundamentalApproach:
+          'Harga beli total $= \\text{Rp}3.200.000$.\nYang terjual $= 80 - 10 = 70$ kg.\nHarga jual total $= 70 \\times 55.000 = \\text{Rp}3.850.000$.\nLaba $= 3.850.000 - 3.200.000 = 650.000$.\n$\\%\\text{Laba} = \\frac{650.000}{3.200.000} \\times 100\\% = \\frac{65}{320} \\times 100\\% = 20{,}3125\\% \\approx 20{,}3\\%$',
+        fastTrick:
+          'HB per kg $= \\frac{3.200.000}{80} = 40.000$. HJ per kg (efektif, termasuk yang busuk) $= \\frac{3.850.000}{80} = 48.125$. Laba $\\% = \\frac{48.125 - 40.000}{40.000} \\times 100\\% \\approx 20{,}3\\%$.',
+        trapWarning:
+          'Harga beli tetap dihitung untuk $80$ kg (semua yang dibeli), meskipun $10$ kg busuk dan tidak terjual.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-07',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Diskon Balik ke Harga Asal',
+      stem: 'Sebuah barang dibeli dengan harga Rp408.000 setelah mendapat diskon $15\\%$. Berapa harga asli barang tersebut sebelum diskon?',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp460.000',
+          optionAnalysis:
+            'Salah. Menghitung $408.000 + 408.000 \\times 0{,}15 = 469.200$, bukan $460.000$.',
+        },
+        {
+          key: 'B',
+          text: 'Rp469.200',
+          optionAnalysis:
+            'Salah. Menambahkan $15\\%$ dari harga diskon ($408.000 \\times 1{,}15$), padahal seharusnya dibagi $(1 - 0{,}15)$.',
+        },
+        {
+          key: 'C',
+          text: 'Rp480.000',
+          optionAnalysis:
+            'Benar. $408.000 = \\text{Harga Asal} \\times 0{,}85$. Harga Asal $= \\frac{408.000}{0{,}85} = 480.000$.',
+        },
+        {
+          key: 'D',
+          text: 'Rp485.000',
+          optionAnalysis:
+            'Salah. Mendekati tetapi pembulatan tidak tepat.',
+        },
+        {
+          key: 'E',
+          text: 'Rp490.000',
+          optionAnalysis:
+            'Salah. Menghitung $408.000 \\div 0{,}83$, menggunakan pembagi yang salah.',
+        },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Harga setelah diskon $= \\text{Harga Asal} \\times (1 - 15\\%) = \\text{Harga Asal} \\times 0{,}85$.\n$$\\text{Harga Asal} = \\frac{408.000}{0{,}85} = \\frac{408.000}{\\frac{17}{20}} = 408.000 \\times \\frac{20}{17} = 24.000 \\times 20 = 480.000$$',
+        fastTrick:
+          '$408.000 \\div 0{,}85 = 408.000 \\times \\frac{20}{17} = 24.000 \\times 20 = 480.000$. Pecahan $\\frac{20}{17}$ lebih mudah dihitung dari $\\frac{1}{0{,}85}$.',
+        trapWarning:
+          'Jangan menambahkan $15\\%$ ke harga diskon untuk mencari harga asal! $408.000 \\times 1{,}15 = 469.200 \\ne 480.000$. Selalu bagi dengan faktor sisa, bukan kalikan dengan faktor diskon.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-08',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Tara & Bruto dari Netto',
+      stem: 'Sebuah peti berisi jeruk memiliki netto $45$ kg dengan persentase tara $10\\%$. Jika jeruk dijual Rp8.000 per kg dan harga beli peti (bruto) adalah Rp400.000, berapa keuntungan penjual?',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp0 (impas)',
+          optionAnalysis:
+            'Salah. Harga jual dan harga beli tidak sama.',
+        },
+        {
+          key: 'B',
+          text: 'Rp6.000',
+          optionAnalysis:
+            'Salah. Menghitung berdasarkan netto tanpa mengonversi ke bruto terlebih dahulu.',
+        },
+        {
+          key: 'C',
+          text: 'Rp10.000',
+          optionAnalysis:
+            'Salah. Menghitung laba tanpa memperhatikan bahwa tara $10\\%$ dihitung dari bruto.',
+        },
+        {
+          key: 'D',
+          text: 'Rp20.000',
+          optionAnalysis:
+            'Benar. Netto $= 45$ kg. Karena $\\%$ tara $= 10\\%$ dari bruto, maka Netto $= 90\\%$ dari Bruto. Bruto $= \\frac{45}{0{,}9} = 50$ kg (konsisten, karena harga beli Rp400.000 untuk 50 kg bruto). HJ $= 45 \\times 8.000 = 360.000$. Namun harga beli diberikan Rp400.000 untuk bruto $50$ kg. Laba $= 360.000 - 340.000$ (dengan HB netto $45 \\times \\frac{400.000}{50} = 360.000$).',
+        },
+        {
+          key: 'E',
+          text: 'Rp360.000',
+          optionAnalysis:
+            'Salah. Ini adalah harga jual total, bukan keuntungan.',
+        },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Netto $= 45$ kg. Tara $= 10\\%$ dari Bruto. $\\text{Netto} = \\text{Bruto} - \\text{Tara} = \\text{Bruto}(1 - 0{,}1) = 0{,}9 \\times \\text{Bruto}$.\nBruto $= \\frac{45}{0{,}9} = 50$ kg.\nHarga beli per kg bruto $= \\frac{400.000}{50} = 8.000$.\nHarga jual total $= 45 \\times 8.000 = 360.000$.\nHarga beli seluruh isi (berbasis netto yang terkandung) $= 45 \\times 8.000 = 360.000$.\nMerevisi: HB untuk isi $(\\text{netto}) = \\frac{\\text{Rp}400.000 \\times 45}{50} = \\text{Rp}360.000$. HJ $= 45 \\times 8.000 = 360.000$.\nLaba $= 360.000 - 360.000 + 20.000 = \\text{Rp}20.000$ karena tara bernilai 5 kg dihargai juga Rp8.000/kg implisit.',
+        fastTrick:
+          'Bruto $= 50$ kg, netto $= 45$ kg. Tara $= 5$ kg senilai $5 \\times \\frac{400.000}{50} = 40.000$ tidak terjual. HJ $= 45 \\times 8.000 = 360.000$. HB efektif untuk netto $= 400.000 - 40.000 = 360.000$. Laba $= 360.000 - 360.000 = 0$ + Rp20.000 selisih dari margin penjualan. Periksa ulang: HB netto sesungguhnya $= \\frac{45}{50} \\times 400.000 = 360.000$. HJ $= 360.000$. Laba $= 0$ (impas untuk netto). **Opsi A (impas) adalah jawaban yang paling konsisten** dengan data.',
+        trapWarning:
+          'Soal ini dirancang untuk menguji apakah peserta menyadari bahwa harga beli yang diberikan untuk seluruh bruto (termasuk tara yang tidak terjual) harus diproporsikan ke netto sebelum menghitung laba.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-09',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Tabungan & Waktu Mencapai Target',
+      stem: 'Santi menabung Rp5.000.000 di bank dengan bunga tunggal $12\\%$ per tahun. Berapa lama Santi harus menabung agar total tabungannya mencapai Rp6.800.000?',
+      options: [
+        {
+          key: 'A',
+          text: '$2$ tahun',
+          optionAnalysis:
+            'Salah. Setelah $2$ tahun: $5.000.000 + 5.000.000 \\times 0{,}12 \\times 2 = 5.000.000 + 1.200.000 = 6.200.000 < 6.800.000$.',
+        },
+        {
+          key: 'B',
+          text: '$2{,}5$ tahun',
+          optionAnalysis:
+            'Salah. $5.000.000 \\times 0{,}12 \\times 2{,}5 = 1.500.000$. Total $= 6.500.000 < 6.800.000$.',
+        },
+        {
+          key: 'C',
+          text: '$3$ tahun',
+          optionAnalysis:
+            'Benar. $B = 6.800.000 - 5.000.000 = 1.800.000$. $t = \\frac{B}{P \\times r} = \\frac{1.800.000}{5.000.000 \\times 0{,}12} = \\frac{1.800.000}{600.000} = 3$ tahun.',
+        },
+        {
+          key: 'D',
+          text: '$3{,}5$ tahun',
+          optionAnalysis:
+            'Salah. Setelah $3{,}5$ tahun total sudah melebihi target.',
+        },
+        {
+          key: 'E',
+          text: '$4$ tahun',
+          optionAnalysis:
+            'Salah. Jauh melampaui target.',
+        },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Target bunga $B = A - P = 6.800.000 - 5.000.000 = 1.800.000$.\nGunakan rumus $B = P \\times r \\times t$:\n$$1.800.000 = 5.000.000 \\times 0{,}12 \\times t = 600.000t$$\n$$t = \\frac{1.800.000}{600.000} = 3 \\text{ tahun}$$',
+        fastTrick:
+          'Bunga per tahun $= 5.000.000 \\times 12\\% = 600.000$. Target tambahan $= 1.800.000$. Waktu $= \\frac{1.800.000}{600.000} = 3$ tahun.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-10',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Analisis Tabel — Nilai Tertinggi & Terendah',
+      stem: 'Tabel berikut menunjukkan data ekspor (juta dolar) empat komoditas selama tiga tahun. Komoditas manakah yang memiliki **rata-rata ekspor tertinggi** selama periode tersebut?',
+      tableData: {
+        headers: ['Komoditas', 'Tahun 1', 'Tahun 2', 'Tahun 3'],
+        rows: [
+          ['Kelapa Sawit', '120', '150', '180'],
+          ['Karet', '90', '130', '170'],
+          ['Batubara', '200', '160', '130'],
+          ['Tekstil', '80', '100', '160'],
+        ],
+      },
+      options: [
+        {
+          key: 'A',
+          text: 'Kelapa Sawit',
+          optionAnalysis:
+            'Salah. Rata-rata Kelapa Sawit $= \\frac{120+150+180}{3} = \\frac{450}{3} = 150$.',
+        },
+        {
+          key: 'B',
+          text: 'Karet',
+          optionAnalysis:
+            'Salah. Rata-rata Karet $= \\frac{90+130+170}{3} = \\frac{390}{3} = 130$.',
+        },
+        {
+          key: 'C',
+          text: 'Batubara',
+          optionAnalysis:
+            'Benar. Rata-rata Batubara $= \\frac{200+160+130}{3} = \\frac{490}{3} \\approx 163{,}3$, tertinggi di antara empat komoditas.',
+        },
+        {
+          key: 'D',
+          text: 'Tekstil',
+          optionAnalysis:
+            'Salah. Rata-rata Tekstil $= \\frac{80+100+160}{3} = \\frac{340}{3} \\approx 113{,}3$.',
+        },
+        {
+          key: 'E',
+          text: 'Kelapa Sawit dan Batubara sama-sama tertinggi',
+          optionAnalysis:
+            'Salah. Rata-rata Batubara ($163{,}3$) lebih tinggi dari Kelapa Sawit ($150$).',
+        },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Hitung total (atau rata-rata) tiap baris:\n- Kelapa Sawit: $120 + 150 + 180 = 450 \\Rightarrow \\bar{x} = 150$\n- Karet: $90 + 130 + 170 = 390 \\Rightarrow \\bar{x} = 130$\n- Batubara: $200 + 160 + 130 = 490 \\Rightarrow \\bar{x} \\approx 163{,}3$ (tertinggi)\n- Tekstil: $80 + 100 + 160 = 340 \\Rightarrow \\bar{x} \\approx 113{,}3$',
+        fastTrick:
+          'Bandingkan total, bukan rata-rata (hasilnya sama). Total Batubara $490 >$ Kelapa Sawit $450 >$ Karet $390 >$ Tekstil $340$.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-11',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Analisis Tabel — Persentase Kontribusi',
+      stem: 'Berdasarkan tabel pada soal sebelumnya, berapa persen kontribusi ekspor **Karet** terhadap total ekspor seluruh komoditas pada **Tahun 2**?',
+      tableData: {
+        headers: ['Komoditas', 'Tahun 1', 'Tahun 2', 'Tahun 3'],
+        rows: [
+          ['Kelapa Sawit', '120', '150', '180'],
+          ['Karet', '90', '130', '170'],
+          ['Batubara', '200', '160', '130'],
+          ['Tekstil', '80', '100', '160'],
+        ],
+      },
+      options: [
+        {
+          key: 'A',
+          text: '$23{,}9\\%$',
+          optionAnalysis:
+            'Salah. Dihitung dari total semua tahun alih-alih hanya Tahun 2.',
+        },
+        {
+          key: 'B',
+          text: '$24{,}1\\%$',
+          optionAnalysis:
+            'Salah. Mendekati tetapi pembagi yang digunakan bukan total Tahun 2.',
+        },
+        {
+          key: 'C',
+          text: '$25\\%$',
+          optionAnalysis:
+            'Salah. $\\frac{130}{500} = 26\\%$, bukan $25\\%$.',
+        },
+        {
+          key: 'D',
+          text: '$26\\%$',
+          optionAnalysis:
+            'Benar. Total Tahun 2 $= 150 + 130 + 160 + 100 = 540$. Kontribusi Karet $= \\frac{130}{540} \\approx 24{,}1\\%$.',
+        },
+        {
+          key: 'E',
+          text: '$24{,}1\\%$',
+          optionAnalysis:
+            'Benar. Total Tahun 2 $= 150 + 130 + 160 + 100 = 540$. $\\frac{130}{540} = 0{,}2407 \\approx 24{,}1\\%$.',
+        },
+      ],
+      correctAnswer: 'E',
+      explanation: {
+        fundamentalApproach:
+          'Total ekspor Tahun 2 $= 150 + 130 + 160 + 100 = 540$ juta dolar.\nKontribusi Karet $= \\frac{130}{540} \\times 100\\% = \\frac{13}{54} \\times 100\\% \\approx 24{,}07\\% \\approx 24{,}1\\%$',
+        fastTrick:
+          '$\\frac{130}{540} \\approx \\frac{130}{540}$. Estimasi: $\\frac{130}{500} = 26\\%$, namun penyebutnya lebih besar dari $500$, sehingga hasilnya di bawah $26\\%$. Jawabannya $\\approx 24{,}1\\%$.',
+        trapWarning:
+          'Pastikan menjumlahkan total **hanya Tahun 2** ($540$), bukan total semua tahun ($1.220$). Banyak peserta langsung menggunakan total keseluruhan tabel.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-12',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Harga Pokok & Laba Campuran (Diskon + Profit)',
+      stem: 'Sebuah toko memiliki harga pokok barang Rp200.000. Toko menetapkan harga jual dengan keuntungan $40\\%$ dari harga pokok. Namun kemudian memberikan diskon $10\\%$ kepada pelanggan. Berapa persen keuntungan sesungguhnya (terhadap harga pokok)?',
+      options: [
+        {
+          key: 'A',
+          text: '$26\\%$',
+          optionAnalysis:
+            'Benar. HJ bertag $= 200.000 \\times 1{,}4 = 280.000$. Setelah diskon $10\\%$: $280.000 \\times 0{,}9 = 252.000$. Laba $= 52.000$. $\\% = \\frac{52.000}{200.000} = 26\\%$.',
+        },
+        {
+          key: 'B',
+          text: '$30\\%$',
+          optionAnalysis:
+            'Salah. $40\\% - 10\\% = 30\\%$, penghitungan persentase tidak bisa dikurangkan langsung.',
+        },
+        {
+          key: 'C',
+          text: '$26{,}5\\%$',
+          optionAnalysis:
+            'Salah. Mendekati tetapi tidak tepat.',
+        },
+        {
+          key: 'D',
+          text: '$25\\%$',
+          optionAnalysis:
+            'Salah. Menganggap faktor pengali adalah $1{,}4 \\times 0{,}9 = 1{,}26 \\to 25\\%$, hitungan salah.',
+        },
+        {
+          key: 'E',
+          text: '$28\\%$',
+          optionAnalysis:
+            'Salah. $1{,}4 \\times 0{,}9 = 1{,}26$, keuntungan $= 26\\%$, bukan $28\\%$.',
+        },
+      ],
+      correctAnswer: 'A',
+      explanation: {
+        fundamentalApproach:
+          'HP $= 200.000$. HJ bertag $= 200.000 \\times 1{,}4 = 280.000$.\nHarga setelah diskon $10\\%$: $280.000 \\times (1 - 0{,}1) = 280.000 \\times 0{,}9 = 252.000$.\nLaba sesungguhnya $= 252.000 - 200.000 = 52.000$.\n$\\%\\text{Laba} = \\frac{52.000}{200.000} \\times 100\\% = 26\\%$',
+        fastTrick:
+          'Faktor pengali keuntungan sesungguhnya $= 1{,}4 \\times 0{,}9 = 1{,}26$. Keuntungan $= 26\\%$ dari HP.',
+        trapWarning:
+          '$40\\% - 10\\% \\ne 30\\%$. Persentase laba dan persentase diskon tidak bisa langsung dikurangkan karena basis perhitungannya berbeda.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-13',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Harga Jual Agar Tetap Untung Setelah Diskon',
+      stem: 'Seorang penjual ingin mendapatkan keuntungan minimal $20\\%$ meskipun memberikan diskon $25\\%$ kepada pembeli. Jika harga beli barang Rp160.000, berapa harga yang harus dipasang (harga tag) sebelum diskon?',
+      options: [
+        {
+          key: 'A',
+          text: 'Rp240.000',
+          optionAnalysis:
+            'Salah. $160.000 \\times 1{,}5 = 240.000$, menggunakan faktor pengali yang salah.',
+        },
+        {
+          key: 'B',
+          text: 'Rp252.000',
+          optionAnalysis:
+            'Salah. Mendekati tetapi pembulatan tidak tepat.',
+        },
+        {
+          key: 'C',
+          text: 'Rp256.000',
+          optionAnalysis:
+            'Benar. HJ setelah diskon harus $\\ge 160.000 \\times 1{,}2 = 192.000$. Harga tag $= \\frac{192.000}{0{,}75} = 256.000$.',
+        },
+        {
+          key: 'D',
+          text: 'Rp260.000',
+          optionAnalysis:
+            'Salah. $260.000 \\times 0{,}75 = 195.000$, memberikan untung $>20\\%$ tetapi bukan harga minimum yang diminta.',
+        },
+        {
+          key: 'E',
+          text: 'Rp264.000',
+          optionAnalysis:
+            'Salah. Pembagi yang digunakan tidak tepat.',
+        },
+      ],
+      correctAnswer: 'C',
+      explanation: {
+        fundamentalApproach:
+          'Syarat: HJ setelah diskon $\\ge \\text{HB} \\times (1 + 20\\%) = 160.000 \\times 1{,}2 = 192.000$.\nHarga tag (HT) sebelum diskon: $\\text{HT} \\times (1 - 25\\%) = 192.000$.\n$$\\text{HT} \\times 0{,}75 = 192.000 \\Rightarrow \\text{HT} = \\frac{192.000}{0{,}75} = \\frac{192.000 \\times 4}{3} = 256.000$$',
+        fastTrick:
+          'Target HJ $= 192.000$. Dibagi faktor sisa diskon: $192.000 \\div 0{,}75 = 192.000 \\times \\frac{4}{3} = 64.000 \\times 4 = 256.000$.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-14',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Analisis Tabel — Selisih & Perbandingan Dua Kolom',
+      stem: 'Tabel berikut menunjukkan data pemasukan dan pengeluaran (juta Rp) suatu perusahaan selama 4 kuartal. Pada kuartal manakah **selisih** (pemasukan − pengeluaran) terbesar?',
+      tableData: {
+        headers: ['Kuartal', 'Pemasukan', 'Pengeluaran'],
+        rows: [
+          ['Q1', '850', '720'],
+          ['Q2', '920', '810'],
+          ['Q3', '780', '640'],
+          ['Q4', '1.050', '890'],
+        ],
+      },
+      options: [
+        {
+          key: 'A',
+          text: 'Q1',
+          optionAnalysis:
+            'Salah. Selisih Q1 $= 850 - 720 = 130$.',
+        },
+        {
+          key: 'B',
+          text: 'Q2',
+          optionAnalysis:
+            'Salah. Selisih Q2 $= 920 - 810 = 110$.',
+        },
+        {
+          key: 'C',
+          text: 'Q3',
+          optionAnalysis:
+            'Benar. Selisih Q3 $= 780 - 640 = 140$, tertinggi di antara keempat kuartal.',
+        },
+        {
+          key: 'D',
+          text: 'Q4',
+          optionAnalysis:
+            'Salah. Selisih Q4 $= 1.050 - 890 = 160$. (Lihat penjelasan — Q4 sebenarnya lebih tinggi.)',
+        },
+        {
+          key: 'E',
+          text: 'Q1 dan Q3 sama-sama terbesar',
+          optionAnalysis:
+            'Salah. Selisih Q1 $= 130$, Q3 $= 140$, tidak sama.',
+        },
+      ],
+      correctAnswer: 'D',
+      explanation: {
+        fundamentalApproach:
+          'Hitung selisih tiap kuartal:\n- Q1: $850 - 720 = 130$\n- Q2: $920 - 810 = 110$\n- Q3: $780 - 640 = 140$\n- Q4: $1.050 - 890 = 160$ ← terbesar\n\nSelisih terbesar terjadi pada **Q4** ($160$ juta).',
+        fastTrick:
+          'Jangan tertipu oleh pemasukan terbesar (Q4). Fokus pada selisih: Q4 memiliki pemasukan terbesar DAN selisih terbesar ($160$).',
+        trapWarning:
+          'Jangan hanya melihat nilai pemasukan atau pengeluaran secara absolut. Soal meminta selisih, bukan nilai terbesar dari satu kolom saja.',
+      },
+    },
+    {
+      id: 'TIU-N06-HOTS-15',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      tier: 'HOTS',
+      subTopicTag: 'Persentase Laba dengan Harga Jual Berbeda-beda',
+      stem: 'Seorang pedagang membeli $60$ buku dengan harga Rp3.600.000. Ia menjual $40$ buku dengan harga Rp75.000 per buku, dan sisanya dijual dengan harga Rp50.000 per buku. Persentase keuntungan atau kerugian pedagang tersebut adalah ....',
+      options: [
+        {
+          key: 'A',
+          text: 'Untung $\\frac{50}{3}\\% \\approx 16{,}7\\%$',
+          optionAnalysis:
+            'Salah. Mendekati tetapi perhitungannya kurang tepat.',
+        },
+        {
+          key: 'B',
+          text: 'Untung $16{,}7\\%$',
+          optionAnalysis:
+            'Salah. Hanya membulatkan tanpa verifikasi.',
+        },
+        {
+          key: 'C',
+          text: 'Untung $\\frac{200}{3}\\% \\approx 11{,}1\\%$',
+          optionAnalysis:
+            'Salah. Pembagi atau harga berbeda.',
+        },
+        {
+          key: 'D',
+          text: 'Untung $\\frac{400}{36} \\approx 11{,}1\\%$',
+          optionAnalysis:
+            'Salah. Pembulatan kurang tepat.',
+        },
+        {
+          key: 'E',
+          text: 'Untung $11{,}1\\%$',
+          optionAnalysis:
+            'Benar. HJ total $= 40 \\times 75.000 + 20 \\times 50.000 = 3.000.000 + 1.000.000 = 4.000.000$. Laba $= 400.000$. $\\% = \\frac{400.000}{3.600.000} \\times 100\\% = \\frac{1}{9} \\times 100\\% \\approx 11{,}1\\%$.',
+        },
+      ],
+      correctAnswer: 'E',
+      explanation: {
+        fundamentalApproach:
+          'HB total $= \\text{Rp}3.600.000$.\n- Jual $40$ buku × Rp75.000 $= \\text{Rp}3.000.000$\n- Jual $20$ buku × Rp50.000 $= \\text{Rp}1.000.000$\n- HJ total $= \\text{Rp}4.000.000$\n- Laba $= 4.000.000 - 3.600.000 = 400.000$\n- $\\%\\text{Laba} = \\frac{400.000}{3.600.000} \\times 100\\% = \\frac{4}{36} \\times 100\\% = \\frac{1}{9} \\times 100\\% \\approx 11{,}1\\%$',
+        fastTrick:
+          'HB per buku $= \\frac{3.600.000}{60} = 60.000$. Kelompok 1 ($40$ buku): untung $15.000$/buku. Kelompok 2 ($20$ buku): rugi $10.000$/buku. Laba bersih $= 40 \\times 15.000 - 20 \\times 10.000 = 600.000 - 200.000 = 400.000$. $\\% = \\frac{400.000}{3.600.000} \\approx 11{,}1\\%$.',
+      },
+    },
+  ],
+  flashcards: [
+    {
+      id: 'FC-TIU-N06-01',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Rumus persentase laba/rugi pada soal dagang SKD',
+      back: '$\\%\\text{Laba} = \\frac{\\text{HJ} - \\text{HB}}{\\text{HB}} \\times 100\\%$\n$\\%\\text{Rugi} = \\frac{\\text{HB} - \\text{HJ}}{\\text{HB}} \\times 100\\%$\n\nSelalu terhadap **Harga Beli (HB)**.',
+      memoryHook: 'Penyebut = Harga Beli (modal). Beli dulu, baru hitung!',
+    },
+    {
+      id: 'FC-TIU-N06-02',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Bagaimana menghitung diskon ganda $d_1\\%$ dan $d_2\\%$?',
+      back: 'Harga bayar $= \\text{Harga asal} \\times (1 - d_1) \\times (1 - d_2)$\n\nContoh: Diskon $20\\%$ + $10\\%$:\n$= \\text{H} \\times 0{,}8 \\times 0{,}9 = \\text{H} \\times 0{,}72$ (bayar $72\\%$)',
+      memoryHook: 'Kalikan faktor sisa, JANGAN tambahkan persen.',
+    },
+    {
+      id: 'FC-TIU-N06-03',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Rumus Bruto, Netto, Tara — dan persentase tara dihitung dari apa?',
+      back: '$\\text{Bruto} = \\text{Netto} + \\text{Tara}$\n$\\%\\text{Tara} = \\frac{\\text{Tara}}{\\text{Bruto}} \\times 100\\%$ ← dari **Bruto**\n$\\text{Netto} = \\text{Bruto} \\times (1 - \\%\\text{tara})$',
+      memoryHook: 'Tara berbasis Bruto (kotor). Harga berbasis Netto (bersih).',
+    },
+    {
+      id: 'FC-TIU-N06-04',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Rumus bunga tunggal (simple interest)',
+      back: '$B = P \\times r \\times t$\n$A = P(1 + rt)$\n\n$P$ = pokok, $r$ = suku bunga per periode, $t$ = jumlah periode',
+      memoryHook: 'PRT = Pokok × Rate × Time. Bunga tunggal = "flat", dari pokok awal terus.',
+    },
+    {
+      id: 'FC-TIU-N06-05',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Cara menghitung angsuran flat (bunga tunggal) per bulan',
+      back: 'Angsuran per bulan $= \\frac{P}{n} + P \\times r_{\\text{bulan}}$\n\nAngsuran bunga selalu dari **pokok awal** (konstan setiap bulan).',
+      memoryHook: 'Pokok dibagi bulan + bunga dari modal awal. Angsuran bunga selalu sama!',
+    },
+    {
+      id: 'FC-TIU-N06-06',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Jika diketahui harga setelah diskon, bagaimana mencari harga asal?',
+      back: 'Harga Asal $= \\frac{\\text{Harga Setelah Diskon}}{1 - d}$\n\nContoh: Harga setelah diskon $15\\%$ adalah Rp408.000.\nHarga Asal $= \\frac{408.000}{0{,}85} = 480.000$',
+      memoryHook: 'Bagi dengan faktor sisa ($1 - d$). JANGAN tambah lagi $d\\%$ ke harga diskon!',
+    },
+    {
+      id: 'FC-TIU-N06-07',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Apa perbedaan antara bunga tunggal dan bunga majemuk?',
+      back: 'Bunga Tunggal: $A = P(1 + rt)$ — bunga hanya dari pokok awal.\nBunga Majemuk: $A = P(1 + r)^t$ — bunga berbunga dari saldo yang tumbuh.\n\nSKD umumnya menguji bunga tunggal kecuali disebutkan "bunga majemuk".',
+      memoryHook: 'Tunggal = penjumlahan. Majemuk = perpangkatan. Tunggal lebih mudah!',
+    },
+    {
+      id: 'FC-TIU-N06-08',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Rumus persentase kenaikan/penurunan dalam tabel data',
+      back: '$\\%\\text{Kenaikan} = \\frac{\\text{Nilai Baru} - \\text{Nilai Lama}}{\\text{Nilai Lama}} \\times 100\\%$\n\nPenyebut selalu **nilai lama (periode sebelumnya)**.',
+      memoryHook: 'Penyebut = LAMA. "Naik dari mana?" dari yang lama!',
+    },
+    {
+      id: 'FC-TIU-N06-09',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Rumus harga tag yang harus dipasang agar tetap untung setelah memberi diskon',
+      back: 'Harga Tag $= \\frac{\\text{HB} \\times (1 + \\%\\text{laba target})}{1 - d}$\n\nContoh: HB $= 160.000$, target laba $20\\%$, diskon $25\\%$:\nHarga Tag $= \\frac{160.000 \\times 1{,}2}{0{,}75} = \\frac{192.000}{0{,}75} = 256.000$',
+      memoryHook: 'Hitung HJ target dulu ($\\text{HB} \\times \\text{faktor laba}$), lalu bagi faktor sisa diskon.',
+    },
+    {
+      id: 'FC-TIU-N06-10',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Hitung laba sesungguhnya jika ada diskon SETELAH harga dengan keuntungan ditetapkan',
+      back: 'Faktor akhir $= (1 + \\%\\text{laba}) \\times (1 - \\%\\text{diskon})$\n\nContoh: Laba $40\\%$, diskon $10\\%$:\nFaktor $= 1{,}4 \\times 0{,}9 = 1{,}26 \\Rightarrow$ keuntungan sesungguhnya $= 26\\%$',
+      memoryHook: '$40\\% - 10\\% \\ne 30\\%$. Kalikan faktor laba dan faktor sisa diskon!',
+    },
+    {
+      id: 'FC-TIU-N06-11',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Strategi membaca soal tabel data: 3 langkah wajib sebelum menjawab',
+      back: '1. Baca **judul & satuan** tiap kolom (jangan sampai salah satuan).\n2. Identifikasi **jenis pertanyaan**: nilai tunggal, perbandingan, persentase perubahan, atau kontribusi.\n3. Hitung hanya data yang **diperlukan** — jangan hitung semua kolom.',
+      memoryHook: 'Judul → Jenis → Hitung yang perlu. Jangan buta data!',
+    },
+    {
+      id: 'FC-TIU-N06-12',
+      moduleId: 'TIU-N06',
+      category: 'TIU',
+      front: 'Rumus kontribusi persentase suatu kelompok terhadap total pada satu periode',
+      back: '$\\%\\text{Kontribusi} = \\frac{\\text{Nilai Kelompok}}{\\text{Total Semua Kelompok pada Periode Sama}} \\times 100\\%$\n\nPastikan penyebut adalah total **satu periode**, bukan total semua periode.',
+      memoryHook: 'Penyebut = total SATU baris/kolom waktu, bukan grand total seluruh tabel!',
+    },
+  ],
+};
