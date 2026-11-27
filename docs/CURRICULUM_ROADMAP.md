@@ -19,7 +19,7 @@ Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 - [x] `TIU-N01` -> `src/data/tiu/tiu-n01-berhitung.ts` (Pecahan Istimewa, Persen, Eksponen, Akar, Identitas Aljabar)
 - [x] `TIU-N02` -> `src/data/tiu/tiu-n02-deret.ts` (Deret 1–3 Larik, Fibonacci, Bertingkat, Deret Tabel Indeks/Kuadrat/Matriks)
 - [x] `TIU-N03` -> `src/data/tiu/tiu-n03-perbandingan-xy.ts` (Perbandingan Kuantitatif X vs Y & Kecukupan Data / Data Sufficiency)
-- [ ] `TIU-N04` -> `src/data/tiu/tiu-n04-rasio-pekerja.ts` (Perbandingan Senilai, Berbalik Nilai, Subjek-Waktu-Objek)
+- [x] `TIU-N04` -> `src/data/tiu/tiu-n04-rasio-pekerja.ts` (Perbandingan Senilai, Berbalik Nilai, Subjek-Waktu-Objek)
 - [ ] `TIU-N05` -> `src/data/tiu/tiu-n05-jarak-kecepatan.ts` (Berpapasan, Susul-Menyusul, Kecepatan Rata-Rata Harmonik)
 - [ ] `TIU-N06` -> `src/data/tiu/tiu-n06-aritmetika-tabel.ts` (Untung-Rugi, Diskon Ganda, Bruto-Netto-Tara, Bunga, Analisis Tabel Data)
 - [ ] `TIU-N07` -> `src/data/tiu/tiu-n07-statistika-peluang.ts` (Rata-Rata Gabungan, Diagram Venn, Permutasi, Kombinasi, Peluang)
