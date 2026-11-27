@@ -166,6 +166,199 @@ export const twk05Uud1945: StudyModule = {
         'Hierarki Peraturan Perundang-undangan (Pasal 7 UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022): (1) UUD 1945 -> (2) Ketetapan MPR -> (3) UU / Perppu -> (4) Peraturan Pemerintah (PP) -> (5) Peraturan Presiden (Perpres) -> (6) Perda Provinsi -> (7) Perda Kabupaten/Kota.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '6. Matriks Lengkap Pasal-Pasal Kunci UUD 1945 (Pasal 1–37, Aturan Peralihan & Aturan Tambahan)',
+      headers: [
+        'Bab & Pasal',
+        'Pokok Pengaturan & Ayat Kunci',
+        'Status Amandemen & Catatan Anti-Jebakan TWK',
+      ],
+      rows: [
+        [
+          'Bab I: Pasal 1 (Ayat 1–3)',
+          '(1) Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik; (2) Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD; (3) Negara Indonesia adalah negara hukum (rechtstaat).',
+          'Ayat (1) asli/tidak diubah; Ayat (2) & (3) Amandemen III (2001). Bentuk NKRI dikunci Pasal 37 ayat (5) agar tidak dapat diubah.',
+        ],
+        [
+          'Bab II: Pasal 2–3 (MPR)',
+          'Pasal 2: MPR terdiri atas anggota DPR dan DPD yang dipilih melalui pemilu; bersidang sedikitnya 1 kali dalam 5 tahun di ibu kota negara; putusan dengan suara terbanyak. Pasal 3: (1) Mengubah & menetapkan UUD; (2) Melantik Presiden dan/atau Wapres; (3) Memberhentikan Presiden dan/atau Wapres dalam masa jabatannya menurut UUD.',
+          'Pasal 2(1) Amandemen IV; Pasal 3 Amandemen III. MPR tidak lagi berkedudukan sebagai lembaga tertinggi negara dan tidak lagi menetapkan GBHN maupun memilih Presiden secara normal.',
+        ],
+        [
+          'Bab III: Pasal 4–5 (Kekuasaan Pemerintahan)',
+          'Pasal 4: Presiden memegang kekuasaan pemerintahan menurut UUD, dibantu satu orang Wapres. Pasal 5: (1) Presiden berhak mengajukan RUU kepada DPR; (2) Presiden menetapkan Peraturan Pemerintah (PP) untuk menjalankan UU sebagaimana mestinya.',
+          'Pasal 4 tidak diamandemen; Pasal 5(1) Amandemen I (1999) menggeser hak membentuk UU dari Presiden ke DPR.',
+        ],
+        [
+          'Bab III: Pasal 6 & 6A (Syarat & Pilpres Langsung)',
+          'Pasal 6: Calon Presiden & Wapres harus WNI sejak kelahirannya, tidak pernah menerima kewarganegaraan lain karena kehendaknya sendiri, tidak pernah mengkhianati negara, serta mampu rohani dan jasmani. Pasal 6A: Dipilih dalam satu pasangan secara langsung oleh rakyat; menang jika meraih >50% suara total dengan sedikitnya 20% suara di lebih dari 1/2 jumlah provinsi (jika tidak terpenuhi, dua pasangan teratas masuk putaran kedua).',
+          'Pasal 6 Amandemen III; Pasal 6A Amandemen III & IV (ayat 4 tentang putaran kedua). Calon diusulkan oleh parpol atau gabungan parpol peserta pemilu.',
+        ],
+        [
+          'Bab III: Pasal 7, 7A, 7B, 7C (Masa Jabatan & Pemakzulan)',
+          'Pasal 7: Masa jabatan Presiden & Wapres 5 tahun, sesudahnya dapat dipilih kembali dalam jabatan yang sama hanya untuk 1 kali masa jabatan. Pasal 7A–7B: Pemberhentian (impeachment) hanya karena pengkhianatan negara, korupsi, penyuapan, tindak pidana berat lainnya, perbuatan tercela, atau tidak lagi memenuhi syarat -> DPR usul (kuorum 2/3 hadir, 2/3 setuju) -> MK wajib memutus <= 90 hari -> MPR bersidang <= 30 hari (kuorum 3/4 hadir, 2/3 setuju). Pasal 7C: Presiden tidak dapat membekukan dan/atau membubarkan DPR.',
+          'Pasal 7 Amandemen I; Pasal 7A–7C Amandemen III. Perhatikan angka kunci pemakzulan: 90 hari di MK, 30 hari di MPR, 3/4 kuorum MPR.',
+        ],
+        [
+          'Bab III: Pasal 8–9 (Kekosongan & Sumpah Jabatan)',
+          'Pasal 8: (1) Jika Presiden mangkat/berhenti/diberhentikan/tidak dapat melakukan kewajibannya, diganti Wapres sampai habis masa jabatannya; (2) Jika terjadi kekosongan Wapres, selambatnya 60 hari MPR memilih Wapres dari 2 calon yang diusulkan Presiden; (3) Jika Presiden & Wapres mangkat/berhenti bersamaan, pelaksana tugas kepresidenan adalah Menlu, Mendagri, dan Menhan secara bersama-sama, lalu selambatnya 30 hari MPR memilih Presiden & Wapres dari 2 pasangan calon peraih suara terbanyak ke-1 dan ke-2 pada pemilu sebelumnya. Pasal 9: Sumpah/janji Presiden & Wapres di hadapan MPR/DPR.',
+          'Pasal 8 Amandemen III & IV (ayat 3); Pasal 9 Amandemen I. Triumvirat pelaksana tugas kepresidenan wajib hafal: Menlu + Mendagri + Menhan.',
+        ],
+        [
+          'Bab III: Pasal 10–12 (Panglima, Perjanjian & Keadaan Bahaya)',
+          'Pasal 10: Presiden memegang kekuasaan tertinggi atas AD, AL, dan AU. Pasal 11: Presiden dengan persetujuan DPR menyatakan perang, membuat perdamaian & perjanjian dengan negara lain (terutama yang menimbulkan akibat luas & mendasar bagi kehidupan rakyat, keuangan negara, dan perubahan UU). Pasal 12: Presiden menyatakan keadaan bahaya yang syarat dan akibatnya ditetapkan dengan UU.',
+          'Pasal 10 & 12 tidak pernah diamandemen; Pasal 11 Amandemen III (menambah syarat persetujuan DPR untuk perjanjian berdampak luas).',
+        ],
+        [
+          'Bab III: Pasal 13–16 (Hak Prerogatif, Duta & Dewan Pertimbangan)',
+          'Pasal 13: Presiden mengangkat duta/konsul dan menerima duta negara lain dengan memperhatikan pertimbangan DPR. Pasal 14: (1) Grasi dan rehabilitasi dengan memperhatikan pertimbangan MA; (2) Amnesti dan abolisi dengan memperhatikan pertimbangan DPR. Pasal 15: Gelar, tanda jasa, dan lain-lain tanda kehormatan diatur UU. Pasal 16: Presiden membentuk suatu dewan pertimbangan yang bertugas memberi nasihat dan pertimbangan kepada Presiden (Wantimpres).',
+          'Pasal 13–15 Amandemen I; Pasal 16 Amandemen IV (sekaligus menghapus Bab IV tentang DPA yang semula sejajar lembaga tinggi negara). Jembatan keledai Pasal 14: MA-GR (Grasi, Rehabilitasi) vs DPR-AA (Amnesti, Abolisi).',
+        ],
+        [
+          'Bab V: Pasal 17 (Kementerian Negara)',
+          '(1) Presiden dibantu oleh menteri-menteri negara; (2) Menteri-menteri itu diangkat dan diberhentikan oleh Presiden; (3) Setiap menteri membidangi urusan tertentu dalam pemerintahan; (4) Pembentukan, pengubahan, dan pembubaran kementerian negara diatur dalam UU.',
+          'Ayat (2) & (3) Amandemen I; Ayat (4) Amandemen III (diatur lebih lanjut lewat UU No. 39 Tahun 2008 tentang Kementerian Negara).',
+        ],
+        [
+          'Bab VI: Pasal 18, 18A, 18B (Pemerintahan Daerah)',
+          'Pasal 18: NKRI dibagi atas daerah provinsi, dan daerah provinsi dibagi atas kabupaten dan kota; menjalankan otonomi seluas-luasnya kecuali urusan pemerintah pusat; Gubernur/Bupati/Wali Kota dipilih secara demokratis; DPRD dipilih lewat pemilu. Pasal 18A: Hubungan wewenang & keuangan/pelayanan umum/SDA pusat-daerah diatur adil dan selaras dengan UU. Pasal 18B: Negara mengakui & menghormati satuan pemda yang bersifat khusus/istimewa serta kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya.',
+          'Semua disahkan pada Amandemen II (2000). Menjadi payung hukum otonomi daerah asimetris (Aceh, DIY, DKI/DKJ, Papua, IKN).',
+        ],
+        [
+          'Bab VII: Pasal 19–22B (DPR & Perppu)',
+          'Pasal 19: Anggota DPR dipilih melalui pemilu, bersidang sedikitnya 1 kali setahun. Pasal 20: DPR memegang kekuasaan membentuk UU; RUU dibahas bersama Presiden; RUU yang disetujui bersama namun tidak disahkan Presiden dalam 30 hari sah menjadi UU dan wajib diundangkan. Pasal 20A: Fungsi legislasi, anggaran, dan pengawasan + hak interpelasi, angket, menyatakan pendapat. Pasal 21: Anggota DPR berhak mengajukan usul RUU. Pasal 22: Dalam hal ihwal kegentingan yang memaksa, Presiden berhak menetapkan Perppu (wajib disetujui DPR pada persidangan berikut, jika tidak harus dicabut). Pasal 22A–22B: Tata cara pembentukan UU & pemberhentian anggota DPR.',
+          'Pasal 19–21 Amandemen I & II; Pasal 22 tidak diamandemen; Pasal 22A–22B Amandemen II. Perhatikan batas 30 hari pengesahan UU (Pasal 20 ayat 5).',
+        ],
+        [
+          'Bab VIIA & VIIB: Pasal 22C, 22D, 22E (DPD & Pemilu)',
+          'Pasal 22C: Anggota DPD dipilih dari tiap provinsi melalui pemilu dengan jumlah sama dan total tidak lebih dari 1/3 jumlah anggota DPR; bersidang min. 1 kali setahun. Pasal 22D: DPD berhak mengajukan & ikut membahas RUU terkait otonomi daerah, hubungan pusat-daerah, pemekaran, pengelolaan SDA, serta perimbangan keuangan; memberi pertimbangan atas RUU APBN, pajak, pendidikan, dan agama. Pasal 22E: Pemilu Luber Jurdil setiap 5 tahun sekali untuk memilih DPR, DPD, Presiden/Wapres, dan DPRD; diselenggarakan oleh KPU yang nasional, tetap, dan mandiri.',
+          'Seluruhnya hasil Amandemen III (2001). DPD tidak ikut memberikan persetujuan akhir pengesahan RUU menjadi UU.',
+        ],
+        [
+          'Bab VIII & VIIIA: Pasal 23, 23A–23G (Keuangan & BPK)',
+          'Pasal 23: APBN ditetapkan tiap tahun dengan UU (jika DPR tidak menyetujui RAPBN yang diusulkan Presiden, Pemerintah menjalankan APBN tahun lalu). Pasal 23A: Pajak & pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan UU. Pasal 23B–23D: Macam/harga mata uang, hal keuangan negara, dan Bank Sentral independen. Pasal 23E–23G: BPK memeriksa pengelolaan dan tanggung jawab keuangan negara secara bebas & mandiri; hasil pemeriksaan diserahkan ke DPR, DPD, dan DPRD; anggota BPK dipilih DPR dengan pertimbangan DPD dan diresmikan Presiden.',
+          'Amandemen III & IV (23B & 23D di Amandemen IV). BPK berkedudukan di ibu kota negara dan memiliki perwakilan di setiap provinsi.',
+        ],
+        [
+          'Bab IX & IXA: Pasal 24, 24A–24C, 25, 25A (Kekuasaan Kehakiman & Wilayah)',
+          'Pasal 24: Kekuasaan kehakiman merdeka dilakukan oleh MA & badan peradilan di bawahnya (umum, agama, militer, TUN) dan oleh MK. Pasal 24A: MA mengadili kasasi & menguji peraturan di bawah UU terhadap UU. Pasal 24B: KY mandiri mengusulkan hakim agung dan menjaga kehormatan, keluhuran martabat, serta perilaku hakim. Pasal 24C: MK (9 hakim: 3 MA, 3 DPR, 3 Presiden) mengadili tingkat pertama & terakhir bersifat final untuk uji UU vs UUD, SKLN, pembubaran parpol, PHPU, serta wajib memutus pendapat DPR soal pemakzulan. Pasal 25: Syarat hakim. Pasal 25A: NKRI negara kepulauan berciri Nusantara.',
+          'Pasal 24, 24A–24C hasil Amandemen III & IV (24 ayat 3 di Amandemen IV); Pasal 25 tidak diamandemen; Pasal 25A Amandemen II (2000).',
+        ],
+        [
+          'Bab X & XA: Pasal 26–28J (Warga Negara & Katalog HAM)',
+          'Pasal 26: Warga negara & penduduk. Pasal 27: (1) Persamaan di depan hukum & pemerintahan; (2) Pekerjaan & penghidupan layak; (3) Hak & kewajiban bela negara. Pasal 28: Kemerdekaan berserikat, berkumpul, mengeluarkan pikiran. Pasal 28A–28J: Katalog HAM lengkap — hidup (28A), keluarga (28B), pengembangan diri (28C), kepastian hukum & kewarganegaraan (28D), agama/pikiran (28E), informasi (28F), rasa aman & suaka (28G), kesejahteraan/kesehatan/lingkungan/jaminan sosial (28H), 7 hak non-derogable & identitas budaya tradisional (28I), kewajiban menghormati HAM & pembatasan HAM hanya melalui UU (28J).',
+          'Pasal 26(2)(3), 27(3), dan 28A–28J seluruhnya hasil Amandemen II (2000). Pasal 28 tidak diamandemen.',
+        ],
+        [
+          'Bab XI & XII: Pasal 29–30 (Agama & Hankam/Sishankamrata)',
+          'Pasal 29: (1) Negara berdasar atas Ketuhanan YME; (2) Negara menjamin kemerdekaan tiap penduduk memeluk agamanya dan beribadat menurut agama & kepercayaannya. Pasal 30: (1) Hak & kewajiban usaha hankam; (2) Sishankamrata (TNI & Polri kekuatan utama, rakyat kekuatan pendukung); (3) TNI mempertahankan, melindungi, memelihara keutuhan & kedaulatan; (4) Polri menjaga kamtibmas, melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum.',
+          'Pasal 29 tidak pernah diamandemen; Pasal 30 Amandemen II (2000) memisahkan peran TNI (pertahanan) dan Polri (keamanan/penegakan hukum).',
+        ],
+        [
+          'Bab XIII & XIV: Pasal 31–34 (Pendidikan, Kebudayaan, Ekonomi & Kesra)',
+          'Pasal 31: Hak & kewajiban pendidikan dasar yang dibiayai pemerintah; prioritas anggaran pendidikan min. 20% dari APBN dan APBD; memajukan IPTEK. Pasal 32: Memajukan kebudayaan nasional di tengah peradaban dunia & menghormati serta memelihara bahasa daerah. Pasal 33: Asas kekeluargaan, cabang produksi penting & SDA dikuasai negara untuk kemakmuran rakyat, prinsip demokrasi ekonomi berkelanjutan. Pasal 34: Fakir miskin & anak terlantar dipelihara negara; sistem jaminan sosial; penyediaan fasilitas kesehatan & umum yang layak.',
+          'Seluruh Pasal 31–34 diperbarui pada Amandemen IV (2002). Anggaran pendidikan minimal 20% berlaku baik pada APBN maupun APBD.',
+        ],
+        [
+          'Bab XV & XVI: Pasal 35–37 + Aturan Peralihan & Tambahan',
+          'Pasal 35: Bendera Sang Merah Putih. Pasal 36: Bahasa Indonesia. Pasal 36A: Lambang Garuda Pancasila & Bhinneka Tunggal Ika. Pasal 36B: Lagu Kebangsaan Indonesia Raya. Pasal 36C: Ketentuan lanjut diatur UU. Pasal 37: Perubahan UUD (usul min. 1/3 anggota MPR tertulis jelas; sidang dihadiri min. 2/3 anggota MPR; putusan disetujui min. 50% + 1 seluruh anggota MPR; khusus bentuk NKRI tidak dapat diubah). Aturan Peralihan I–III & Aturan Tambahan I–II.',
+          'Pasal 35 & 36 tidak pernah diamandemen; Pasal 36A–36C Amandemen II; Pasal 37, Aturan Peralihan I–III & Aturan Tambahan I–II Amandemen IV.',
+        ],
+      ],
+    },
+    {
+      type: 'comparison_table',
+      title: '7. Perbandingan Rinci Amandemen UUD 1945 Tahap I (1999), II (2000), III (2001), dan IV (2002)',
+      headers: [
+        'Tahap & Tanggal Pengesahan',
+        'Rincian Pasal yang Diubah / Ditambah',
+        'Terobosan & Pergeseran Struktur Ketatanegaraan',
+      ],
+      rows: [
+        [
+          'Amandemen I (Disahkan 19 Oktober 1999)',
+          '9 Pasal: Pasal 5(1), 7, 9, 13, 14, 15, 17(2)&(3), 20(1)–(4), dan 21.',
+          'Membongkar sistem executive heavy: (1) Membatasi masa jabatan Presiden/Wapres maksimal 2 periode (Pasal 7); (2) Menggeser kekuasaan membentuk UU dari Presiden ke DPR (Pasal 20); (3) Mewajibkan pertimbangan DPR/MA pada pengangkatan duta dan pemberian grasi, rehabilitasi, amnesti, serta abolisi (Pasal 13–14).',
+        ],
+        [
+          'Amandemen II (Disahkan 18 Agustus 2000)',
+          '27 Pasal (dalam 7 Bab): Pasal 18, 18A, 18B, 19, 20(5), 20A, 22A, 22B, 25A, 26(2)&(3), 27(3), 28A–28J, 30, 36A, 36B, dan 36C.',
+          'Menata hubungan pusat–daerah, warga negara, dan pertahanan: (1) Otonomi daerah luas & daerah khusus/istimewa (Pasal 18–18B); (2) Pengakuan NKRI sebagai negara kepulauan berciri Nusantara (Pasal 25A); (3) Bab XA HAM lengkap (Pasal 28A–28J); (4) Pengesahan RUU otomatis setelah 30 hari & fungsi/hak DPR (Pasal 20(5) & 20A); (5) Pemisahan TNI–Polri (Pasal 30) serta lambang & lagu kebangsaan (Pasal 36A–36C).',
+        ],
+        [
+          'Amandemen III (Disahkan 9 November 2001)',
+          '23 Pasal: Pasal 1(2)&(3), 3(1)(3)(4), 6(1)&(2), 6A, 7A, 7B, 7C, 8(1)&(2), 11(2)&(3), 17(4), 22C, 22D, 22E, 23, 23A, 23C, 23E, 23F, 23G, 24(1)&(2), 24A, 24B, dan 24C.',
+          'Mendesain ulang arsitektur lembaga negara: (1) Indonesia negara hukum & kedaulatan rakyat dilaksanakan menurut UUD (Pasal 1); (2) Menghapus status MPR sebagai lembaga tertinggi negara; (3) Pilpres langsung oleh rakyat (Pasal 6A) & mekanisme pemakzulan melalui MK (Pasal 7A–7B); (4) Presiden dilarang membubarkan DPR (Pasal 7C); (5) Pembentukan lembaga baru: DPD, KPU mandiri, BPK independen, Mahkamah Konstitusi (MK), dan Komisi Yudisial (KY).',
+        ],
+        [
+          'Amandemen IV (Disahkan 10 Agustus 2002)',
+          '13 Pasal + Aturan Peralihan (I–III) & Aturan Tambahan (I–II): Pasal 2(1), 6A(4), 8(3), 11(1), 16, 23B, 23D, 24(3), 31, 32, 33, 34, dan 37.',
+          'Finalisasi & penghapusan struktur lama: (1) Seluruh anggota MPR terdiri atas DPR & DPD hasil pemilu (hapus utusan golongan, Pasal 2); (2) Pilpres putaran kedua (Pasal 6A(4)) & Triumvirat Menlu-Mendagri-Menhan (Pasal 8(3)); (3) Menghapus Bab IV DPA dan menggantinya dengan dewan pertimbangan di bawah Presiden (Pasal 16); (4) Bank Sentral independen (Pasal 23D), anggaran pendidikan min. 20% (Pasal 31), demokrasi ekonomi & jaminan sosial (Pasal 33–34); (5) Syarat perubahan UUD & penguncian bentuk NKRI (Pasal 37), serta penghapusan Penjelasan resmi UUD.',
+        ],
+        [
+          'Rekapitulasi Struktur Naskah (Pra vs Pasca-Amandemen)',
+          'Pra-Amandemen: Pembukaan, Batang Tubuh (16 Bab, 37 Pasal, 49 Ayat, 4 Aturan Peralihan, 2 Aturan Tambahan), dan Penjelasan.',
+          'Pasca-Amandemen I–IV: Pembukaan dan Pasal-pasal (21 Bab termasuk Bab IV yang dihapus, 73 Pasal, 170 Ayat, 3 Pasal Aturan Peralihan, 2 Pasal Aturan Tambahan); Penjelasan ditiadakan. Pasal yang tidak pernah diamandemen: Pembukaan serta Pasal 4, 10, 12, 22, 25, 29, 35, dan 36.',
+        ],
+      ],
+    },
+    {
+      type: 'comparison_table',
+      title: '8. Hierarki Peraturan Perundang-undangan & Asas Hukum (UU No. 12/2011 jo. UU No. 13/2022)',
+      headers: [
+        'Tingkatan / Ketentuan',
+        'Lembaga Pembentuk & Kedudukan Yuridis',
+        'Materi Muatan, Mekanisme Uji & Pembaruan UU No. 13/2022',
+      ],
+      rows: [
+        [
+          'Sumber Hukum & Hukum Dasar (Pasal 2–3)',
+          'Pancasila = Sumber segala sumber hukum negara (Pasal 2). UUD NRI Tahun 1945 = Hukum dasar tertinggi dalam peraturan perundang-undangan (Pasal 3).',
+          'Setiap peraturan di bawahnya tidak boleh bertentangan dengan nilai Pancasila (Staatsfundamentalnorm) dan norma UUD 1945.',
+        ],
+        [
+          '1. UUD NRI Tahun 1945 (Urutan ke-1)',
+          'Ditetapkan dan diubah oleh MPR berdasarkan prosedur Pasal 37 UUD 1945 (Pembukaan & bentuk NKRI tidak dapat diubah).',
+          'Menjadi tolok ukur konstitusionalitas Undang-Undang dalam pengujian (judicial review) oleh Mahkamah Konstitusi.',
+        ],
+        [
+          '2. Ketetapan MPR (Urutan ke-2)',
+          'Ketetapan MPRS dan MPR yang masih berlaku sesuai Pasal 2 dan Pasal 4 Tap MPR No. I/MPR/2003.',
+          'Masuk kembali dalam hierarki Pasal 7 ayat (1) UU No. 12/2011 (sebelumnya sempat dihapus pada UU No. 10/2004). Contoh: Tap MPRS XXV/1966 dan Tap MPR XI/1998.',
+        ],
+        [
+          '3. Undang-Undang / Perppu (Urutan ke-3)',
+          'UU dibentuk oleh DPR dengan persetujuan bersama Presiden (Pasal 20). Perppu ditetapkan oleh Presiden dalam hal ihwal kegentingan memaksa (Pasal 22).',
+          'Berkedudukan setara. Perppu wajib diajukan ke DPR pada masa sidang berikutnya untuk disetujui menjadi UU atau dicabut. Pengujian UU terhadap UUD dilakukan oleh MK.',
+        ],
+        [
+          '4. Peraturan Pemerintah / PP (Urutan ke-4)',
+          'Ditetapkan oleh Presiden untuk menjalankan Undang-Undang sebagaimana mestinya (Pasal 5 ayat 2 UUD 1945).',
+          'Bersifat delegatif: tidak boleh menyimpangi atau memperluas norma UU induknya. Diuji terhadap UU oleh Mahkamah Agung (MA).',
+        ],
+        [
+          '5. Peraturan Presiden / Perpres (Urutan ke-5)',
+          'Ditetapkan oleh Presiden untuk menjalankan perintah peraturan lebih tinggi atau menyelenggarakan kekuasaan pemerintahan.',
+          'Berada di atas Perda Provinsi dan Perda Kabupaten/Kota (jangan tertukar!). Diuji terhadap UU oleh MA.',
+        ],
+        [
+          '6. Perda Provinsi (Urutan ke-6) & 7. Perda Kab/Kota (Urutan ke-7)',
+          'Perda Provinsi dibentuk DPRD Provinsi dengan persetujuan bersama Gubernur. Perda Kab/Kota dibentuk DPRD Kab/Kota dengan persetujuan bersama Bupati/Wali Kota.',
+          'Mengatur penyelenggaraan otonomi daerah & tugas pembantuan serta menampung kondisi khusus daerah; tidak boleh bertentangan dengan peraturan lebih tinggi dan kepentingan umum.',
+        ],
+        [
+          'Peraturan Lain yang Diakui (Pasal 8) & Pembaruan UU No. 13/2022',
+          'Peraturan MPR, DPR, DPD, MA, MK, BPK, KY, BI, Menteri, badan/lembaga/komisi setingkat, DPRD, Kepala Daerah, dan Peraturan Desa.',
+          'Mengikat sepanjang diperintahkan peraturan lebih tinggi atau berdasarkan kewenangan. Pembaruan UU No. 13/2022 (revisi kedua UU 12/2011): melegalkan metode Omnibus dalam pembentukan regulasi, perbaikan teknis pasca-persetujuan bersama, partisipasi masyarakat yang bermakna (meaningful participation), dan proses elektronik.',
+        ],
+        [
+          'Asas-Asas Penyelesaian Konflik Norma',
+          'Prinsip penafsiran hierarki dan keberlakuan hukum positif di Indonesia.',
+          '(1) Lex Superior Derogat Legi Inferiori (aturan lebih tinggi mengalahkan yang lebih rendah); (2) Lex Specialis Derogat Legi Generali (aturan khusus mengesampingkan aturan umum yang sederajat); (3) Lex Posterior Derogat Legi Priori (aturan baru mengesampingkan aturan lama yang sederajat).',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

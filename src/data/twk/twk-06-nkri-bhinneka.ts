@@ -135,6 +135,98 @@ export const twk06NkriBhinneka: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Matriks Regulasi NKRI, Otonomi Daerah & Daerah Khusus/Istimewa (Pasal 18/18A/18B & UU No. 23/2014)',
+      headers: [
+        'Regulasi / Pilar Regulasi',
+        'Ketentuan Konstitusional / Pasal Inti',
+        'Rincian Operasional & Poin Kunci Ujian TWK',
+      ],
+      rows: [
+        [
+          'Pasal 18 UUD 1945 (Desentralisasi & Pemda)',
+          'NKRI dibagi atas daerah provinsi dan daerah provinsi dibagi atas kabupaten/kota; pemda mengatur dan mengurus sendiri urusan pemerintahan menurut asas otonomi dan tugas pembantuan.',
+          'Menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh UU ditentukan sebagai urusan Pemerintah Pusat. Kepala daerah dipilih secara demokratis; DPRD memiliki fungsi pembentukan perda, anggaran, dan pengawasan.',
+        ],
+        [
+          'Pasal 18A & 18B UUD 1945 (Hubungan Pusat–Daerah & Pengakuan Khusus)',
+          'Pasal 18A: Hubungan wewenang dan hubungan keuangan, pelayanan umum, serta pemanfaatan SDA pusat–daerah diatur adil dan selaras dengan UU. Pasal 18B: Negara mengakui pemda khusus/istimewa dan kesatuan masyarakat hukum adat.',
+          'Pengakuan kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya berlaku sepanjang masih hidup dan sesuai dengan perkembangan masyarakat serta prinsip NKRI (tidak melahirkan negara dalam negara).',
+        ],
+        [
+          '3 Asas Penyelenggaraan Daerah (UU No. 23/2014)',
+          'Desentralisasi, Dekonsentrasi, dan Tugas Pembantuan (Medebewind).',
+          '(1) Desentralisasi: penyerahan urusan pemerintahan oleh Pusat ke Daerah otonom; (2) Dekonsentrasi: pelimpahan sebagian urusan pemerintahan Pusat kepada Gubernur sebagai wakil pemerintah pusat atau instansi vertikal; (3) Tugas Pembantuan: penugasan dari Pusat/Provinsi kepada daerah lebih rendah/desa disertai pembiayaan, sarana, dan SDM.',
+        ],
+        [
+          'Klasifikasi Urusan Pemerintahan (Pasal 9–15 UU No. 23/2014)',
+          'Terbagi atas Urusan Absolut (mutlak pusat), Urusan Konkuren (dibagi pusat–provinsi–kab/kota), dan Urusan Pemerintahan Umum (kewenangan Presiden di daerah).',
+          '6 Urusan Absolut (PO-PER-KA-YUS-MON-A): Politik Luar Negeri, Pertahanan, Keamanan, Yustisi, Moneter & Fiskal Nasional, Agama. Urusan Konkuren terbagi menjadi Wajib Pelayanan Dasar (pendidikan, kesehatan, PUPR, perumahan, trantibumlinmas, sosial), Wajib Non-Pelayanan Dasar (tenaga kerja, pangan, pertanahan, LH, dukcapil, dll.), dan Pilihan (kelautan, pariwisata, pertanian, dll.).',
+        ],
+        [
+          'Daerah Khusus & Istimewa: Aceh (UU No. 11/2006)',
+          'Diberi status otonomi khusus berdasarkan kekhasan sejarah perjuangan dan budaya keislaman.',
+          'Berwenang menerapkan Syariat Islam (Qanun & Mahkamah Syar’iyah), membentuk Partai Politik Lokal, memiliki Wali Nanggroe, serta menerima Dana Otonomi Khusus. Urusan absolut (luar negeri, hankam, yustisi umum, moneter, agama nasional) tetap wewenang Pusat.',
+        ],
+        [
+          'Daerah Istimewa: D.I. Yogyakarta (UU No. 13/2012)',
+          'Keistimewaan tata cara pengisian jabatan Kepala Daerah dan Wakil Kepala Daerah.',
+          'Gubernur DIY dijabat secara penetapan oleh Sultan Hamengku Buwono yang bertakhta dan Wakil Gubernur dijabat Adipati Paku Alam yang bertakhta (tidak melalui pilkada langsung), serta kewenangan khusus tata ruang, pertanahan (Sultan Ground/Pakualaman Ground), dan kebudayaan.',
+        ],
+        [
+          'Daerah Khusus: DKI Jakarta / DKJ (UU No. 29/2007 jo. UU No. 2/2024)',
+          'Kekhususan sebagai pusat perekonomian nasional dan kota global (transisi pasca-pemindahan ibu kota).',
+          'Otonomi daerah berada pada tingkat Provinsi (wali kota/bupati administratif diangkat dan bertanggung jawab kepada Gubernur, tidak memiliki DPRD Kabupaten/Kota).',
+        ],
+        [
+          'Daerah Otsus Papua & DOB (UU No. 21/2001 jo. UU No. 2/2021) serta IKN (UU No. 3/2022 jo. UU No. 21/2023)',
+          'Affirmative action percepatan kesejahteraan Papua serta tata kelola khusus Ibu Kota Nusantara.',
+          'Papua memiliki Majelis Rakyat Papua (MRP) sebagai representasi kultural Orang Asli Papua (OAP), DPRP/DPRK (jalur pengangkatan), dan Dana Otsus (2,25% DAU nasional); kini dimekarkan menjadi 6 provinsi di Tanah Papua. IKN dikelola oleh Otorita Ibu Kota Nusantara setingkat kementerian.',
+        ],
+      ],
+    },
+    {
+      type: 'comparison_table',
+      title: '6. Matriks Sishankamrata (Pasal 30 UUD 1945) & Spektrum Ancaman IPOLEKSOSBUDHANKAM',
+      headers: [
+        'Dimensi Pertahanan / Ancaman',
+        'Komponen & Bentuk Ancaman Nyata',
+        'Strategi Penanggulangan & Peran Konstitusional',
+      ],
+      rows: [
+        [
+          'Arsitektur Sishankamrata (Pasal 30 UUD 1945, UU 3/2002, UU 23/2019)',
+          '3 Ciri Utama: Kerakyatan (oleh, bersama, untuk rakyat), Kesemestaan (seluruh SDM, SDA, SD Buatan, sarpras), Kewilayahan (gelar kekuatan merata seluruh Nusantara).',
+          'Komponen Utama: TNI (AD, AL, AU — pertahanan kedaulatan) dan Polri (keamanan & ketertiban masyarakat serta penegakan hukum). Komponen Cadangan (Komcad, sukarela usia 18–35 tahun, dimobilisasi Presiden atas persetujuan DPR). Komponen Pendukung (Komduk: warga terlatih, SDA/SD Buatan, sarpras).',
+        ],
+        [
+          'Ancaman Bidang Ideologi',
+          'Masuknya ideologi ekstrem/transnasional (radikalisme, terorisme berbasis kebencian, komunisme/sekularisme ekstrem, dan politisasi identitas SARA) yang menggugat Pancasila.',
+          'Penguatan pembinaan ideologi Pancasila, moderasi beragama, literasi wawasan kebangsaan, penindakan organisasi terlarang sesuai UU Ormas, serta keteladanan netralitas ASN.',
+        ],
+        [
+          'Ancaman Bidang Politik',
+          'Dari luar: tekanan diplomatik, intervensi kedaulatan, atau campur tangan pemilu negara lain. Dari dalam: separatisme bersenjata/politik, politik uang, polarisasi hoaks, dan korupsi birokrasi.',
+          'Diplomasi bebas aktif yang bermartabat, pemilu Luber Jurdil, penguatan sistem merit & pemberantasan korupsi (Tipikor), serta dialog rekonsiliasi bermartabat dalam bingkai NKRI.',
+        ],
+        [
+          'Ancaman Bidang Ekonomi',
+          'Ketergantungan impor pangan/energi, inflasi ekstrem, pengangguran struktural, kartel monopoli, praktik pencucian uang, serta perang dagang dan krisis finansial global.',
+          'Hilirisasi industri nasional, kemandirian pangan & energi, perlindungan UMKM dan produk dalam negeri (P3DN), stabilitas moneter-fiskal (Pasal 23–23D), dan pengawasan persaingan usaha.',
+        ],
+        [
+          'Ancaman Bidang Sosial Budaya',
+          'Gaya hidup konsumtif-hedonistik, individualisme ekstrem yang mengikis gotong royong, lunturnya bahasa/budaya lokal, konflik horizontal SARA, serta stereotip/prasangka antar-etnis.',
+          'Pemajuan kebudayaan nasional (UU No. 5/2017), pendidikan multikultural, revitalisasi kearifan lokal (Pela Gandong, Dalihan Na Tolu, Rumah Betang), dan jaminan keadilan sosial (Pasal 34).',
+        ],
+        [
+          'Ancaman Bidang Pertahanan & Keamanan (Hankam) & Siber',
+          'Militer: agresi, pelanggaran wilayah batas darat/laut/udara, spionase, sabotase objek vital, perompakan maritim, terorisme bersenjata. Hibrida/Siber: peretasan infrastruktur kritis, ransomware pusat data, pencurian data negara.',
+          'Modernisasi alutsista dan gelar pasukan di pulau terluar/perbatasan, diplomasi maritim ALKI & ZEE, penegakan UU PDP (UU 27/2022) & penguatan keamanan siber nasional (BSSN), serta kesiapsiagaan Komcad dan Bela Negara seluruh WNI.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

@@ -184,6 +184,92 @@ export const twk08Sejarah: StudyModule = {
         '6 Agenda Pokok Reformasi 1998: (1) Suksesi kepemimpinan nasional, (2) Amandemen UUD 1945, (3) Pemberantasan KKN, (4) Penghapusan Dwi Fungsi ABRI, (5) Penegakan supremasi hukum dan HAM, serta (6) Pelaksanaan Otonomi Daerah seluas-luasnya.',
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '6. Matriks Kronologi Peristiwa & Tokoh Kunci Pergerakan Nasional hingga Proklamasi & Pertahanan Kemerdekaan (1908–1949)',
+      headers: [
+        'Periode / Tanggal',
+        'Peristiwa / Organisasi & Tokoh Kunci',
+        'Makna Historis & Nilai Strategis Kebangsaan',
+      ],
+      rows: [
+        [
+          '20 Mei 1908',
+          'Berdirinya Budi Utomo (dr. Wahidin Sudirohusodo sebagai penggagas; dr. Soetomo sebagai ketua; pelajar STOVIA Batavia)',
+          'Organisasi modern pertama di Indonesia dengan struktur pengurus, AD/ART, dan kongres; menandai peralihan dari perlawanan fisik kedaerahan ke perjuangan terorganisasi berbasis pendidikan & kesadaran nasional (Hari Kebangkitan Nasional).',
+        ],
+        [
+          '1911–1912',
+          'Sarekat Dagang Islam / Sarekat Islam (H. Samanhudi di Solo -> H.O.S. Tjokroaminoto di Surabaya)',
+          'Berawal dari perlindungan pedagang batik pribumi, berkembang menjadi organisasi massa Islam dan politik pertama yang menggalang solidaritas rakyat secara luas (kemudian terpecah menjadi SI Putih dan SI Merah akibat infiltrasi ISDV).',
+        ],
+        [
+          '18 Nov 1912 & 31 Jan 1926',
+          'Muhammadiyah (K.H. Ahmad Dahlan di Yogyakarta) & Nahdlatul Ulama (K.H. Hasyim Asy’ari di Surabaya)',
+          'Dua pilar gerakan sosial-keagamaan Islam Nusantara: Muhammadiyah menggerakkan pembaruan pendidikan, kesehatan, dan amal usaha modern; NU memelihara tradisi pesantren, Ahlussunnah wal Jamaah, dan kelak mengobarkan Resolusi Jihad (22 Oktober 1945).',
+        ],
+        [
+          '25 Desember 1912',
+          'Indische Partij / IP (Tiga Serangkai: E.F.E. Douwes Dekker, dr. Tjipto Mangoenkoesoemo, Suwardi Suryaningrat)',
+          'Partai politik murni pertama di Hindia Belanda yang berhaluan nasionalisme inklusif (non-diskriminatif) dengan semboyan "Indie voor Indiers" (Hindia untuk orang Hindia) dan menuntut kemerdekaan penuh secara terbuka; korannya De Expres.',
+        ],
+        [
+          '3 Juli 1922',
+          'Perguruan Nasional Taman Siswa (Suwardi Suryaningrat / Ki Hajar Dewantara di Yogyakarta)',
+          'Melawan diskriminasi pendidikan kolonial melalui pendidikan kebangsaan yang merdeka dengan trilogi kepemimpinan: Ing ngarsa sung tulada, Ing madya mangun karsa, Tut wuri handayani (hari lahirnya diperingati sebagai Hari Pendidikan Nasional 2 Mei).',
+        ],
+        [
+          '1922–1925',
+          'Perhimpunan Indonesia / PI di Belanda (Mohammad Hatta, Nazir Dt. Pamontjak, Ahmad Subardjo, Ali Sastroamidjojo)',
+          'Mengubah nama Indische Vereeniging menjadi Perhimpunan Indonesia, menerbitkan majalah Indonesia Merdeka, serta merumuskan Manifesto Politik 1925 (4 prinsip: kesatuan nasional, solidaritas, non-kooperasi, kemandirian) sebagai pelopor istilah "Indonesia" di panggung dunia.',
+        ],
+        [
+          '4 Juli 1927',
+          'Partai Nasional Indonesia / PNI (Ir. Soekarno, dr. Tjipto Mangoenkoesoemo, Sartono, Mr. Iskaq Tjokroadisuryo)',
+          'Partai nasionalis radikal non-kooperatif yang mengusung ideologi Marhaenisme dan kemandirian ekonomi-politik. Penangkapan Soekarno (1929) melahirkan pleidoi legendaris "Indonesia Menggugat" di Pengadilan Negeri Bandung (1930).',
+        ],
+        [
+          '28 Oktober 1928 & 22 Desember 1928',
+          'Kongres Pemuda II / Sumpah Pemuda (Ketua: Soegondo Djojopoespito, Sekretaris: Moh. Yamin, Lagu Indonesia Raya: W.R. Supratman) & Kongres Perempuan I',
+          'Melebur sentimen organisasi pemuda kedaerahan (Jong Java, Jong Sumatranen Bond, Jong Celebes, dll.) dalam ikrar Satu Tanah Air, Satu Bangsa, dan Bahasa Persatuan Bahasa Indonesia. Disusul Kongres Perempuan I di Yogyakarta (Hari Ibu 22 Desember) yang menyatukan gerakan emansipasi perempuan Indonesia.',
+        ],
+        [
+          '1939',
+          'Gabungan Politik Indonesia / GAPI (Mohammad Husni Thamrin, Amir Sjarifuddin, Abikoesno Tjokrosoejoso)',
+          'Payung koalisi partai-partai nasionalis yang menuntut "Indonesia Berparlemen" menjelang Perang Dunia II dengan Kongres Rakyat Indonesia menetapkan Bendera Merah Putih, Bahasa Indonesia, dan Indonesia Raya sebagai simbol persatuan.',
+        ],
+        [
+          '8 Maret 1942 – 1944',
+          'Pendudukan Jepang: Perjanjian Kalijati, Putera (Empat Serangkai), PETA (3 Oktober 1943, Gatot Mangkoepradja), & Janji Koiso (7 September 1944)',
+          'Belanda menyerah tanpa syarat kepada Letjen Hitoshi Imamura di Kalijati. Meskipun menindas lewat romusha, Jepang memfasilitasi pelatihan militer pribumi (PETA/Heiho) yang kelak menjadi tulang punggung BKR/TNI, serta mengeluarkan Janji Koiso karena terdesak Sekutu di Pasifik.',
+        ],
+        [
+          '29 Mei – 17 Juli 1945',
+          'Sidang BPUPKI I & II serta Piagam Jakarta 22 Juni 1945 (Ketua BPUPKI: dr. Radjiman Wedyodiningrat; Panitia Sembilan diketuai Soekarno)',
+          'Sidang I (29 Mei–1 Juni) membahas dasar negara oleh Yamin, Soepomo, dan Soekarno (pidato Pancasila 1 Juni). Panitia Sembilan menghasilkan Piagam Jakarta (22 Juni). Sidang II (10–17 Juli) menyusun rancangan UUD (Panitia Perancang UUD diketuai Soekarno, Panitia Kecil diketuai Soepomo).',
+        ],
+        [
+          '15–17 Agustus 1945',
+          'Berita Jepang Menyerah, Peristiwa Rengasdengklok (16 Ags), Perumusan & Proklamasi Kemerdekaan (17 Ags 1945)',
+          'Sutan Sjahrir & golongan muda (Sukarni, Wikana, Chaerul Saleh) mendesak proklamasi tanpa campur tangan Jepang; Ahmad Subardjo menengahi di Rengasdengklok. Teks dirumuskan Soekarno-Hatta-Subardjo di rumah Laksamana Maeda, diketik Sayuti Melik, dibacakan di Jl. Pegangsaan Timur 56 pukul 10.00 WIB, bendera dijahit Fatmawati dan dikibarkan Latief Hendraningrat & Suhud, didokumentasikan Frans & Alex Mendur.',
+        ],
+        [
+          '18–22 Agustus 1945',
+          'Sidang PPKI I, II, & III (Ir. Soekarno & Drs. Moh. Hatta)',
+          '18 Ags: Mengesahkan UUD 1945 (dengan kompromi 7 kata Piagam Jakarta diubah menjadi Ketuhanan YME), memilih Soekarno-Hatta sebagai Presiden & Wapres, membentuk KNIP. 19 Ags: Membentuk 8 provinsi dan 12 kementerian. 22 Ags: Membentuk KNI Daerah, PNI, dan BKR (cikal bakal TNI).',
+        ],
+        [
+          '1945–1949 (Perjuangan Fisik & PDRI)',
+          'Pertempuran Surabaya 10 Nov 1945 (Bung Tomo, Hasyim Asy’ari), Palagan Ambarawa (Kol. Soedirman), Bandung Lautan Api (Moh. Toha), Puputan Margarana (I Gusti Ngurah Rai), PDRI 19 Des 1948 (Sjafruddin Prawiranegara), & Serangan Umum 1 Maret 1949 (Sri Sultan HB IX & Letkol Soeharto)',
+          'Membuktikan kepada dunia internasional dan PBB bahwa RI dan TNI masih eksis secara de facto maupun de jure meski ibu kota Yogyakarta sempat diduduki Belanda saat Agresi Militer II (19 Desember 1948) dan Soekarno-Hatta ditawan.',
+        ],
+        [
+          '1946–27 Des 1949 (Jalur Diplomasi)',
+          'Linggarjati (Sutan Sjahrir, 1946/1947) -> Renville (Amir Sjarifuddin, 1948) -> Roem-Roijen (Moh. Roem, Mei 1949) -> KMB Den Haag (Moh. Hatta, Nov–Des 1949)',
+          'Memperjuangkan pengakuan kedaulatan melalui mediasi Inggris, KTN, dan UNCI hingga Belanda menyerahkan kedaulatan kepada RIS pada 27 Desember 1949 (kecuali Irian Barat yang ditunda 1 tahun), sebelum Indonesia kembali menjadi NKRI pada 17 Agustus 1950.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

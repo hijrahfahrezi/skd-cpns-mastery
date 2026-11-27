@@ -151,6 +151,91 @@ export const twk07BahasaNegara: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '5. Matriks Lengkap UU No. 24 Tahun 2009 (Bendera, Bahasa, Lambang Negara & Lagu Kebangsaan)',
+      headers: [
+        'Simbol Negara & Dasar UUD',
+        'Ketentuan Teknis & Angka Wajib Hafal (UU No. 24/2009)',
+        'Tata Cara Penghormatan, Kewajiban & Larangan Hukum',
+      ],
+      rows: [
+        [
+          'Bendera Negara: Sang Merah Putih (Pasal 35 UUD 1945 & Pasal 4–24 UU 24/2009)',
+          'Berbentuk empat persegi panjang dengan ukuran lebar 2/3 (dua pertiga) dari panjang (rasio 2:3), bagian atas berwarna merah (keberanian) dan bagian bawah berwarna putih (kesucian) berukuran sama. Ukuran resmi: 200x300 cm (lapangan istana kepresidenan), 120x180 cm (lapangan umum), 100x150 cm (ruangan), 36x54 cm (mobil Presiden/Wapres), 30x45 cm (mobil pejabat negara), 20x30 cm (kendaraan umum/lainnya), 100x150 cm (kapal/kereta api), 30x45 cm (pesawat udara), 10x15 cm (meja).',
+          'Dikibarkan setiap hari di istana, kantor pemerintah/perwakilan RI, satuan pendidikan, pos perbatasan/pulau terluar. Waktu pengibaran/penurunan: antara matahari terbit hingga matahari terbenam. Pengibaran setengah tiang (berkabung): dinaikkan hingga puncak tiang terlebih dahulu lalu diturunkan sampai setengah tiang (sebaliknya saat diturunkan: dinaikkan ke puncak tiang dulu baru diturunkan). Larangan (Pasal 24): merusak/menginjak/membakar dengan maksud menghina, memakai untuk reklame/iklan komersial, mengibarkan bendera yang rusak/robek/luntur/kusut, serta menulis/menggambar/menambahkan tanda apa pun.',
+        ],
+        [
+          'Bahasa Negara: Bahasa Indonesia (Pasal 36 UUD 1945 & Pasal 25–45 UU 24/2009 + Perpres 63/2019)',
+          'Berfungsi sebagai jati diri bangsa, kebanggaan nasional, sarana pemersatu berbagai suku bangsa, serta sarana komunikasi antardaerah dan antarbudaya. Dikembangkan menjadi bahasa internasional secara bertahap dan terencana (Pasal 44).',
+          'Wajib digunakan dalam: (1) peraturan perundang-undangan; (2) dokumen resmi negara; (3) pidato resmi Presiden, Wapres, dan pejabat negara lain di dalam maupun luar negeri; (4) bahasa pengantar dalam pendidikan nasional; (5) nota kesepahaman atau perjanjian yang melibatkan lembaga negara, instansi pemerintah RI, lembaga swasta Indonesia, atau WNI (dapat disertai padanan bahasa asing jika melibatkan pihak asing); (6) forum resmi nasional atau internasional di Indonesia; (7) rambu umum, penunjuk jalan, fasilitas umum, spanduk, serta nama bangunan/gedung, jalan, lembaga, usaha, dan merek dagang milik WNI/badan hukum Indonesia; (8) penulisan karya ilmiah/publikasi ilmiah di Indonesia.',
+        ],
+        [
+          'Lambang Negara: Garuda Pancasila (Pasal 36A UUD 1945 & Pasal 46–57 UU 24/2009)',
+          'Berbentuk Garuda Pancasila berkepala menoleh lurus ke sebelah kanan (dari sudut pandang Garuda), berisikan perisai berbentuk menyerupai jantung yang digantung rantai pada leher Garuda, dan semboyan Bhinneka Tunggal Ika di atas pita yang dicengkeram. Jumlah bulu melambangkan 17-8-1945: 17 helai pada masing-masing sayap, 8 helai pada ekor, 19 helai di bawah perisai/pangkal ekor, dan 45 helai di leher. Garis hitam tebal melintang di perisai melambangkan garis khatulistiwa.',
+          'Wajib ditempatkan di gedung MPR/DPR/DPD, Istana Presiden/Wapres, kantor pemerintah/kementerian/pemda, gedung perwakilan RI di luar negeri, gedung peradilan, serta ruang kelas sekolah. Jika ditempatkan bersama gambar Presiden dan Wapres, Lambang Negara dipasang lebih tinggi di antara keduanya; jika berdampingan dengan Bendera Negara, Lambang Negara berada di sebelah kiri bendera (dari sudut pandang yang menghadapnya, atau bendera di posisi terhormat sebelah kanan). Larangan (Pasal 57): mencoret/menulis/menggambar atau membuat rusak dengan maksud menodai, serta memakai lambang negara untuk keperluan komersial/iklan tanpa izin atau membuat lambang negara berbeda bentuk/warna/proporsi resmi.',
+        ],
+        [
+          'Lagu Kebangsaan: Indonesia Raya (Pasal 36B UUD 1945 & Pasal 58–64 UU 24/2009)',
+          'Lagu Kebangsaan adalah Indonesia Raya yang digubah oleh Wage Rudolf Supratman. Terdiri atas 3 stanza lengkap (Stanza 1 paling lazim diperdengarkan pada upacara resmi, namun seluruh 3 stanza sah dalam versi lengkap). Pertama kali diperdengarkan secara instrumental biola pada Kongres Pemuda II tanggal 28 Oktober 1928.',
+          'Wajib diperdengarkan/dinyanyikan untuk menghormati Presiden/Wapres, Bendera Negara pada saat pengibaran/penurunan, upacara kenegaraan/resmi pemerintah, acara pembukaan sidang paripurna MPR/DPR/DPD/DPRD, serta acara keolahragaan internasional. Setiap orang yang hadir pada saat Lagu Kebangsaan diperdengarkan/dinyanyikan wajib berdiri tegak dengan sikap sempurna dan hormat. Larangan (Pasal 64): mengubah lagu kebangsaan dengan nada, irama, kata-kata, dan gubahan lain dengan maksud menghina atau merendahkan kehormatannya, maupun menggunakannya untuk iklan komersial.',
+        ],
+      ],
+    },
+    {
+      type: 'comparison_table',
+      title: '6. Matriks EYD V / PUEBI: Kata Baku Sering Salah & Kaidah Penulisan Rawan Jebakan SKD',
+      headers: [
+        'Kategori Kesalahan Ejaan / Diksi',
+        'Bentuk Baku (Sesuai EYD V & KBBI)',
+        'Bentuk Tidak Baku (Sering Mengecoh)',
+        'Kaidah Pembeda & Tips Anti-Salah',
+      ],
+      rows: [
+        [
+          'Alternasi Vokal (i/e dan u/o)',
+          'antre, apotek, atlet, cendekiawan, ekstrem, hakikat, hierarki, hipotesis, konkret, nasihat, risiko, sistem, teknik, teoretis, trotoar',
+          'antri, apotik, atlit, cendikiawan, ekstrim, hakekat, hirarki, hipotesa, kongkret, nasehat, resiko, sistim, tehnik, teoritis, trotoir',
+          'Kata dasar serapan mengikuti pelafalan asal huruf Latin/Yunani/Arab yang dibakukan KBBI; perhatikan juga kata turunannya: mengantre, mengonkritkan, berisiko, menganalisis (bukan menganalisa).',
+        ],
+        [
+          'Alternasi Konsonan (f/p/v, s/z, k/kh, j/y)',
+          'aktif, aktivitas, efektivitas, produktivitas, asas, ijazah, izin, jenazah, karier, kuitansi, kualitas, kuantitas, jadwal, objek, subjek, zaman, zuhur',
+          'aktip, aktifitas, efektifitas, produktifitas, azas, ijasah, ijin, jenasah, karir, kwitansi, kwalitas, kwantitas, jadual, obyek, subyek, jaman, dzuhur',
+          'Jebakan klasik SKD: kata sifat berakhir -if (aktif, efektif, produktif) ketika diberi akhiran -itas berubah menjadi -ivitas (aktivitas, efektivitas, produktivitas), BUKAN aktifitas!',
+        ],
+        [
+          'Peluluhan Awalan meN- (K-T-S-P)',
+          'memengaruhi, memesona, memopulerkan, mengonsumsi, mengonfirmasi, mengkritik, mempraktikkan, menstabilkan, menyukseskan',
+          'mempengaruhi, mempesona, mempopulerkan, mengkonsumsi, mengkonfirmasi, mengritik, mempraktekkan, menyetabilkan, mensukseskan',
+          'Aturan K-T-S-P: fonem awal k, t, s, p LULUH jika diikuti vokal (pengaruh -> memengaruhi, pesona -> memesona, sukses -> menyukseskan), TETAPI TIDAK LULUH jika berupa gugus konsonan (kritik -> mengkritik, praktik -> mempraktikkan, stabil -> menstabilkan) kecuali kata "kaji -> mengaji/mengkaji" (beda makna) dan "punya -> mempunyai".',
+        ],
+        [
+          'Penulisan Kata Ubah & Kesamping',
+          'mengubah (dasar: ubah), perubahan, mengesampingkan (dasar: ke samping -> kesamping)',
+          'merubah (salah makna: menjadi rubah), merobah, menyampingkan',
+          'Kata dasarnya adalah "ubah", bukan "rubah", sehingga meN- + ubah = mengubah, bukan merubah. Bentuk "mengesampingkan" berasal dari gabungan ke + samping yang mendapat konfiks meN-kan.',
+        ],
+        [
+          'Pelafalan & Huruf H / Gugus Kata Serapan',
+          'ambulans, baterai, bus, cokelat, definisi, diagnosis, ekuivalen, ekstra, elite, formal, foto, frekuensi, gizi, imbau, indra, isap, komplet, lubang, museum, sekadar, serban, silakan, saksama, ubah, utang',
+          'ambulan, batere, bis, coklat, difinisi, diagnosa, ekivalen, extra, elit, formil, photo, frekwensi, giji, himbau, indera, hisap, komplit, lobang, musium, sekedar, sorban, silahkan, seksama, rubah, hutang',
+          'Hafalkan trio jebakan harian: sekadar (bukan sekedar), silakan (bukan silahkan), imbau/isap/utang/embus/andal (tanpa huruf h di depan!).',
+        ],
+        [
+          'Gabungan Kata, Kata Depan & Partikel (pun / per)',
+          'terima kasih, tanggung jawab, bertanda tangan, ditandatangani, kerja sama, bekerja sama, bekerja keras, di mana, ke mana, di rumah, sekalipun (meskipun), apa pun, siapa pun, satu per satu, per 1 Januari, Rp50.000,00',
+          'terimakasih, tanggungjawab, bertandatangan, di tandatangani, kerjasama, bekerjasama, dimana, kemana, dirumah, sekali pun (makna meskipun), apapun, siapapun, satu persatu, Rp. 50.000,-',
+          'Gabungan kata dipisah kecuali mendapat awalan DAN akhiran sekaligus (tanda tangan -> bertanda tangan -> menandatangani). Partikel "pun" selalu dipisah KECUALI 12 kata penghubung baku (adapun, andaipun, ataupun, bagaimanapun, biarpun, kalaupun, kendatipun, maupun, meskipun, sekalipun [bermakna walau], sungguhpun, walaupun). Kata depan di/ke penunjuk tempat dipisah.',
+        ],
+        [
+          'Pasangan Homofon & Beda Makna Sering Tertukar',
+          'sanksi (hukuman) vs sangsi (ragu); acuh (peduli) vs tak acuh (cuek); intensif (giat) vs insentif (bonus); massa (jumlah banyak/fisik) vs masa (waktu); syarat (ketentuan) vs sarat (penuh muatan); sah (resmi) vs syah (raja)',
+          'Penggunaan terbalik dalam kalimat resmi (misalnya: "sangsi pidana", "acuh" diartikan cuek, "masa aksi", "syarat makna")',
+          'Cermati makna leksikal KBBI: "acuh" secara baku berarti PEDULI/mengindahkan ("tidak acuh" = masa bodoh), meski sering disalahartikan publik sebagai cuek.',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {
