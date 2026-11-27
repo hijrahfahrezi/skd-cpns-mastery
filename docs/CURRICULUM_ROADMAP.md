@@ -25,7 +25,7 @@ Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 - [x] `TIU-N07` -> `src/data/tiu/tiu-n07-statistika-peluang.ts` (Rata-Rata Gabungan, Diagram Venn, Permutasi, Kombinasi, Peluang)
 - [x] `TIU-F01` -> `src/data/tiu/tiu-f01-analogi-gambar.ts` (Figural Analogi A:B = C:D via Parametric SVG)
 - [x] `TIU-F02` -> `src/data/tiu/tiu-f02-ketidaksamaan.ts` (Figural Ketidaksamaan / Odd-One-Out Rotasi vs Refleksi via SVG)
-- [ ] `TIU-F03` -> `src/data/tiu/tiu-f03-serial-matriks.ts` (Figural Serial & Matriks 3x3 Overlay/XOR via SVG)
+- [x] `TIU-F03` -> `src/data/tiu/tiu-f03-serial-matriks.ts` (Figural Serial & Matriks 3x3 Overlay/XOR via SVG)
 
 ## C. TKP — Tes Karakteristik Pribadi (Model: Gemini 3.8 Flash | Effort: medium)
 - [x] `TKP-01` -> `src/data/tkp/tkp-01-pelayanan.ts` (Pelayanan Publik — Bedah Skor 1–5)

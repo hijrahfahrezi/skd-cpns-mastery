@@ -18,6 +18,7 @@ import { tiuN06AritmetikaTabel } from './tiu/tiu-n06-aritmetika-tabel';
 import { tiuN07StatistikaPerluang } from './tiu/tiu-n07-statistika-peluang';
 import { tiuF01AnalogiGambar } from './tiu/tiu-f01-analogi-gambar';
 import { tiuF02Ketidaksamaan } from './tiu/tiu-f02-ketidaksamaan';
+import { tiuF03SerialMatriks } from './tiu/tiu-f03-serial-matriks';
 import { tkp01Pelayanan } from './tkp/tkp-01-pelayanan';
 
 export interface CurriculumCatalogItem {
@@ -334,6 +335,7 @@ export const ALL_MODULES: StudyModule[] = [
   tiuN07StatistikaPerluang,
   tiuF01AnalogiGambar,
   tiuF02Ketidaksamaan,
+  tiuF03SerialMatriks,
   tkp01Pelayanan,
 ];
 
