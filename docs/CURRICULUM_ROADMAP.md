@@ -13,7 +13,7 @@ Status: `[x]` Selesai (Gold Standard) | `[ ]` Siap di-generate oleh `agy`
 - [x] `TWK-08` -> `src/data/twk/twk-08-sejarah.ts` (Politik Etis, Pergerakan Nasional, Jepang, Proklamasi, Linggarjati–KMB, Orla/Orba/Reformasi)
 
 ## B. TIU — Tes Intelegensia Umum (Model: Gemini 4 Hydrogen / Claude Sonnet 4.6 | Effort: high)
-- [ ] `TIU-V01` -> `src/data/tiu/tiu-v01-analogi.ts` (Analogi Kata & Analogi Kalimat Sejajar)
+- [x] `TIU-V01` -> `src/data/tiu/tiu-v01-analogi.ts` (Analogi Kata & Analogi Kalimat Sejajar)
 - [ ] `TIU-V02` -> `src/data/tiu/tiu-v02-silogisme.ts` (Logika Proposisi, Implikasi, Kontraposisi, De Morgan, Kuantor)
 - [ ] `TIU-V03` -> `src/data/tiu/tiu-v03-analitis.ts` (Urutan, Posisi Duduk Sejajar/Melingkar, Jadwal, Kombinasi Syarat)
 - [ ] `TIU-N01` -> `src/data/tiu/tiu-n01-berhitung.ts` (Pecahan Istimewa, Persen, Eksponen, Akar, Identitas Aljabar)
