@@ -21,58 +21,21 @@ export const tiuV02Silogisme: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '2. Tabel Kaidah Penarikan Kesimpulan Sah vs Kesesatan Formal',
-      headers: [
-        'Kaidah / Pola Argumen',
-        'Struktur Premis & Simpulan',
-        'Status Validitas & Catatan Penting',
-      ],
+      title: '2. Hukum Logika, Ekuivalensi, Negasi Implikasi & Kuantor',
+      headers: ['Kaidah / Bentuk Logika', 'Notasi Formal & Ekuivalensi / Simpulan', 'Contoh Aplikasi & Jebakan'],
       rows: [
-        [
-          'Modus Ponens',
-          'Premis: $p \\Rightarrow q$, $p$ $\\therefore q$',
-          '**SAH.** Anteseden terpenuhi secara langsung memaksa konsekuen terjadi.',
-        ],
-        [
-          'Modus Tollens',
-          'Premis: $p \\Rightarrow q$, $\\neg q$ $\\therefore \\neg p$',
-          '**SAH.** Konsekuen diingkari memaksa anteseden ikut salah (ekuivalen kontraposisi).',
-        ],
-        [
-          'Silogisme Hipotetis',
-          'Premis: $p \\Rightarrow q$, $q \\Rightarrow r$ $\\therefore p \\Rightarrow r$',
-          '**SAH.** Rantai transitif; juga ekuivalen dengan kontraposisinya $\\neg r \\Rightarrow \\neg p$.',
-        ],
-        [
-          'Silogisme Disjungtif',
-          'Premis: $p \\lor q$, $\\neg p$ $\\therefore q$',
-          '**SAH.** Jika salah satu dari dua pilihan disjungsi salah, pilihan lainnya wajib benar.',
-        ],
-        [
-          'Dilema Konstruktif',
-          'Premis: $(p \\Rightarrow q) \\land (r \\Rightarrow s)$, $p \\lor r$ $\\therefore q \\lor s$',
-          '**SAH.** Pencabangan disjungtif menghasilkan disjungsi konsekuen ($\\lor$), **bukan** konjungsi ($\\land$).',
-        ],
-        [
-          'Negasi Implikasi',
-          'Pernyataan: $\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$',
-          '**EKUIVALEN.** Dibaca: "$p$ terjadi **dan/tetapi** $q$ tidak terjadi".',
-        ],
-        [
-          'Operator Khusus ("Hanya Jika" / "Kecuali")',
-          '"$p$ hanya jika $q$" $\\equiv p \\Rightarrow q$; "$p$ kecuali $q$" $\\equiv \\neg q \\Rightarrow p$',
-          '**HATI-HATI ARAH PANAH.** "Hanya jika $q$" berarti $q$ adalah syarat perlu ($p \\Rightarrow q$), bukan $q \\Rightarrow p$.',
-        ],
-        [
-          'Bikondisional ("Jika dan Hanya Jika")',
-          '$p \\iff q \\equiv (p \\Rightarrow q) \\land (q \\Rightarrow p)$',
-          '**SAH DUA ARAH.** Memvalidasi Ponens, Tollens, Konvers, maupun Invers ($\\neg p \\Rightarrow \\neg q$).',
-        ],
-        [
-          'Kesesatan Konvers & Invers',
-          '$(p \\Rightarrow q, \\ q) \\not\\vdash p$ dan $(p \\Rightarrow q, \\ \\neg p) \\not\\vdash \\neg q$',
-          '**TIDAK SAH.** Wajib pilih opsi "Tidak dapat ditarik kesimpulan".',
-        ],
+        ['Modus Ponens (Sah)', '$(p \\Rightarrow q) \\land p \\implies q$', 'Jika rajin belajar ($p$), lulus SKD ($q$). Budi rajin ($p$). Simpulan: Budi lulus SKD ($q$).'],
+        ['Modus Tollens (Sah)', '$(p \\Rightarrow q) \\land \\neg q \\implies \\neg p$', 'Jika hujan, jalan basah. Jalan TIDAK basah ($\\neg q$). Simpulan: TIDAK hujan ($\\neg p$).'],
+        ['Silogisme Hipotetis (Sah)', '$(p \\Rightarrow q) \\land (q \\Rightarrow r) \\implies (p \\Rightarrow r)$', 'Jika $A$ maka $B$, jika $B$ maka $C \\implies$ Jika $A$ maka $C$ (dan kontraposisinya $\\neg C \\Rightarrow \\neg A$).'],
+        ['Silogisme Disjungtif', '$(p \\lor q) \\land \\neg p \\implies q$', 'Pilih ikut diklat atau mutasi. Tidak ikut diklat $\\implies$ mutasi.'],
+        ['Ekuivalensi Implikasi (Kontraposisi & Disjungsi)', '$p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p \\equiv \\neg p \\lor q$', '"Jika lulus maka syukuran" $\\equiv$ "Jika tidak syukuran maka tidak lulus" $\\equiv$ "Tidak lulus ATAU syukuran".'],
+        ['Negasi Implikasi (Ingkaran "Jika–Maka")', '$\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$', 'Jebakan! Negasi implikasi BUKAN implikasi lagi, melainkan DAN ($p$ terjadi TETAPI $q$ tidak terjadi).'],
+        ['Hukum De Morgan', '$\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$ ; $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$', 'Negasi "dan" berubah menjadi "atau"; negasi "atau" berubah menjadi "dan".'],
+        ['Negasi Kuantor Universal ("Semua")', '$\\neg(\\forall x,\\, P(x)) \\equiv \\exists x,\\, \\neg P(x)$', 'Ingkaran "Semua ASN disiplin" adalah "Ada/Beberapa ASN yang tidak disiplin" (BUKAN "Semua ASN tidak disiplin").'],
+        ['Negasi Kuantor Eksistensial ("Ada/Sebagian")', '$\\neg(\\exists x,\\, P(x)) \\equiv \\forall x,\\, \\neg P(x)$', 'Ingkaran "Beberapa peserta terlambat" adalah "Semua peserta tidak terlambat".'],
+        ['Silogisme Kuantor ($\\text{Semua} + \\text{Sebagian}$)', '$(\\forall x, A \\to B) \\land (\\exists x, C \\land A) \\implies \\exists x, C \\land B$', 'Jika 1 premis memuat "Sebagian/Ada", kesimpulan wajib memuat "Sebagian/Ada/Sementara" (tidak boleh "Semua").'],
+        ['Kesesatan: Affirming Consequent (TIDAK SAH)', '$(p \\Rightarrow q) \\land q \\not\\implies p$', 'Jika hujan, jalan basah. Jalan basah ($q$). TIDAK BISA disimpulkan hujan!'],
+        ['Kesesatan: Denying Antecedent (TIDAK SAH)', '$(p \\Rightarrow q) \\land \\neg p \\not\\implies \\neg q$', 'Jika hujan, jalan basah. Tidak hujan ($\\neg p$). TIDAK BISA disimpulkan jalan tidak basah!'],
       ],
     },
     {
@@ -126,6 +89,7 @@ export const tiuV02Silogisme: StudyModule = {
         'Pada premis pengecualian ("Semua $A$ wajib $B$, kecuali $C$"), ubah menjadi implikasi bersyarat: $\\forall x: (A(x) \\land \\neg C(x)) \\Rightarrow B(x)$. Jika ditemukan $A$ yang tidak mengalami $B$ ($\\neg B$), maka ia pasti termasuk kelompok pengecualian $C$.',
         'Saat menghadapi premis konjungsi di sisi kanan ($p \\Rightarrow (q \\land r)$), pengingkaran terhadap salah satu komponen saja ($\\neg q$ atau $\\neg r$) sudah cukup untuk memicu Modus Tollens terhadap $p$!',
         'Selalu periksa ruang irisan Diagram Euler pada soal kuantor: jika *middle term* tidak pernah dinyatakan "semua" (universal) pada salah satu premis, waspadai kemungkinan irisan kosong ("Tidak dapat ditarik kesimpulan").',
+        'Kata "Sementara", "Sebagian", dan "Ada" dalam TIU bermakna sama: $\\exists$ (minimal 1 anggota, tidak berarti "sebagian lainnya pasti tidak").',
       ],
     },
     {
