@@ -84,6 +84,42 @@ export const tkp02JejaringKerja: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Landasan Regulasi ASN & Kamus Eksekusi Skor 5',
+      headers: [
+        'Regulasi / Kerangka Hukum',
+        'Mandat Kunci pada Aspek Jejaring Kerja',
+        'Pola Kata Kunci Skor 5 & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'UU ASN No. 20/2023 & Core Values BerAKHLAK',
+          'Pilar Kolaboratif (memberi kesempatan berbagai pihak berkontribusi, terbuka bekerja sama menghasilkan nilai tambah, menggerakkan pemanfaatan sumber daya bersama) dan Harmonis (menghargai perbedaan, suka menolong, lingkungan kerja kondusif) dalam ekosistem merit PNS-PPPK.',
+          'Kata kunci: "mengajak berdiskusi konstruktif", "berbagi pengetahuan/templat untuk memberdayakan rekan", "mendahulukan target organisasi di atas ego sektoral", bukan diam mengalah pasif atau bekerja sendirian (Skor 4).',
+        ],
+        [
+          'UU Pelayanan Publik No. 25/2009',
+          'Mengharuskan koordinasi lintas unit/instansi dan integrasi pengelolaan pengaduan agar masyarakat memperoleh layanan tuntas tanpa saling lempar kewenangan antarbagian.',
+          'Kata kunci: "berkoordinasi cepat dengan unit terkait", "menjembatani alur kerja antarbagian demi kelancaran layanan masyarakat", bukan melempar pemohon ke bagian lain tanpa pendampingan.',
+        ],
+        [
+          'UU PDP No. 27/2022 & Perpres SPBE (No. 95/2018)',
+          'Berbagi pakai data dan kolaborasi dokumen elektronik lintas unit/mitra eksternal dalam kerangka SPBE wajib mematuhi hak akses, otorisasi resmi, serta pelindungan data pribadi.',
+          'Kata kunci: "membagikan data valid melalui repositori/kanal resmi instansi", "memastikan izin akses lintas unit sesuai kewenangan", tanpa menyebarkan data sensitif secara bebas.',
+        ],
+        [
+          'PP Disiplin PNS No. 94/2021',
+          'Mengatur kewajiban bekerja sama dengan rekan kerja, menaati perintah kedinasan/izin penugasan atasan yang sah, menjaga rahasia jabatan, serta menjauhi konflik kepentingan dengan mitra.',
+          'Kata kunci: "berkoordinasi singkat dengan atasan langsung sebelum membantu unit lain", "menasihati/menegur rekan secara personal dengan data objektif", "menolak kolusi bersama mitra".',
+        ],
+        [
+          'SKB 11 K/L Penanganan Radikalisme ASN',
+          'Menjaga kohesi tim kerja yang majemuk dari polarisasi, kelompok eksklusif, atau penyebaran pesan provokatif yang merusak kepercayaan internal unit.',
+          'Kata kunci: "merangkul seluruh anggota tim tanpa sekat golongan", "mengajak dialog terbuka secara netral", "meluruskan informasi memecah belah di grup kerja secara santun".',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

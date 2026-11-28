@@ -93,6 +93,42 @@ export const tkp03SosialBudaya: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Landasan Regulasi ASN & Kamus Eksekusi Skor 5',
+      headers: [
+        'Regulasi / Kerangka Hukum',
+        'Mandat Kunci pada Aspek Sosial Budaya',
+        'Pola Kata Kunci Skor 5 & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'UU ASN No. 20/2023 & Core Values BerAKHLAK',
+          'Menegaskan fungsi ASN sebagai Perekat dan Pemersatu Bangsa, dipadukan nilai Harmonis (menghargai setiap orang apa pun latar belakangnya, membangun lingkungan kondusif) dan Adaptif (cepat menyesuaikan diri dengan lingkungan sosial-kultural baru).',
+          'Kata kunci: "proaktif mempelajari sapaan dan tata krama lokal", "berdialog penuh hormat dengan tokoh adat", "mencari titik temu kultural yang inklusif", bukan sekadar toleran pasif menjaga jarak (Skor 4).',
+        ],
+        [
+          'UU Pelayanan Publik No. 25/2009',
+          'Menjamin asas persamaan perlakuan/tidak diskriminatif atas suku, agama, ras, gender, maupun status sosial, serta kewajiban fasilitas/perlakuan khusus bagi kelompok rentan dan penyandang disabilitas.',
+          'Kata kunci: "menyediakan pendampingan bermartabat bagi difabel/lansia", "menggunakan bahasa Indonesia di forum majemuk sekaligus ramah menjelaskan bagi warga lokal".',
+        ],
+        [
+          'PP Disiplin PNS No. 94/2021',
+          'Mewajibkan PNS memelihara persatuan dan kesatuan bangsa, menaati penempatan tugas di seluruh wilayah NKRI, menjaga netralitas dari politik identitas, serta menolak gratifikasi berkedok adat.',
+          'Kata kunci: "tetap mengabdi optimal di daerah penempatan", "menolak pemberian berkedok tradisi secara santun tanpa menyinggung kehormatan warga", "menegur candaan stereotip SARA secara sopan".',
+        ],
+        [
+          'UU PDP No. 27/2022 & Perpres SPBE (No. 95/2018)',
+          'Melindungi data pribadi spesifik (termasuk agama/kepercayaan, kesehatan/disabilitas, maupun data warga adat) serta memastikan akses layanan digital tetap ramah bagi masyarakat wilayah 3T.',
+          'Kata kunci: "menjaga kerahasiaan identitas/keyakinan warga", "membantu warga pedesaan memahami layanan elektronik secara sabar dan tidak merendahkan".',
+        ],
+        [
+          'SKB 11 K/L Penanganan Radikalisme ASN',
+          'Melarang ASN bersikap intoleran, menyebarkan ujaran kebencian SARA, membentuk klik kerja eksklusif berbasis daerah/agama, atau membiarkan gesekan komunal meluas.',
+          'Kata kunci: "memverifikasi fakta lintas pihak", "meredam narasi provokatif SARA dengan pendekatan dialogis-netral", "memberi jeda ibadah yang adil bagi seluruh keyakinan".',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

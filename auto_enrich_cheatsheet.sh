@@ -43,12 +43,6 @@ TSEOF
 }
 
 STAGES=(
-  "CS-01-HUB|Bangun Pusat Cheat Sheet (/cheatsheet) & Integrasi Navigasi"
-  "CS-02-TIU-N12|Integrasi Tabel Pecahan Istimewa Lengkap & Pangkat/Akar ke TIU-N01 & TIU-N02"
-  "CS-03-TIU-N37|Integrasi Matriks Rumus Pintas Numerik ke TIU-N03 s.d. TIU-N07"
-  "CS-04-TIU-VF|Integrasi Tabel Ekuivalensi Logika, Matriks Analitis & Transformasi SVG ke TIU-V01..V03 & TIU-F01..F03"
-  "CS-05-TWK-14|Integrasi Daftar Undang-Undang, 45 Butir Pancasila & Pilar Kebangsaan ke TWK-01 s.d. TWK-04"
-  "CS-06-TWK-58|Integrasi Matriks Lengkap Pasal UUD 1945, 4x Amandemen, UU Kebahasaan & Sejarah ke TWK-05 s.d. TWK-08"
   "CS-07-TKP-16|Integrasi Matriks Regulasi ASN (UU ASN 20/2023, BerAKHLAK, UU PDP, SKB 11 K/L) & Kamus Skor 5 ke TKP-01 s.d. TKP-06"
 )
 

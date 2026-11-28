@@ -80,6 +80,42 @@ export const tkp01Pelayanan: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Landasan Regulasi ASN & Kamus Eksekusi Skor 5',
+      headers: [
+        'Regulasi / Kerangka Hukum',
+        'Mandat Kunci pada Aspek Pelayanan Publik',
+        'Pola Kata Kunci Skor 5 & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'UU Pelayanan Publik No. 25/2009',
+          'Menetapkan 12 asas pelayanan publik (kepentingan umum, kepastian hukum, kesamaan hak, tidak diskriminatif, keterbukaan, akuntabilitas, fasilitas & perlakuan khusus kelompok rentan, ketepatan waktu, kecepatan/kemudahan/keterjangkauan) serta kewajiban Standar & Maklumat Pelayanan.',
+          'Kata kunci: "memprioritaskan lansia/disabilitas/ibu hamil sesuai ketentuan", "menjelaskan syarat secara transparan & solutif", "tetap berpedoman pada SOP tanpa jalur cepat ilegal".',
+        ],
+        [
+          'UU ASN No. 20/2023 & Core Values BerAKHLAK',
+          'Nilai Berorientasi Pelayanan ("memahami & memenuhi kebutuhan masyarakat; ramah, cekatan, solutif, dan dapat diandalkan; melakukan perbaikan tiada henti") dengan employer branding "Bangga Melayani Bangsa" dan kesetaraan peran PNS-PPPK.',
+          'Kata kunci: "segera menenangkan & mendengarkan keluhan dengan empati", "memberikan alternatif solusi konkret hingga tuntas", bukan sekadar meminta maaf lalu menyuruh membaca papan pengumuman (Skor 4).',
+        ],
+        [
+          'UU PDP No. 27/2022 & Perpres SPBE (No. 95/2018)',
+          'Digitalisasi layanan publik terpadu (SPBE) wajib melindungi Data Pribadi Umum & Spesifik pemohon dengan prinsip minimalisasi data, otorisasi sah, serta pencegahan kebocoran dokumen kependudukan/perizinan.',
+          'Kata kunci: "memandu pemohon memakai kanal daring resmi", "menjaga kerahasiaan berkas/NIK warga dengan tidak memproses lewat akun atau pesan pribadi", "menyiapkan pencatatan manual saat sistem gangguan".',
+        ],
+        [
+          'PP Disiplin PNS No. 94/2021',
+          'Mewajibkan pelayanan tanpa pungli, suap, maupun gratifikasi, melarang penyalahgunaan wewenang/diskriminasi relasi, serta menegakkan kepatuhan jam kerja dan tanggung jawab layanan.',
+          'Kata kunci: "menolak imbalan/pemberian secara santun sambil mengedukasi layanan gratis", "mengatur jam istirahat bergantian agar loket tetap melayani antrean mendesak".',
+        ],
+        [
+          'SKB 11 K/L Penanganan Radikalisme ASN',
+          'Menjamin pelayanan publik tetap inklusif, netral, dan bebas diskriminasi SARA maupun sentimen ideologis terhadap seluruh warga negara yang berhak menerima layanan.',
+          'Kata kunci: "tetap melayani setiap warga secara setara dan tenang", "meredam provokasi atau ujaran kebencian di ruang tunggu secara persuasif-faktual tanpa terpancing emosi".',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

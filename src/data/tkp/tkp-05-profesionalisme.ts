@@ -89,6 +89,42 @@ export const tkp05Profesionalisme: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Landasan Regulasi ASN & Kamus Eksekusi Skor 5',
+      headers: [
+        'Regulasi / Kerangka Hukum',
+        'Mandat Kunci pada Aspek Profesionalisme',
+        'Pola Kata Kunci Skor 5 & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'PP Disiplin PNS No. 94/2021',
+          'Mengatur kewajiban menaati jam kerja, menolak titip absen, menolak gratifikasi/suap/konflik kepentingan, serta sanksi bertingkat: Ringan (lisan/tertulis/tidak puas), Sedang (potong tukin 25% selama 6/9/12 bulan), hingga Berat (turun/bebas jabatan hingga pemberhentian jika bolos 28 hari kumulatif atau 10 hari kerja berturut-turut).',
+          'Kata kunci: "menolak titip presensi & mengarahkan izin resmi ke atasan", "menolak bingkisan/uang secara santun dengan edukasi layanan bebas imbalan", "melapor ke UPG jika barang ditinggalkan".',
+        ],
+        [
+          'UU ASN No. 20/2023 & Core Values BerAKHLAK',
+          'Menegakkan Sistem Merit (objektif berbasis kualifikasi, kompetensi, dan kinerja), netralitas ASN, serta nilai Akuntabel (jujur, cermat, berintegritas tinggi), Kompeten (pengembangan diri), dan Loyal.',
+          'Kata kunci: "menuntaskan tugas dinas mendesak terlebih dahulu sebelum acara pribadi", "mengakui kekeliruan data secara jujur & mengirim revisi tervalidasi", bukan memperbaiki diam-diam tanpa melapor (Skor 4).',
+        ],
+        [
+          'UU Pelayanan Publik No. 25/2009',
+          'Menekankan asas keprofesionalan, kepastian hukum, ketepatan waktu, dan akuntabilitas dalam mengeksekusi tugas jabatan meski menghadapi intervensi relasi, atasan, maupun tekanan tenggat.',
+          'Kata kunci: "menolak meloloskan berkas cacat syarat secara santun berbasis aturan", "memberikan panduan perbaikan syarat agar dapat diajukan kembali secara sah".',
+        ],
+        [
+          'UU PDP No. 27/2022 & Perpres SPBE (No. 95/2018)',
+          'Menuntut kecermatan, akurasi, dan integritas jejak audit (audit trail) dalam pengelolaan data elektronik, pelaporan kinerja, serta larangan manipulasi data atau kebocoran dokumen dinas.',
+          'Kata kunci: "memvalidasi keakuratan data sebelum dikirim", "menjaga integritas dokumen elektronik dan kerahasiaan informasi jabatan dari pihak tidak berwenang".',
+        ],
+        [
+          'SKB 11 K/L Penanganan Radikalisme ASN',
+          'Menjaga profesionalisme dan netralitas aparatur negara dari pengaruh ideologi ekstrem, politik praktis, maupun keberpihakan golongan dalam pengambilan keputusan jabatan.',
+          'Kata kunci: "bekerja objektif berbasis fakta dan regulasi tanpa dipengaruhi sentimen golongan", "menjunjung sumpah setia ASN pada Pancasila, UUD 1945, dan NKRI".',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

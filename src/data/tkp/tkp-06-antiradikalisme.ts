@@ -89,6 +89,42 @@ export const tkp06Antiradikalisme: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Landasan Regulasi ASN & Kamus Eksekusi Skor 5',
+      headers: [
+        'Regulasi / Kerangka Hukum',
+        'Mandat Kunci pada Aspek Anti Radikalisme',
+        'Pola Kata Kunci Skor 5 & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'SKB 11 K/L Penanganan Radikalisme ASN',
+          'Mengatur deteksi dini, pencegahan, dan penanganan ASN yang menyebarkan ujaran kebencian terhadap Pancasila/UUD 1945/NKRI/Bhinneka, konten provokasi SARA, atau terafiliasi organisasi terlarang, dengan jalur pelaporan berjenjang ke pimpinan/Satgas atau portal aduanasn.id.',
+          'Kata kunci: "tabayyun & edukasi moderat secara santun", "mengamankan bukti awal tanpa memicu kepanikan", "melaporkan secara berjenjang ke pimpinan/kanal resmi", bukan keluar grup diam-diam atau membuang bukti tanpa melapor (Skor 4).',
+        ],
+        [
+          'UU ASN No. 20/2023 & Core Values BerAKHLAK',
+          'Mewajibkan ASN setia dan taat sepenuhnya pada Pancasila, UUD NRI 1945, NKRI, dan pemerintah sah, serta mengamalkan nilai Loyal (memegang teguh ideologi negara & menjaga nama baik instansi) dan Harmonis.',
+          'Kata kunci: "menolak ajakan kajian anti-Pancasila secara santun namun tegas berbasis konsensus NKRI", "membangun dialog keluarga/rekan dengan rujukan kebangsaan moderat".',
+        ],
+        [
+          'PP Disiplin PNS No. 94/2021',
+          'Mewajibkan PNS menghormati simbol negara dan tata upacara resmi, menjaga persatuan bangsa, serta memproses pelanggaran disiplin ideologis melalui mekanisme pembinaan resmi pimpinan (anti main hakim sendiri).',
+          'Kata kunci: "mengklarifikasi secara pribadi dan santun setelah upacara selesai", "meneruskan temuan pelanggaran untuk pembinaan berjenjang", tanpa mempermalukan di depan umum.',
+        ],
+        [
+          'UU PDP No. 27/2022 & Perpres SPBE (No. 95/2018)',
+          'Menegaskan etika ruang digital ASN: melarang penyebaran disinformasi provokatif di grup/medsos serta melindungi data pribadi terduga agar tidak disebarkan secara liar (doxing) ke media sosial publik.',
+          'Kata kunci: "saring sebelum sharing dengan verifikasi fakta resmi", "tidak mengunggah tangkapan layar kasus internal ke media sosial pribadi", "melaporkan via jalur pengawasan resmi".',
+        ],
+        [
+          'UU Pelayanan Publik No. 25/2009',
+          'Menjamin setiap pemohon layanan diperlakukan adil tanpa diskriminasi serta mewajibkan petugas loket tetap profesional dan mampu meredam hasutan antipemerintah di ruang pelayanan.',
+          'Kata kunci: "tetap melayani pemohon secara tenang sesuai SOP", "meredam provokasi di ruang tunggu dengan penjelasan faktual agar antrean tetap kondusif".',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {

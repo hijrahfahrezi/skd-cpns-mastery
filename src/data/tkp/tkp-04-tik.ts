@@ -93,6 +93,42 @@ export const tkp04Tik: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '4. Landasan Regulasi ASN & Kamus Eksekusi Skor 5',
+      headers: [
+        'Regulasi / Kerangka Hukum',
+        'Mandat Kunci pada Aspek TIK',
+        'Pola Kata Kunci Skor 5 & Anti-Jebakan',
+      ],
+      rows: [
+        [
+          'UU PDP No. 27/2022 & Perpres SPBE (No. 95/2018)',
+          'SPBE menuntut transformasi birokrasi berbasis elektronik (e-Office, TTE tersertifikasi, integrasi data), sementara UU PDP memisahkan Data Pribadi Umum vs Spesifik, mewajibkan dasar pemrosesan sah, pembatasan akses, dan notifikasi kebocoran maksimal 3 x 24 jam.',
+          'Kata kunci: "menolak berbagi password/OTP/PIN TTE secara santun sambil memberi alternatif akses resmi", "segera membatasi akses tautan bocor & melapor audit ke TI/atasan", "mengedukasi verifikasi QR TTE".',
+        ],
+        [
+          'UU ASN No. 20/2023 & Core Values BerAKHLAK',
+          'Mengamanatkan digitalisasi manajemen ASN serta nilai Adaptif (terus berinovasi dan antusias menggerakkan perubahan teknologi), Kompeten (terus belajar), dan Akuntabel dalam pengelolaan aset digital.',
+          'Kata kunci: "mempelajari panduan sistem baru lebih awal", "membimbing rekan senior langkah demi langkah hingga mandiri", bukan sekadar mengambil alih tugas rekan atau menyuruh baca sendiri (Skor 4).',
+        ],
+        [
+          'PP Disiplin PNS No. 94/2021',
+          'Menuntut tanggung jawab atas kerahasiaan data/dokumen kedinasan, larangan memakai perangkat lunak bajakan atau perangkat asing berisiko malware, serta kepatuhan etika komunikasi digital ASN.',
+          'Kata kunci: "tidak mengunggah dokumen rahasia negara ke AI publik/cloud pribadi", "memakai aplikasi berlisensi resmi", "mendokumentasikan galat aplikasi untuk laporan perbaikan ke tim IT".',
+        ],
+        [
+          'UU Pelayanan Publik No. 25/2009',
+          'Mendorong pemanfaatan teknologi informasi untuk mempercepat, mempermudah, dan menstandarkan keterbukaan layanan publik dengan tetap mendampingi warga yang kurang melek digital.',
+          'Kata kunci: "merancang templat/otomasi aman lalu melatih tim", "membantu warga mengisi formulir digital tanpa diskriminasi", "menyiapkan skema cadangan saat sistem error".',
+        ],
+        [
+          'SKB 11 K/L Penanganan Radikalisme ASN',
+          'Mengatur etika bermedia sosial dan ruang percakapan digital ASN: melarang penyebaran hoaks, tautan phishing/provokatif, serta ujaran kebencian yang mengganggu netralitas dan keutuhan NKRI.',
+          'Kata kunci: "saring sebelum sharing dengan verifikasi sumber resmi", "menghentikan penyebaran pesan berantai tak terverifikasi di grup dinas secara santun & edukatif".',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {
