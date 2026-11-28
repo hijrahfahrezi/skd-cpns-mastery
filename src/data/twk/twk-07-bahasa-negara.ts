@@ -236,6 +236,43 @@ export const twk07BahasaNegara: StudyModule = {
         ],
       ],
     },
+    {
+      type: 'comparison_table',
+      title: '7. Katalog Undang-Undang & Regulasi Langganan TWK',
+      headers: ['Regulasi / UU', 'Substansi & Ketentuan Wajib Hafal', 'Poin Kunci / Jebakan Soal'],
+      rows: [
+        [
+          'UU No. 24 Tahun 2009',
+          'Bendera (Merah Putih rasio $2:3$, ukuran lapangan $200\\times 300\\text{ cm}$, ruangan $100\\times 150\\text{ cm}$, mobil $30\\times 45\\text{ cm}$, meja $10\\times 15\\text{ cm}$), Bahasa Indonesia (wajib dalam perjanjian, rambu, nama gedung, karya ilmiah), Lambang Negara (Garuda Pancasila, 17 bulu sayap, 8 ekor, 19 pangkal ekor, 45 leher), Lagu Kebangsaan Indonesia Raya (ciptaan W.R. Supratman, 3 stanza).',
+          'Bendera setengah tiang dinaikkan penuh dulu lalu diturunkan ke tengah; saat menurunkan, dinaikkan penuh dulu baru diturunkan. Saat lagu kebangsaan berkumandang wajib berdiri tegak sikap sempurna.',
+        ],
+        [
+          'UU No. 3 Tahun 2002',
+          'Pertahanan Negara: menganut sistem pertahanan semesta (**Sishankamrata**) yang melibatkan seluruh warga negara, wilayah, dan sumber daya nasional secara dini, terpadu, terarah, dan berlanjut. Terdiri dari **Komponen Utama** (TNI), **Komponen Cadangan**, dan **Komponen Pendukung**.',
+          'TNI = pertahanan negara (ancaman militer & bersenjata); Polri = keamanan & ketertiban masyarakat (harkamtibmas & penegakan hukum).',
+        ],
+        [
+          'UU No. 23 Tahun 2019',
+          'Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara (PSDN): mengatur Bela Negara (Pasal 6–7: pendidikan kewarganegaraan, pelatihan dasar kemiliteran wajib, pengabdian prajurit TNI, pengabdian sesuai profesi), pembentukan **Komcad** (sukarela, usia 18–35 tahun, masa latsarmil 3 bulan), Komduk, serta mobilisasi/demobilisasi.',
+          'Jebakan: keikutsertaan dalam Komcad bersifat **sukarela** (bukan wajib militer bagi seluruh rakyat), sedangkan Bela Negara adalah hak sekaligus kewajiban seluruh WNI.',
+        ],
+        [
+          'UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001',
+          'Pemberantasan Tindak Pidana Korupsi (Tipikor): mengelompokkan **30 bentuk tindak pidana korupsi** menjadi **7 kategori utama** (kerugian keuangan negara, suap-menyuap, penggelapan dalam jabatan, pemerasan, perbuatan curang, benturan kepentingan dalam pengadaan, dan gratifikasi).',
+          'Gratifikasi (Pasal 12B) dianggap suap bila berhubungan dengan jabatan dan berlawanan dengan kewajiban, KECUALI penerima melapor ke KPK paling lambat **30 hari kerja** sejak diterima!',
+        ],
+        [
+          'UU No. 23 Tahun 2014',
+          'Pemerintahan Daerah: membagi urusan pemerintahan menjadi **Absolut** (6 urusan mutlak pusat: Politik luar negeri, Pertahanan, Keamanan, Yustisi, Moneter & fiskal nasional, Agama), **Konkuren** (Wajib Pelayanan Dasar, Wajib Non-Dasar, dan Pilihan), dan **Pemerintahan Umum** (kewenangan Presiden di daerah).',
+          'Jebakan hafalan 6 Urusan Absolut: jembatan keledai **PO-PER-KA-YUS-MON-A** (Politik LN, Pertahanan, Keamanan, Yustisi, Moneter/Fiskal, Agama). Pendidikan & Kesehatan masuk Urusan Konkuren Wajib Pelayanan Dasar!',
+        ],
+        [
+          'UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022',
+          'Pembentukan Peraturan Perundang-undangan: **Pasal 2** menegaskan Pancasila sebagai sumber segala sumber hukum negara. **Pasal 7 ayat (1)** menetapkan hierarki: (1) UUD NRI 1945, (2) Ketetapan MPR, (3) UU / Perppu, (4) Peraturan Pemerintah (PP), (5) Peraturan Presiden (Perpres), (6) Perda Provinsi, (7) Perda Kabupaten/Kota.',
+          'Asas *Lex Superior Derogat Legi Inferiori* (peraturan lebih tinggi mengalahkan yang lebih rendah). Perpres sejajar? Tidak—Perpres di atas Perda Provinsi!',
+        ],
+      ],
+    },
   ],
   microDrills: [
     {
