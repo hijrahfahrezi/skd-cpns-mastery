@@ -11,17 +11,17 @@ export const tiuF02Ketidaksamaan: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Konsep Fondasional Invarian: Rotasi Murni vs Refleksi (Kiralitas)',
+      title: '1. Konsep Dasar: Rotasi (Putaran) vs Refleksi (Pencerminan)',
       fundamentalConcept:
-        'Soal Ketidaksamaan Gambar (*Odd-One-Out*) menyajikan lima panel $A, B, C, D, E$ di mana **empat gambar merupakan anggota kelas ekuivalensi yang sama** di bawah suatu transformasi atau invarian $I(G) = k$, sedangkan **satu gambar melanggar invarian tersebut**. Pada kasus paling sering di SKD CPNS—yaitu membedakan **rotasi 2D murni** ($\\det(R) = +1$, mempertahankan orientasi kiri-kanan) dari **refleksi/pencerminan** ($\\det(M) = -1$, membalik orientasi kiri-kanan)—keempat gambar yang setara dapat diimpitkan hanya dengan memutar kertas di bidang datar, sementara gambar anomali **tidak mungkin diimpitkan tanpa membalik kertas (kiralitas berlawanan)**.',
+        'Soal Ketidaksamaan Gambar menampilkan lima pilihan $A, B, C, D, E$. **Empat gambar memiliki sifat tetap yang sama** ($I(G) = k$), sedangkan **satu gambar menyalahi sifat tersebut**. Kasus yang paling sering keluar di SKD CPNS adalah membedakan **rotasi 2D (putaran datar)** dengan **refleksi (pencerminan)**. Pada rotasi ($\\det(R) = +1$), susunan kiri dan kanan tetap sama sehingga keempat gambar bisa disamakan posisinya hanya dengan diputar. Sebaliknya, pada pencerminan ($\\det(M) = -1$), posisi kiri dan kanan saling tertukar sehingga gambar **tidak bisa disamakan tanpa dibalik**.',
       fastTrick:
-        'Gunakan **Metode Putar Kepala (Aturan Kiri-Kanan)**: bayangkan diri Anda berdiri tepat di pusat bangun utama dan menghadap ke arah kepala/puncak bangun tersebut (misal ujung panah atau puncak segitiga). Cek apakah penanda kecil berada di sisi **kanan** atau **kiri** Anda. Semua hasil rotasi memiliki sisi penanda yang sama; hanya hasil pencerminan yang berpindah sisi.',
+        'Gunakan **Cara Cek Arah Hadap (Kiri-Kanan)**: tentukan arah dari pangkal ke ujung kepala bangun utama (misalnya ujung panah atau puncak segitiga). Setelah itu, cek apakah tanda kecil berada di sebelah **kanan** atau **kiri** arah hadap tersebut. Semua gambar hasil putaran memiliki letak tanda di sisi yang sama, sedangkan gambar hasil pencerminan pasti berpindah ke sisi lawannya.',
       commonTrap:
-        'Peserta sering terkecoh oleh **rotasi miring ($45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ$)** dan langsung memilih gambar miring sebagai anomali, padahal keempat gambar sebenarnya hanya diputar pada sudut berbeda dan gambar yang dicerminkan justru tampil dalam posisi tegak ($0^\\circ$ atau $180^\\circ$).',
+        'Peserta sering langsung memilih **gambar yang posisinya miring ($45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ$)** sebagai jawaban berbeda. Padahal, keempat gambar yang sama justru diputar ke sudut miring, sedangkan gambar hasil pencerminan sering ditampilkan dalam posisi tegak ($0^\\circ$ atau $180^\\circ$).',
     },
     {
       type: 'comparison_table',
-      title: '2. Taksonomi 6 Sumber Anomali Ketidaksamaan Gambar SKD',
+      title: '2. Enam Penyebab Gambar Berbeda di Soal SKD',
       headers: ['Arketipe Anomali', 'Invarian pada 4 Gambar Benar', 'Ciri Pelanggaran pada 1 Gambar Anomali'],
       rows: [
         [
@@ -58,24 +58,24 @@ export const tiuF02Ketidaksamaan: StudyModule = {
     },
     {
       type: 'summary',
-      title: '3. Protokol Pindai Cepat 15 Detik (Eliminasi Berjenjang)',
+      title: '3. Langkah Cek Cepat 15 Detik (Dari yang Paling Mudah)',
       content:
-        'Agar tidak kehabisan waktu memutar objek di kepala pada soal yang ternyata hanya menguji atribut kuantitatif, lakukan pemindaian berurutan dari parameter termurah secara kognitif hingga yang membutuhkan visualisasi spasial.',
+        'Jangan langsung membayangkan putaran gambar di awal karena cara itu memakan waktu. Periksa gambar secara berurutan mulai dari ciri jumlah yang paling cepat dilihat hingga pengecekan arah hadap.',
       keyPoints: [
-        'Langkah 1 — Hitung Kuantitatif (3 detik): Cek jumlah elemen, jumlah sisi poligon ($n$), jumlah titik hitam/putih, serta jenis arsiran/isian (`none`, `solid`, `gray`, `striped`).',
-        'Langkah 2 — Cek Relasi Internal (5 detik): Periksa hubungan antar-elemen dalam satu panel (selisih sisi luar-dalam, sudut antar panah, di dalam vs di luar irisan, atau posisi sudut vs sisi datar).',
-        'Langkah 3 — Uji Kiralitas Putar Kepala (7 detik): Jika semua jumlah dan bentuk identik, tentukan satu vektor acuan (ekor $\\to$ kepala) dan periksa apakah elemen pendamping berada di sisi kanan atau kiri vektor tersebut.',
+        '**Langkah 1 — Hitung Jumlah & Corak (3 detik)**: Cek jumlah bagian gambar, jumlah sisi segi banyak ($n$), jumlah titik hitam atau putih, serta corak isinya (kosong, hitam penuh, abu-abu, atau garis miring).',
+        '**Langkah 2 — Cek Hubungan Bagian Dalam (5 detik)**: Periksa hubungan antarbagian di satu kotak, seperti selisih sisi bangun luar dan dalam, sudut antara dua panah, letak titik di dalam atau luar irisan, serta posisi tanda di sudut atau tengah sisi datar.',
+        '**Langkah 3 — Cek Arah Hadap Kiri-Kanan (7 detik)**: Jika jumlah dan bentuk semua gambar sama persis, tentukan satu garis arah acuan (pangkal $\\to$ ujung). Lalu cek apakah bagian pendamping berada di sebelah kanan atau kiri garis arah tersebut.',
       ],
     },
     {
       type: 'formula_derivation',
-      title: '4. Uji Vektor Acuan & Urutan Siklis pada Konfigurasi Banyak Elemen',
+      title: '4. Cara Cek Arah Putar untuk Gambar dengan Banyak Bagian',
       fundamentalConcept:
-        'Jika sebuah panel tidak memiliki panah atau segitiga tunggal yang jelas, melainkan tersusun atas 3 elemen berbeda $P, Q, R$ yang membentuk segitiga atau huruf L, keekuivalenan rotasi ditentukan oleh **orientasi siklis** ($P \\to Q \\to R$ searah jarum jam vs berlawanan jarum jam). Secara matematis, tanda determinan matriks posisi relatif $\\det([\\vec{PQ}, \\vec{PR}])$ invarian di bawah seluruh rotasi $R(\\theta) \\in SO(2)$, namun berubah tanda di bawah pencerminan.',
+        'Jika kotak gambar tidak memiliki panah atau segitiga yang jelas, perhatikan susunan 3 bagian berbeda $P, Q, R$ yang membentuk pola segitiga atau huruf L. Kesamaan hasil putaran ditentukan oleh **urutan arah putarnya** ($P \\to Q \\to R$ searah jarum jam atau berlawanan jarum jam). Secara hitungan, tanda nilai penentu $\\det([\\vec{PQ}, \\vec{PR}])$ selalu tetap untuk semua putaran $R(\\theta) \\in SO(2)$, tetapi tandanya berubah menjadi berlawanan saat gambar dicerminkan.',
       fastTrick:
-        'Tarik panah imajiner dari elemen $P \\to Q \\to R$ lalu ikuti lintasan terpendeknya: apakah berputar seperti jarum jam (**CW**) atau melawan jarum jam (**CCW**)? Pada 4 opsi arah putarnya identik, sedangkan 1 opsi pasti terbalik arah.',
+        'Tarik garis urutan dari bagian $P \\to Q \\to R$ lewat jalur terdekatnya. Lihat arah putarnya, apakah **searah jarum jam (CW)** atau **berlawanan arah jarum jam (CCW)**. Pada 4 pilihan jawaban, arah putarnya selalu sama, sedangkan pada 1 pilihan arahnya terbalik.',
       commonTrap:
-        'Jangan hanya menghafal posisi mutlak ("lingkaran selalu di atas") karena rotasi $90^\\circ$ atau $180^\\circ$ pasti memindahkan lingkaran ke samping atau ke bawah. Yang wajib dipertahankan oleh rotasi adalah **urutan relatif antar-elemen**, bukan koordinat absolutnya.',
+        'Jangan hanya menghafal letak di layar (misalnya "lingkaran selalu di atas"), karena putaran $90^\\circ$ atau $180^\\circ$ pasti menggeser lingkaran ke samping atau ke bawah. Yang selalu tetap saat gambar diputar adalah **urutan letak antarbagiannya**, bukan letak atas-bawahnya di layar.',
     },
     {
       type: 'comparison_table',
@@ -93,7 +93,7 @@ export const tiuF02Ketidaksamaan: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '6. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      title: '6. Ringkasan Hafalan Cepat & Cara Cek Pilihan dalam 15 Detik',
       headers: [
         'Fase Pindai (Target Waktu)',
         'Parameter SVG yang Diaudit',
