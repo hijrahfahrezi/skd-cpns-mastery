@@ -11,43 +11,43 @@ export const twk04Pancasila: StudyModule = {
   blueprint: [
     {
       type: 'timeline',
-      title: '1. Kronologi Perumusan & Pengesahan Pancasila (Mei–Agustus 1945)',
+      title: '1. Urutan Sejarah Perumusan & Pengesahan Pancasila (Mei–Agustus 1945)',
       events: [
         {
           date: '29 Mei 1945',
           title: 'Sidang BPUPKI I Hari Pertama — Usulan Moh. Yamin',
           significance:
-            'Moh. Yamin menyampaikan 5 asas secara lisan (Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat) serta melampirkan naskah tertulis yang berbeda susunannya.',
+            'Pada sidang pertama **BPUPKI** (Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia), Moh. Yamin mengusulkan 5 dasar negara secara lisan: Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, dan Kesejahteraan Rakyat. Ia juga melampirkan naskah tertulis dengan susunan yang berbeda.',
         },
         {
           date: '31 Mei 1945',
-          title: 'Sidang BPUPKI I Hari Ketiga — Teori Negara Integralistik Soepomo',
+          title: 'Sidang BPUPKI I Hari Ketiga — Negara Integralistik Usulan Soepomo',
           significance:
-            'Prof. Dr. Soepomo menguraikan konsep negara integralistik (persatuan antara pimpinan dan rakyat) dan mengusulkan 5 dasar: Persatuan, Kekeluargaan, Keseimbangan Lahir dan Batin, Musyawarah, dan Keadilan Rakyat.',
+            'Prof. Dr. Soepomo menjelaskan paham **negara integralistik**, yaitu negara yang menyatukan pemimpin dan seluruh rakyat dalam suasana kekeluargaan tanpa memihak satu golongan saja. Ia mengusulkan 5 dasar: Persatuan, Kekeluargaan, Keseimbangan Lahir dan Batin, Musyawarah, dan Keadilan Rakyat.',
         },
         {
           date: '1 Juni 1945',
-          title: 'Pidato Ir. Soekarno — Lahirnya Istilah "Pancasila"',
+          title: 'Pidato Ir. Soekarno — Usulan Nama "Pancasila"',
           significance:
-            'Soekarno mengusulkan 5 prinsip (Kebangsaan Indonesia, Internasionalisme/Perikemanusiaan, Mufakat/Demokrasi, Kesejahteraan Sosial, Ketuhanan yang Berkebudayaan), serta menawarkan pemerasan menjadi Trisila dan Ekasila (Gotong Royong).',
+            'Ir. Soekarno mengusulkan 5 dasar negara yang ia beri nama **Pancasila**: Kebangsaan Indonesia, Internasionalisme atau Perikemanusiaan, Mufakat atau Demokrasi, Kesejahteraan Sosial, dan Ketuhanan yang Berkebudayaan. Ia juga menjelaskan bahwa 5 sila itu bisa diringkas (istilah Soekarno: "diperas") menjadi **Trisila** (Sosio-Nasionalisme, Sosio-Demokrasi, Ketuhanan) dan diringkas lagi menjadi **Ekasila** (1 sila), yaitu **Gotong Royong**.',
         },
         {
           date: '22 Juni 1945',
-          title: 'Panitia Sembilan Merumuskan Piagam Jakarta (Jakarta Charter)',
+          title: 'Panitia Sembilan Menyusun Piagam Jakarta (Jakarta Charter)',
           significance:
-            'Kompromi antara golongan kebangsaan dan golongan Islam menghasilkan rancangan Pembukaan UUD dengan sila pertama berbunyi: "Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya".',
+            '**Panitia Sembilan** mencapai kesepakatan antara kelompok kebangsaan dan kelompok Islam. Mereka menyusun rancangan Pembukaan UUD dengan sila pertama berbunyi: "Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya".',
         },
         {
           date: '18 Agustus 1945',
-          title: 'Sidang PPKI I — Pengesahan Rumusan Final Pancasila',
+          title: 'Sidang PPKI I — Pengesahan Rumusan Resmi Pancasila',
           significance:
-            'Demi menjaga persatuan Indonesia bagian timur setelah mendapat masukan dari opsir Kaigun Jepang, Moh. Hatta bersama Ki Bagus Hadikusumo, Wahid Hasyim, Kasman Singodimedjo, dan Teuku Moh. Hasan menyepakati perubahan sila pertama menjadi "Ketuhanan Yang Maha Esa".',
+            'Sidang pertama **PPKI** (Panitia Persiapan Kemerdekaan Indonesia) mengesahkan rumusan resmi Pancasila. Sebelum sidang, perwira **Kaigun** (Angkatan Laut Jepang) menyampaikan keberatan warga Indonesia bagian timur atas 7 kata di sila pertama. Demi menjaga persatuan bangsa, Moh. Hatta bersama Ki Bagus Hadikusumo, Wahid Hasyim, Kasman Singodimedjo, dan Teuku Moh. Hasan sepakat mengubah sila pertama menjadi **"Ketuhanan Yang Maha Esa"**.',
         },
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Komparasi Evolusi Rumusan Dasar Negara',
+      title: '2. Perbandingan Perubahan Rumusan Dasar Negara',
       headers: [
         'Sila',
         'Soekarno (1 Juni 1945)',
@@ -91,15 +91,15 @@ export const twk04Pancasila: StudyModule = {
       type: 'summary',
       title: '3. Kedudukan Pancasila & Tiga Dimensi Ideologi Terbuka',
       content:
-        'Dalam ujian SKD, peserta sering diuji mengenai fungsi konseptual Pancasila baik sebagai norma hukum tertinggi maupun sebagai ideologi yang adaptif terhadap perkembangan zaman.',
+        'Soal SKD sering menguji dua peran utama Pancasila: sebagai dasar hukum tertinggi negara dan sebagai **ideologi terbuka** (paham negara yang nilai intinya tetap, tetapi aturannya bisa menyesuaikan perkembangan zaman).',
       keyPoints: [
-        'Philosophische Grondslag (Dasar Falsafah Negara): Pancasila menjadi fundamen tempat berdirinya negara serta dasar dalam menyusun undang-undang dan kebijakan publik.',
-        'Weltanschauung (Pandangan Hidup Bangsa): Pancasila menjadi pedoman perilaku, moralitas, dan penuntun pemecahan masalah warga negara dalam kehidupan sehari-hari.',
-        'Staatsfundamentalnorm (Pokok Kaidah Negara yang Fundamental — Hans Nawiasky): Kedudukan Pancasila dalam Pembukaan UUD 1945 bersifat tetap, tidak dapat diubah oleh lembaga mana pun termasuk MPR, dan menjadi sumber dari segala sumber hukum negara (Pasal 2 UU No. 12 Tahun 2011).',
-        '3 Tingkat Nilai Ideologi Terbuka: (1) Nilai Dasar (5 sila yang tetap/universal), (2) Nilai Instrumental (penjabaran dalam UUD 1945, Tap MPR, UU), dan (3) Nilai Praksis (implementasi nyata dalam kehidupan sehari-hari yang dinamis).',
-        '3 Dimensi Ideologi Terbuka (Dr. Alfian): Dimensi Realitas (nilai berakar dari budaya nyata masyarakat Indonesia), Dimensi Idealitas (memberi cita-cita dan harapan masa depan yang lebih baik), dan Dimensi Fleksibilitas (keluwesan menerima pemikiran baru tanpa kehilangan jati diri).',
-        'Jebakan Klasik Sila 2 vs Sila 5: Memberi bantuan korban bencana alam / empati kemanusiaan = **Sila 2**; Memberi pertolongan modal/pelatihan agar orang lain bisa **mandiri** atau mengantre tertib demi hak orang lain / tidak bergaya hidup mewah = **Sila 5**.',
-        'Jebakan Klasik Sila 2 vs Sila 3: Bekerja sama dengan bangsa lain (kesetaraan antarumat manusia) = **Sila 2**; Memelihara ketertiban dunia (pasukan perdamaian Garuda) & bangga produk dalam negeri = **Sila 3**.',
+        '**Philosophische Grondslag** (Dasar Falsafah Negara): Artinya Pancasila menjadi dasar dalam mendirikan negara, menyusun undang-undang, dan membuat kebijakan pemerintah.',
+        '**Weltanschauung** (Pandangan Hidup Bangsa): Artinya Pancasila menjadi pegangan sikap, ukuran baik-buruk, dan pedoman warga saat menyelesaikan masalah sehari-hari.',
+        '**Staatsfundamentalnorm** (Pokok Kaidah Negara yang Mendasar — teori Hans Nawiasky): Artinya Pancasila dalam Pembukaan UUD 1945 adalah aturan paling dasar yang bersifat tetap. Lembaga mana pun termasuk MPR tidak boleh mengubahnya. Sesuai **Pasal 2 UU No. 12 Tahun 2011**, Pancasila menjadi **sumber dari segala sumber hukum negara**, sehingga semua aturan di Indonesia wajib sejalan dengan Pancasila.',
+        '**3 Tingkatan Nilai Ideologi Terbuka**: (1) **Nilai Dasar** adalah 5 sila Pancasila yang nilainya tetap dan berlaku untuk semua orang; (2) **Nilai Instrumental** adalah aturan tertulis penjabaran 5 sila (seperti UUD 1945, Tap MPR, dan undang-undang) yang bisa disesuaikan dengan kebutuhan zaman; (3) **Nilai Praksis** adalah penerapan nyatanya dalam perilaku warga sehari-hari.',
+        '**3 Dimensi Ideologi Terbuka** (tiga ciri utama menurut Dr. Alfian): (1) **Dimensi Realitas**, artinya nilai Pancasila berasal dari kebiasaan dan budaya nyata masyarakat Indonesia; (2) **Dimensi Idealitas**, artinya Pancasila memberi tujuan dan harapan masa depan yang lebih baik; (3) **Dimensi Fleksibilitas**, artinya Pancasila mudah menerima pemikiran baru yang baik tanpa mengubah nilai intinya.',
+        '**Cara Membedakan Sila 2 vs Sila 5**: Memberi bantuan korban bencana, donor darah, atau menolong karena peduli pada sesama manusia = **Sila 2**. Memberi bantuan modal/pelatihan agar orang lain bisa **mandiri**, tertib mengantre demi menghormati hak orang lain, atau tidak hidup boros dan mewah = **Sila 5**.',
+        '**Cara Membedakan Sila 2 vs Sila 3**: Menghormati dan bekerja sama dengan negara lain atas dasar persamaan derajat manusia = **Sila 2**. Ikut menjaga ketertiban dunia (seperti pasukan perdamaian Garuda) serta cinta dan bangga memakai produk buatan dalam negeri = **Sila 3**.',
       ],
     },
     {
@@ -136,7 +136,7 @@ export const twk04Pancasila: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Lambang Perisai Garuda Pancasila & Filosofi Makna Sila 1–5 (UU No. 24/2009 & PP No. 66/1951)',
+      title: '5. Lambang Perisai Garuda Pancasila & Arti Sila 1–5 (UU No. 24/2009 & PP No. 66/1951)',
       headers: [
         'Sila / Atribut Garuda',
         'Lambang Perisai & Filosofi Makna (UU No. 24/2009 & PP No. 66/1951)',
