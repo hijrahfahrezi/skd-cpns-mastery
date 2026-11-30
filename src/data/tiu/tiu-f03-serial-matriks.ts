@@ -11,27 +11,27 @@ export const tiuF03SerialMatriks: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Konsep Fondasional Deret Serial Figural ($G_n = T_n(G_{n-1})$)',
+      title: '1. Konsep Dasar Deret Serial Figural ($G_n = T_n(G_{n-1})$)',
       fundamentalConcept:
-        'Soal **Serial Figural** ($P_1 \\to P_2 \\to P_3 \\to \\dots \\to ?$) memodelkan evolusi objek visual sebagai sistem diskret di mana setiap panel $P_k$ merupakan fungsi transformasi dari panel sebelumnya. Berbeda dengan analogi tunggal ($A : B = C : D$), serial mengharuskan Anda membaca **laju perubahan** antar-langkah: apakah sudut rotasi konstan ($\\Delta\\theta_k = c$) atau bertingkat aritmetis ($\\Delta\\theta_k = k \\cdot d$, misal $+45^\\circ, +90^\\circ, +135^\\circ$), apakah posisi berpindah sepanjang lintasan siklis modulo $N$, serta apakah dua elemen bergerak pada arah yang berlawanan (CW vs CCW).',
+        'Soal **Serial Figural** (deret gambar berurutan: $P_1 \\to P_2 \\to P_3 \\to \\dots \\to ?$) berisi gambar yang berubah dari satu kotak ke kotak berikutnya. Setiap kotak $P_k$ adalah hasil perubahan ($T_n$) dari kotak sebelumnya ($G_{n-1}$). Berbeda dari soal analogi tunggal ($A : B = C : D$), soal serial menuntut Anda membaca **besar perubahan** di setiap langkah. Periksa tiga hal ini: (1) apakah sudut putarnya **tetap** ($\\Delta\\theta_k = c$) atau **bertambah teratur** ($\\Delta\\theta_k = k \\cdot d$, misalnya $+45^\\circ, +90^\\circ, +135^\\circ$); (2) apakah posisi benda bergeser pada jalur memutar yang berulang setiap $N$ langkah; dan (3) apakah ada dua bagian gambar yang bergerak ke **arah berlawanan**, yaitu searah jarum jam (**CW**) dan berlawanan arah jarum jam (**CCW**).',
       fastTrick:
-        'Gunakan **Metode Dekomposisi Lacak-Satu-Elemen**: jangan memproses seluruh panel sekaligus. Isolasi **satu komponen paling mencolok** (misal arah panah utama atau posisi titik), ekstrapolasikan ke panel `?`, coret 2–3 opsi yang tidak memenuhi, lalu baru verifikasi komponen kedua dan ketiga.',
+        'Gunakan cara **Pecah dan Lacak Satu Bagian**: jangan melihat semua isi kotak sekaligus. Pilih **satu bagian yang paling mudah dilihat** (misalnya arah panah utama atau letak titik). Teruskan polanya sampai kotak `?`, lalu coret 2–3 pilihan jawaban yang salah. Setelah itu, baru periksa bagian kedua dan ketiga untuk memastikan jawaban.',
       commonTrap:
-        'Jebakan paling umum adalah mengasumsikan selisih sudut atau jarak selalu konstan hanya dari melihat $P_1 \\to P_2$. Selalu hitung selisih $P_2 \\to P_3$ (dan $P_3 \\to P_4$ bila tersedia) untuk memastikan polanya **konstan**, **bertingkat**, atau **berselang-seling (alternasi)**.',
+        'Kesalahan yang paling sering terjadi adalah langsung menganggap selisih sudut atau jarak selalu tetap hanya dari melihat $P_1 \\to P_2$. Selalu hitung selisih $P_2 \\to P_3$ (dan $P_3 \\to P_4$ jika ada) untuk memastikan polanya **tetap**, **bertambah teratur**, atau **berselang-seling**.',
     },
     {
       type: 'formula_derivation',
-      title: '2. Aljabar Matriks 3×3: Operator Overlay, Irisan, XOR, & Hukum Sudoku',
+      title: '2. Aturan Kotak Matriks 3×3: Overlay, Irisan, XOR, & Aturan Sudoku',
       fundamentalConcept:
-        'Matriks figural $3\\times 3$ berisi sembilan sel $M_{i,j}$ ($1 \\le i,j \\le 3$) dengan sel pojok kanan bawah $M_{3,3}$ kosong (`?`). Hubungan antar-kolom pada setiap baris (atau antar-baris pada setiap kolom) umumnya tunduk pada salah satu dari empat hukum matematis:\n1. **Overlay / Gabungan ($A \\cup B$):** $M_{i,3}$ memuat seluruh elemen dari $M_{i,1}$ dan $M_{i,2}$.\n2. **Intersection / Irisan ($A \\cap B$):** $M_{i,3}$ hanya mempertahankan elemen yang muncul di **keduanya**.\n3. **XOR / Selisih Simetris ($A \\oplus B = (A \\cup B) \\setminus (A \\cap B)$):** elemen yang menempati posisi sama di $M_{i,1}$ dan $M_{i,2}$ **saling meniadakan (hilang)**, sedangkan elemen yang hanya muncul sekali tetap bertahan.\n4. **Hukum Sudoku (Distribusi Latin):** setiap baris dan setiap kolom memuat permutasi lengkap dari himpunan 3 atribut (misal 3 bentuk $\\times$ 3 isian $\\times$ 3 orientasi).',
+        'Matriks gambar $3\\times 3$ berisi sembilan kotak $M_{i,j}$ ($1 \\le i,j \\le 3$) dengan kotak pojok kanan bawah $M_{3,3}$ kosong (`?`). Hubungan antarkolom di tiap baris (atau antarbaris di tiap kolom) biasanya mengikuti salah satu dari empat aturan dasar berikut:\n1. **Overlay / Gabungan ($A \\cup B$):** kotak $M_{i,3}$ menggabungkan semua bagian gambar dari $M_{i,1}$ dan $M_{i,2}$.\n2. **Intersection / Irisan ($A \\cap B$):** kotak $M_{i,3}$ hanya menyisakan bagian yang muncul di **kedua** kotak ($M_{i,1}$ dan $M_{i,2}$).\n3. **XOR / Saling Hapus ($A \\oplus B = (A \\cup B) \\setminus (A \\cap B)$):** bagian yang berada di posisi sama pada $M_{i,1}$ dan $M_{i,2}$ **saling menghapus hingga hilang**. Bagian yang hanya muncul di salah satu kotak tetap ada.\n4. **Aturan Sudoku:** setiap baris dan setiap kolom berisi susunan lengkap 3 jenis ciri tanpa ada yang kembar (misalnya 3 bentuk $\\times$ 3 jenis isian $\\times$ 3 arah hadap).',
       fastTrick:
-        'Terapkan **Aturan Verifikasi 2-Baris**: temukan hipotesis operator pada **Baris 1**, **wajib uji ulang pada Baris 2** untuk membedakan Overlay ($\\cup$) dari XOR ($\\oplus$), baru eksekusi pada **Baris 3**.',
+        'Gunakan **Aturan Cek Ulang 2 Baris**: temukan dugaan aturan di **Baris 1**, lalu **wajib uji lagi di Baris 2** untuk memastikan aturannya **Overlay** ($\\cup$) atau **XOR** ($\\oplus$). Setelah pasti cocok, baru terapkan aturan itu di **Baris 3**.',
       commonTrap:
-        'Jika pada Baris 1 kebetulan tidak ada elemen yang menempati koordinat identik antara Kolom 1 dan Kolom 2, maka hasil Overlay ($A \\cup B$) dan XOR ($A \\oplus B$) tampak persis sama! Peserta yang melewatkan pengecekan Baris 2 sering terjebak memilih hasil Overlay pada Baris 3 padahal elemen bertumpuk seharusnya hilang karena XOR.',
+        'Jika di Baris 1 kebetulan tidak ada bagian yang berada di posisi sama antara Kolom 1 dan Kolom 2, hasil **Overlay** ($A \\cup B$) dan **XOR** ($A \\oplus B$) tampak sama persis. Peserta yang melewatkan pengecekan Baris 2 sering salah memilih hasil gabungan (Overlay) di Baris 3, padahal bagian yang bertumpuk seharusnya hilang karena aturan XOR.',
     },
     {
       type: 'comparison_table',
-      title: '3. Matriks 6 Arketipe Pola Serial & Matriks 3×3 SKD',
+      title: '3. Daftar 6 Pola Utama Serial Gambar & Matriks 3×3 SKD',
       headers: ['Arketipe Pola', 'Mekanisme Matematis', 'Sinyal Deteksi Cepat'],
       rows: [
         [
@@ -68,19 +68,19 @@ export const tiuF03SerialMatriks: StudyModule = {
     },
     {
       type: 'summary',
-      title: '4. Protokol Eksekusi 20 Detik pada Soal Figural Serial & Matriks',
+      title: '4. Cara Cepat 20 Detik Mengerjakan Soal Serial Gambar & Matriks 3×3',
       content:
-        'Pada tes CAT SKD, soal serial dan matriks 3×3 sering menghabiskan waktu jika seluruh elemen dianalisis serentak. Ikuti urutan prioritas pemindaian berikut untuk memaksimalkan kecepatan dan akurasi.',
+        'Saat tes CAT SKD, soal deret gambar dan matriks $3\\times 3$ sering menyita waktu jika semua bagian dilihat bersamaan. Ikuti urutan langkah berikut agar lebih cepat dan tepat memilih jawaban.',
       keyPoints: [
-        'Langkah 1 (0–5 detik) — Klasifikasi Arketipe: Pada serial, cek apakah atribut berubah secara kuantitatif ($+1$ sisi/titik) atau spasial (rotasi/geser sudut). Pada matriks 3×3, cek cepat apakah tiap baris berisi 3 bentuk berbeda (Hukum Sudoku) atau kombinasi slot posisi (Overlay/Intersection/XOR).',
-        'Langkah 2 (5–13 detik) — Kunci 1 Parameter & Eliminasi: Pilih parameter paling kontras (misal warna isian `solid` vs `none` atau arah kepala panah), tentukan nilainya di `?`, lalu coret opsi pengecoh.',
-        'Langkah 3 (13–20 detik) — Verifikasi Silang: Pada matriks 3×3, selalu cocokkan aturan yang ditemukan dengan baris lain maupun kolom (banyak matriks SKD konsisten secara baris sekaligus kolom) sebelum mengklik jawaban.',
-        'Pada Matriks $3 \\times 3$, jika setiap baris memuat 3 bentuk, 3 warna, dan 3 jumlah yang tepat muncul sekali masing-masing, gunakan aturan **Sudoku/Latin Square** untuk menebak sel `?` dalam $<10$ detik.',
+        '**Langkah 1 (0–5 detik) — Kenali Jenis Polanya:** Pada soal serial, cek apakah gambar berubah dari segi jumlah ($+1$ sisi atau titik) atau berubah letak (berputar atau pindah sudut). Pada matriks $3\\times 3$, cek cepat apakah tiap baris punya 3 bentuk berbeda (aturan **Sudoku**) atau menggabungkan posisi gambar (**Overlay**, **Intersection/Irisan**, atau **XOR**).',
+        '**Langkah 2 (5–13 detik) — Pilih 1 Ciri Lalu Coret Jawaban Salah:** Ambil satu ciri yang paling jelas terlihat (misalnya warna isi hitam penuh `solid` vs putih polos `none`, atau arah kepala panah). Tentukan hasil ciri itu di kotak `?`, lalu langsung coret pilihan jawaban yang tidak cocok.',
+        '**Langkah 3 (13–20 detik) — Cek Ulang Baris dan Kolom:** Pada matriks $3\\times 3$, selalu cocokkan aturan yang ditemukan ke baris lain maupun kolom lain sebelum memilih jawaban. Banyak soal matriks SKD berlaku sama untuk arah baris sekaligus kolom.',
+        '**Trik Cepat Sudoku ($<10$ detik):** Pada matriks $3 \\times 3$, jika setiap baris berisi 3 bentuk, 3 warna, dan 3 jumlah yang masing-masing hanya muncul satu kali, pakai aturan **Sudoku / Latin Square** (cari ciri yang belum muncul) untuk menentukan kotak `?` dalam waktu kurang dari 10 detik.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '5. Matriks Penalaran Analitis & Transformasi Figural',
+      title: '5. Ringkasan Penalaran Analitis & Perubahan Gambar (Figural)',
       headers: ['Tipe Soal', 'Aturan / Strategi Inti', 'Ciri & Jebakan Umum'],
       rows: [
         ['Urutan Linear (Antrean/Ranking)', 'Gunakan tanda `>` atau slot bernomor $1\\dots n$; kunci dulu syarat mutlak (ujung/tengah/berjarak tepat).', 'Jangan mengasumsikan "A di depan B" berarti tepat di sebelahnya kecuali ada kata "tepat/langsung".'],
@@ -94,7 +94,7 @@ export const tiuF03SerialMatriks: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '6. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      title: '6. Ringkasan Hafalan Cepat & Cara Coret Jawaban 15 Detik',
       headers: [
         'Tipe Soal SVG',
         'Aturan / Operator Matematis Kunci',
