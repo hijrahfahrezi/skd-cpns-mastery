@@ -11,13 +11,13 @@ export const tiuV02Silogisme: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Fondasi Logika Proposisi: Implikasi, Kontraposisi, & Hukum De Morgan',
+      title: '1. Dasar Logika Proposisi (Kalimat Pernyataan): Implikasi, Kontraposisi, & Hukum De Morgan',
       fundamentalConcept:
-        'Dalam logika proposisi, implikasi $p \\Rightarrow q$ ("Jika $p$, maka $q$") bernilai **salah hanya ketika** anteseden $p$ benar dan konsekuen $q$ salah. Dari tabel kebenaran tersebut lahir dua ekuivalensi mutlak: (1) **Kontraposisi** $p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p$; dan (2) **Ekuivalensi Disjungtif** $p \\Rightarrow q \\equiv \\neg p \\lor q$. Akibatnya, ingkaran (negasi) implikasi adalah $\\neg(p \\Rightarrow q) \\equiv \\neg(\\neg p \\lor q) \\equiv p \\land \\neg q$ (bukan implikasi lagi, melainkan konjungsi!). Untuk pernyataan majemuk beroperator $\\land$ dan $\\lor$, berlaku **Hukum De Morgan**: $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$ serta $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$.',
+        'Dalam logika **proposisi** (kalimat pernyataan yang bernilai benar atau salah), **implikasi** $p \\Rightarrow q$ ("Jika $p$, maka $q$") hanya bernilai **salah** saat syarat depan ($p$) benar tetapi akibat belakang ($q$) salah. Ada dua bentuk yang nilainya selalu **sama (ekuivalen)** dengan $p \\Rightarrow q$. Pertama, **Kontraposisi** (tukar posisi lalu beri kata "tidak"): $p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p$. Kedua, **Bentuk "Atau" (Disjungsi)**: $p \\Rightarrow q \\equiv \\neg p \\lor q$. Akibatnya, **ingkaran (negasi)** dari $p \\Rightarrow q$ adalah $\\neg(p \\Rightarrow q) \\equiv \\neg(\\neg p \\lor q) \\equiv p \\land \\neg q$. Hasilnya bukan kalimat "jika–maka" lagi, melainkan gabungan **"dan"** ($p$ terjadi, tetapi $q$ tidak terjadi). Untuk kalimat gabungan yang memakai tanda **dan** ($\\land$) atau **atau** ($\\lor$), pakai **Hukum De Morgan** (aturan membalik tanda saat diingkari): $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$ dan $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$.',
       fastTrick:
-        'Gunakan **Protokol 3 Langkah Simbolisasi**: (1) Ubah seluruh premis ke panah implikasi ($p \\Rightarrow q$); jika muncul bentuk disjungsi $p \\lor q$, langsung konversi menjadi $\\neg p \\Rightarrow q$ atau $\\neg q \\Rightarrow p$; (2) Rangkai rantai panah berurutan $p \\Rightarrow q \\Rightarrow r$; (3) Saat mengeksekusi **Modus Tollens** dari belakang ($\\neg r$), balikkan arah panah dan negasikan seluruh suku sekaligus menerapkan Hukum De Morgan.',
+        'Gunakan **3 Langkah Mengubah Kalimat ke Simbol** berikut. (1) Ubah semua **premis** (kalimat pernyataan dasar) ke bentuk panah $p \\Rightarrow q$. Jika ada kalimat "atau" ($p \\lor q$), langsung ubah menjadi $\\neg p \\Rightarrow q$ atau $\\neg q \\Rightarrow p$. (2) Susun urutan panah yang terhubung berurutan, misalnya $p \\Rightarrow q \\Rightarrow r$. (3) Saat memakai **Modus Tollens** (menarik kesimpulan mundur dari fakta akibat yang tidak terjadi, $\\neg r$), balik arah panah. Setelah itu, beri tanda tidak ($\\neg$) pada semua bagian dan balik tanda "dan"/"atau" sesuai **Hukum De Morgan**.',
       commonTrap:
-        'Tiga kesesatan logika paling sering menjebak peserta SKD: (1) **Kesesatan Konvers** ($p \\Rightarrow q$ dan $q$ disimpulkan $p$); (2) **Kesesatan Invers** ($p \\Rightarrow q$ dan $\\neg p$ disimpulkan $\\neg q$); (3) **Salah Mengingkari Implikasi**, yakni menjawab negasi $p \\Rightarrow q$ dengan $\\neg p \\Rightarrow \\neg q$ atau lupa mengubah $\\land$ menjadi $\\lor$ (atau sebaliknya) saat menerapkan Hukum De Morgan.',
+        'Tiga kesalahan ini paling sering membuat peserta SKD salah memilih jawaban. (1) **Kesesatan Konvers** (salah membalik urutan): dari aturan $p \\Rightarrow q$ dan fakta $q$, langsung menyimpulkan $p$. (2) **Kesesatan Invers** (salah menegasi langsung): dari aturan $p \\Rightarrow q$ dan fakta $\\neg p$, langsung menyimpulkan $\\neg q$. (3) **Salah Mengingkari Implikasi**: menjawab ingkaran $p \\Rightarrow q$ dengan $\\neg p \\Rightarrow \\neg q$, atau lupa mengubah tanda **dan** ($\\land$) menjadi **atau** ($\\lor$) dan sebaliknya saat memakai **Hukum De Morgan**.',
     },
     {
       type: 'comparison_table',
@@ -81,20 +81,20 @@ export const tiuV02Silogisme: StudyModule = {
     },
     {
       type: 'summary',
-      title: '4. Protokol Eksekusi Soal HOTS Silogisme 3 Premis & Pengecualian',
+      title: '4. Langkah Mengerjakan Soal HOTS Silogisme 3 Premis & Pengecualian',
       content:
-        'Pada soal SKD kategori HOTS, premis sering disamarkan dengan kalimat panjang beroperator ganda, pengecualian ("kecuali"), atau tiga premis yang tidak disusun berurutan. Terapkan checklist eksekusi berikut agar kebal jebakan:',
+        'Pada soal SKD tingkat lanjut (**HOTS**), **premis** (kalimat pernyataan dasar) sering ditulis panjang dengan lebih dari satu kata hubung, kata pengecualian ("kecuali"), atau tiga premis yang urutannya diacak. Ikuti daftar langkah berikut agar tidak salah memilih jawaban:',
       keyPoints: [
-        'Terjemahkan konjungsi sebab-syarat secara presisi: "jika / apabila / asalkan / bila" menandai anteseden ($\\to$ di kiri panah), sedangkan "hanya jika / syarat mutlak" menandai konsekuen ($\\to$ di kanan panah).',
-        'Pada premis pengecualian ("Semua $A$ wajib $B$, kecuali $C$"), ubah menjadi implikasi bersyarat: $\\forall x: (A(x) \\land \\neg C(x)) \\Rightarrow B(x)$. Jika ditemukan $A$ yang tidak mengalami $B$ ($\\neg B$), maka ia pasti termasuk kelompok pengecualian $C$.',
-        'Saat menghadapi premis konjungsi di sisi kanan ($p \\Rightarrow (q \\land r)$), pengingkaran terhadap salah satu komponen saja ($\\neg q$ atau $\\neg r$) sudah cukup untuk memicu Modus Tollens terhadap $p$!',
-        'Selalu periksa ruang irisan Diagram Euler pada soal kuantor: jika *middle term* tidak pernah dinyatakan "semua" (universal) pada salah satu premis, waspadai kemungkinan irisan kosong ("Tidak dapat ditarik kesimpulan").',
-        'Kata "Sementara", "Sebagian", dan "Ada" dalam TIU bermakna sama: $\\exists$ (minimal 1 anggota, tidak berarti "sebagian lainnya pasti tidak").',
+        'Ubah kata hubung syarat dengan tepat. Kata **"jika"**, **"apabila"**, **"asalkan"**, dan **"bila"** menandai bagian syarat ($\\to$ letakkan di **kiri panah**). Kata **"hanya jika"** dan **"syarat mutlak"** menandai bagian akibat ($\\to$ letakkan di **kanan panah**).',
+        'Untuk premis pengecualian ("Semua $A$ wajib $B$, kecuali $C$"), ubah ke bentuk syarat: $\\forall x: (A(x) \\land \\neg C(x)) \\Rightarrow B(x)$ (anggota $A$ yang bukan $C$ pasti mengalami $B$). Jika ada $A$ yang tidak mengalami $B$ ($\\neg B$), maka ia pasti masuk kelompok pengecualian $C$.',
+        'Jika sisi kanan panah berisi dua akibat dengan kata **dan** ($p \\Rightarrow (q \\land r)$), cukup satu bagian saja yang tidak terjadi ($\\neg q$ atau $\\neg r$). Fakta itu sudah cukup untuk memakai **Modus Tollens** dan menyimpulkan $\\neg p$.',
+        'Selalu periksa **Diagram Euler** (diagram lingkaran kelompok) pada soal **kuantor** (kata jumlah seperti **semua** atau **sebagian**). Jika kata penghubung yang sama di dua premis tidak pernah memakai kata **"semua"** (universal), kedua kelompok bisa jadi tidak bertemu. Jika begitu, jawabannya **"Tidak dapat ditarik kesimpulan"**.',
+        'Kata **"Sementara"**, **"Sebagian"**, dan **"Ada"** dalam soal TIU punya arti yang sama, yaitu $\\exists$ (**minimal 1 anggota**). Kata-kata ini tidak berarti sebagian lainnya pasti tidak ikut.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      title: '5. Ringkasan Hafalan Cepat & Cara Mencoret Jawaban Salah dalam 15 Detik',
       headers: [
         'Hukum Logika / Pola Kuantor',
         'Rumus Ekuivalensi & Simpulan Sah',
