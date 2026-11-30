@@ -11,21 +11,21 @@ export const tkp01Pelayanan: StudyModule = {
   blueprint: [
     {
       type: 'summary',
-      title: '1. Hakikat & Indikator Resmi Aspek Pelayanan Publik (PermenPAN-RB)',
+      title: '1. Pengertian & Ciri Utama Aspek Pelayanan Publik (PermenPAN-RB)',
       content:
-        'Aspek Pelayanan Publik mengukur kemampuan menampilkan perilaku keramahtamahan dalam bekerja yang efektif agar bisa memenuhi kebutuhan dan kepuasan orang lain sesuai dengan tugas dan wewenang yang dimiliki.',
+        'Aspek Pelayanan Publik menilai sikap ramah dan cara kerja yang sigap dalam melayani orang lain. Tujuannya agar kebutuhan dan kepuasan warga terpenuhi dengan baik, tetap sesuai tugas dan wewenang yang Anda miliki.',
       keyPoints: [
-        'Responsif & Solutif: Segera merespons kebutuhan masyarakat dengan solusi konkret, bukan sekadar melempar tanggung jawab ke bagian lain.',
-        'Keadilan & Non-Diskriminasi: Melayani semua warga tanpa membedakan status sosial, relasi pribadi, suku, maupun agama, dengan tetap memprioritaskan kelompok rentan sesuai aturan (lansia, ibu hamil, disabilitas).',
-        'Kepatuhan SOP di Atas Jalan Pintas: Keramahan tidak boleh melanggar hukum/prosedur. Menolak suap/percepatan ilegal secara santun sambil menjelaskan prosedur resmi selalu bernilai 5.',
-        'Empati & Pengendalian Emosi: Menghadapi masyarakat yang marah atau gagap teknologi dengan kepala dingin, mendengar aktif, dan memberikan pendampingan bertahap.',
-        'Pada semua soal TKP, aturan emasnya: **Jangan pernah menabrak SOP demi "cepat" atau "kasihan"**, tetapi berikan solusi alternatif yang tetap **memudahkan warga/rekan secara legal dan proaktif**.',
-        'Formula Cepat Kalibrasi TKP: **Skor 5 = Proaktif + Solusi Tuntas + Sesuai SOP + Merangkul/Memberdayakan Orang Lain**. Jika opsi hanya pasif ("diam/menunggu"), menghakimi ("memarahi"), atau melempar tanggung jawab secara halus ("suruh baca sendiri"), skornya turun ke 4 atau 3.',
+        '**Cepat Tanggap & Memberi Jalan Keluar:** Segera tanggapi kebutuhan warga dengan tindakan nyata. Jangan hanya menyuruh mereka mengurus ke bagian lain tanpa bantuan yang jelas.',
+        '**Adil & Tidak Membeda-bedakan:** Layani semua warga secara setara tanpa melihat kedudukan, hubungan pribadi, suku, atau agama. Tetap dahulukan **kelompok rentan** sesuai aturan resmi, yaitu lansia, ibu hamil, dan penyandang disabilitas.',
+        '**Patuh SOP di Atas Cara Tidak Resmi:** Sikap ramah tidak boleh melanggar hukum atau **SOP** (aturan kerja resmi). Pilihan yang **menolak suap atau percepatan tidak sah dengan sopan** sambil menjelaskan alur resmi selalu mendapat **skor 5**.',
+        '**Peduli & Sabar Menghadapi Warga:** Saat berhadapan dengan warga yang marah atau belum paham memakai aplikasi digital, tetaplah tenang. Dengarkan keluhannya dengan sungguh-sungguh, lalu bantu dan pandu langkah demi langkah.',
+        '**Aturan Utama Soal TKP:** **Jangan pernah melanggar SOP** hanya karena ingin cepat atau merasa kasihan. Berikan cara lain yang tetap **sah menurut aturan** dan **langsung membantu memudahkan warga atau rekan kerja**.',
+        '**Rumus Cepat Memilih Skor 5:** **Skor 5 = Inisiatif Membantu + Masalah Selesai Tuntas + Sesuai SOP + Mengajak atau Membimbing Orang Lain**. Jika pilihan jawaban hanya diam menunggu, menyalahkan, atau menyuruh warga membaca dan mengurus sendiri, nilainya turun ke **skor 4 atau 3**.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Matriks Kalibrasi Skor 5 vs Pengecoh Skor 4',
+      title: '2. Perbandingan Jawaban Skor 5 dan Jebakan Skor 4',
       headers: ['Situasi Dilema', 'Ciri Opsi Skor 5 (Optimal)', 'Ciri Opsi Skor 4 (Pengecoh Terkuat)'],
       rows: [
         [
@@ -52,7 +52,7 @@ export const tkp01Pelayanan: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Peta Spektrum Perilaku Pelayanan Publik (Skor 5 hingga Skor 1)',
+      title: '3. Urutan Sikap Pelayanan Publik dari Skor 5 sampai Skor 1',
       headers: ['Skor', 'Karakteristik Sikap & Tindakan', 'Indikator Kalimat Kunci'],
       rows: [
         [
@@ -84,7 +84,7 @@ export const tkp01Pelayanan: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '4. Katalog Regulasi ASN, BerAKHLAK, PDP, Disiplin PNS & SKB Radikalisme',
+      title: '4. Daftar Aturan ASN, BerAKHLAK, PDP, Disiplin PNS & SKB Radikalisme',
       headers: ['Regulasi / Kerangka', 'Poin Inti & Ketentuan Teknis', 'Implikasi Pilihan Skor 5 di TKP'],
       rows: [
         [
@@ -121,7 +121,7 @@ export const tkp01Pelayanan: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Kamus Skor 5 vs Jebakan Skor 4 pada 6 Aspek TKP',
+      title: '5. Panduan Skor 5 dan Jebakan Skor 4 pada 6 Aspek TKP',
       headers: ['Aspek TKP', 'Pola Jawaban SKOR 5 (Optimal & Tuntas)', 'Jebakan SKOR 4 (Tampak Baik tapi Kurang Lengkap)'],
       rows: [
         [
