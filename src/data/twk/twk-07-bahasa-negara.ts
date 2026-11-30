@@ -11,49 +11,49 @@ export const twk07BahasaNegara: StudyModule = {
   blueprint: [
     {
       type: 'timeline',
-      title: '1. Kronologi Sejarah, Kodifikasi Ejaan & Regulasi Bahasa Indonesia',
+      title: '1. Urutan Sejarah, Aturan Ejaan, dan Undang-Undang Bahasa Indonesia',
       events: [
         {
           date: '28 Oktober 1928',
           title: 'Ikrar Sumpah Pemuda: Bahasa Persatuan',
           significance:
-            'Putusan Kerapatan Pemuda-Pemuda Indonesia butir ketiga mengikrarkan: "Menjunjung bahasa persatuan, bahasa Indonesia." Ini menjadi momentum sosiologis pengangkatan bahasa Melayu dialek Riau sebagai bahasa persatuan di atas ratusan bahasa daerah.',
+            'Butir ketiga **Sumpah Pemuda** berbunyi: "Menjunjung bahasa persatuan, bahasa Indonesia." Pada momen ini, **bahasa Melayu Riau** resmi diangkat menjadi bahasa pemersatu di tengah ratusan bahasa daerah di Indonesia.',
         },
         {
           date: '18 Agustus 1945',
-          title: 'Penetapan Konstitusional Bahasa Negara (Pasal 36 UUD 1945)',
+          title: 'Penetapan Bahasa Negara dalam UUD 1945 (Pasal 36)',
           significance:
-            'PPKI mengesahkan UUD 1945 yang dalam Bab XV Pasal 36 menegaskan secara yuridis-formal: "Bahasa Negara ialah Bahasa Indonesia." Status bahasa berubah dari sekadar lingua franca/bahasa perjuangan menjadi bahasa resmi kenegaraan.',
+            '**PPKI** mengesahkan **UUD 1945**. Dalam **Bab XV Pasal 36 UUD 1945** tertulis jelas: "Bahasa Negara ialah Bahasa Indonesia." Artinya, Bahasa Indonesia berubah dari sekadar bahasa pergaulan dan perjuangan menjadi **bahasa resmi negara** yang sah secara hukum.',
         },
         {
           date: '1901 – 1972',
-          title: 'Evolusi Ejaan: van Ophuijsen, Suwandi/Republik, hingga EYD I',
+          title: 'Perubahan Ejaan: van Ophuijsen, Suwandi (Republik), hingga EYD I',
           significance:
-            'Ejaan van Ophuijsen (1901, huruf oe, dj, tj, j) digantikan Ejaan Suwandi/Republik (1947, oe menjadi u, bunyi sentak ditulis k/angka 2 untuk pengulangan), lalu disempurnakan pada 16 Agustus 1972 melalui Keputusan Presiden No. 57 Tahun 1972 menjadi Ejaan Bahasa Indonesia yang Disempurnakan (EYD Edisi I: dj->j, tj->c, j->y, ch->kh).',
+            'Aturan ejaan berubah dalam tiga tahap. Pertama, **Ejaan van Ophuijsen (1901)** memakai huruf **oe**, **dj**, **tj**, dan **j**. Kedua, **Ejaan Suwandi** atau **Ejaan Republik (1947)** mengubah **oe** menjadi **u**, memakai huruf **k** untuk bunyi henti di akhir kata, dan angka **2** untuk kata ulang (misalnya "anak2"). Ketiga, pada **16 Agustus 1972** lewat **Keputusan Presiden No. 57 Tahun 1972**, berlaku **EYD Edisi I** (Ejaan Bahasa Indonesia yang Disempurnakan) yang mengubah **dj** menjadi **j**, **tj** menjadi **c**, **j** menjadi **y**, dan **ch** menjadi **kh**.',
         },
         {
           date: '9 Juli 2009',
-          title: 'Pengundangan UU No. 24 Tahun 2009 tentang Bendera, Bahasa, Lambang Negara, dan Lagu Kebangsaan',
+          title: 'Pengesahan UU No. 24 Tahun 2009 tentang Bendera, Bahasa, Lambang Negara, dan Lagu Kebangsaan',
           significance:
-            'Mengatur kewajiban penggunaan Bahasa Indonesia dalam peraturan perundang-undangan, dokumen resmi negara, pidato resmi presiden/pejabat di dalam maupun luar negeri, forum resmi nasional/internasional di Indonesia, serta perjanjian kerja sama internasional (Pasal 25–45).',
+            '**UU No. 24 Tahun 2009 Pasal 25–45** mengatur kewajiban memakai Bahasa Indonesia. Bahasa Indonesia wajib dipakai dalam peraturan pemerintah, dokumen resmi negara, serta pidato resmi presiden dan pejabat di dalam maupun luar negeri. Aturan ini juga berlaku pada acara resmi di Indonesia dan perjanjian kerja sama dengan pihak luar negeri.',
         },
         {
           date: '30 September 2019',
           title: 'Perpres No. 63 Tahun 2019 tentang Penggunaan Bahasa Indonesia',
           significance:
-            'Merinci petunjuk teknis UU No. 24/2009: kewajiban naskah bahasa Indonesia dalam perjanjian internasional bilateral/multilateral, penamaan bangunan, merek dagang, lembaga, rambu jalan, serta penulisan informasi barang/jasa.',
+            '**Perpres No. 63 Tahun 2019** berisi aturan pelaksanaan dari **UU No. 24 Tahun 2009**. Isinya mewajibkan adanya naskah Bahasa Indonesia dalam perjanjian kerja sama antarnegara (baik dua negara maupun banyak negara). Bahasa Indonesia juga wajib dipakai untuk nama gedung, merek dagang, nama lembaga, rambu jalan, dan keterangan pada barang atau jasa.',
         },
         {
           date: '16 Agustus 2022',
-          title: 'Pemberlakuan Resmi EYD Edisi V (Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022)',
+          title: 'Berlakunya EYD Edisi V (Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022)',
           significance:
-            'Menggantikan PUEBI (2015). Menambahkan monoftong baru "eu", menyempurnakan kaidah penulisan bentuk terikat (termasuk bentuk terikat "maha-" dan terikat asing), penggunaan huruf kapital untuk julukan/nama diri, dan penataan tanda baca.',
+            '**EYD Edisi V** menggantikan **PUEBI (2015)** dan ditetapkan lewat **Keputusan Kepala Badan Bahasa No. 0424/I/BS.00.01/2022**. Pembaruan utamanya adalah penambahan **monoftong** (dua huruf vokal yang dibaca satu bunyi vokal tunggal), yaitu **eu**. Aturan ini juga merapikan cara menulis **bentuk terikat** (kata atau imbuhan yang digabung, termasuk **maha-** dan serapan asing), huruf kapital pada julukan atau nama diri, serta tanda baca.',
         },
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Matriks Komparasi Kaidah Baru EYD Edisi V vs Edisi Sebelumnya',
+      title: '2. Perbandingan Aturan Baru EYD Edisi V dan Edisi Sebelumnya',
       headers: ['Aspek Kaidah', 'Kaidah Edisi Sebelumnya (PUEBI/Lama)', 'Kaidah Resmi EYD Edisi V (Terbaru)', 'Contoh Penerapan Benar'],
       rows: [
         [
@@ -96,21 +96,21 @@ export const twk07BahasaNegara: StudyModule = {
     },
     {
       type: 'summary',
-      title: '3. Prinsip Kalimat Efektif & Struktur Wacana Kebijakan',
+      title: '3. Aturan Kalimat Efektif dan Susunan Bacaan Resmi',
       content:
-        'Soal HOTS Bahasa Negara pada SKD CPNS tidak sekadar menguji hafalan ejaan, melainkan menguji kecermatan gramatikal peserta dalam mendeteksi kecacatan sintaksis pada naskah dinas dan teks kebijakan publik.',
+        'Soal tingkat lanjut (**HOTS**) Bahasa Negara di SKD CPNS tidak hanya menanyakan hafalan ejaan. Soal juga menguji ketelitian peserta dalam menemukan kesalahan susunan kalimat pada surat dinas dan teks aturan pemerintah.',
       keyPoints: [
-        'Kesepadanan Struktur (Subjek & Predikat Eksplisit): Kalimat harus memiliki inti predikatif yang jelas. Jebakan utama SKD adalah meletakkan preposisi/keterangan di depan subjek ("Bagi seluruh pegawai negeri wajib mengisi...", kata "bagi" membuat kalimat kehilangan subjek). Hilangkan preposisi agar kalimat bersubjek sah.',
-        'Keparalelan Bentuk (Kesejajaran Afiksasi): Unsur-unsur rincian dalam kalimat harus menggunakan bentuk gramatikal yang sejenis. Jika rincian pertama berbentuk verba me-kan, maka rincian kedua dan ketiga wajib verba me-kan (bukan nominal pe-an atau verba pasif di-kan).',
-        'Kehematan Kata (Anti-Pleonasme): Tidak boleh ada redundansi kata bersinonim atau makna jamak ganda. Contoh cacat hemat: "para menteri-menteri" (jamak ganda), "agar supaya" (sinonim bertumpuk), "adalah merupakan" (kopula ganda), "hanya... saja" (pembatas ganda).',
-        'Kecermatan Penalaran (Anti-Ambiguitas): Hubungan antarkata harus logis dan tidak taksa (ambigu). Contoh rancu: "Waktu dan tempat kami persilakan" (yang dipersilakan pejabatnya, bukan waktu/tempatnya); "Pencuri sepeda motor yang berjaket hitam itu berhasil ditangkap" (apakah motornya atau pencurinya yang berjaket hitam?).',
-        'Kepaduan Gagasan (Koherensi & Kohesi): Informasi yang disampaikan tidak terpecah-pecah. Hindari menyisipkan kata depan di antara verba transitif dan objeknya ("Menteri membahas tentang anggaran" -> SALAH, kata "tentang" merusak objek langsung; harus "Menteri membahas anggaran").',
-        'Penentuan Ide Pokok Paragraf: Ide pokok terletak pada kalimat utama. Kenali letak kalimat utama: (1) Deduktif: di awal paragraf (umum -> khusus), (2) Induktif: di akhir paragraf ditandai konjungsi kesimpulan (oleh karena itu, dengan demikian, jadi), (3) Campuran: di awal ditegaskan kembali di akhir, (4) Ineratif: di tengah paragraf.',
+        '**Kesepadanan Struktur (Subjek dan Predikat Jelas)**: Kalimat yang benar wajib punya **subjek** (pelaku atau pokok bahasan) dan **predikat** (tindakan atau keadaan) yang jelas. Kesalahan yang sering muncul di soal adalah menaruh **preposisi** (kata depan seperti "bagi", "untuk", "dalam", "kepada") sebelum subjek. Contoh salah: "Bagi seluruh pegawai negeri wajib mengisi..." (kata "bagi" membuat kalimat kehilangan subjek). **Cara perbaikannya**: hapus kata depan tersebut agar subjek kalimat kembali jelas ("Seluruh pegawai negeri wajib mengisi...").',
+        '**Keparalelan Bentuk (Kesamaan Jenis Imbuhan)**: Setiap bagian dalam daftar rincian kalimat harus memakai jenis kata dan imbuhan yang sama. Jika bagian pertama memakai kata kerja aktif **me-kan**, bagian kedua dan seterusnya juga wajib memakai kata kerja **me-kan** (jangan dicampur dengan kata benda **pe-an** atau kata kerja pasif **di-kan**). Contoh salah: "memeriksa, mengidentifikasi, dan pelaporan". **Benar**: "memeriksa, mengidentifikasi, dan melaporkan".',
+        '**Kehematan Kata (Hindari Pleonasme)**: **Pleonasme** adalah pemakaian kata berlebihan yang artinya sama atau diulang tanpa perlu. Jangan memakai dua kata bermakna jamak sekaligus atau dua kata bersinonim secara bersamaan. Contoh yang salah dan boros kata: "para menteri-menteri" (cukup **para menteri** atau **menteri-menteri**), "agar supaya" (pilih salah satu), "adalah merupakan" (pilih salah satu), dan "hanya... saja" (pilih salah satu).',
+        '**Kecermatan Penalaran (Bebas Makna Ganda)**: Kalimat harus masuk akal dan tidak menimbulkan arti ganda (**ambiguitas**). Contoh tidak masuk akal: "Waktu dan tempat kami persilakan" (yang dipersilakan seharusnya orangnya, bukan waktu dan tempatnya). Contoh bermakna ganda: "Pencuri sepeda motor yang berjaket hitam itu berhasil ditangkap" (tidak jelas apakah motornya atau pencurinya yang berjaket hitam).',
+        '**Kepaduan Gagasan (Koherensi dan Kohesi)**: **Koherensi** dan **kohesi** berarti bagian-bagian kalimat saling nyambung dan runtut maknanya. Jangan menyelipkan kata depan di antara kata kerja yang butuh objek langsung (**verba transitif**) dan objeknya. Contoh salah: "Menteri membahas tentang anggaran" (kata "tentang" memutus hubungan kata kerja dengan objeknya). **Benar**: "Menteri membahas anggaran".',
+        '**Cara Menentukan Ide Pokok Paragraf**: Ide pokok selalu ada di dalam **kalimat utama**. Kenali empat letak kalimat utama: (1) **Deduktif**, di awal paragraf (dari hal umum ke penjelasan khusus); (2) **Induktif**, di akhir paragraf dan biasanya diawali **konjungsi** (kata penghubung) kesimpulan seperti **oleh karena itu**, **dengan demikian**, atau **jadi**; (3) **Campuran**, ada di awal lalu ditegaskan lagi di akhir; (4) **Ineratif**, berada di tengah paragraf.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '4. Standar Tata Naskah Dinas & Glosarium Kata Baku Krusial SKD',
+      title: '4. Standar Tata Naskah Dinas & Daftar Kata Baku Penting SKD',
       headers: ['Unsur Naskah / Diksi', 'Bentuk Baku / Kaidah Sah', 'Bentuk Tidak Baku / Kesalahan Fatal', 'Dasar Regulasi & Analisis'],
       rows: [
         [
@@ -153,7 +153,7 @@ export const twk07BahasaNegara: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Matriks Lengkap UU No. 24 Tahun 2009 (Bendera, Bahasa, Lambang Negara & Lagu Kebangsaan)',
+      title: '5. Ringkasan Lengkap UU No. 24 Tahun 2009 (Bendera, Bahasa, Lambang Negara & Lagu Kebangsaan)',
       headers: [
         'Simbol Negara & Dasar UUD',
         'Ketentuan Teknis & Angka Wajib Hafal (UU No. 24/2009)',
@@ -184,7 +184,7 @@ export const twk07BahasaNegara: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '6. Matriks EYD V / PUEBI: Kata Baku Sering Salah & Kaidah Penulisan Rawan Jebakan SKD',
+      title: '6. Daftar EYD V / PUEBI: Kata Baku Sering Salah & Aturan Rawan Jebakan SKD',
       headers: [
         'Kategori Kesalahan Ejaan / Diksi',
         'Bentuk Baku (Sesuai EYD V & KBBI)',
@@ -238,7 +238,7 @@ export const twk07BahasaNegara: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '7. Katalog Undang-Undang & Regulasi Langganan TWK',
+      title: '7. Daftar Undang-Undang & Peraturan Langganan TWK',
       headers: ['Regulasi / UU', 'Substansi & Ketentuan Wajib Hafal', 'Poin Kunci / Jebakan Soal'],
       rows: [
         [
