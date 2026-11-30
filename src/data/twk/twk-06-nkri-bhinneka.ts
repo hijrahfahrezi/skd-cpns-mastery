@@ -11,43 +11,43 @@ export const twk06NkriBhinneka: StudyModule = {
   blueprint: [
     {
       type: 'timeline',
-      title: '1. Kronologi Kedaulatan Wilayah Maritim & Integrasi Teritorial NKRI',
+      title: '1. Sejarah Batas Laut dan Penyatuan Wilayah NKRI',
       events: [
         {
-          date: '1939 (Era Hindia Belanda)',
+          date: '1939 (Masa Hindia Belanda)',
           title: 'Berlakunya TZMKO 1939 (Teritoriale Zee en Maritieme Kringen Ordonnantie)',
           significance:
-            'Wilayah laut Hindia Belanda hanya 3 mil laut diukur dari garis air rendah masing-masing pulau. Akibatnya, laut di antara pulau-pulau Nusantara berstatus laut bebas (internasional) yang membelah kedaulatan kepulauan Indonesia.',
+            'Aturan zaman Belanda ini membatasi **wilayah laut** tiap pulau hanya sejauh **3 mil laut** dari garis air surut. Akibatnya, perairan di antara pulau-pulau Indonesia berstatus **laut bebas** (milik internasional). Wilayah Indonesia pun terpisah-pisah oleh laut bebas sehingga kapal asing bisa lewat secara bebas.',
         },
         {
           date: '13 Desember 1957',
           title: 'Deklarasi Djuanda oleh Perdana Menteri Djuanda Kartawidjaja',
           significance:
-            'Pemerintah RI menyatakan secara unilateral bahwa seluruh perairan di sekitar, di antara, dan yang menghubungkan pulau-pulau yang termasuk dalam NKRI adalah bagian yang tidak terpisahkan dari wilayah daratan Indonesia (Konsep Negara Kepulauan/Archipelagic State). Batas laut teritorial diperluas dari 3 mil menjadi 12 mil laut.',
+            'Pemerintah Indonesia menyatakan secara sepihak bahwa semua perairan di sekitar, di antara, dan yang menghubungkan pulau-pulau Indonesia adalah **satu kesatuan wilayah** dengan daratan. Prinsip ini disebut **Negara Kepulauan** (**Archipelagic State**), yaitu negara yang daratan dan lautnya menyatu sebagai satu wilayah utuh. Batas **laut teritorial** (laut yang dikuasai penuh oleh negara) juga diperluas dari **3 mil** menjadi **12 mil laut**.',
         },
         {
           date: '18 Februari 1960',
-          title: 'Pengundangan UU No. 4/Prp/1960 tentang Perairan Indonesia',
+          title: 'Pengesahan UU No. 4/Prp/1960 tentang Perairan Indonesia',
           significance:
-            'Meletakkan dasar hukum nasional penarikan garis pangkal lurus kepulauan (archipelagic straight baselines) yang menghubungkan titik-titik terluar pulau-pulau terluar Indonesia.',
+            'Undang-undang ini menjadi **dasar hukum nasional** untuk menarik **garis pangkal lurus kepulauan** (**archipelagic straight baselines**). Garis pangkal lurus adalah garis khayal yang menghubungkan titik-titik terluar pada pulau-pulau terluar Indonesia sebagai patokan mengukur batas wilayah laut.',
         },
         {
           date: '10 Desember 1982 & UU No. 17/1985',
-          title: 'Adopsi UNCLOS 1982 & Ratifikasi Indonesia lewat UU No. 17 Tahun 1985',
+          title: 'Pengesahan UNCLOS 1982 & Ratifikasi Indonesia lewat UU No. 17 Tahun 1985',
           significance:
-            'Perjuangan diplomasi maritim Mochtar Kusumaatmadja dan delegasi Indonesia berhasil memasukkan prinsip Negara Kepulauan ke dalam Bagian IV (Part IV) UNCLOS 1982. Indonesia diakui dunia internasional sebagai negara kepulauan resmi.',
+            'Lewat perundingan antarnegara yang dipimpin **Mochtar Kusumaatmadja**, Indonesia berhasil memasukkan aturan **Negara Kepulauan** ke dalam **Bagian IV (Part IV) UNCLOS 1982** (konvensi hukum laut PBB). Dunia pun mengakui Indonesia secara resmi sebagai negara kepulauan. Indonesia lalu mengesahkan perjanjian itu menjadi hukum nasional (**ratifikasi**) melalui **UU No. 17 Tahun 1985**.',
         },
         {
-          date: 'Pasca Amandemen II (2000) & UU No. 43/2008',
+          date: 'Setelah Amandemen II (2000) & UU No. 43/2008',
           title: 'Penetapan Pasal 25A UUD 1945 & UU Wilayah Negara',
           significance:
-            'Pasal 25A UUD 1945 menegaskan: "NKRI adalah sebuah negara kepulauan yang berciri Nusantara dengan wilayah yang batas-batas dan hak-haknya ditetapkan dengan undang-undang". Ditegaskan lebih operasional melalui UU No. 43 Tahun 2008 tentang Wilayah Negara.',
+            'Lewat **Amandemen II** (perubahan kedua) UUD 1945, **Pasal 25A** menegaskan bahwa NKRI adalah **negara kepulauan yang berciri Nusantara** dengan batas dan hak wilayah yang diatur undang-undang. Aturan pelaksanaannya lalu diperinci dalam **UU No. 43 Tahun 2008** tentang **Wilayah Negara**.',
         },
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Rezim Hukum Laut Internasional (UNCLOS 1982) & Kedaulatan Wilayah',
+      title: '2. Aturan Hukum Laut Internasional (UNCLOS 1982) & Kedaulatan Wilayah',
       headers: [
         'Zona Maritim',
         'Batas Jarak Pengukuran',
@@ -89,19 +89,19 @@ export const twk06NkriBhinneka: StudyModule = {
     },
     {
       type: 'summary',
-      title: '3. Sistem Presidensial & Arsitektur Otonomi Daerah NKRI (Pasal 18 & UU No. 23/2014)',
+      title: '3. Sistem Presidensial & Aturan Otonomi Daerah NKRI (Pasal 18 & UU No. 23/2014)',
       content:
-        'Indonesia adalah negara kesatuan dengan bentuk republik (Pasal 1 ayat 1 UUD 1945) yang memadukan sistem pemerintahan presidensial murni dengan desentralisasi teritorial yang asimetris.',
+        'Indonesia adalah **negara kesatuan** berbentuk **republik** (**Pasal 1 ayat 1 UUD 1945**). Negara ini memakai **sistem pemerintahan presidensial** (kekuasaan pemerintahan dipimpin langsung oleh Presiden) dan memberi **otonomi daerah** yang aturan khususnya bisa berbeda-beda sesuai kondisi tiap wilayah (**desentralisasi asimetris**).',
       keyPoints: [
-        'Ciri Presidensial Indonesia: Presiden adalah kepala negara sekaligus kepala pemerintahan; Presiden dan Wapres dipilih langsung oleh rakyat (Pasal 6A); masa jabatan tetap (fixed term 5 tahun); menteri diangkat dan diberhentikan oleh Presiden serta bertanggung jawab kepada Presiden (Pasal 17); Presiden tidak dapat membubarkan parlemen (DPR), dan DPR tidak dapat menjatuhkan Presiden atas motif politik kebijakan (hanya melalui forum impeachment pemakzulan hukum Pasal 7A–7B).',
-        'Tiga Asas Penyelenggaraan Pemerintahan Daerah: (1) Desentralisasi: penyerahan urusan pemerintahan oleh pemerintah pusat kepada daerah otonom; (2) Dekonsentrasi: pelimpahan sebagian wewenang pusat kepada Gubernur sebagai wakil pemerintah pusat di wilayah provinsi; (3) Tugas Pembantuan (Medebewind): penugasan dari pusat/provinsi kepada daerah/desa untuk urusan tertentu disertai pembiayaan.',
-        'Pembagian Urusan Pemerintahan (UU No. 23 Tahun 2014): Terdiri atas Urusan Absolut (6 urusan yang mutlak milik pusat: Politik Luar Negeri, Pertahanan, Keamanan, Yustisi, Moneter & Fiskal Nasional, Agama) dan Urusan Konkuren (dibagi antara pusat, provinsi, dan kabupaten/kota, mencakup urusan wajib pelayanan dasar seperti pendidikan & kesehatan).',
-        'Asimetris Otonomi (Pasal 18B ayat 1): NKRI mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau istimewa: Aceh (UU 11/2006 — Syariat Islam & Partai Politik Lokal), D.I. Yogyakarta (UU 13/2012 — Penetapan Sultan Hamengku Buwono & Paku Alam), Papua & Papua Barat (UU 2/2021 — Majelis Rakyat Papua & Otsus), serta status Ibu Kota Nusantara (IKN UU 21/2023 revisi UU 3/2022).',
+        '**Ciri Sistem Presidensial Indonesia**: Presiden adalah **kepala negara** sekaligus **kepala pemerintahan**. Presiden dan Wakil Presiden dipilih langsung oleh rakyat (**Pasal 6A**), dengan masa jabatan tetap selama **5 tahun** (**fixed term**). Menteri diangkat, diberhentikan, dan bertanggung jawab kepada Presiden (**Pasal 17**). Presiden tidak boleh membubarkan **DPR** (**Pasal 7C**), dan DPR tidak bisa menjatuhkan Presiden hanya karena beda pendapat soal kebijakan atau politik. Pemberhentian Presiden di tengah masa jabatan hanya sah lewat jalur hukum (**pemakzulan** / **impeachment**) karena pelanggaran berat yang diatur di **Pasal 7A–7B UUD 1945**.',
+        '**Tiga Asas Pemerintahan Daerah (UU No. 23 Tahun 2014)**: (1) **Desentralisasi**, yaitu pemerintah pusat menyerahkan urusan pemerintahan kepada **daerah otonom** (daerah yang berhak mengatur wilayahnya sendiri); (2) **Dekonsentrasi**, yaitu pemerintah pusat melimpahkan sebagian tugasnya kepada **Gubernur** sebagai wakil pemerintah pusat di provinsi; (3) **Tugas Pembantuan** (**Medebewind**), yaitu pemerintah pusat atau provinsi menugaskan daerah di bawahnya atau desa untuk menjalankan pekerjaan tertentu lengkap dengan biayanya.',
+        '**Pembagian Urusan Pemerintahan (UU No. 23 Tahun 2014)**: Dibagi menjadi dua. Pertama, **Urusan Absolut** (6 urusan yang sepenuhnya hanya boleh diurus pemerintah pusat, tidak diserahkan ke daerah), yaitu **Politik Luar Negeri**, **Pertahanan**, **Keamanan**, **Yustisi** (peradilan/hukum), **Moneter & Fiskal Nasional** (keuangan, mata uang, dan pajak negara), serta **Agama** (singkatan hafalan: **PO-PER-KA-YUS-MON-A**). Kedua, **Urusan Konkuren** (urusan yang dibagi antara pusat, provinsi, dan kabupaten/kota), misalnya layanan dasar wajib seperti **pendidikan** dan **kesehatan**.',
+        '**Otonomi Khusus dan Istimewa (Pasal 18B ayat 1 UUD 1945)**: Negara mengakui dan menghormati daerah yang punya aturan khusus atau istimewa sesuai sejarah dan kebutuhannya. Contohnya: **Aceh** (**UU No. 11/2006** — boleh menerapkan Syariat Islam dan punya partai politik lokal), **D.I. Yogyakarta** (**UU No. 13/2012** — Gubernur dan Wakil Gubernur ditetapkan langsung dari Sultan Hamengku Buwono dan Paku Alam yang bertakhta), **Papua** (**UU No. 2/2021** — punya Majelis Rakyat Papua dan dana otonomi khusus), serta **Ibu Kota Nusantara / IKN** (**UU No. 21/2023** perubahan atas **UU No. 3/2022** — dikelola langsung oleh Otorita IKN setingkat kementerian).',
       ],
     },
     {
       type: 'comparison_table',
-      title: '4. Bhinneka Tunggal Ika, Tipologi Primordialisme & Resolusi Konflik SARA',
+      title: '4. Bhinneka Tunggal Ika, Jenis Primordialisme & Penyelesaian Konflik SARA',
       headers: [
         'Dimensi Sosiologis / Pilar',
         'Konsep Inti & Dasar Historis',
@@ -137,7 +137,7 @@ export const twk06NkriBhinneka: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Matriks Regulasi NKRI, Otonomi Daerah & Daerah Khusus/Istimewa (Pasal 18/18A/18B & UU No. 23/2014)',
+      title: '5. Daftar Aturan NKRI, Otonomi Daerah & Daerah Khusus/Istimewa (Pasal 18/18A/18B & UU No. 23/2014)',
       headers: [
         'Regulasi / Pilar Regulasi',
         'Ketentuan Konstitusional / Pasal Inti',
@@ -188,7 +188,7 @@ export const twk06NkriBhinneka: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '6. Matriks Sishankamrata (Pasal 30 UUD 1945) & Spektrum Ancaman IPOLEKSOSBUDHANKAM',
+      title: '6. Daftar Aturan Sishankamrata (Pasal 30 UUD 1945) & Jenis Ancaman IPOLEKSOSBUDHANKAM',
       headers: [
         'Dimensi Pertahanan / Ancaman',
         'Komponen & Bentuk Ancaman Nyata',
@@ -229,7 +229,7 @@ export const twk06NkriBhinneka: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '7. Katalog Undang-Undang & Regulasi Langganan TWK',
+      title: '7. Daftar Undang-Undang & Aturan yang Sering Keluar di TWK',
       headers: ['Regulasi / UU', 'Substansi & Ketentuan Wajib Hafal', 'Poin Kunci / Jebakan Soal'],
       rows: [
         [
