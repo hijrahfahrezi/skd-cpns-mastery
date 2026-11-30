@@ -117,13 +117,90 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
     setCardIndex((prev) => (prev + 1) % module.flashcards.length);
   };
 
-  const renderBlueprintSection = (sec: BlueprintSection, idx: number) => {
+  const renderWorkedExamples = (
+    workedExamples?: BlueprintSection['workedExamples']
+  ) => {
+    if (!workedExamples || workedExamples.length === 0) return null;
+
+    return (
+      <div className="mt-5 pt-5 border-t border-slate-200 dark:border-slate-800 space-y-4">
+        {workedExamples.map((ex, exIdx) => (
+          <div
+            key={exIdx}
+            className="rounded-xl border border-indigo-200/80 dark:border-indigo-900/70 bg-slate-50/80 dark:bg-slate-950/50 p-4 sm:p-5 space-y-3.5"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
+                <BookOpenCheck className="h-4 w-4" />
+                <span>
+                  Contoh Soal SKD
+                  {workedExamples.length > 1 ? ` #${exIdx + 1}` : ''}
+                </span>
+              </div>
+              {ex.pattern && (
+                <span className="inline-flex items-center rounded-md bg-indigo-100 dark:bg-indigo-950/80 border border-indigo-200 dark:border-indigo-800 px-2.5 py-0.5 text-xs font-semibold text-indigo-800 dark:text-indigo-200">
+                  <MathText text={ex.pattern} />
+                </span>
+              )}
+            </div>
+
+            <div className="text-sm leading-relaxed text-slate-900 dark:text-slate-100 whitespace-pre-line">
+              <MathText text={ex.question} />
+            </div>
+
+            {ex.options.length > 0 && (
+              <div className="space-y-1.5">
+                {ex.options.map((rawOpt, optIdx) => {
+                  const match = rawOpt.match(/^([A-E])[.)]\s+([\s\S]+)$/);
+                  const label = match
+                    ? match[1]
+                    : String.fromCharCode(65 + optIdx);
+                  const optText = match ? match[2] : rawOpt;
+
+                  return (
+                    <div
+                      key={optIdx}
+                      className="flex items-start gap-2.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-700 dark:text-slate-300"
+                    >
+                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-[11px] font-bold text-slate-700 dark:text-slate-200 mt-0.5">
+                        {label}
+                      </span>
+                      <div className="flex-1 leading-relaxed">
+                        <MathText text={optText} />
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+
+            <div className="rounded-lg border border-emerald-200 dark:border-emerald-900/80 bg-emerald-50/70 dark:bg-emerald-950/30 p-3.5 space-y-2">
+              <div className="flex items-start gap-2 text-xs sm:text-sm font-semibold text-emerald-900 dark:text-emerald-200">
+                <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                <div>
+                  <span className="uppercase tracking-wider text-[11px] font-bold text-emerald-700 dark:text-emerald-300 mr-1.5">
+                    Jawaban:
+                  </span>
+                  <MathText text={ex.answer} />
+                </div>
+              </div>
+              <div className="text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-300 border-t border-emerald-200/70 dark:border-emerald-900/60 pt-2 whitespace-pre-line">
+                <span className="font-bold text-emerald-800 dark:text-emerald-300 mr-1">
+                  Pembahasan:
+                </span>
+                <MathText text={ex.explanation} />
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    );
+  };
+
+  const renderBlueprintContent = (sec: BlueprintSection) => {
     if (sec.type === 'summary') {
       return (
-        <div
-          key={idx}
-          className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs"
-        >
+        <>
           <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2">
             <MathText text={sec.title} />
           </h3>
@@ -141,16 +218,13 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
               </div>
             ))}
           </div>
-        </div>
+        </>
       );
     }
 
     if (sec.type === 'comparison_table') {
       return (
-        <div
-          key={idx}
-          className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs overflow-hidden"
-        >
+        <>
           <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-3">
             <MathText text={sec.title} />
           </h3>
@@ -159,7 +233,10 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
               <thead>
                 <tr className="border-b border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800">
                   {sec.headers.map((h, hIdx) => (
-                    <th key={hIdx} className="p-3 font-semibold text-slate-900 dark:text-white">
+                    <th
+                      key={hIdx}
+                      className="p-3 font-semibold text-slate-900 dark:text-white"
+                    >
                       <MathText text={h} />
                     </th>
                   ))}
@@ -167,7 +244,10 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
               </thead>
               <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
                 {sec.rows.map((row, rIdx) => (
-                  <tr key={rIdx} className="hover:bg-slate-50 dark:hover:bg-slate-800/40">
+                  <tr
+                    key={rIdx}
+                    className="hover:bg-slate-50 dark:hover:bg-slate-800/40"
+                  >
                     {row.map((cell, cIdx) => (
                       <td
                         key={cIdx}
@@ -181,16 +261,13 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
               </tbody>
             </table>
           </div>
-        </div>
+        </>
       );
     }
 
     if (sec.type === 'timeline') {
       return (
-        <div
-          key={idx}
-          className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs"
-        >
+        <>
           <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
             <MathText text={sec.title} />
           </h3>
@@ -210,16 +287,13 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
               </div>
             ))}
           </div>
-        </div>
+        </>
       );
     }
 
     if (sec.type === 'formula_derivation') {
       return (
-        <div
-          key={idx}
-          className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs space-y-4"
-        >
+        <div className="space-y-4">
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">
             <MathText text={sec.title} />
           </h3>
@@ -254,6 +328,23 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
     }
 
     return null;
+  };
+
+  const renderBlueprintSection = (sec: BlueprintSection, idx: number) => {
+    const content = renderBlueprintContent(sec);
+    if (!content) return null;
+
+    return (
+      <div
+        key={idx}
+        className={`rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs ${
+          sec.type === 'comparison_table' ? 'overflow-hidden' : ''
+        }`}
+      >
+        {content}
+        {renderWorkedExamples(sec.workedExamples)}
+      </div>
+    );
   };
 
   const renderQuestionList = (questions: Question[]) => (

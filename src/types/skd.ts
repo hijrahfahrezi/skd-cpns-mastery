@@ -43,7 +43,15 @@ export interface FiguralGraphic {
 // ==========================================
 // 2. CONCEPT BLUEPRINT (MATERI VISUAL)
 // ==========================================
-export type BlueprintSection =
+export interface BlueprintWorkedExample {
+  pattern?: string;
+  question: string;
+  options: string[];
+  answer: string;
+  explanation: string;
+}
+
+export type BlueprintSection = (
   | {
       type: 'summary';
       title: string;
@@ -71,7 +79,10 @@ export type BlueprintSection =
       fundamentalConcept: string; // Penurunan konsep dari nol (LaTeX)
       fastTrick: string; // Rumus cepat / pola pintas (LaTeX)
       commonTrap: string; // Jebakan yang sering mengecoh peserta
-    };
+    }
+) & {
+  workedExamples?: BlueprintWorkedExample[];
+};
 
 // ==========================================
 // 3. STRUKTUR SOAL (TWK, TIU, TKP)
