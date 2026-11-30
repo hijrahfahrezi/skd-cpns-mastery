@@ -11,21 +11,21 @@ export const tkp05Profesionalisme: StudyModule = {
   blueprint: [
     {
       type: 'summary',
-      title: '1. Hakikat & Indikator Resmi Aspek Profesionalisme & Integritas (PermenPAN-RB & UU ASN)',
+      title: '1. Pengertian & Ciri Resmi Profesionalisme dan Integritas (PermenPAN-RB & UU ASN)',
       content:
-        'Aspek Profesionalisme dan Integritas Kerja mengukur kemampuan melaksanakan tugas dan fungsi jabatan secara kompeten, tuntas, objektif, dan berintegritas tinggi sesuai regulasi meskipun berada di bawah tekanan waktu, keterbatasan sumber daya, maupun godaan penyalahgunaan wewenang. Dalam kerangka **UU No. 20 Tahun 2023 tentang ASN**, **PP No. 94 Tahun 2021 tentang Disiplin PNS**, serta **Core Values BerAKHLAK** (*Akuntabel*, *Kompeten*, dan *Loyal*), ASN profesional menempatkan kepentingan dinas di atas urusan pribadi serta menjaga marwah jabatan tanpa kompromi terhadap gratifikasi maupun intervensi.',
+        'Bagian **Profesionalisme dan Integritas Kerja** menguji cara Anda menjalankan tugas jabatan sesuai aturan resmi. Anda dinilai dari kemampuan bekerja secara cakap, adil berdasarkan fakta, jujur, dan selesai tepat waktu. Sikap ini harus tetap dijaga meski Anda menghadapi batas waktu ketat, kekurangan tenaga atau alat kerja, maupun ajakan menyalahgunakan hak jabatan. Dasar aturannya mengacu pada **UU No. 20 Tahun 2023 tentang ASN** (undang-undang pokok aparatur sipil negara), **PP No. 94 Tahun 2021 tentang Disiplin PNS** (aturan kewajiban, larangan, dan sanksi pegawai negeri), serta **nilai dasar BerAKHLAK**. Tiga nilai yang paling utama di bagian ini adalah **Akuntabel** (jujur dan siap mempertanggungjawabkan hasil kerja), **Kompeten** (cakap dan mau terus belajar), dan **Loyal** (setia pada negara, Pancasila, dan aturan dinas). Pegawai ASN yang profesional selalu mendahulukan kepentingan kantor daripada urusan pribadi, serta menolak tegas **gratifikasi** (pemberian hadiah atau uang terkait jabatan) dan **intervensi** (campur tangan pihak lain untuk melanggar aturan).',
       keyPoints: [
-        'Tuntas & Prioritas Tugas Utama: Menyelesaikan kewajiban jabatan hingga tuntas tepat waktu sebelum beralih ke kepentingan pribadi, dan berani bertanggung jawab penuh atas hasil kerja maupun kekeliruan yang terjadi.',
-        'Integritas Tanpa Kompromi: Menolak segala bentuk gratifikasi, suap, manipulasi presensi/laporan, serta intervensi nepotisme secara santun namun tegas sesuai koridor hukum.',
-        'Objektivitas & Bebas Benturan Kepentingan: Mengambil keputusan berdasarkan data dan peraturan, serta segera mendeklarasikan potensi konflik kepentingan apabila menyangkut keluarga atau relasi dekat.',
-        'Pengembangan Diri Berkelanjutan: Proaktif mempelajari kompetensi baru di luar zona nyaman agar tetap adaptif menghadapi perubahan regulasi dan tuntutan target organisasi.',
-        'Pada semua soal TKP, aturan emasnya: **Jangan pernah menabrak SOP demi "cepat" atau "kasihan"**, tetapi berikan solusi alternatif yang tetap **memudahkan warga/rekan secara legal dan proaktif**.',
-        'Formula Cepat Kalibrasi TKP: **Skor 5 = Proaktif + Solusi Tuntas + Sesuai SOP + Merangkul/Memberdayakan Orang Lain**. Jika opsi hanya pasif ("diam/menunggu"), menghakimi ("memarahi"), atau melempar tanggung jawab secara halus ("suruh baca sendiri"), skornya turun ke 4 atau 3.',
+        '**Selesaikan Tugas Utama Lebih Dulu**: Kerjakan kewajiban kantor sampai selesai dan tepat waktu sebelum mengurus urusan pribadi. Anda juga harus berani mengakui dan memperbaiki kesalahan kerja secara jujur.',
+        '**Tolak Segala Bentuk Kecurangan**: Tolak **gratifikasi** (hadiah atau uang terkait jabatan), suap, titip absen, pemalsuan laporan, dan **nepotisme** (mengutamakan keluarga atau kenalan dekat). Sampaikan penolakan dengan sopan, tegas, dan sesuai aturan hukum.',
+        '**Putuskan Secara Adil dan Terbuka**: Ambil keputusan berdasarkan data dan aturan, bukan kedekatan pribadi. Jika tugas menyangkut keluarga atau kenalan dekat, segera laporkan **benturan kepentingan** (keadaan saat urusan pribadi bertentangan dengan keadilan tugas) dan tarik diri dari penilaian.',
+        '**Terus Belajar Hal Baru**: Aktif mempelajari cara kerja dan aturan baru di luar bidang yang biasa Anda kerjakan. Sikap ini membuat Anda siap menghadapi perubahan aturan dan target kerja instansi.',
+        'Patokan utama semua soal TKP: **jangan pernah melanggar SOP** (Standar Operasional Prosedur atau aturan kerja resmi) hanya demi alasan cepat atau kasihan. Cari **jalan keluar lain yang sah** agar warga atau rekan kerja tetap terbantu dengan cepat.',
+        'Rumus cepat memilih jawaban TKP: **Skor 5 = Bertindak Aktif + Beri Jalan Keluar Tuntas + Ikuti SOP + Ajak atau Bantu Orang Lain**. Jika pilihan jawaban hanya diam menunggu, menyalahkan atau memarahi, atau mengalihkan tugas secara halus (seperti menyuruh membaca aturan sendiri), nilainya turun ke **skor 4 atau 3**.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Matriks Kalibrasi Skor 5 vs Pengecoh Skor 4 pada Dilema Profesionalisme',
+      title: '2. Perbandingan Skor 5 vs Pengecoh Skor 4 pada Masalah Profesionalisme',
       headers: [
         'Situasi Dilema Profesionalisme',
         'Ciri Opsi Skor 5 (Tuntas, Akuntabel & Solutif)',
@@ -61,7 +61,7 @@ export const tkp05Profesionalisme: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Peta Spektrum Perilaku Profesionalisme (Skor 5 hingga Skor 1)',
+      title: '3. Tingkatan Sikap Profesionalisme (Skor 5 sampai Skor 1)',
       headers: ['Skor', 'Karakteristik Sikap & Tindakan', 'Indikator Kalimat Kunci'],
       rows: [
         [
