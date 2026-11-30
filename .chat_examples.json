@@ -3654,5 +3654,1699 @@
         "explanation": "Operator logika **[Subjek] dilarang [Predikat] apabila [Syarat 1] dan [Syarat 2]** terpenuhi secara tepat pada opsi **A**."
       }
     ]
+  },
+  "TIU-V02": {
+    "0": [
+      {
+        "question": "Pernyataan yang ekuivalen dengan kalimat \"Jika layanan publik berbasis digital diterapkan, maka waktu antrean warga berkurang\" adalah ....",
+        "options": [
+          "A. Jika waktu antrean warga berkurang, maka layanan publik berbasis digital diterapkan",
+          "B. Jika layanan publik berbasis digital tidak diterapkan, maka waktu antrean warga tidak berkurang",
+          "C. Jika waktu antrean warga tidak berkurang, maka layanan publik berbasis digital tidak diterapkan",
+          "D. Layanan publik berbasis digital diterapkan dan waktu antrean warga tidak berkurang",
+          "E. Waktu antrean warga berkurang atau layanan publik berbasis digital sudah diterapkan"
+        ],
+        "answer": "C",
+        "explanation": "Implikasi $p \\Rightarrow q$ ekuivalen dengan **kontraposisinya** $\\neg q \\Rightarrow \\neg p$, yaitu **jika waktu antrean warga tidak berkurang, maka layanan publik berbasis digital tidak diterapkan**."
+      },
+      {
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Peserta ujian membawa kartu identitas **atau** surat keterangan domisili\" adalah ....",
+        "options": [
+          "A. Peserta ujian tidak membawa kartu identitas atau tidak membawa surat keterangan domisili",
+          "B. Peserta ujian membawa kartu identitas dan tidak membawa surat keterangan domisili",
+          "C. Peserta ujian tidak membawa kartu identitas tetapi membawa surat keterangan domisili",
+          "D. Peserta ujian tidak membawa kartu identitas dan tidak membawa surat keterangan domisili",
+          "E. Jika peserta ujian membawa kartu identitas, maka ia membawa surat keterangan domisili"
+        ],
+        "answer": "D",
+        "explanation": "Berdasarkan **Hukum De Morgan**, negasi disjungsi $\\neg(p \\lor q)$ menjadi konjungsi $\\neg p \\land \\neg q$ (kata **atau** berubah menjadi **dan**)."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Modus Ponens (Sah)",
+        "question": "Jika pegawai menyelesaikan laporan bulanan tepat waktu, maka tunjangan kinerja dicairkan penuh. Rina menyelesaikan laporan bulanan tepat waktu. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Tunjangan kinerja Rina dicairkan penuh oleh bendahara",
+          "B. Rina tidak menerima tunjangan kinerja pada bulan ini",
+          "C. Laporan bulanan Rina diperiksa ulang oleh kepala bagian",
+          "D. Tunjangan kinerja Rina dipotong sebagian karena terlambat",
+          "E. Rina mendapat tambahan cuti tahunan dari pimpinan kantor"
+        ],
+        "answer": "A",
+        "explanation": "Berdasarkan pola **Modus Ponens** $(p \\Rightarrow q) \\land p \\implies q$, karena syarat $p$ terpenuhi oleh Rina, maka akibat $q$ (**tunjangan kinerja Rina dicairkan penuh**) terjadi."
+      },
+      {
+        "pattern": "Modus Tollens (Sah)",
+        "question": "Jika sistem pendingin ruang arsip berfungsi normal, maka suhu ruangan tetap stabil di bawah dua puluh derajat. Pagi ini suhu ruang arsip meningkat melewati dua puluh derajat. Simpulan yang sah adalah ....",
+        "options": [
+          "A. Pintu ruang arsip terbuka lebar sejak kemarin sore",
+          "B. Sistem pendingin ruang arsip tidak berfungsi normal",
+          "C. Petugas kebersihan mematikan sakelar listrik utama kantor",
+          "D. Berkas dokumen di ruang arsip dipindahkan ke gedung lain",
+          "E. Suhu udara di luar gedung sedang mengalami kenaikan drastis"
+        ],
+        "answer": "B",
+        "explanation": "Berdasarkan pola **Modus Tollens** $(p \\Rightarrow q) \\land \\neg q \\implies \\neg p$, fakta suhu tidak stabil ($\\neg q$) memastikan **sistem pendingin ruang arsip tidak berfungsi normal** ($\\neg p$)."
+      },
+      {
+        "pattern": "Silogisme Hipotetis (Sah)",
+        "question": "Jika kurikulum pelatihan diperbarui, maka keterampilan digital pegawai meningkat. Jika keterampilan digital pegawai meningkat, maka pelayanan masyarakat menjadi lebih cepat. Simpulan yang paling tepat adalah ....",
+        "options": [
+          "A. Jika pelayanan masyarakat lebih cepat, maka kurikulum pelatihan diperbarui",
+          "B. Jika kurikulum pelatihan tidak diperbarui, maka pelayanan masyarakat melambat",
+          "C. Jika kurikulum pelatihan diperbarui, maka pelayanan masyarakat menjadi lebih cepat",
+          "D. Keterampilan digital pegawai meningkat meskipun kurikulum pelatihan tetap lama",
+          "E. Pelayanan masyarakat menjadi lebih cepat tanpa pembaruan kurikulum pelatihan"
+        ],
+        "answer": "C",
+        "explanation": "Melalui **Silogisme Hipotetis** $(p \\Rightarrow q) \\land (q \\Rightarrow r) \\implies (p \\Rightarrow r)$, rantai syarat menghasilkan simpulan **jika kurikulum pelatihan diperbarui, maka pelayanan masyarakat menjadi lebih cepat**."
+      },
+      {
+        "pattern": "Silogisme Disjungtif",
+        "question": "Pada akhir pekan ini, panitia menyelenggarakan simulasi ujian secara daring **atau** mengadakan pembekalan tatap muka di aula. Ternyata panitia tidak menyelenggarakan simulasi ujian secara daring. Simpulan yang sah adalah ....",
+        "options": [
+          "A. Panitia membatalkan seluruh rangkaian kegiatan akhir pekan ini",
+          "B. Peserta ujian diminta belajar mandiri dari rumah masing-masing",
+          "C. Simulasi ujian secara daring diundur hingga pekan depan",
+          "D. Panitia mengadakan pembekalan tatap muka di aula kantor",
+          "E. Pembekalan tatap muka di aula juga ikut ditunda pelaksanaannya"
+        ],
+        "answer": "D",
+        "explanation": "Berdasarkan **Silogisme Disjungtif** $(p \\lor q) \\land \\neg p \\implies q$, karena pilihan pertama tidak dilakukan ($\\neg p$), pilihan kedua (**mengadakan pembekalan tatap muka di aula**) pasti dijalankan."
+      },
+      {
+        "pattern": "Ekuivalensi Implikasi (Kontraposisi & Disjungsi)",
+        "question": "Pernyataan yang ekuivalen dengan kalimat \"Jika berkas pengajuan lengkap, maka izin usaha diterbitkan hari ini\" adalah ....",
+        "options": [
+          "A. Berkas pengajuan lengkap dan izin usaha tidak diterbitkan hari ini",
+          "B. Jika izin usaha diterbitkan hari ini, maka berkas pengajuan lengkap",
+          "C. Berkas pengajuan lengkap atau izin usaha tidak diterbitkan hari ini",
+          "D. Jika berkas pengajuan tidak lengkap, maka izin usaha tidak diterbitkan",
+          "E. Berkas pengajuan tidak lengkap atau izin usaha diterbitkan hari ini"
+        ],
+        "answer": "E",
+        "explanation": "Bentuk implikasi $p \\Rightarrow q$ ekuivalen dengan bentuk disjungsi $\\neg p \\lor q$, yaitu **berkas pengajuan tidak lengkap atau izin usaha diterbitkan hari ini**."
+      },
+      {
+        "pattern": "Negasi Implikasi (Ingkaran \"Jika–Maka\")",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Jika cuaca cerah sepanjang pagi, maka upacara bendera dilaksanakan di lapangan\" adalah ....",
+        "options": [
+          "A. Cuaca cerah sepanjang pagi dan upacara bendera tidak dilaksanakan di lapangan",
+          "B. Jika cuaca tidak cerah sepanjang pagi, maka upacara bendera tidak dilaksanakan",
+          "C. Cuaca tidak cerah sepanjang pagi atau upacara bendera dilaksanakan di lapangan",
+          "D. Jika upacara bendera tidak dilaksanakan di lapangan, maka cuaca tidak cerah",
+          "E. Cuaca tidak cerah sepanjang pagi dan upacara bendera dilaksanakan di lapangan"
+        ],
+        "answer": "A",
+        "explanation": "Ingkaran implikasi $\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$ berbentuk konjungsi: syarat $p$ terjadi (**cuaca cerah sepanjang pagi**) tetapi akibat $q$ tidak terjadi (**upacara bendera tidak dilaksanakan di lapangan**)."
+      },
+      {
+        "pattern": "Hukum De Morgan",
+        "question": "Ingkaran yang tepat dari pernyataan \"Pegawai negeri wajib menjaga rahasia jabatan **dan** menaati jam kerja instansi\" adalah ....",
+        "options": [
+          "A. Pegawai negeri tidak wajib menjaga rahasia jabatan dan tidak menaati jam kerja",
+          "B. Pegawai negeri tidak wajib menjaga rahasia jabatan atau tidak menaati jam kerja",
+          "C. Jika pegawai negeri menjaga rahasia jabatan, maka ia tidak menaati jam kerja",
+          "D. Pegawai negeri wajib menjaga rahasia jabatan tetapi tidak menaati jam kerja",
+          "E. Tidak ada pegawai negeri yang menjaga rahasia jabatan maupun jam kerja"
+        ],
+        "answer": "B",
+        "explanation": "Menurut **Hukum De Morgan** $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$, negasi konjungsi mengubah kata **dan** menjadi **atau** serta menegasikan masing-masing pernyataan."
+      },
+      {
+        "pattern": "Negasi Kuantor Universal (\"Semua\")",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Semua peserta seleksi kompetensi dasar membawa papan ujian transparan\" adalah ....",
+        "options": [
+          "A. Semua peserta seleksi kompetensi dasar tidak membawa papan ujian transparan",
+          "B. Tidak ada peserta seleksi kompetensi dasar yang membawa papan ujian transparan",
+          "C. Ada peserta seleksi kompetensi dasar yang tidak membawa papan ujian transparan",
+          "D. Sebagian besar peserta seleksi kompetensi dasar membawa papan ujian transparan",
+          "E. Hanya satu peserta seleksi kompetensi dasar yang membawa papan ujian transparan"
+        ],
+        "answer": "C",
+        "explanation": "Ingkaran kuantor universal $\\neg(\\forall x,\\, P(x)) \\equiv \\exists x,\\, \\neg P(x)$ mengubah kata **semua** menjadi **ada/sebagian** disertai penyangkalan predikatnya."
+      },
+      {
+        "pattern": "Negasi Kuantor Eksistensial (\"Ada/Sebagian\")",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Beberapa petugas loket pelayanan datang terlambat pada hari Senin\" adalah ....",
+        "options": [
+          "A. Beberapa petugas loket pelayanan tidak datang terlambat pada hari Senin",
+          "B. Sebagian petugas loket pelayanan datang lebih awal pada hari Senin",
+          "C. Hanya sedikit petugas loket pelayanan yang datang terlambat hari Senin",
+          "D. Semua petugas loket pelayanan tidak datang terlambat pada hari Senin",
+          "E. Tidak ada petugas loket pelayanan yang hadir bertugas pada hari Senin"
+        ],
+        "answer": "D",
+        "explanation": "Ingkaran kuantor eksistensial $\\neg(\\exists x,\\, P(x)) \\equiv \\forall x,\\, \\neg P(x)$ mengubah **beberapa** menjadi **semua** diikuti bentuk negatif **tidak datang terlambat**."
+      },
+      {
+        "pattern": "Silogisme Kuantor ($\\text{Semua} + \\text{Sebagian}$)",
+        "question": "Semua anggota tim pemeriksa keuangan wajib menyerahkan laporan harta kekayaan. Sebagian pegawai di bagian perencanaan merupakan anggota tim pemeriksa keuangan. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Semua pegawai di bagian perencanaan wajib menyerahkan laporan harta kekayaan",
+          "B. Tidak ada pegawai di bagian perencanaan yang menyerahkan laporan harta kekayaan",
+          "C. Semua yang menyerahkan laporan harta kekayaan berasal dari bagian perencanaan",
+          "D. Sebagian pegawai di bagian perencanaan tidak wajib menyerahkan laporan kekayaan",
+          "E. Sebagian pegawai di bagian perencanaan wajib menyerahkan laporan harta kekayaan"
+        ],
+        "answer": "E",
+        "explanation": "Kombinasi premis **Semua** dan **Sebagian** wajib menghasilkan simpulan berkuantor **Sebagian**, yakni **sebagian pegawai di bagian perencanaan wajib menyerahkan laporan harta kekayaan**."
+      },
+      {
+        "pattern": "Kesesatan: Affirming Consequent (TIDAK SAH)",
+        "question": "Jika jaringan serat optik putus, maka koneksi internet kantor terputus. Siang ini koneksi internet kantor terputus. Simpulan yang paling tepat berdasarkan kaidah logika adalah ....",
+        "options": [
+          "A. Tidak dapat ditarik simpulan bahwa jaringan serat optik putus",
+          "B. Jaringan serat optik di sekitar kantor dipastikan telah putus",
+          "C. Penyedia layanan internet sedang melakukan perbaikan rutin",
+          "D. Jaringan serat optik tidak putus melainkan listrik yang padam",
+          "E. Seluruh perangkat komputer kantor mengalami kerusakan sistem"
+        ],
+        "answer": "A",
+        "explanation": "Pola $(p \\Rightarrow q) \\land q \\not\\implies p$ merupakan kesesatan **affirming consequent** karena terputusnya internet dapat disebabkan faktor lain selain serat optik putus."
+      },
+      {
+        "pattern": "Kesesatan: Denying Antecedent (TIDAK SAH)",
+        "question": "Jika curah hujan di wilayah kota sangat tinggi, maka beberapa ruas jalan utama tergenang air. Hari ini curah hujan di wilayah kota tidak tinggi. Simpulan yang paling tepat adalah ....",
+        "options": [
+          "A. Seluruh ruas jalan utama di wilayah kota dipastikan kering",
+          "B. Tidak dapat disimpulkan bahwa ruas jalan utama tidak tergenang air",
+          "C. Beberapa ruas jalan utama di wilayah kota pasti tergenang air",
+          "D. Saluran drainase di sepanjang jalan utama berfungsi dengan baik",
+          "E. Pemerintah kota tidak perlu menyiagakan petugas pompa air"
+        ],
+        "answer": "B",
+        "explanation": "Pola $(p \\Rightarrow q) \\land \\neg p \\not\\implies \\neg q$ merupakan kesesatan **denying antecedent** sehingga kondisi jalan tidak dapat dipastikan bebas genangan."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Universal + Universal",
+        "question": "Semua perawat di rumah sakit daerah memiliki surat tanda registrasi. Semua pemilik surat tanda registrasi wajib mengikuti uji kompetensi berkala. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Sebagian perawat di rumah sakit daerah wajib mengikuti uji kompetensi berkala",
+          "B. Semua peserta uji kompetensi berkala bekerja sebagai perawat rumah sakit daerah",
+          "C. Semua perawat di rumah sakit daerah wajib mengikuti uji kompetensi berkala",
+          "D. Tidak ada perawat di rumah sakit daerah yang mengikuti uji kompetensi berkala",
+          "E. Sebagian pemilik surat tanda registrasi bukan perawat rumah sakit daerah"
+        ],
+        "answer": "C",
+        "explanation": "Dua premis **Universal** ($A \\Rightarrow B$ dan $B \\Rightarrow C$) menghasilkan simpulan **Universal** $A \\Rightarrow C$: **semua perawat di rumah sakit daerah wajib mengikuti uji kompetensi berkala**."
+      },
+      {
+        "pattern": "Universal + Eksistensial",
+        "question": "Semua buku referensi di ruang baca utama dilarang dipinjam keluar gedung. Sebagian koleksi terbitan lama ditempatkan di ruang baca utama. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Semua koleksi terbitan lama dilarang dipinjam keluar gedung perpustakaan",
+          "B. Semua buku yang dilarang dipinjam keluar gedung merupakan terbitan lama",
+          "C. Tidak ada koleksi terbitan lama yang disimpan di ruang baca utama",
+          "D. Sebagian koleksi terbitan lama dilarang dipinjam keluar gedung perpustakaan",
+          "E. Sebagian buku di ruang baca utama boleh dipinjam keluar oleh pengunjung"
+        ],
+        "answer": "D",
+        "explanation": "Premis **Universal** dan **Eksistensial** beririsan menghasilkan simpulan **Eksistensial**: **sebagian koleksi terbitan lama dilarang dipinjam keluar gedung perpustakaan**."
+      },
+      {
+        "pattern": "Eksistensial + Eksistensial",
+        "question": "Sebagian peserta seminar nasional berasal dari perguruan tinggi negeri. Sebagian lulusan perguruan tinggi negeri bekerja di lembaga riset pemerintah. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Sebagian peserta seminar nasional bekerja di lembaga riset pemerintah",
+          "B. Semua peserta seminar nasional bekerja di lembaga riset pemerintah",
+          "C. Tidak ada peserta seminar nasional yang bekerja di lembaga riset",
+          "D. Semua pekerja di lembaga riset pemerintah mengikuti seminar nasional",
+          "E. Tidak dapat ditarik kesimpulan hubungan peserta seminar dan lembaga riset"
+        ],
+        "answer": "E",
+        "explanation": "Dua premis **Eksistensial** (**Sebagian** + **Sebagian**) tidak menjamin kedua irisan bertemu di dalam himpunan perantara sehingga **tidak dapat ditarik kesimpulan**."
+      },
+      {
+        "pattern": "Universal Negatif (\"Tidak ada $A$ yang $B$\")",
+        "question": "Tidak ada berkas rahasia negara yang boleh dikirim melalui surat elektronik pribadi. Sebagian laporan hasil audit merupakan berkas rahasia negara. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Sebagian laporan hasil audit tidak boleh dikirim melalui surat elektronik pribadi",
+          "B. Semua laporan hasil audit tidak boleh dikirim melalui surat elektronik pribadi",
+          "C. Tidak ada laporan hasil audit yang dikirim melalui surat elektronik resmi",
+          "D. Semua berkas yang dikirim lewat surat elektronik pribadi adalah laporan audit",
+          "E. Sebagian berkas rahasia negara boleh dikirim melalui surat elektronik pribadi"
+        ],
+        "answer": "A",
+        "explanation": "**Tidak ada $A$ yang $B$** bermakna semua $A$ bukan $B$. Karena sebagian laporan audit adalah $A$, maka **sebagian laporan hasil audit tidak boleh dikirim melalui surat elektronik pribadi**."
+      },
+      {
+        "pattern": "Ingkaran Kuantor Universal",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Semua tenaga kesehatan di puskesmas telah mendapatkan pelatihan gawat darurat\" adalah ....",
+        "options": [
+          "A. Semua tenaga kesehatan di puskesmas belum mendapatkan pelatihan gawat darurat",
+          "B. Ada tenaga kesehatan di puskesmas yang belum mendapatkan pelatihan gawat darurat",
+          "C. Tidak ada tenaga kesehatan di puskesmas yang mengikuti pelatihan gawat darurat",
+          "D. Hanya kepala puskesmas yang sudah mendapatkan pelatihan gawat darurat",
+          "E. Sebagian tenaga kesehatan di rumah sakit belum mengikuti pelatihan dasar"
+        ],
+        "answer": "B",
+        "explanation": "Ingkaran pernyataan **Semua $A$ adalah $B$** adalah **Ada/Sebagian $A$ bukan $B$**, yaitu **ada tenaga kesehatan di puskesmas yang belum mendapatkan pelatihan gawat darurat**."
+      },
+      {
+        "pattern": "Ingkaran Kuantor Eksistensial",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Ada peserta rapat koordinasi yang tidak menandatangani daftar hadir\" adalah ....",
+        "options": [
+          "A. Ada peserta rapat koordinasi yang menandatangani daftar hadir",
+          "B. Sebagian besar peserta rapat koordinasi tidak mengisi daftar hadir",
+          "C. Semua peserta rapat koordinasi menandatangani daftar hadir",
+          "D. Semua peserta rapat koordinasi tidak menandatangani daftar hadir",
+          "E. Tidak ada peserta rapat koordinasi yang hadir di ruang pertemuan"
+        ],
+        "answer": "C",
+        "explanation": "Ingkaran $\\neg(\\exists x,\\, \\neg H(x)) \\equiv \\forall x,\\, H(x)$ meniadakan penyangkalan sehingga menjadi **semua peserta rapat koordinasi menandatangani daftar hadir**."
+      }
+    ],
+    "3": [
+      {
+        "question": "Semua pegawai di unit layanan terpadu wajib mengenakan seragam batik pada hari Kamis, **kecuali** pegawai yang bertugas di lapangan. Setiap pegawai yang mengenakan seragam batik wajib memakai tanda pengenal resmi. Diketahui Sari adalah pegawai unit layanan terpadu yang hari Kamis ini tidak memakai tanda pengenal resmi. Simpulan yang tepat mengenai Sari adalah ....",
+        "options": [
+          "A. Sari sedang menjalani cuti tahunan di luar kota pada hari Kamis",
+          "B. Sari lupa membawa seragam batik meskipun bertugas di dalam kantor",
+          "C. Sari bukan pegawai yang terdaftar di unit layanan terpadu tersebut",
+          "D. Sari sedang menjalankan tugas di lapangan pada hari Kamis tersebut",
+          "E. Sari mendapat izin khusus untuk tidak memakai tanda pengenal kantor"
+        ],
+        "answer": "D",
+        "explanation": "Karena Sari tidak memakai tanda pengenal ($\\neg R$), dengan **Modus Tollens** ia tidak mengenakan seragam batik ($\\neg B$), sehingga ia pasti masuk kelompok pengecualian (**bertugas di lapangan**)."
+      },
+      {
+        "question": "Jika sistem pembayaran pajak diperbarui, maka wajib pajak dapat melapor dari rumah **dan** penerimaan daerah meningkat. Jika penerimaan daerah meningkat, maka pembangunan fasilitas umum dipercepat. Diketahui pembangunan fasilitas umum tidak dipercepat. Simpulan yang paling tepat adalah ....",
+        "options": [
+          "A. Wajib pajak sudah dapat melapor pajak langsung dari rumah masing-masing",
+          "B. Penerimaan daerah tetap meningkat meskipun pembangunan belum dipercepat",
+          "C. Sebagian wajib pajak enggan menggunakan sistem pembayaran pajak terbaru",
+          "D. Pembangunan fasilitas umum ditunda karena kekurangan tenaga kontraktor",
+          "E. Sistem pembayaran pajak belum diperbarui oleh pemerintah daerah"
+        ],
+        "answer": "E",
+        "explanation": "Karena pembangunan tidak dipercepat, maka penerimaan daerah tidak meningkat. Satu komponen konjungsi akibat salah sudah cukup memakai **Modus Tollens** untuk menyimpulkan **sistem pembayaran pajak belum diperbarui**."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Ekuivalensi Implikasi (Kontraposisi & Disjungsi)",
+        "question": "Pernyataan yang ekuivalen dengan kalimat \"Jika ruang server mengalami panas berlebih, maka sistem peringatan dini berbunyi\" adalah ....",
+        "options": [
+          "A. Jika sistem peringatan dini tidak berbunyi, maka ruang server tidak panas berlebih",
+          "B. Jika ruang server tidak panas berlebih, maka sistem peringatan dini tidak berbunyi",
+          "C. Jika sistem peringatan dini berbunyi, maka ruang server mengalami panas berlebih",
+          "D. Ruang server mengalami panas berlebih dan sistem peringatan dini tidak berbunyi",
+          "E. Ruang server mengalami panas berlebih atau sistem peringatan dini berbunyi"
+        ],
+        "answer": "A",
+        "explanation": "Opsi konvers dan invers tidak ekuivalen; bentuk yang setara dengan $p \\Rightarrow q$ adalah **kontraposisinya** $\\neg q \\Rightarrow \\neg p$ (**opsi A**)."
+      },
+      {
+        "pattern": "Negasi Implikasi & Hukum De Morgan",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Jika anggaran pemeliharaan disetujui, maka jalan desa diaspal **dan** lampu penerangan dipasang\" adalah ....",
+        "options": [
+          "A. Anggaran pemeliharaan disetujui dan jalan desa tidak diaspal dan lampu tidak dipasang",
+          "B. Anggaran pemeliharaan disetujui dan jalan desa tidak diaspal atau lampu tidak dipasang",
+          "C. Jika anggaran pemeliharaan tidak disetujui, maka jalan desa tidak diaspal atau lampu mati",
+          "D. Anggaran pemeliharaan tidak disetujui atau jalan desa tidak diaspal dan lampu dipasang",
+          "E. Jika jalan desa tidak diaspal atau lampu tidak dipasang, maka anggaran tidak disetujui"
+        ],
+        "answer": "B",
+        "explanation": "Ingkaran $\\neg(p \\Rightarrow (q \\land r)) \\equiv p \\land (\\neg q \\lor \\neg r)$ mempertahankan $p$ tetap terjadi dan mengubah **dan** pada akibat menjadi **atau** (**opsi B**)."
+      },
+      {
+        "pattern": "Negasi Kuantor Universal & Eksistensial",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Semua berkas permohonan paspor telah diverifikasi oleh petugas loket\" adalah ....",
+        "options": [
+          "A. Semua berkas permohonan paspor belum diverifikasi oleh petugas loket",
+          "B. Tidak ada berkas permohonan paspor yang diverifikasi oleh petugas loket",
+          "C. Sebagian berkas permohonan paspor belum diverifikasi oleh petugas loket",
+          "D. Hanya satu berkas permohonan paspor yang sudah diverifikasi petugas",
+          "E. Seluruh petugas loket belum memverifikasi berkas permohonan paspor"
+        ],
+        "answer": "C",
+        "explanation": "Coret opsi berawalan **Semua** atau **Tidak ada**; ingkaran **Semua** adalah **Sebagian/Ada** dengan predikat negatif (**belum diverifikasi**)."
+      },
+      {
+        "pattern": "Silogisme Kuantor (Semua + Sebagian)",
+        "question": "Semua peserta pelatihan dasar wajib mengikuti apel pagi. Sementara peserta gelombang kedua adalah peserta pelatihan dasar. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Semua peserta gelombang kedua wajib mengikuti apel pagi setiap hari",
+          "B. Tidak ada peserta gelombang kedua yang wajib mengikuti apel pagi",
+          "C. Semua peserta yang mengikuti apel pagi berasal dari gelombang kedua",
+          "D. Sebagian peserta gelombang kedua wajib mengikuti apel pagi",
+          "E. Sebagian peserta pelatihan dasar tidak mengikuti kegiatan apel pagi"
+        ],
+        "answer": "D",
+        "explanation": "Kata **Sementara** bermakna sama dengan **Sebagian** ($\\exists$), sehingga opsi berawalan **Semua** dicoret dan tersisa **sebagian peserta gelombang kedua wajib mengikuti apel pagi**."
+      },
+      {
+        "pattern": "Kaidah Sah: Ponens, Tollens, Hipotetis, Disjungtif",
+        "question": "Jika dokumen kontrak ditandatangani hari ini, maka pengiriman logistik dimulai besok pagi. Pengiriman logistik tidak dimulai besok pagi. Simpulan yang sah adalah ....",
+        "options": [
+          "A. Pengiriman logistik ditunda karena armada kendaraan belum tersedia",
+          "B. Dokumen kontrak sudah ditandatangani sejak kemarin siang di kantor",
+          "C. Sebagian barang logistik sudah dikirim lebih awal sebelum kontrak",
+          "D. Pimpinan instansi membatalkan seluruh rencana pengiriman logistik",
+          "E. Dokumen kontrak tidak ditandatangani pada hari ini oleh para pihak"
+        ],
+        "answer": "E",
+        "explanation": "Dengan **Modus Tollens** $(p \\Rightarrow q, \\neg q) \\vdash \\neg p$, karena akibat $q$ tidak terjadi, maka syarat $p$ tidak terjadi (**dokumen kontrak tidak ditandatangani pada hari ini**)."
+      },
+      {
+        "pattern": "Operator Jebakan (\"Hanya Jika\" & \"Kecuali\")",
+        "question": "Dana bantuan operasional dicairkan **hanya jika** laporan pertanggungjawaban triwulan sebelumnya telah disahkan. Diketahui laporan pertanggungjawaban triwulan sebelumnya milik sekolah X belum disahkan. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Dana bantuan operasional untuk sekolah X tidak dicairkan",
+          "B. Dana bantuan operasional untuk sekolah X dicairkan sebagian",
+          "C. Sekolah X mendapat perpanjangan waktu pengesahan laporan",
+          "D. Laporan pertanggungjawaban sekolah X langsung disahkan hari ini",
+          "E. Sekolah X tidak perlu menyusun laporan pertanggungjawaban lagi"
+        ],
+        "answer": "A",
+        "explanation": "Kalimat \"$p$ **hanya jika** $q$\" berarti $p \\Rightarrow q$. Karena laporan belum disahkan ($\\neg q$), dengan **Modus Tollens** dana bantuan operasional sekolah X **tidak dicairkan** ($\\neg p$)."
+      }
+    ]
+  },
+  "TIU-V03": {
+    "0": [
+      {
+        "question": "Lima gedung kantor—P, Q, R, S, dan T—berderet dari Barat ke Timur dengan nomor $1$ sampai $5$. Gedung R berada di nomor $3$. Gedung P berada tepat di sebelah Barat gedung R. Gedung T berada di salah satu ujung deretan dan lebih ke Timur daripada gedung Q, sedangkan gedung Q berada di sebelah Timur gedung R. Gedung yang menempati nomor $1$ dan nomor $4$ berturut-turut adalah ....",
+        "options": [
+          "A. Gedung T dan gedung Q",
+          "B. Gedung S dan gedung Q",
+          "C. Gedung Q dan gedung S",
+          "D. Gedung S dan gedung T",
+          "E. Gedung P dan gedung Q"
+        ],
+        "answer": "B",
+        "explanation": "Posisi pasti: $\\text{R} = 3$ dan $\\text{P} = 2$. Karena $\\text{Q}$ di Timur $\\text{R}$ ($4$ atau $5$) dan $\\text{T}$ di ujung serta lebih ke Timur dari $\\text{Q}$, maka $\\text{Q} = 4$ dan $\\text{T} = 5$, menyisakan $\\text{S} = 1$ (urutan: **S, P, R, Q, T**)."
+      },
+      {
+        "question": "Empat staf—Dina, Eko, Fani, dan Gilang—masing-masing memegang satu map berwarna berbeda: Merah, Biru, Hijau, dan Kuning. Dina tidak memegang map Merah maupun Biru. Map milik Eko bukan Biru dan bukan Hijau. Jika Fani memegang map Merah, map yang dipegang Gilang berwarna ....",
+        "options": [
+          "A. Map berwarna Merah",
+          "B. Map berwarna Hijau",
+          "C. Map berwarna Biru",
+          "D. Map berwarna Kuning",
+          "E. Map berwarna Putih"
+        ],
+        "answer": "C",
+        "explanation": "Fani = **Merah**. Eko bukan Biru, bukan Hijau, dan bukan Merah sehingga Eko = **Kuning**. Dina bukan Merah, Biru, maupun Kuning sehingga Dina = **Hijau**, menyisakan Gilang = **Biru**."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Urutan Linear & Peringkat",
+        "question": "Lima pelari—K, L, M, N, dan O—mencapai garis finis pada waktu berbeda. K finis lebih cepat daripada L, tetapi lebih lambat daripada M. N finis lebih cepat daripada M, sedangkan O finis tepat di antara K dan L. Pelari yang finis pada urutan kedua dan keempat berturut-turut adalah ....",
+        "options": [
+          "A. Pelari K dan pelari O",
+          "B. Pelari N dan pelari K",
+          "C. Pelari M dan pelari L",
+          "D. Pelari M dan pelari O",
+          "E. Pelari K dan pelari L"
+        ],
+        "answer": "D",
+        "explanation": "Dari relasi ketidaksamaan diperoleh urutan tercepat ke terlambat: $\\text{N} > \\text{M} > \\text{K} > \\text{O} > \\text{L}$, sehingga peringkat ke-$2$ dan ke-$4$ adalah **M dan O**."
+      },
+      {
+        "pattern": "Duduk Berhadapan (2 Baris / Meja Persegi Panjang)",
+        "question": "Enam peserta rapat duduk saling berhadapan pada dua baris kursi (posisi $1$ hingga $3$ dari Barat ke Timur). Baris Utara (menghadap Selatan) ditempati A, B, dan C. Baris Selatan (menghadap Utara) ditempati X, Y, dan Z. A duduk di posisi $1$ dan berhadapan dengan X. Y duduk di posisi $2$, sedangkan Z duduk tepat di sebelah kanan Y. Jika B duduk tepat di sebelah kanan C, siapakah yang duduk tepat berhadapan dengan Z?",
+        "options": [
+          "A. Peserta A di ujung Barat",
+          "B. Peserta B di posisi tengah",
+          "C. Peserta X di baris Selatan",
+          "D. Peserta Y di posisi tengah",
+          "E. Peserta C di ujung Timur"
+        ],
+        "answer": "E",
+        "explanation": "Pada Baris Selatan (menghadap Utara), kanan Y (posisi $2$) adalah Timur (posisi $3$), sehingga $\\text{Z} = 3$. Pada Baris Utara (menghadap Selatan), $\\text{A} = 1$, $\\text{B} = 2$, dan $\\text{C} = 3$, sehingga yang berhadapan dengan Z adalah **C**."
+      },
+      {
+        "pattern": "Meja Bundar (Permutasi Siklis)",
+        "question": "Enam anggota panitia—P, Q, R, S, T, dan U—duduk mengelilingi meja bundar $6$ kursi berjarak sama menghadap ke pusat meja. P duduk tepat berhadapan dengan S. Q duduk tepat di sebelah kanan P, sedangkan R duduk tepat di sebelah kiri S. Jika U duduk tepat di sebelah kiri P, siapakah yang duduk tepat berhadapan dengan T?",
+        "options": [
+          "A. Anggota Q",
+          "B. Anggota R",
+          "C. Anggota U",
+          "D. Anggota P",
+          "E. Anggota S"
+        ],
+        "answer": "A",
+        "explanation": "Dengan penomoran berlawanan arah jarum jam ($1$ s.d. $6$): $\\text{P} = 1$, $\\text{S} = 4$ (selisih $3$), $\\text{Q} = 2$ (kanan P), $\\text{R} = 3$ (kiri S), dan $\\text{U} = 6$ (kiri P), menyisakan $\\text{T} = 5$ yang berhadapan dengan kursi $2$ (**Q**)."
+      },
+      {
+        "pattern": "Penjadwalan & Alokasi Ruang",
+        "question": "Lima kegiatan—Audit, Rapat, Pelatihan, Evaluasi, dan Sosialisasi—dijadwalkan satu kegiatan per hari dari Senin hingga Jumat. Evaluasi dilaksanakan pada hari Kamis. Pelatihan dilaksanakan tepat satu hari setelah Audit. Jika Sosialisasi dilaksanakan lebih awal daripada Audit, kegiatan apa yang dilaksanakan pada hari Senin dan Rabu berturut-turut?",
+        "options": [
+          "A. Audit dan Pelatihan",
+          "B. Sosialisasi dan Pelatihan",
+          "C. Rapat dan Evaluasi",
+          "D. Sosialisasi dan Audit",
+          "E. Pelatihan dan Rapat"
+        ],
+        "answer": "B",
+        "explanation": "Karena Kamis = Evaluasi dan Sosialisasi mendahului blok berurutan [Audit, Pelatihan], susunan tunggalnya adalah Senin: **Sosialisasi**, Selasa: **Audit**, Rabu: **Pelatihan**, Kamis: **Evaluasi**, Jumat: **Rapat**."
+      },
+      {
+        "pattern": "Matriks Atribut & Seleksi Tim Bersyarat",
+        "question": "Dari enam pegawai—A, B, C, D, E, dan F—akan dipilih tepat $3$ orang untuk tim verifikasi dengan syarat: (1) Jika A dipilih, maka B harus dipilih; (2) Jika B dipilih, maka C tidak boleh dipilih; (3) Jika C dipilih, maka E tidak boleh dipilih; (4) Jika F tidak dipilih, maka D tidak boleh dipilih. Jika C dipastikan masuk dalam tim, siapa sajakah anggota tim yang terbentuk?",
+        "options": [
+          "A. Pegawai C, D, dan E",
+          "B. Pegawai B, C, dan F",
+          "C. Pegawai C, D, dan F",
+          "D. Pegawai A, C, dan D",
+          "E. Pegawai C, E, dan F"
+        ],
+        "answer": "C",
+        "explanation": "C terpilih menggugurkan B (syarat 2), A (kontraposisi syarat 1), dan E (syarat 3), sehingga tersisa tepat tiga kandidat yang memenuhi seluruh syarat, yaitu **C, D, dan F**."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "\"$A$ di antara $B$ dan $C$\"",
+        "question": "Lima berkas—P, Q, R, S, dan T—disusun berurutan dari nomor $1$ sampai $5$. Berkas R berada di urutan ke-$2$. Berkas Q berada di antara berkas P dan berkas S. Jika berkas T berada di urutan ke-$5$, pernyataan manakah yang PASTI SALAH?",
+        "options": [
+          "A. Berkas P berada di urutan pertama",
+          "B. Berkas S berada di urutan keempat",
+          "C. Berkas Q berada di urutan ketiga",
+          "D. Berkas Q berada di urutan pertama",
+          "E. Berkas P berada di urutan keempat"
+        ],
+        "answer": "D",
+        "explanation": "Slot tersisa bagi P, Q, dan S adalah $1, 3,$ dan $4$. Karena Q berada di antara P dan S, posisi Q terkunci di nomor $3$, sehingga pernyataan **berkas Q berada di urutan pertama** pasti salah."
+      },
+      {
+        "pattern": "\"$A$ tepat di sebelah kanan $B$\" (meja bundar menghadap pusat)",
+        "question": "Empat peserta—A, B, C, dan D—duduk mengelilingi meja bundar menghadap ke pusat meja. B duduk di posisi arah pukul $6$. Jika A duduk tepat di sebelah kanan B, dan C duduk tepat berhadapan dengan B, di posisi arah pukul berapakah A dan D duduk berturut-turut?",
+        "options": [
+          "A. Pukul 9 dan pukul 3",
+          "B. Pukul 12 dan pukul 3",
+          "C. Pukul 3 dan pukul 12",
+          "D. Pukul 9 dan pukul 12",
+          "E. Pukul 3 dan pukul 9"
+        ],
+        "answer": "E",
+        "explanation": "Dari pukul $6$ menghadap ke pusat meja, arah kanan bergerak berlawanan jarum jam menuju **pukul 3** (posisi A), C di pukul $12$, dan D di **pukul 9**."
+      },
+      {
+        "pattern": "\"$A$ dan $B$ duduk berhadapan\" (meja bundar $n$ kursi genap)",
+        "question": "Delapan peserta rapat duduk mengelilingi meja bundar dengan kursi bernomor $1$ sampai $8$ secara berurutan searah jarum jam menghadap pusat meja. Jika Rina duduk di kursi nomor $2$ dan duduk tepat berhadapan dengan Tono, di kursi nomor berapakah Tono duduk?",
+        "options": [
+          "A. Kursi nomor 6",
+          "B. Kursi nomor 5",
+          "C. Kursi nomor 7",
+          "D. Kursi nomor 4",
+          "E. Kursi nomor 8"
+        ],
+        "answer": "A",
+        "explanation": "Pada meja bundar $8$ kursi, pasangan yang duduk berhadapan berjarak $\\frac{8}{2} = 4$ kursi, sehingga Tono duduk di kursi $2 + 4 = 6$ (**kursi nomor 6**)."
+      },
+      {
+        "pattern": "\"$A$ dipilih hanya jika $B$ dipilih\"",
+        "question": "Dalam pembentukan panitia kegiatan, berlaku ketentuan bahwa \"Rani dipilih menjadi koordinator **hanya jika** Bima juga dipilih menjadi anggota panitia.\" Manakah kondisi berikut yang PASTI MELANGGAR ketentuan tersebut?",
+        "options": [
+          "A. Bima dipilih menjadi anggota panitia, sedangkan Rani tidak dipilih",
+          "B. Rani dipilih menjadi koordinator, sedangkan Bima tidak dipilih",
+          "C. Rani dan Bima keduanya tidak dipilih dalam susunan panitia",
+          "D. Rani dan Bima keduanya dipilih dalam susunan panitia",
+          "E. Bima dipilih menjadi anggota panitia bersama peserta lainnya"
+        ],
+        "answer": "B",
+        "explanation": "Pernyataan \"Rani dipilih hanya jika Bima dipilih\" ekuivalen dengan $\\text{Rani} \\Rightarrow \\text{Bima}$, yang hanya bernilai salah apabila **Rani dipilih sedangkan Bima tidak dipilih**."
+      },
+      {
+        "pattern": "\"Maksimal $k$ orang\" / \"Tidak bersamaan\"",
+        "question": "Aturan penugasan dinas luar kota menyatakan bahwa \"Dedi dan Fajar tidak boleh ditugaskan secara bersamaan pada pekan yang sama.\" Konfigurasi penugasan manakah yang TETAP MEMENUHI aturan tersebut?",
+        "options": [
+          "A. Dedi dan Fajar berangkat bersama pada pekan pertama",
+          "B. Dedi bertugas di Bandung dan Fajar di Surabaya pekan ini",
+          "C. Dedi maupun Fajar keduanya tidak ditugaskan pada pekan ini",
+          "D. Fajar dan Dedi masuk daftar petugas dinas luar pekan ini",
+          "E. Dedi berangkat lebih awal lalu disusul Fajar pekan ini"
+        ],
+        "answer": "C",
+        "explanation": "Larangan **tidak bersamaan** $\\neg(D \\land F)$ mengizinkan maksimal $1$ orang atau $0$ orang yang dipilih, sehingga kondisi **keduanya tidak ditugaskan** tetap sah."
+      }
+    ],
+    "3": [
+      {
+        "question": "Empat kendaraan—M, N, O, dan P—parkir berurutan di slot nomor $1$ sampai $4$ dari kiri ke kanan. Kendaraan N parkir di slot nomor $3$. Kendaraan M parkir di sebelah kiri N, sedangkan kendaraan O tidak parkir di slot ujung mana pun. Berdasarkan informasi tersebut, pernyataan manakah yang PASTI BENAR?",
+        "options": [
+          "A. Kendaraan P parkir di slot nomor 1",
+          "B. Kendaraan M parkir di slot nomor 2",
+          "C. Kendaraan O parkir di slot nomor 4",
+          "D. Kendaraan P parkir di slot nomor 4",
+          "E. Kendaraan M parkir di slot nomor 4"
+        ],
+        "answer": "D",
+        "explanation": "Slot pasti: $\\text{N} = 3$ dan $\\text{O} = 2$ (bukan ujung), sehingga $\\text{M}$ di kiri $\\text{N}$ menempati slot $1$, menyisakan **kendaraan P parkir di slot nomor 4**."
+      },
+      {
+        "question": "Lima petugas—A, B, C, D, dan E—mendapat jadwal piket masing-masing satu hari dari Senin hingga Jumat. Petugas D piket pada hari Rabu. Petugas B piket tepat $2$ hari setelah A. Jika E tidak piket pada hari Senin, siapakah yang piket pada hari Senin dan Jumat berturut-turut?",
+        "options": [
+          "A. Petugas E dan petugas C",
+          "B. Petugas A dan petugas B",
+          "C. Petugas C dan petugas B",
+          "D. Petugas A dan petugas E",
+          "E. Petugas C dan petugas E"
+        ],
+        "answer": "E",
+        "explanation": "Karena Rabu diisi D, pasangan $\\text{B} = \\text{A} + 2$ hanya dapat menempati Selasa (A) dan Kamis (B); karena E bukan Senin, maka Senin = **C** dan Jumat = **E**."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Urutan Linear (Antrean/Ranking)",
+        "question": "Lima peserta seleksi—R, S, T, U, dan V—memperoleh skor berbeda. Skor T lebih tinggi daripada S, tetapi lebih rendah daripada R. Skor U berada tepat di urutan paling bawah, sedangkan skor V lebih tinggi daripada R. Peserta dengan skor tertinggi ketiga adalah ....",
+        "options": [
+          "A. Peserta T",
+          "B. Peserta R",
+          "C. Peserta S",
+          "D. Peserta V",
+          "E. Peserta U"
+        ],
+        "answer": "A",
+        "explanation": "Urutan skor dari tertinggi ke terendah adalah $\\text{V} > \\text{R} > \\text{T} > \\text{S} > \\text{U}$, sehingga peringkat tertinggi ketiga ditempati oleh **Peserta T**."
+      },
+      {
+        "pattern": "Meja Bundar (Siklis)",
+        "question": "Enam peserta diskusi duduk mengelilingi meja bundar $6$ kursi menghadap pusat meja. Jika Ayu duduk di kursi nomor $1$ (urut searah jarum jam $1$ sampai $6$), kursi nomor berapakah yang duduk tepat berhadapan dengan Ayu?",
+        "options": [
+          "A. Kursi nomor 3",
+          "B. Kursi nomor 4",
+          "C. Kursi nomor 5",
+          "D. Kursi nomor 2",
+          "E. Kursi nomor 6"
+        ],
+        "answer": "B",
+        "explanation": "Pada susunan melingkar $6$ kursi, posisi yang berhadapan berselisih $\\frac{6}{2} = 3$ kursi, sehingga berhadapan dengan nomor $1$ adalah $1 + 3 = 4$ (**kursi nomor 4**)."
+      },
+      {
+        "pattern": "Jadwal & Penugasan Kombinasi",
+        "question": "Empat analis—K, L, M, dan N—ditugaskan pada hari Senin hingga Kamis (satu orang per hari). K tidak bertugas pada hari Senin maupun Selasa. L bertugas pada hari Rabu. Jika M bertugas lebih awal daripada N, siapakah yang bertugas pada hari Senin dan Kamis berturut-turut?",
+        "options": [
+          "A. Analis N dan analis K",
+          "B. Analis M dan analis N",
+          "C. Analis M dan analis K",
+          "D. Analis L dan analis K",
+          "E. Analis K dan analis M"
+        ],
+        "answer": "C",
+        "explanation": "Rabu = L dan K bukan Senin/Selasa sehingga Kamis = **K**; sisa Senin dan Selasa diisi berurutan oleh Senin = **M** dan Selasa = **N**."
+      },
+      {
+        "pattern": "Figural: Analogi ($A : B = C : D$)",
+        "question": "Pada soal analogi gambar, Gambar A berupa segitiga putih dengan satu titik hitam di sudut atas. Gambar B adalah hasil rotasi Gambar A sebesar $90^\\circ$ searah jarum jam disertai inversi warna (segitiga menjadi hitam dan titik menjadi putih). Jika Gambar C berupa persegi putih dengan satu titik hitam di sudut kiri atas, bagaimanakah tampilan Gambar D yang tepat?",
+        "options": [
+          "A. Persegi putih dengan satu titik hitam di sudut kanan atas",
+          "B. Persegi hitam dengan satu titik putih di sudut kiri bawah",
+          "C. Persegi hitam dengan satu titik hitam di sudut kanan bawah",
+          "D. Persegi hitam dengan satu titik putih di sudut kanan atas",
+          "E. Persegi putih dengan satu titik putih di sudut kiri atas"
+        ],
+        "answer": "D",
+        "explanation": "Rotasi $90^\\circ$ searah jarum jam memindahkan sudut kiri atas ke **sudut kanan atas**, sedangkan inversi warna mengubah warna menjadi **persegi hitam dengan titik putih**."
+      },
+      {
+        "pattern": "Figural: Ketidaksamaan (Rotasi vs Refleksi)",
+        "question": "Sebuah bangun huruf L memiliki lingkaran kecil di ujung atas dan persegi kecil di sudut siku-sikunya. Jika diamati searah jarum jam dari lingkaran kecil, urutan elemennya adalah lingkaran kecil, sudut siku-siku, lalu persegi kecil. Manakah deskripsi gambar berikut yang merupakan hasil pencerminan (anomali ketidaksamaan) dan bukan hasil rotasi?",
+        "options": [
+          "A. Bangun diputar $90^\\circ$ dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
+          "B. Bangun diputar $180^\\circ$ dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
+          "C. Bangun diputar $270^\\circ$ dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
+          "D. Bangun digeser sejajar dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
+          "E. Bangun dibalik dengan urutan searah jarum jam: lingkaran, persegi, siku-siku"
+        ],
+        "answer": "E",
+        "explanation": "Rotasi murni selalu mempertahankan urutan siklis elemen searah jarum jam, sedangkan **pencerminan** membalik arah orientasi menjadi **lingkaran, persegi, siku-siku**."
+      },
+      {
+        "pattern": "Figural: Serial (Lanjutan Gambar)",
+        "question": "Sebuah jarum penunjuk di dalam lingkaran bergerak searah jarum jam dengan pola sudut bertambah bertingkat: dari Gambar 1 ke Gambar 2 berputar $+45^\\circ$, dari Gambar 2 ke Gambar 3 berputar $+90^\\circ$, dan dari Gambar 3 ke Gambar 4 berputar $+135^\\circ$. Jika pada Gambar 1 jarum menunjuk tepat ke arah Utara ($0^\\circ$), ke arah manakah jarum menunjuk pada Gambar 5?",
+        "options": [
+          "A. Arah Timur ($90^\\circ$)",
+          "B. Arah Selatan ($180^\\circ$)",
+          "C. Arah Barat ($270^\\circ$)",
+          "D. Arah Utara ($0^\\circ$)",
+          "E. Arah Tenggara ($135^\\circ$)"
+        ],
+        "answer": "A",
+        "explanation": "Total putaran hingga Gambar 5 adalah $45^\\circ + 90^\\circ + 135^\\circ + 180^\\circ = 450^\\circ \\equiv 90^\\circ$ searah jarum jam dari Utara, yaitu **arah Timur ($90^\\circ$)**."
+      },
+      {
+        "pattern": "Figural: Matriks $3 \\times 3$",
+        "question": "Pada matriks gambar $3 \\times 3$ yang menerapkan aturan XOR (elemen yang sama di sel pertama dan sel kedua akan hilang di sel ketiga, sedangkan elemen yang berbeda tetap muncul), sel pertama memuat garis vertikal dan garis horizontal, sedangkan sel kedua memuat garis horizontal dan garis diagonal. Elemen apa saja yang muncul pada sel ketiga?",
+        "options": [
+          "A. Garis vertikal dan garis horizontal",
+          "B. Garis vertikal dan garis diagonal",
+          "C. Garis horizontal dan garis diagonal",
+          "D. Garis vertikal, horizontal, dan diagonal",
+          "E. Hanya garis horizontal di bagian tengah"
+        ],
+        "answer": "B",
+        "explanation": "Dengan operasi **XOR**, garis horizontal yang muncul di kedua sel akan hilang, menyisakan elemen yang berbeda yaitu **garis vertikal dan garis diagonal**."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Urutan Linear ($1 \\dots n$ & Ranking)",
+        "question": "Lima kotak arsip—A, B, C, D, dan E—disusun dari rak $1$ (bawah) sampai rak $5$ (atas). Kotak C berada tepat di atas kotak A. Kotak E berada di rak nomor $5$, sedangkan kotak B berada di rak nomor $1$. Jika kotak D berada lebih rendah daripada kotak A, di rak nomor berapakah kotak D berada?",
+        "options": [
+          "A. Rak nomor 3",
+          "B. Rak nomor 4",
+          "C. Rak nomor 2",
+          "D. Rak nomor 1",
+          "E. Rak nomor 5"
+        ],
+        "answer": "C",
+        "explanation": "Dengan $\\text{B} = 1$ dan $\\text{E} = 5$, blok menempel $[\\text{A}, \\text{C}]$ harus berada di rak $(3, 4)$ agar $\\text{D}$ berada di bawah $\\text{A}$, yaitu di **rak nomor 2**."
+      },
+      {
+        "pattern": "Meja Bundar (Permutasi Siklis)",
+        "question": "Enam peserta rapat duduk mengelilingi meja bundar berjarak sama menghadap ke pusat meja. Andi duduk di posisi arah pukul $6$. Jika Budi duduk tepat di sebelah kiri Andi, di posisi arah pukul berapakah Budi duduk?",
+        "options": [
+          "A. Posisi arah pukul 4",
+          "B. Posisi arah pukul 10",
+          "C. Posisi arah pukul 2",
+          "D. Posisi arah pukul 8",
+          "E. Posisi arah pukul 12"
+        ],
+        "answer": "D",
+        "explanation": "Dari posisi pukul $6$ menghadap ke pusat meja, arah kiri bergerak searah jarum jam menuju posisi berikutnya pada lingkaran $6$ kursi, yaitu **posisi arah pukul 8**."
+      },
+      {
+        "pattern": "Duduk Berhadapan ($2 \\times k$ Baris)",
+        "question": "Enam peserta wawancara duduk saling berhadapan pada dua baris kursi (posisi $1$ hingga $3$ dari Barat ke Timur). Baris Utara (menghadap Selatan) ditempati P, Q, dan R. Baris Selatan (menghadap Utara) ditempati S, T, dan U. Jika Q duduk di posisi $2$ (tengah) dan P duduk tepat di sebelah kanan Q, di posisi manakah P duduk?",
+        "options": [
+          "A. Posisi 3 di ujung Timur",
+          "B. Posisi 2 di bagian tengah",
+          "C. Posisi 1 di baris Selatan",
+          "D. Posisi 3 di baris Selatan",
+          "E. Posisi 1 di ujung Barat"
+        ],
+        "answer": "E",
+        "explanation": "Penghuni Baris Utara menghadap ke arah Selatan sehingga sisi kanannya mengarah ke Barat, menempatkan P pada **posisi 1 di ujung Barat**."
+      },
+      {
+        "pattern": "Jadwal & Penugasan Kombinasi",
+        "question": "Empat auditor—W, X, Y, dan Z—dijadwalkan bertugas pada hari Senin hingga Kamis (satu orang per hari). W tidak bertugas pada hari Senin, Selasa, maupun Rabu. X tidak bertugas pada hari Senin maupun Selasa. Jika Y bertugas pada hari Senin, siapakah yang bertugas pada hari Selasa?",
+        "options": [
+          "A. Auditor Z",
+          "B. Auditor X",
+          "C. Auditor W",
+          "D. Auditor Y",
+          "E. Auditor V"
+        ],
+        "answer": "A",
+        "explanation": "Eliminasi hari menetapkan Kamis = W, Rabu = X, dan Senin = Y, sehingga hari Selasa diisi oleh **Auditor Z**."
+      },
+      {
+        "pattern": "Syarat Implikasi & Pengecualian Tim",
+        "question": "Dalam seleksi tim tugas khusus berlaku aturan: \"Nia masuk tim **hanya jika** Reza masuk tim.\" Jika pada pengumuman akhir diketahui bahwa Reza tidak masuk tim, manakah pernyataan yang PASTI BENAR?",
+        "options": [
+          "A. Nia tetap masuk tim sebagai ketua pelaksana",
+          "B. Nia dipastikan tidak masuk dalam susunan tim",
+          "C. Nia menggantikan posisi Reza di dalam tim",
+          "D. Nia masuk tim apabila jumlah anggota kurang",
+          "E. Tim tugas khusus dibatalkan pembentukannya"
+        ],
+        "answer": "B",
+        "explanation": "Implikasi $\\text{Nia} \\Rightarrow \\text{Reza}$ memiliki kontraposisi $\\neg\\text{Reza} \\Rightarrow \\neg\\text{Nia}$, sehingga **Nia dipastikan tidak masuk dalam susunan tim**."
+      },
+      {
+        "pattern": "Verifikasi Kalimat Tanya HOTS",
+        "question": "Tiga berkas—K, L, dan M—diletakkan di tiga laci bernomor $1, 2, 3$. Berkas K tidak berada di laci nomor $1$. Berkas L berada di laci yang nomornya lebih kecil daripada berkas K. Pernyataan manakah yang PASTI BENAR?",
+        "options": [
+          "A. Berkas K berada di laci nomor 3",
+          "B. Berkas M berada di laci nomor 3",
+          "C. Berkas L tidak berada di laci nomor 3",
+          "D. Berkas L berada di laci nomor 1",
+          "E. Berkas M berada di laci nomor 1"
+        ],
+        "answer": "C",
+        "explanation": "Tiga susunan sah untuk $(\\text{L}, \\text{K}, \\text{M})$ adalah $(1, 2, 3)$, $(1, 3, 2)$, dan $(2, 3, 1)$; pada seluruh cabang tersebut **berkas L tidak berada di laci nomor 3**."
+      }
+    ]
+  },
+  "TIU-N01": {
+    "0": [
+      {
+        "question": "Hasil dari $37{,}5\\% \\times 240 + 16{,}67\\% \\times 180$ adalah ....",
+        "options": [
+          "A. 110",
+          "B. 115",
+          "C. 120",
+          "D. 125",
+          "E. 130"
+        ],
+        "answer": "C",
+        "explanation": "Ubah ke pecahan istimewa: $\\frac{3}{8} \\times 240 + \\frac{1}{6} \\times 180 = 90 + 30 = \\mathbf{120}$."
+      },
+      {
+        "question": "Nilai dari $14{,}28\\% \\times 350 + 12{,}5\\% \\times 160$ adalah ....",
+        "options": [
+          "A. 60",
+          "B. 65",
+          "C. 75",
+          "D. 70",
+          "E. 80"
+        ],
+        "answer": "D",
+        "explanation": "Gunakan pecahan unit: $\\frac{1}{7} \\times 350 + \\frac{1}{8} \\times 160 = 50 + 20 = \\mathbf{70}$."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "$\\frac{1}{2}$",
+        "question": "Sebanyak $50\\%$ dari $460$ peserta ujian dinyatakan lolos ambang batas. Jumlah peserta yang lolos adalah ....",
+        "options": [
+          "A. 220",
+          "B. 225",
+          "C. 235",
+          "D. 240",
+          "E. 230"
+        ],
+        "answer": "E",
+        "explanation": "Karena $50\\% = \\frac{1}{2}$, maka $\\frac{1}{2} \\times 460 = \\mathbf{230}$."
+      },
+      {
+        "pattern": "$\\frac{1}{3}$",
+        "question": "Nilai dari $33{,}33\\% \\times 270$ adalah ....",
+        "options": [
+          "A. 90",
+          "B. 81",
+          "C. 93",
+          "D. 99",
+          "E. 108"
+        ],
+        "answer": "A",
+        "explanation": "Persentase $33{,}33\\% = \\frac{1}{3}$, sehingga $\\frac{1}{3} \\times 270 = \\mathbf{90}$."
+      },
+      {
+        "pattern": "$\\frac{1}{4}$",
+        "question": "Sebuah toko memberikan potongan harga $25\\%$ untuk tas seharga Rp320.000. Besar potongan harga tersebut adalah ....",
+        "options": [
+          "A. Rp75.000",
+          "B. Rp80.000",
+          "C. Rp85.000",
+          "D. Rp90.000",
+          "E. Rp96.000"
+        ],
+        "answer": "B",
+        "explanation": "Nilai $25\\% = \\frac{1}{4}$, sehingga $\\frac{1}{4} \\times 320.000 = \\mathbf{Rp80.000}$."
+      },
+      {
+        "pattern": "$\\frac{1}{5}$",
+        "question": "Nilai dari $0{,}2 \\times 455$ adalah ....",
+        "options": [
+          "A. 85",
+          "B. 89",
+          "C. 91",
+          "D. 95",
+          "E. 99"
+        ],
+        "answer": "C",
+        "explanation": "Desimal $0{,}2 = \\frac{1}{5}$, maka $\\frac{1}{5} \\times 455 = \\mathbf{91}$."
+      },
+      {
+        "pattern": "$\\frac{1}{6}$",
+        "question": "Nilai dari $16{,}67\\% \\times 420$ adalah ....",
+        "options": [
+          "A. 60",
+          "B. 65",
+          "C. 75",
+          "D. 70",
+          "E. 84"
+        ],
+        "answer": "D",
+        "explanation": "Persentase $16{,}67\\% = \\frac{1}{6}$, sehingga $\\frac{1}{6} \\times 420 = \\mathbf{70}$."
+      },
+      {
+        "pattern": "$\\frac{1}{7}$",
+        "question": "Nilai dari $14{,}28\\% \\times 490$ adalah ....",
+        "options": [
+          "A. 63",
+          "B. 68",
+          "C. 72",
+          "D. 77",
+          "E. 70"
+        ],
+        "answer": "E",
+        "explanation": "Nilai $14{,}28\\% = \\frac{1}{7}$, sehingga $\\frac{1}{7} \\times 490 = \\mathbf{70}$."
+      },
+      {
+        "pattern": "$\\frac{1}{8}$",
+        "question": "Nilai dari $12{,}5\\% \\times 640$ adalah ....",
+        "options": [
+          "A. 80",
+          "B. 72",
+          "C. 75",
+          "D. 85",
+          "E. 88"
+        ],
+        "answer": "A",
+        "explanation": "Persentase $12{,}5\\% = \\frac{1}{8}$, maka $\\frac{1}{8} \\times 640 = \\mathbf{80}$."
+      },
+      {
+        "pattern": "$\\frac{1}{9}$",
+        "question": "Nilai dari $11{,}11\\% \\times 540$ adalah ....",
+        "options": [
+          "A. 54",
+          "B. 60",
+          "C. 63",
+          "D. 66",
+          "E. 72"
+        ],
+        "answer": "B",
+        "explanation": "Persentase $11{,}11\\% = \\frac{1}{9}$, sehingga $\\frac{1}{9} \\times 540 = \\mathbf{60}$."
+      },
+      {
+        "pattern": "$\\frac{1}{10}$",
+        "question": "Pajak pertambahan nilai sebesar $10\\%$ dari transaksi senilai Rp850.000 adalah ....",
+        "options": [
+          "A. Rp8.500",
+          "B. Rp80.000",
+          "C. Rp85.000",
+          "D. Rp90.000",
+          "E. Rp95.000"
+        ],
+        "answer": "C",
+        "explanation": "Karena $10\\% = \\frac{1}{10}$, maka $\\frac{1}{10} \\times 850.000 = \\mathbf{Rp85.000}$."
+      },
+      {
+        "pattern": "$\\frac{1}{11}$",
+        "question": "Nilai dari $9{,}09\\% \\times 660$ adalah ....",
+        "options": [
+          "A. 54",
+          "B. 55",
+          "C. 66",
+          "D. 60",
+          "E. 72"
+        ],
+        "answer": "D",
+        "explanation": "Persentase $9{,}09\\% = \\frac{1}{11}$, maka $\\frac{1}{11} \\times 660 = \\mathbf{60}$."
+      },
+      {
+        "pattern": "$\\frac{1}{12}$",
+        "question": "Nilai dari $8{,}33\\% \\times 720$ adalah ....",
+        "options": [
+          "A. 50",
+          "B. 54",
+          "C. 64",
+          "D. 72",
+          "E. 60"
+        ],
+        "answer": "E",
+        "explanation": "Persentase $8{,}33\\% = \\frac{1}{12}$, sehingga $\\frac{1}{12} \\times 720 = \\mathbf{60}$."
+      },
+      {
+        "pattern": "$\\frac{1}{13}$",
+        "question": "Nilai dari $7{,}69\\% \\times 650$ adalah ....",
+        "options": [
+          "A. 50",
+          "B. 45",
+          "C. 52",
+          "D. 55",
+          "E. 65"
+        ],
+        "answer": "A",
+        "explanation": "Nilai $7{,}69\\% = \\frac{1}{13}$, sehingga $\\frac{1}{13} \\times 650 = \\mathbf{50}$."
+      },
+      {
+        "pattern": "$\\frac{1}{14}$",
+        "question": "Nilai dari $7{,}14\\% \\times 560$ adalah ....",
+        "options": [
+          "A. 35",
+          "B. 40",
+          "C. 42",
+          "D. 45",
+          "E. 48"
+        ],
+        "answer": "B",
+        "explanation": "Nilai $7{,}14\\% = \\frac{1}{14}$, maka $\\frac{1}{14} \\times 560 = \\mathbf{40}$."
+      },
+      {
+        "pattern": "$\\frac{1}{15}$",
+        "question": "Nilai dari $6{,}67\\% \\times 450$ adalah ....",
+        "options": [
+          "A. 25",
+          "B. 28",
+          "C. 30",
+          "D. 33",
+          "E. 35"
+        ],
+        "answer": "C",
+        "explanation": "Persentase $6{,}67\\% = \\frac{1}{15}$, sehingga $\\frac{1}{15} \\times 450 = \\mathbf{30}$."
+      },
+      {
+        "pattern": "$\\frac{1}{16}$",
+        "question": "Nilai dari $6{,}25\\% \\times 640$ adalah ....",
+        "options": [
+          "A. 32",
+          "B. 36",
+          "C. 44",
+          "D. 40",
+          "E. 48"
+        ],
+        "answer": "D",
+        "explanation": "Nilai $6{,}25\\% = \\frac{1}{16}$, maka $\\frac{1}{16} \\times 640 = \\mathbf{40}$."
+      },
+      {
+        "pattern": "$\\frac{1}{17}$",
+        "question": "Nilai dari $5{,}88\\% \\times 680$ adalah ....",
+        "options": [
+          "A. 34",
+          "B. 36",
+          "C. 42",
+          "D. 45",
+          "E. 40"
+        ],
+        "answer": "E",
+        "explanation": "Persentase $5{,}88\\% = \\frac{1}{17}$, sehingga $\\frac{1}{17} \\times 680 = \\mathbf{40}$."
+      },
+      {
+        "pattern": "$\\frac{1}{18}$",
+        "question": "Nilai dari $5{,}56\\% \\times 540$ adalah ....",
+        "options": [
+          "A. 30",
+          "B. 27",
+          "C. 32",
+          "D. 36",
+          "E. 45"
+        ],
+        "answer": "A",
+        "explanation": "Nilai $5{,}56\\% = \\frac{1}{18}$, maka $\\frac{1}{18} \\times 540 = \\mathbf{30}$."
+      },
+      {
+        "pattern": "$\\frac{1}{19}$",
+        "question": "Nilai dari $5{,}26\\% \\times 570$ adalah ....",
+        "options": [
+          "A. 28",
+          "B. 30",
+          "C. 32",
+          "D. 35",
+          "E. 38"
+        ],
+        "answer": "B",
+        "explanation": "Persentase $5{,}26\\% = \\frac{1}{19}$, sehingga $\\frac{1}{19} \\times 570 = \\mathbf{30}$."
+      },
+      {
+        "pattern": "$\\frac{1}{20}$",
+        "question": "Biaya administrasi sebesar $5\\%$ dari tagihan senilai Rp480.000 adalah ....",
+        "options": [
+          "A. Rp20.000",
+          "B. Rp22.000",
+          "C. Rp24.000",
+          "D. Rp25.000",
+          "E. Rp28.000"
+        ],
+        "answer": "C",
+        "explanation": "Karena $5\\% = \\frac{1}{20}$, maka $\\frac{1}{20} \\times 480.000 = \\mathbf{Rp24.000}$."
+      },
+      {
+        "pattern": "$\\frac{1}{21}$",
+        "question": "Nilai dari $4{,}76\\% \\times 630$ adalah ....",
+        "options": [
+          "A. 21",
+          "B. 27",
+          "C. 32",
+          "D. 30",
+          "E. 33"
+        ],
+        "answer": "D",
+        "explanation": "Nilai $4{,}76\\% = \\frac{1}{21}$, maka $\\frac{1}{21} \\times 630 = \\mathbf{30}$."
+      },
+      {
+        "pattern": "$\\frac{1}{22}$",
+        "question": "Nilai dari $4{,}55\\% \\times 660$ adalah ....",
+        "options": [
+          "A. 22",
+          "B. 24",
+          "C. 28",
+          "D. 33",
+          "E. 30"
+        ],
+        "answer": "E",
+        "explanation": "Persentase $4{,}55\\% = \\frac{1}{22}$, sehingga $\\frac{1}{22} \\times 660 = \\mathbf{30}$."
+      },
+      {
+        "pattern": "$\\frac{1}{23}$",
+        "question": "Nilai dari $4{,}35\\% \\times 690$ adalah ....",
+        "options": [
+          "A. 30",
+          "B. 23",
+          "C. 27",
+          "D. 32",
+          "E. 35"
+        ],
+        "answer": "A",
+        "explanation": "Nilai $4{,}35\\% = \\frac{1}{23}$, sehingga $\\frac{1}{23} \\times 690 = \\mathbf{30}$."
+      },
+      {
+        "pattern": "$\\frac{1}{24}$",
+        "question": "Nilai dari $4{,}17\\% \\times 720$ adalah ....",
+        "options": [
+          "A. 24",
+          "B. 30",
+          "C. 32",
+          "D. 36",
+          "E. 40"
+        ],
+        "answer": "B",
+        "explanation": "Persentase $4{,}17\\% = \\frac{1}{24}$, maka $\\frac{1}{24} \\times 720 = \\mathbf{30}$."
+      },
+      {
+        "pattern": "$\\frac{1}{25}$",
+        "question": "Nilai dari $4\\% \\times 850$ adalah ....",
+        "options": [
+          "A. 30",
+          "B. 32",
+          "C. 34",
+          "D. 36",
+          "E. 38"
+        ],
+        "answer": "C",
+        "explanation": "Karena $4\\% = \\frac{1}{25}$, maka $\\frac{1}{25} \\times 850 = \\mathbf{34}$."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Per-3 & Per-4",
+        "question": "Nilai dari $66{,}67\\% \\times 150 + 75\\% \\times 120$ adalah ....",
+        "options": [
+          "A. 170",
+          "B. 180",
+          "C. 185",
+          "D. 190",
+          "E. 195"
+        ],
+        "answer": "D",
+        "explanation": "Konversi ke pecahan: $\\frac{2}{3} \\times 150 + \\frac{3}{4} \\times 120 = 100 + 90 = \\mathbf{190}$."
+      },
+      {
+        "pattern": "Per-5",
+        "question": "Nilai dari $0{,}6 \\times 250 + 80\\% \\times 150$ adalah ....",
+        "options": [
+          "A. 240",
+          "B. 250",
+          "C. 260",
+          "D. 280",
+          "E. 270"
+        ],
+        "answer": "E",
+        "explanation": "Gunakan kelipatan per-$5$: $\\frac{3}{5} \\times 250 + \\frac{4}{5} \\times 150 = 150 + 120 = \\mathbf{270}$."
+      },
+      {
+        "pattern": "Per-6",
+        "question": "Nilai dari $83{,}33\\% \\times 360$ adalah ....",
+        "options": [
+          "A. 300",
+          "B. 280",
+          "C. 290",
+          "D. 310",
+          "E. 320"
+        ],
+        "answer": "A",
+        "explanation": "Persentase $83{,}33\\% = \\frac{5}{6}$, sehingga $\\frac{5}{6} \\times 360 = 5 \\times 60 = \\mathbf{300}$."
+      },
+      {
+        "pattern": "Per-7 ($142857$)",
+        "question": "Nilai dari $14{,}28\\% \\times 280$ adalah ....",
+        "options": [
+          "A. 35",
+          "B. 40",
+          "C. 42",
+          "D. 45",
+          "E. 49"
+        ],
+        "answer": "B",
+        "explanation": "Angka $14{,}28\\%$ dimulai dari digit ke-$1$ siklus $142857$, yakni $\\frac{1}{7}$, sehingga $\\frac{1}{7} \\times 280 = \\mathbf{40}$."
+      },
+      {
+        "pattern": "Per-7 ($142857$)",
+        "question": "Nilai dari $28{,}57\\% \\times 350$ adalah ....",
+        "options": [
+          "A. 90",
+          "B. 95",
+          "C. 100",
+          "D. 105",
+          "E. 110"
+        ],
+        "answer": "C",
+        "explanation": "Angka $28{,}57\\%$ dimulai dari digit ke-$2$ siklus $142857$, yakni $\\frac{2}{7}$, sehingga $\\frac{2}{7} \\times 350 = \\mathbf{100}$."
+      },
+      {
+        "pattern": "Per-7 ($142857$)",
+        "question": "Nilai dari $42{,}86\\% \\times 210$ adalah ....",
+        "options": [
+          "A. 80",
+          "B. 84",
+          "C. 85",
+          "D. 90",
+          "E. 96"
+        ],
+        "answer": "D",
+        "explanation": "Angka $42{,}86\\%$ dimulai dari digit ke-$3$ siklus $142857$, yakni $\\frac{3}{7}$, sehingga $\\frac{3}{7} \\times 210 = \\mathbf{90}$."
+      },
+      {
+        "pattern": "Per-7 ($142857$)",
+        "question": "Nilai dari $57{,}14\\% \\times 280$ adalah ....",
+        "options": [
+          "A. 140",
+          "B. 150",
+          "C. 155",
+          "D. 165",
+          "E. 160"
+        ],
+        "answer": "E",
+        "explanation": "Angka $57{,}14\\%$ dimulai dari digit ke-$4$ siklus $142857$, yakni $\\frac{4}{7}$, sehingga $\\frac{4}{7} \\times 280 = \\mathbf{160}$."
+      },
+      {
+        "pattern": "Per-7 ($142857$)",
+        "question": "Nilai dari $71{,}43\\% \\times 420$ adalah ....",
+        "options": [
+          "A. 300",
+          "B. 280",
+          "C. 290",
+          "D. 310",
+          "E. 350"
+        ],
+        "answer": "A",
+        "explanation": "Angka $71{,}43\\%$ dimulai dari digit ke-$5$ siklus $142857$, yakni $\\frac{5}{7}$, sehingga $\\frac{5}{7} \\times 420 = \\mathbf{300}$."
+      },
+      {
+        "pattern": "Per-7 ($142857$)",
+        "question": "Nilai dari $85{,}71\\% \\times 490$ adalah ....",
+        "options": [
+          "A. 400",
+          "B. 420",
+          "C. 430",
+          "D. 440",
+          "E. 450"
+        ],
+        "answer": "B",
+        "explanation": "Angka $85{,}71\\%$ dimulai dari digit ke-$6$ siklus $142857$, yakni $\\frac{6}{7}$, sehingga $\\frac{6}{7} \\times 490 = \\mathbf{420}$."
+      },
+      {
+        "pattern": "Per-8 (Ganjil)",
+        "question": "Nilai dari $37{,}5\\% \\times 160 + 87{,}5\\% \\times 80$ adalah ....",
+        "options": [
+          "A. 110",
+          "B. 120",
+          "C. 130",
+          "D. 140",
+          "E. 150"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan pecahan per-$8$: $\\frac{3}{8} \\times 160 + \\frac{7}{8} \\times 80 = 60 + 70 = \\mathbf{130}$."
+      },
+      {
+        "pattern": "Per-9 (1–4)",
+        "question": "Nilai dari $22{,}22\\% \\times 270 + 44{,}44\\% \\times 90$ adalah ....",
+        "options": [
+          "A. 80",
+          "B. 90",
+          "C. 95",
+          "D. 100",
+          "E. 110"
+        ],
+        "answer": "D",
+        "explanation": "Gunakan digit kembar per-$9$: $\\frac{2}{9} \\times 270 + \\frac{4}{9} \\times 90 = 60 + 40 = \\mathbf{100}$."
+      },
+      {
+        "pattern": "Per-9 (5–8)",
+        "question": "Nilai dari $55{,}56\\% \\times 180 + 77{,}78\\% \\times 90$ adalah ....",
+        "options": [
+          "A. 150",
+          "B. 160",
+          "C. 165",
+          "D. 175",
+          "E. 170"
+        ],
+        "answer": "E",
+        "explanation": "Ubah ke pecahan per-$9$: $\\frac{5}{9} \\times 180 + \\frac{7}{9} \\times 90 = 100 + 70 = \\mathbf{170}$."
+      },
+      {
+        "pattern": "Per-11 (1–5)",
+        "question": "Nilai dari $27{,}27\\% \\times 220 + 45{,}45\\% \\times 110$ adalah ....",
+        "options": [
+          "A. 110",
+          "B. 99",
+          "C. 100",
+          "D. 120",
+          "E. 121"
+        ],
+        "answer": "A",
+        "explanation": "Pola kelipatan $9$ untuk per-$11$: $\\frac{3}{11} \\times 220 + \\frac{5}{11} \\times 110 = 60 + 50 = \\mathbf{110}$."
+      },
+      {
+        "pattern": "Per-11 (6–10)",
+        "question": "Nilai dari $63{,}64\\% \\times 220 - 81{,}82\\% \\times 110$ adalah ....",
+        "options": [
+          "A. 40",
+          "B. 50",
+          "C. 55",
+          "D. 60",
+          "E. 65"
+        ],
+        "answer": "B",
+        "explanation": "Konversi pecahan per-$11$: $\\frac{7}{11} \\times 220 - \\frac{9}{11} \\times 110 = 140 - 90 = \\mathbf{50}$."
+      },
+      {
+        "pattern": "Per-12 (Kunci)",
+        "question": "Nilai dari $41{,}67\\% \\times 240 + 58{,}33\\% \\times 120$ adalah ....",
+        "options": [
+          "A. 150",
+          "B. 160",
+          "C. 170",
+          "D. 180",
+          "E. 190"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan pecahan per-$12$: $\\frac{5}{12} \\times 240 + \\frac{7}{12} \\times 120 = 100 + 70 = \\mathbf{170}$."
+      },
+      {
+        "pattern": "Per-15 & Per-16",
+        "question": "Nilai dari $13{,}33\\% \\times 300 + 31{,}25\\% \\times 160$ adalah ....",
+        "options": [
+          "A. 75",
+          "B. 80",
+          "C. 85",
+          "D. 90",
+          "E. 95"
+        ],
+        "answer": "D",
+        "explanation": "Konversi pecahan kunci: $\\frac{2}{15} \\times 300 + \\frac{5}{16} \\times 160 = 40 + 50 = \\mathbf{90}$."
+      }
+    ],
+    "3": [
+      {
+        "question": "Nilai dari $\\dfrac{5^7 \\times 25^2}{125^3}$ adalah ....",
+        "options": [
+          "A. 5",
+          "B. 15",
+          "C. 20",
+          "D. 125",
+          "E. 25"
+        ],
+        "answer": "E",
+        "explanation": "Samakan basis menjadi $5$: $\\frac{5^7 \\times (5^2)^2}{(5^3)^3} = \\frac{5^{7+4}}{5^9} = 5^{11-9} = 5^2 = \\mathbf{25}$."
+      },
+      {
+        "question": "Bentuk sederhana dari $\\sqrt{48} + \\sqrt{75} - \\sqrt{27}$ adalah ....",
+        "options": [
+          "A. $6\\sqrt{3}$",
+          "B. $5\\sqrt{3}$",
+          "C. $7\\sqrt{3}$",
+          "D. $8\\sqrt{3}$",
+          "E. $9\\sqrt{3}$"
+        ],
+        "answer": "A",
+        "explanation": "Sederhanakan akar: $4\\sqrt{3} + 5\\sqrt{3} - 3\\sqrt{3} = (4 + 5 - 3)\\sqrt{3} = \\mathbf{6\\sqrt{3}}$."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "$1$ / $11$",
+        "question": "Nilai dari $\\sqrt{121} + 11^2$ adalah ....",
+        "options": [
+          "A. 122",
+          "B. 132",
+          "C. 142",
+          "D. 131",
+          "E. 144"
+        ],
+        "answer": "B",
+        "explanation": "Karena $11^2 = 121$, maka $\\sqrt{121} + 11^2 = 11 + 121 = \\mathbf{132}$."
+      },
+      {
+        "pattern": "$2$ / $12$",
+        "question": "Nilai dari $12^2 - \\sqrt{144} + 2^2$ adalah ....",
+        "options": [
+          "A. 128",
+          "B. 132",
+          "C. 136",
+          "D. 140",
+          "E. 148"
+        ],
+        "answer": "C",
+        "explanation": "Hitung nilai kuadratnya: $144 - 12 + 4 = \\mathbf{136}$."
+      },
+      {
+        "pattern": "$3$ / $13$",
+        "question": "Nilai dari $13^2 - 3^2$ adalah ....",
+        "options": [
+          "A. 150",
+          "B. 156",
+          "C. 166",
+          "D. 160",
+          "E. 178"
+        ],
+        "answer": "D",
+        "explanation": "Substitusi nilai kuadrat: $169 - 9 = \\mathbf{160}$."
+      },
+      {
+        "pattern": "$4$ / $14$",
+        "question": "Nilai dari $\\sqrt{196} + 4^2$ adalah ....",
+        "options": [
+          "A. 26",
+          "B. 28",
+          "C. 32",
+          "D. 34",
+          "E. 30"
+        ],
+        "answer": "E",
+        "explanation": "Karena $14^2 = 196$, maka $14 + 16 = \\mathbf{30}$."
+      },
+      {
+        "pattern": "$5$ / $15$",
+        "question": "Nilai dari $15^2 - 5^2$ adalah ....",
+        "options": [
+          "A. 200",
+          "B. 180",
+          "C. 190",
+          "D. 210",
+          "E. 250"
+        ],
+        "answer": "A",
+        "explanation": "Hitung langsung: $225 - 25 = \\mathbf{200}$."
+      },
+      {
+        "pattern": "$6$ / $16$",
+        "question": "Nilai dari $\\sqrt{256} + 6^2$ adalah ....",
+        "options": [
+          "A. 48",
+          "B. 52",
+          "C. 54",
+          "D. 56",
+          "E. 60"
+        ],
+        "answer": "B",
+        "explanation": "Karena $16^2 = 256$, maka $16 + 36 = \\mathbf{52}$."
+      },
+      {
+        "pattern": "$7$ / $17$",
+        "question": "Nilai dari $17^2 - 7^2$ adalah ....",
+        "options": [
+          "A. 220",
+          "B. 230",
+          "C. 240",
+          "D. 250",
+          "E. 260"
+        ],
+        "answer": "C",
+        "explanation": "Substitusi nilai kuadrat: $289 - 49 = \\mathbf{240}$."
+      },
+      {
+        "pattern": "$8$ / $18$",
+        "question": "Nilai dari $\\sqrt{324} + 8^2$ adalah ....",
+        "options": [
+          "A. 76",
+          "B. 78",
+          "C. 80",
+          "D. 82",
+          "E. 84"
+        ],
+        "answer": "D",
+        "explanation": "Karena $18^2 = 324$, maka $18 + 64 = \\mathbf{82}$."
+      },
+      {
+        "pattern": "$9$ / $19$",
+        "question": "Nilai dari $19^2 - 9^2$ adalah ....",
+        "options": [
+          "A. 260",
+          "B. 270",
+          "C. 290",
+          "D. 300",
+          "E. 280"
+        ],
+        "answer": "E",
+        "explanation": "Hitung langsung: $361 - 81 = \\mathbf{280}$."
+      },
+      {
+        "pattern": "$10$ / $20$",
+        "question": "Nilai dari $20^2 + 10^2$ adalah ....",
+        "options": [
+          "A. 500",
+          "B. 300",
+          "C. 410",
+          "D. 450",
+          "E. 600"
+        ],
+        "answer": "A",
+        "explanation": "Jumlahkan kedua bilangan kuadrat: $400 + 100 = \\mathbf{500}$."
+      },
+      {
+        "pattern": "$11^3$",
+        "question": "Nilai dari $\\sqrt[3]{1331} + \\sqrt[3]{1728}$ adalah ....",
+        "options": [
+          "A. 21",
+          "B. 23",
+          "C. 25",
+          "D. 27",
+          "E. 29"
+        ],
+        "answer": "B",
+        "explanation": "Karena $11^3 = 1331$ dan $12^3 = 1728$, maka $11 + 12 = \\mathbf{23}$."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Basis $2$ ($1$–$5$)",
+        "question": "Nilai dari $2^5 + 2^4 - 2^3$ adalah ....",
+        "options": [
+          "A. 32",
+          "B. 36",
+          "C. 40",
+          "D. 44",
+          "E. 48"
+        ],
+        "answer": "C",
+        "explanation": "Substitusi pangkat basis $2$: $32 + 16 - 8 = \\mathbf{40}$."
+      },
+      {
+        "pattern": "Basis $2$ ($6$–$10$)",
+        "question": "Jika $2^{x+2} = 512$, maka nilai $x$ yang memenuhi adalah ....",
+        "options": [
+          "A. 5",
+          "B. 6",
+          "C. 8",
+          "D. 7",
+          "E. 9"
+        ],
+        "answer": "D",
+        "explanation": "Ubah $512 = 2^9$, sehingga $x + 2 = 9 \\implies x = \\mathbf{7}$."
+      },
+      {
+        "pattern": "Basis $3$ ($1$–$6$)",
+        "question": "Nilai $x$ yang memenuhi persamaan $3^{2x-1} = 243$ adalah ....",
+        "options": [
+          "A. 2",
+          "B. 4",
+          "C. 5",
+          "D. 6",
+          "E. 3"
+        ],
+        "answer": "E",
+        "explanation": "Karena $243 = 3^5$, maka $2x - 1 = 5 \\implies 2x = 6 \\implies x = \\mathbf{3}$."
+      },
+      {
+        "pattern": "Pythagoras I",
+        "question": "Sebuah kapal berlayar ke arah Utara sejauh $9\\text{ km}$, lalu berbelok ke arah Timur sejauh $12\\text{ km}$. Jarak terpendek kapal dari titik awal adalah ....",
+        "options": [
+          "A. $15\\text{ km}$",
+          "B. $14\\text{ km}$",
+          "C. $16\\text{ km}$",
+          "D. $18\\text{ km}$",
+          "E. $21\\text{ km}$"
+        ],
+        "answer": "A",
+        "explanation": "Gunakan kelipatan $3\\times$ tripel $(3, 4, 5)$, yaitu $(9, 12, \\mathbf{15})$, sehingga jaraknya **$15\\text{ km}$**."
+      },
+      {
+        "pattern": "Pythagoras II",
+        "question": "Sebuah tangga sepanjang $13\\text{ meter}$ disandarkan pada dinding vertikal dengan jarak ujung bawah tangga ke dinding sejauh $5\\text{ meter}$. Tinggi ujung atas tangga dari tanah adalah ....",
+        "options": [
+          "A. $10\\text{ meter}$",
+          "B. $12\\text{ meter}$",
+          "C. $11\\text{ meter}$",
+          "D. $8\\text{ meter}$",
+          "E. $9\\text{ meter}$"
+        ],
+        "answer": "B",
+        "explanation": "Berdasarkan tripel Pythagoras $(5, 12, 13)$, tinggi ujung tangga adalah **$12\\text{ meter}$**."
+      },
+      {
+        "pattern": "Pythagoras III",
+        "question": "Sebuah segitiga siku-siku memiliki panjang sisi miring $25\\text{ cm}$ dan panjang alas $7\\text{ cm}$. Tinggi segitiga siku-siku tersebut adalah ....",
+        "options": [
+          "A. $18\\text{ cm}$",
+          "B. $20\\text{ cm}$",
+          "C. $24\\text{ cm}$",
+          "D. $21\\text{ cm}$",
+          "E. $23\\text{ cm}$"
+        ],
+        "answer": "C",
+        "explanation": "Berdasarkan tripel Pythagoras $(7, 24, 25)$, tinggi segitiga adalah **$24\\text{ cm}$**."
+      },
+      {
+        "pattern": "Pythagoras IV",
+        "question": "Sebuah persegi panjang memiliki panjang $15\\text{ cm}$ dan lebar $8\\text{ cm}$. Panjang diagonal persegi panjang tersebut adalah ....",
+        "options": [
+          "A. $16\\text{ cm}$",
+          "B. $18\\text{ cm}$",
+          "C. $19\\text{ cm}$",
+          "D. $17\\text{ cm}$",
+          "E. $23\\text{ cm}$"
+        ],
+        "answer": "D",
+        "explanation": "Berdasarkan tripel Pythagoras $(8, 15, 17)$, panjang diagonalnya adalah **$17\\text{ cm}$**."
+      },
+      {
+        "pattern": "Pythagoras V",
+        "question": "Sebuah segitiga siku-siku memiliki sisi siku-siku sepanjang $9\\text{ cm}$ dan $40\\text{ cm}$. Panjang sisi miring segitiga tersebut adalah ....",
+        "options": [
+          "A. $42\\text{ cm}$",
+          "B. $43\\text{ cm}$",
+          "C. $45\\text{ cm}$",
+          "D. $49\\text{ cm}$",
+          "E. $41\\text{ cm}$"
+        ],
+        "answer": "E",
+        "explanation": "Berdasarkan tripel Pythagoras $(9, 40, 41)$, sisi miring segitiga adalah **$41\\text{ cm}$**."
+      },
+      {
+        "pattern": "Pythagoras VI",
+        "question": "Seorang kurir bergerak ke Barat sejauh $20\\text{ km}$ kemudian berbelok ke Selatan sejauh $21\\text{ km}$. Jarak lurus kurir dari titik keberangkatan adalah ....",
+        "options": [
+          "A. $29\\text{ km}$",
+          "B. $28\\text{ km}$",
+          "C. $30\\text{ km}$",
+          "D. $31\\text{ km}$",
+          "E. $41\\text{ km}$"
+        ],
+        "answer": "A",
+        "explanation": "Berdasarkan tripel Pythagoras $(20, 21, 29)$, jarak lurusnya adalah **$29\\text{ km}$**."
+      },
+      {
+        "pattern": "Sudut Istimewa",
+        "question": "Sebuah taman berbentuk persegi memiliki panjang sisi $10\\text{ meter}$. Panjang lintasan diagonal taman tersebut adalah ....",
+        "options": [
+          "A. $10\\sqrt{3}\\text{ meter}$",
+          "B. $10\\sqrt{2}\\text{ meter}$",
+          "C. $20\\sqrt{2}\\text{ meter}$",
+          "D. $5\\sqrt{2}\\text{ meter}$",
+          "E. $10\\text{ meter}$"
+        ],
+        "answer": "B",
+        "explanation": "Diagonal persegi membentuk segitiga $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ sehingga panjangnya $s\\sqrt{2} = \\mathbf{10\\sqrt{2}\\text{ meter}}$."
+      }
+    ],
+    "6": [
+      {
+        "pattern": "Kuadrat Jumlah",
+        "question": "Diketahui $p + q = 9$ dan $pq = 14$. Nilai dari $p^2 + q^2$ adalah ....",
+        "options": [
+          "A. 49",
+          "B. 51",
+          "C. 53",
+          "D. 55",
+          "E. 67"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan identitas $(p+q)^2 = p^2 + 2pq + q^2$, sehingga $p^2 + q^2 = 9^2 - 2(14) = 81 - 28 = \\mathbf{53}$."
+      },
+      {
+        "pattern": "Kuadrat Selisih",
+        "question": "Nilai dari $98^2$ yang dihitung menggunakan pola $(100 - 2)^2$ adalah ....",
+        "options": [
+          "A. 9600",
+          "B. 9804",
+          "C. 9404",
+          "D. 9604",
+          "E. 9996"
+        ],
+        "answer": "D",
+        "explanation": "Jabarkan $(100 - 2)^2 = 100^2 - 2(100)(2) + 2^2 = 10000 - 400 + 4 = \\mathbf{9604}$."
+      },
+      {
+        "pattern": "Selisih Kuadrat",
+        "question": "Nilai dari $\\dfrac{64^2 - 36^2}{64 - 36}$ adalah ....",
+        "options": [
+          "A. 28",
+          "B. 64",
+          "C. 72",
+          "D. 96",
+          "E. 100"
+        ],
+        "answer": "E",
+        "explanation": "Faktorkan pembilang: $\\frac{(64+36)(64-36)}{64-36} = 64 + 36 = \\mathbf{100}$."
+      },
+      {
+        "pattern": "Kubik Jumlah",
+        "question": "Nilai dari $\\dfrac{7^3 + 3^3}{7^2 - 7 \\times 3 + 3^2}$ adalah ....",
+        "options": [
+          "A. 10",
+          "B. 4",
+          "C. 14",
+          "D. 21",
+          "E. 37"
+        ],
+        "answer": "A",
+        "explanation": "Gunakan $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$, sehingga hasilnya $7 + 3 = \\mathbf{10}$."
+      },
+      {
+        "pattern": "Kubik Selisih",
+        "question": "Nilai dari $\\dfrac{9^3 - 4^3}{9 - 4}$ adalah ....",
+        "options": [
+          "A. 117",
+          "B. 133",
+          "C. 125",
+          "D. 141",
+          "E. 97"
+        ],
+        "answer": "B",
+        "explanation": "Gunakan $\\frac{a^3 - b^3}{a - b} = a^2 + ab + b^2 = 9^2 + (9 \\times 4) + 4^2 = 81 + 36 + 16 = \\mathbf{133}$."
+      },
+      {
+        "pattern": "Hubungan $(a+b)$ & $(a-b)$",
+        "question": "Diketahui $a + b = 10$ dan $a - b = 6$. Nilai dari $ab$ adalah ....",
+        "options": [
+          "A. 12",
+          "B. 14",
+          "C. 16",
+          "D. 18",
+          "E. 20"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan $4ab = (a+b)^2 - (a-b)^2 = 100 - 36 = 64$, sehingga $ab = \\frac{64}{4} = \\mathbf{16}$."
+      }
+    ],
+    "7": [
+      {
+        "question": "Nilai dari $45^2 + (31^2 - 30^2)$ adalah ....",
+        "options": [
+          "A. 2061",
+          "B. 2076",
+          "C. 2081",
+          "D. 2086",
+          "E. 2096"
+        ],
+        "answer": "D",
+        "explanation": "Trik akhiran $5$: $45^2 = (4\\times 5)25 = 2025$, sedangkan $31^2 - 30^2 = 30 + 31 = 61$, sehingga $2025 + 61 = \\mathbf{2086}$."
+      },
+      {
+        "question": "Hasil dari $0{,}3636\\dots \\times 121$ adalah ....",
+        "options": [
+          "A. 36",
+          "B. 40",
+          "C. 42",
+          "D. 48",
+          "E. 44"
+        ],
+        "answer": "E",
+        "explanation": "Ubah desimal berulang menjadi pecahan: $0{,}\\overline{36} = \\frac{36}{99} = \\frac{4}{11}$, sehingga $\\frac{4}{11} \\times 121 = 4 \\times 11 = \\mathbf{44}$."
+      }
+    ]
   }
 }
