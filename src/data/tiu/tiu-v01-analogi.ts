@@ -11,17 +11,17 @@ export const tiuV01Analogi: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Konsep Isomorfisme Relasi & Teknik Jembatan Kalimat',
+      title: '1. Cara Kerja Analogi & Teknik Kalimat Penghubung',
       fundamentalConcept:
-        'Secara logika formal, soal analogi $A : B = C : D$ menguji **isomorfisme relasi** $R(A, B) \\cong R(C, D)$, yakni kesamaan struktur fungsi pemetaan dari unsur pertama ke unsur kedua. Agar dua pasangan atau dua kalimat dinyatakan sejajar, tiga syarat mutlak harus terpenuhi secara simultan: (1) **Tipe relasi identik** ($R_1 = R_2$, misalnya sama-sama *alat–fungsi* atau *sebab–akibat*); (2) **Arah vektor pemetaan sama** ($A \\to B$ harus dipadankan dengan $C \\to D$, bukan $D \\to C$); dan (3) **Kelas kata sejajar** (misalnya $\\text{Nomina} : \\text{Adjektiva}$ harus berpasangan dengan $\\text{Nomina} : \\text{Adjektiva}$). Pada format **Analogi Kalimat Sejajar**, prinsip yang sama diperluas menjadi pemetaan antar-klausa $(S_1, P_1, O_1, K_1) \\cong (S_2, P_2, O_2, K_2)$ termasuk operator konjungsinya (*apabila, sebelum, kecuali, semakin*).',
+        'Soal analogi $A : B = C : D$ menguji **kesamaan pola hubungan** $R(A, B) \\cong R(C, D)$, artinya hubungan dari kata pertama ke kata kedua harus sama dengan hubungan dari kata ketiga ke kata keempat. Dua pasangan kata atau dua kalimat disebut sejajar jika tiga syarat ini terpenuhi secara **bersamaan**: (1) **Jenis hubungannya sama** ($R_1 = R_2$, misalnya sama-sama **alat dan kegunaan** atau **sebab dan akibat**); (2) **Urutan arahnya sama** ($A \\to B$ harus dipasangkan dengan $C \\to D$, bukan terbalik menjadi $D \\to C$); dan (3) **Jenis katanya sama** (misalnya **kata benda (nomina) : kata sifat (adjektiva)** harus berpasangan dengan **kata benda : kata sifat**). Pada soal **analogi kalimat sejajar**, aturan yang sama berlaku untuk susunan bagian kalimat $(S_1, P_1, O_1, K_1) \\cong (S_2, P_2, O_2, K_2)$, termasuk **kata hubung** yang dipakai ("apabila", "sebelum", "kecuali", "semakin").',
       fastTrick:
-        'Gunakan **Algoritma Jembatan Kalimat 15 Detik**: (1) Hubungkan $A$ dan $B$ dengan **kata kerja penghubung yang paling spesifik** (hindari kata kabur seperti "berkaitan dengan"); (2) Uji arah panah $A \\to B$ secara ketat; (3) Masukkan setiap opsi $C$ dan $D$ ke dalam kalimat jembatan yang sama—jika terdengar janggal atau terbalik subjek-objeknya, langsung coret.',
+        'Gunakan **Langkah Cepat 15 Detik**: (1) Hubungkan kata $A$ dan $B$ memakai **kata kerja penghubung yang paling jelas**, jangan pakai kata yang terlalu umum seperti "berkaitan dengan"; (2) Pastikan **urutan arah** $A \\to B$ sudah benar; (3) Masukkan setiap pilihan jawaban $C$ dan $D$ ke dalam kalimat penghubung yang sama. Jika kalimatnya terdengar aneh atau posisi subjek dan objeknya terbalik, langsung **singkirkan pilihan itu**.',
       commonTrap:
-        'Tiga jebakan mematikan di SKD: (1) **Arah Terbalik ($B \\to A$)**, misalnya $A : B = \\text{Pelukis} : \\text{Kuas}$ dijawab $\\text{Stetoskop} : \\text{Dokter}$; (2) **Asosiasi Tematik Semu**, yaitu memilih opsi karena berada di bidang ilmu yang sama (misal sama-sama alat musik) padahal relasinya berbeda; (3) **Tertukar Besaran vs Satuan**, misalnya $\\text{Termometer} : \\text{Suhu}$ (alat–besaran) dijebak dengan $\\text{Timbangan} : \\text{Kilogram}$ (alat–satuan).',
+        'Ada tiga jebakan yang paling sering muncul di SKD: (1) **Urutan Arah Terbalik ($B \\to A$)**, misalnya soal $\\text{Pelukis} : \\text{Kuas}$ dijawab $\\text{Stetoskop} : \\text{Dokter}$; (2) **Terkecoh Bidang yang Sama**, yaitu memilih jawaban hanya karena masih satu bidang ilmu (misalnya sama-sama alat musik), padahal jenis hubungannya berbeda; (3) **Tertukar Besaran dan Satuan**, misalnya $\\text{Termometer} : \\text{Suhu}$ (alat dan besaran yang diukur) dijebak dengan $\\text{Timbangan} : \\text{Kilogram}$ (alat dan satuan ukur).',
     },
     {
       type: 'comparison_table',
-      title: '2. Taksonomi 10 Arketipe Relasi Analogi Kata Wajib Kuasai',
+      title: '2. 10 Pola Hubungan Kata yang Wajib Dikuasai',
       headers: [
         'Arketipe Relasi',
         'Template Jembatan Kalimat ($A \\to B$)',
@@ -93,7 +93,7 @@ export const tiuV01Analogi: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Peta Pola Analogi Kalimat Sejajar (Format Penalaran Verbal Terkini)',
+      title: '3. Daftar Pola Analogi Kalimat Sejajar (Model Soal Terbaru)',
       headers: [
         'Model Struktur Kalimat',
         'Notasi Kerangka Logika',
@@ -129,19 +129,19 @@ export const tiuV01Analogi: StudyModule = {
     },
     {
       type: 'summary',
-      title: '4. Protokol Kalibrasi Ketajaman Jembatan Kalimat',
+      title: '4. Cara Menyaring Jawaban Jika Ada Dua Pilihan yang Mirip',
       content:
-        'Ketika dua opsi tampak sama-sama benar pada pengujian jembatan kalimat awal, terapkan empat filter penyempit berikut secara berurutan:',
+        'Jika ada dua pilihan jawaban yang sama-sama terlihat benar saat diuji dengan kalimat penghubung, gunakan **empat langkah penyaringan** ini secara berurutan:',
       keyPoints: [
-        'Spesifisitas Verba Penghubung: Persempit jembatan dari "membutuhkan" menjadi "mengukur", "mencegah", "memperbaiki", atau "mengolah menjadi".',
-        'Kesetaraan Kelas Kata (Part of Speech): Nomina wajib berpasangan dengan Nomina; Verba dengan Verba; Adjektiva dengan Adjektiva.',
-        'Kesetaraan Tingkat Kategori (Level Taksonomi): Hipernim–hiponim harus selevel (misal Profesi Spesialis : Alat Spesifik, bukan Profesi : Ruangan Umum).',
-        'Uji Substitusi Terbalik: Jika hubungan $A \\to B$ dibaca terbalik $B \\to A$ masih lebih masuk akal pada opsi tertentu, berarti arah opsi tersebut terbalik dari soal.',
+        '**Pilih kata kerja penghubung yang tepat**: Jangan pakai kata kerja yang terlalu umum seperti "membutuhkan". Ganti dengan kata kerja yang lebih jelas, misalnya "mengukur", "mencegah", "memperbaiki", atau "mengolah menjadi".',
+        '**Samakan jenis kata**: Kata benda (nomina) harus berpasangan dengan kata benda. Kata kerja (verba) dengan kata kerja. Kata sifat (adjektiva) dengan kata sifat.',
+        '**Samakan tingkat umum dan khususnya**: Kata yang khusus harus berpasangan dengan yang sama-sama khusus, bukan dengan yang terlalu umum. Contohnya **Profesi Khusus : Alat Khusus**, bukan **Profesi : Ruangan Umum**.',
+        '**Uji dengan cara dibalik**: Coba baca pilihan jawaban secara terbalik ($B \\to A$). Jika terasa lebih masuk akal saat dibalik, berarti **urutan arah** pilihan itu terbalik dari soal.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      title: '5. Ringkasan Hafalan & Cara Menyingkirkan Pilihan Salah dalam 15 Detik',
       headers: [
         'Pola Relasi / Filter Uji',
         'Aturan Jembatan Verbal & Eliminasi Cepat',
