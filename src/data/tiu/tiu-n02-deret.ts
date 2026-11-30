@@ -11,17 +11,17 @@ export const tiuN02Deret: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Konsep Fondasional Barisan vs Trik Pembacaan Cepat',
+      title: '1. Konsep Dasar Barisan Angka dan Cara Membaca Cepat',
       fundamentalConcept:
-        'Setiap barisan bilangan pada dasarnya adalah fungsi diskret $f: \\mathbb{N} \\to \\mathbb{R}$ yang memetakan nomor urut suku ($n$) ke nilainya ($U_n$). Jika selisih antarsuku berurutan konstan ($b$), barisan tersebut berbentuk fungsi linear $U_n = bn + c$. Jika selisih tingkat kedua konstan ($c_2$), barisan tersebut berbentuk fungsi kuadrat $U_n = an^2 + bn + c$ dengan $2a = c_2$. Memahami struktur fungsi ini membuat kamu kebal terhadap manipulasi indeks melompat.',
+        'Setiap barisan angka menghubungkan **nomor urut** ($n$) dengan **nilai suku** ($U_n$). Jika selisih antarangka yang bersebelahan selalu sama ($b$), polanya berbentuk **persamaan linear** (penjumlahan tetap) dengan rumus $U_n = bn + c$. Jika selisih pada tingkat kedua ($c_2$) selalu sama, polanya berbentuk **persamaan kuadrat** (pangkat dua) dengan rumus $U_n = an^2 + bn + c$ dan $2a = c_2$. Memahami hubungan $n$ dan $U_n$ ini membuat kamu tidak terkecoh saat nomor urut pada soal dibuat melompat.',
       fastTrick:
-        'Gunakan algoritma 10 detik: (1) Cek selisih antarsuku berdekatan; (2) Jika rasio loncatan ekstrem ($> 3\\times$), langsung uji operasi perkalian/pangkat ($\\times k + m$ atau $n^2 \\pm k$); (3) Jika angka naik-turun tidak beraturan, pecah menjadi **2 larik** (ganjil-genap) atau **3 larik** (lompat 2 angka).',
+        'Gunakan **cara cek 10 detik**: (1) Hitung selisih antarangka yang bersebelahan. (2) Jika angka melonjak lebih dari $3\\times$ lipat, langsung coba pola **perkalian atau pangkat** ($\\times k + m$ atau $n^2 \\pm k$). (3) Jika angka naik dan turun bergantian, pecah deret menjadi **2 larik** (urutan ganjil dan genap) atau **3 larik** (lompat 2 angka).',
       commonTrap:
-        'Jebakan terbesar adalah menganggap selisih yang membesar ($+2, +3, +5, +7$) sebagai deret aritmetika biasa ($+9$), padahal polanya adalah **barisan bilangan prima** ($+11$). Selalu verifikasi minimal 3 transisi berurutan sebelum menyimpulkan pola.',
+        'Jebakan yang paling sering muncul adalah mengira selisih $+2, +3, +5, +7$ akan berlanjut menjadi $+9$ (pola bilangan ganjil) seperti **deret aritmetika** (penjumlahan beraturan) biasa. Padahal, selisih tersebut adalah **bilangan prima** (bilangan yang hanya habis dibagi $1$ dan dirinya sendiri), sehingga selisih berikutnya adalah $+11$. Selalu periksa minimal **3 perpindahan angka** secara berurutan sebelum memastikan polanya.',
     },
     {
       type: 'comparison_table',
-      title: '2. Peta 3 Model Deret Angka Bentuk Tabel (Format Terbaru SKD)',
+      title: '2. Daftar 3 Model Deret Angka Bentuk Tabel (Format Terbaru SKD)',
       headers: [
         'Model Tabel',
         'Ciri Visual di Soal',
@@ -82,18 +82,18 @@ export const tiuN02Deret: StudyModule = {
     },
     {
       type: 'summary',
-      title: '5. Katalog Arketipe Pola Deret Wajib Hafal',
+      title: '5. Daftar Pola Deret Dasar yang Wajib Dihafal',
       content:
-        'Seluruh soal deret pada SKD CPNS, Sekolah Kedinasan, dan TKD BUMN merupakan kombinasi dari enam arketipe dasar berikut:',
+        'Semua soal deret pada tes SKD CPNS, Sekolah Kedinasan, dan TKD BUMN berasal dari gabungan **pola dasar** dan **trik hitung** berikut:',
       keyPoints: [
-        'Deret Bertingkat (Multi-level Difference): Selisih baru terlihat konstan pada tingkat ke-2 atau ke-3 (misal: $+2, +4, +6, +8$).',
-        'Deret Fibonacci & Modifikasinya: Suku ke-$n$ merupakan penjumlahan dua suku sebelumnya ($U_n = U_{n-1} + U_{n-2}$) atau ditambah konstanta ($U_n = U_{n-1} + U_{n-2} \\pm c$).',
-        'Deret Larik Ganda (2–3 Larik): Dua atau tiga barisan independen yang disisipkan secara bergantian.',
-        'Deret Operasi Campuran: Pola operasi yang berganti secara periodik, seperti $\\times 2, -1, \\times 2, -1$ atau $\\times 1 + 1, \\times 2 + 2, \\times 3 + 3$.',
-        'Deret Bilangan Spesial: Barisan bilangan prima ($2, 3, 5, 7, 11, 13, 17, 19$), bilangan kuadrat ($n^2 \\pm 1$), dan bilangan kubik ($n^3 \\pm 1$).',
-        'Trik Kuadrat Berakhiran 5: $(a5)^2 = [a(a+1)]25$. Contoh: $25^2 = (2\\times 3)25 = 625$; $65^2 = (6\\times 7)25 = 4225$; $115^2 = (11\\times 12)25 = 13225$.',
-        'Ciri Bilangan Kuadrat Sempurna: digit satuannya TIDAK PERNAH berakhir pada `2, 3, 7, 8`. Jika ujungnya `2, 3, 7, 8`, pasti bukan bilangan kuadrat!',
-        'Pola Selisih Kuadrat Berurutan: $(n+1)^2 - n^2 = 2n + 1$. Contoh: $26^2 - 25^2 = 25 + 26 = 51 \\Rightarrow 26^2 = 625 + 51 = 676$.',
+        '**Deret Bertingkat**: Selisih antarangka baru terlihat selalu sama pada tingkat ke-2 atau ke-3. Contohnya selisih $+2, +4, +6, +8$ yang sama-sama bertambah $+2$.',
+        '**Deret Fibonacci dan Ubahannya**: **Deret Fibonacci** (penjumlahan dua angka sebelumnya) memakai rumus $U_n = U_{n-1} + U_{n-2}$. Untuk bentuk ubahannya, hasil penjumlahan itu ditambah atau dikurangi angka tetap ($U_n = U_{n-1} + U_{n-2} \\pm c$).',
+        '**Deret Larik Ganda (2–3 Larik)**: Dua atau tiga barisan angka yang berdiri sendiri digabung secara selang-seling dalam satu deret.',
+        '**Deret Operasi Campuran**: Cara hitungnya berganti secara berulang. Contohnya $\\times 2, -1, \\times 2, -1$ atau $\\times 1 + 1, \\times 2 + 2, \\times 3 + 3$.',
+        '**Deret Bilangan Khusus**: Deret ini memakai angka tertentu, yaitu **bilangan prima** ($2, 3, 5, 7, 11, 13, 17, 19$), **bilangan kuadrat** atau pangkat dua ($n^2 \\pm 1$), dan **bilangan kubik** atau pangkat tiga ($n^3 \\pm 1$).',
+        '**Trik Kuadrat Angka Berakhiran 5**: Gunakan rumus $(a5)^2 = [a(a+1)]25$. Contoh: $25^2 = (2\\times 3)25 = 625$, $65^2 = (6\\times 7)25 = 4225$, dan $115^2 = (11\\times 12)25 = 13225$.',
+        '**Ciri Bilangan Kuadrat (Pangkat Dua Bulat)**: Angka satuannya **tidak pernah** berakhir dengan $2, 3, 7, 8$. Jika angka terakhirnya $2, 3, 7,$ atau $8$, angka itu pasti bukan hasil kuadrat bilangan bulat.',
+        '**Pola Selisih Kuadrat Berurutan**: Gunakan rumus $(n+1)^2 - n^2 = 2n + 1$ (jumlahkan kedua bilangan dasarnya). Contoh: $26^2 - 25^2 = 25 + 26 = 51$, sehingga $26^2 = 625 + 51 = 676$.',
       ],
     },
   ],
