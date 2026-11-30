@@ -11,21 +11,22 @@ export const twk03BelaNegara: StudyModule = {
   blueprint: [
     {
       type: 'summary',
-      title: '1. Fondasi Konstitusional & Kerangka Regulasi Bela Negara',
+      title: '1. Dasar Hukum dan Aturan Bela Negara',
       content:
-        'Bela negara di Indonesia bertumpu pada kesadaran kolektif setiap warga negara untuk mempertahankan kedaulatan, keutuhan wilayah, dan keselamatan segenap bangsa. Kerangka hukum bela negara terintegrasi dari UUD 1945 hingga undang-undang sektoral terbaru.',
+        '**Bela negara** adalah sikap dan tindakan warga negara untuk menjaga **kedaulatan** (hak penuh negara mengatur wilayahnya sendiri), keutuhan wilayah, dan keselamatan seluruh bangsa Indonesia. Aturan bela negara tersusun berurutan dari **UUD 1945** sebagai hukum tertinggi sampai ke undang-undang khusus di bawahnya.',
       keyPoints: [
-        'Pasal 27 ayat (3) UUD 1945: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara." Menekankan hak dan kewajiban asasi yang melekat pada seluruh rakyat Indonesia dalam spektrum luas (fisik maupun non-fisik).',
-        'Pasal 30 ayat (1) UUD 1945: "Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara." Diwujudkan melalui Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata).',
-        'Pasal 30 ayat (2) UUD 1945: Menegaskan bahwa TNI (Angkatan Darat, Laut, Udara) dan Polri merupakan kekuatan utama, sedangkan rakyat merupakan kekuatan pendukung dalam pertahanan dan keamanan negara.',
-        'Tap MPR No. VI/MPR/2000 & VII/MPR/2000: Menegaskan pemisahan peran kelembagaan antara TNI sebagai alat pertahanan negara menghadapi ancaman militer dari luar/dalam dan Polri sebagai alat negara pemelihara kamtibmas, penegakan hukum, serta pelindung masyarakat.',
-        'UU No. 3 Tahun 2002 tentang Pertahanan Negara: Mengatur keikutsertaan warga negara dalam bela negara melalui 4 saluran: (1) Pendidikan Kewarganegaraan, (2) Pelatihan dasar kemiliteran secara wajib, (3) Pengabdian sebagai prajurit TNI sukarela/wajib, dan (4) Pengabdian sesuai profesi.',
-        'UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara (PSDN): Membagi komponen pertahanan negara menjadi Komponen Utama (TNI), Komponen Cadangan (Komcad - warga negara sukarela yang dilatih dasar militer), dan Komponen Pendukung (Komduk).',
+        '**Pasal 27 ayat (3) UUD 1945**: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara." Aturan ini menegaskan bahwa seluruh warga Indonesia punya hak sekaligus kewajiban dasar untuk membela negara di berbagai bidang, baik **secara fisik** (seperti ikut menjaga keamanan) maupun **non-fisik** (seperti bekerja jujur sesuai keahlian dan menjaga persatuan).',
+        '**Pasal 30 ayat (1) UUD 1945**: "Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara." Usaha ini dijalankan lewat **Sishankamrata** (Sistem Pertahanan dan Keamanan Rakyat Semesta), yaitu sistem pertahanan negara yang melibatkan seluruh rakyat, wilayah, dan sumber daya nasional.',
+        '**Pasal 30 ayat (2) UUD 1945**: Mengatur bahwa **TNI** (Angkatan Darat, Angkatan Laut, dan Angkatan Udara) serta **Polri** (Kepolisian Negara Republik Indonesia) adalah **kekuatan utama**. Sementara itu, **rakyat** menjadi **kekuatan pendukung** dalam menjaga pertahanan dan keamanan negara.',
+        '**Tap MPR No. VI/MPR/2000 dan VII/MPR/2000**: Ketetapan Majelis Permusyawaratan Rakyat ini memisahkan tugas lembaga TNI dan Polri. **TNI** bertugas sebagai alat **pertahanan negara** untuk menghadapi ancaman militer dari luar maupun dalam negeri. **Polri** bertugas menjaga **kamtibmas** (keamanan dan ketertiban masyarakat), menegakkan hukum, serta melindungi dan melayani warga.',
+        '**UU No. 3 Tahun 2002 tentang Pertahanan Negara**: Mengatur **4 cara** warga negara ikut bela negara. Keempat cara itu adalah: (1) **Pendidikan Kewarganegaraan** di sekolah atau kampus, (2) **pelatihan dasar kemiliteran** secara wajib, (3) mengabdi sebagai **prajurit TNI** secara sukarela atau wajib, dan (4) **pengabdian sesuai profesi**, misalnya dokter, guru, atau ahli teknologi informasi yang membantu negara lewat keahliannya.',
+        '**UU No. 23 Tahun 2019 tentang PSDN** (Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara): Membagi kekuatan pertahanan negara menjadi 3 bagian. Pertama, **Komponen Utama**, yaitu TNI yang siap bertugas setiap saat. Kedua, **Komponen Cadangan (Komcad)**, yaitu warga sipil sukarela usia 18–35 tahun yang lulus tes masuk dan dilatih dasar militer selama 3 bulan untuk membantu TNI saat darurat. Ketiga, **Komponen Pendukung (Komduk)**, yaitu warga, organisasi sipil, serta sumber daya dan fasilitas yang ikut memperkuat TNI dan Komcad.',
+        '**Catatan penting soal TWK**: Bedakan **Pasal 27 ayat (3)** (bela negara secara umum di semua bidang) dengan **Pasal 30 ayat (1)** (usaha pertahanan dan keamanan negara lewat Sishankamrata). Ingat juga, pendaftaran **Komcad bersifat sukarela**, bukan wajib militer paksa bagi semua warga. Hanya **Presiden dengan persetujuan DPR** yang berwenang mengerahkan Komcad saat negara dalam keadaan darurat.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Komparasi Konstitusional & Tiga Komponen Pertahanan Negara (UU PSDN)',
+      title: '2. Perbandingan Dasar Hukum & Tiga Komponen Pertahanan Negara (UU PSDN)',
       headers: ['Dimensi / Komponen', 'Dasar Yuridis / Status', 'Pelaku / Komposisi', 'Peran & Karakteristik Operasional'],
       rows: [
         [
@@ -62,7 +63,7 @@ export const twk03BelaNegara: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Lima Nilai Dasar Bela Negara (UU No. 23/2019) & Indikator Aktual',
+      title: '3. Lima Nilai Dasar Bela Negara (UU No. 23/2019) & Contoh Sikap Nyata',
       headers: ['Nilai Dasar', 'Fokus Nilai Inti', 'Indikator Sikap & Perilaku Konkret (Konteks ASN / Publik)'],
       rows: [
         [
@@ -94,7 +95,7 @@ export const twk03BelaNegara: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '4. Tiga Ciri Sishankamrata & Spektrum Ancaman Pertahanan Modern',
+      title: '4. Tiga Ciri Sishankamrata & Jenis Ancaman Pertahanan Modern',
       headers: ['Kategori', 'Unsur Pokok', 'Definisi & Penerapan Konsep'],
       rows: [
         [
@@ -131,7 +132,7 @@ export const twk03BelaNegara: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Matriks Dasar Hukum Bela Negara & Pertahanan Negara (UUD 1945, UU Pertahanan, UU PSDN & 5 Nilai Dasar)',
+      title: '5. Ringkasan Dasar Hukum Bela Negara & Pertahanan Negara (UUD 1945, UU Pertahanan, UU PSDN & 5 Nilai Dasar)',
       headers: [
         'Dasar Hukum / Norma',
         'Rumusan & Muatan Ketentuan Hukum',
@@ -167,7 +168,7 @@ export const twk03BelaNegara: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '6. Katalog Undang-Undang & Regulasi Langganan TWK',
+      title: '6. Daftar Undang-Undang & Aturan yang Sering Keluar di Soal TWK',
       headers: ['Regulasi / UU', 'Substansi & Ketentuan Wajib Hafal', 'Poin Kunci / Jebakan Soal'],
       rows: [
         [
