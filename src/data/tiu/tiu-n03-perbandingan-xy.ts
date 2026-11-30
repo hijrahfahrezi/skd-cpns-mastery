@@ -11,17 +11,17 @@ export const tiuN03PerbandinganXy: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Fondasi Perbandingan Kuantitatif: Sifat Pertidaksamaan',
+      title: '1. Aturan Dasar Perbandingan X dan Y: Sifat Pertidaksamaan',
       fundamentalConcept:
-        'Perbandingan Kuantitatif (Quantitative Comparison / QC) adalah format soal yang meminta peserta menentukan hubungan antara Kolom X dan Kolom Y tanpa harus menghitung nilai pastinya. Dasarnya adalah sifat-sifat pertidaksamaan bilangan real ($\\mathbb{R}$):\n\n**Sifat 1 — Transitif:** Jika $a > b$ dan $b > c$, maka $a > c$.\n\n**Sifat 2 — Penambahan/Pengurangan:** Jika $a > b$, maka $a + c > b + c$ untuk **semua** $c \\in \\mathbb{R}$.\n\n**Sifat 3 — Perkalian (krusial!):** Jika $a > b$, maka:\n- $ac > bc$ hanya jika $c > 0$\n- $ac < bc$ jika $c < 0$ **(tanda BERBALIK)**\n- $ac = bc$ jika $c = 0$\n\n**Sifat 4 — Pemangkatan:** Jika $a > b \\geq 0$, maka $a^n > b^n$ untuk $n > 0$. Namun jika tanda bilangan tidak pasti, uji dengan nilai spesifik.\n\n**Sifat 5 — Akar:** Jika $a > b \\geq 0$, maka $\\sqrt{a} > \\sqrt{b}$. Hubungan akar **tidak berlaku** untuk bilangan negatif di bawah akar.',
+        '**Perbandingan Kuantitatif** adalah jenis soal untuk menentukan hubungan besar kecil antara nilai X dan nilai Y. Anda tidak selalu harus menghitung angka pastinya. Aturan dasarnya memakai sifat pertidaksamaan **bilangan real** ($\\mathbb{R}$, yaitu semua angka positif, negatif, nol, dan pecahan):\n\n**Sifat 1 — Berurutan (Transitif):** Jika $a > b$ dan $b > c$, maka pasti $a > c$.\n\n**Sifat 2 — Tambah dan Kurang:** Jika $a > b$, maka $a + c > b + c$ berlaku untuk **semua** angka $c \\in \\mathbb{R}$ (positif, negatif, maupun nol).\n\n**Sifat 3 — Perkalian (sangat penting!):** Jika $a > b$, maka:\n- $ac > bc$ hanya berlaku jika $c > 0$ (dikali angka positif, tanda tetap)\n- $ac < bc$ jika $c < 0$ **(dikali angka negatif, tanda BERBALIK)**\n- $ac = bc$ jika $c = 0$\n\n**Sifat 4 — Pangkat:** Jika $a > b \\geq 0$, maka $a^n > b^n$ untuk pangkat $n > 0$. Jika tanda positif atau negatifnya belum jelas, uji langsung dengan angka tertentu.\n\n**Sifat 5 — Akar:** Jika $a > b \\geq 0$, maka $\\sqrt{a} > \\sqrt{b}$. Aturan akar ini **tidak berlaku** jika angka di dalam akar bernilai negatif.',
       fastTrick:
-        'Strategi 3-langkah untuk QC:\n1. **Sederhanakan** kedua kolom secara paralel (tambah/kurang konstanta yang sama dari keduanya).\n2. **Kurangi** X dari Y (atau sebaliknya) — jika hasilnya selalu positif, selalu negatif, atau nol; kesimpulannya definitif.\n3. **Uji titik** — jika langkah 1–2 tidak cukup, substitusikan nilai ujung domain: bilangan positif kecil ($0{,}1$), negatif ($-1$), dan nol ($0$). Jika hasilnya berubah, jawabnya **"Tidak Dapat Ditentukan"**.',
+        'Cara cepat 3 langkah untuk soal Perbandingan Kuantitatif:\n1. **Sederhanakan** nilai X dan Y secara bersamaan (tambah atau kurangi kedua sisi dengan angka yang sama).\n2. **Hitung selisihnya** ($X - Y$ atau $Y - X$). Jika hasilnya selalu positif, selalu negatif, atau selalu nol, hubungannya **sudah pasti**.\n3. **Uji dengan angka contoh.** Jika langkah 1 dan 2 belum memberi hasil pasti, masukkan angka positif kecil ($0{,}1$), angka negatif ($-1$), dan nol ($0$). Jika hasilnya berubah-ubah, pilih **"Tidak Dapat Ditentukan"**.',
       commonTrap:
-        'Jebakan utama: **mengasumsikan $x > 0$** padahal soal tidak menyatakan demikian. Contoh: Jika $x^2 > x$, apakah $X: x^2$ lebih besar dari $Y: x$? Jawaban BUKAN selalu "X > Y" karena untuk $x = -1$, $x^2 = 1 > -1 = x$ (X menang), tetapi untuk $x = 0{,}5$, $x^2 = 0{,}25 < 0{,}5 = x$ (Y menang). Jawaban: Tidak Dapat Ditentukan.',
+        'Kesalahan yang paling sering terjadi adalah **menganggap $x > 0$**, padahal soal tidak menyebutkan syarat itu. Contoh: soal hanya meminta membandingkan $X: x^2$ dan $Y: x$ tanpa batas nilai $x$. Jawabannya BUKAN selalu "$X > Y$". Untuk $x = -1$, hasilnya $x^2 = 1 > -1 = x$ ($X$ lebih besar). Namun untuk $x = 0{,}5$, hasilnya $x^2 = 0{,}25 < 0{,}5 = x$ ($Y$ lebih besar). Jadi, jawabannya adalah **Tidak Dapat Ditentukan**.',
     },
     {
       type: 'comparison_table',
-      title: '2. Peta Strategi Uji Titik Domain untuk Semua Skenario QC',
+      title: '2. Daftar Angka Uji Berdasarkan Syarat Variabel',
       headers: ['Kondisi Variabel', 'Titik Uji Wajib', 'Alasan Matematis'],
       rows: [
         [
@@ -53,23 +53,23 @@ export const tiuN03PerbandinganXy: StudyModule = {
     },
     {
       type: 'summary',
-      title: '3. Blueprint Format Kecukupan Data (Data Sufficiency)',
+      title: '3. Panduan Soal Kecukupan Data (Data Sufficiency)',
       content:
-        'Format **Kecukupan Data** adalah format soal SKD paling teknikal karena tidak menanyakan nilai akhir, melainkan apakah informasi yang diberikan **cukup untuk menjawab pertanyaan**. Pola pilihan jawaban selalu tetap:',
+        'Soal **Kecukupan Data** (**Data Sufficiency**) adalah jenis soal SKD yang tidak meminta Anda mencari hasil akhir hitungan. Soal ini hanya bertanya apakah informasi yang diberikan **sudah cukup untuk menjawab pertanyaan**. Pola pilihan jawabannya selalu tetap:',
       keyPoints: [
-        '**A** — Pernyataan (1) SAJA cukup, tetapi pernyataan (2) saja TIDAK cukup.',
-        '**B** — Pernyataan (2) SAJA cukup, tetapi pernyataan (1) saja TIDAK cukup.',
-        '**C** — KEDUA pernyataan bersama-sama cukup, tetapi MASING-MASING pernyataan tidak cukup.',
-        '**D** — MASING-MASING pernyataan SAJA sudah cukup.',
-        '**E** — Pernyataan (1) dan (2) bersama-sama TIDAK cukup untuk menjawab pertanyaan.',
-        '**Strategi DS "Yes/No":** Untuk pertanyaan berbentuk "Apakah $x > 5$?", sebuah pernyataan dianggap CUKUP jika ia selalu menghasilkan jawaban yang pasti — entah selalu "Ya" atau selalu "Tidak". Pernyataan yang kadang "Ya" kadang "Tidak" adalah TIDAK CUKUP.',
-        '**Strategi DS "Nilai Pasti":** Untuk pertanyaan "Berapa nilai $x$?", sebuah pernyataan CUKUP jika menghasilkan tepat satu nilai $x$ yang mungkin. Jika ada dua nilai atau lebih yang memenuhi, pernyataan itu TIDAK CUKUP.',
-        '**Urutan evaluasi wajib:** Selalu evaluasi pernyataan (1) secara **isolasi** dulu (pura-pura tidak tahu pernyataan 2), kemudian evaluasi pernyataan (2) secara **isolasi**, dan baru gabungkan keduanya jika masing-masing tidak cukup.',
+        '**A** — Pernyataan (1) **SAJA cukup**, tetapi pernyataan (2) saja **TIDAK cukup**.',
+        '**B** — Pernyataan (2) **SAJA cukup**, tetapi pernyataan (1) saja **TIDAK cukup**.',
+        '**C** — **KEDUA** pernyataan harus digabung agar cukup, tetapi jika dipakai sendiri-sendiri **tidak cukup**.',
+        '**D** — **MASING-MASING** pernyataan saja (pakai (1) saja atau (2) saja) **sudah cukup**.',
+        '**E** — Pernyataan (1) dan (2) digabungkan pun tetap **TIDAK cukup** untuk menjawab pertanyaan.',
+        '**Cara menjawab pertanyaan Ya/Tidak:** Untuk pertanyaan seperti "Apakah $x > 5$?", suatu pernyataan dianggap **CUKUP** jika jawabannya selalu pasti, yaitu selalu "Ya" atau selalu "Tidak". Jika jawabannya kadang "Ya" dan kadang "Tidak", pernyataan itu **TIDAK CUKUP**.',
+        '**Cara menjawab pertanyaan Nilai Pasti:** Untuk pertanyaan "Berapa nilai $x$?", suatu pernyataan dianggap **CUKUP** jika hanya menghasilkan **tepat satu nilai** $x$. Jika masih ada dua kemungkinan nilai atau lebih, pernyataan itu **TIDAK CUKUP**.',
+        '**Urutan pemeriksaan wajib:** Pertama, periksa pernyataan (1) secara **terpisah** (anggap pernyataan (2) tidak ada). Kedua, periksa pernyataan (2) secara **terpisah** (anggap pernyataan (1) tidak ada). Ketiga, barulah gabungkan keduanya jika masing-masing belum cukup.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '4. Pecahan Istimewa Unit (1/2 s.d. 1/25) & Trik Persen Cepat',
+      title: '4. Pecahan Dasar (1/2 sampai 1/25) & Cara Hitung Persen Cepat',
       headers: ['Pecahan', 'Desimal', 'Persentase', 'Catatan / Pola Pengingat'],
       rows: [
         ['$\\frac{1}{2}$', '$0{,}5$', '$50\\%$', 'Setengah; acuan pembagian 2'],
@@ -100,7 +100,7 @@ export const tiuN03PerbandinganXy: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Kelipatan Pecahan Kunci & Pola Berulang (2/3, 3/4, Per-7, 8, 9, 11, 12)',
+      title: '5. Kelipatan Pecahan Penting & Pola Angka Berulang (2/3, 3/4, Per-7, 8, 9, 11, 12)',
       headers: ['Kelompok', 'Pecahan', 'Desimal & Persen', 'Rumus Pola Cepat'],
       rows: [
         ['Per-3 & Per-4', '$\\frac{2}{3},\\ \\frac{3}{4}$', '$66{,}67\\%\\ (0{,}667);\\ 75\\%\\ (0{,}75)$', '$\\frac{2}{3} = 2 \\times 33{,}33\\%$; $\\frac{3}{4} = 3 \\times 25\\%$'],
@@ -141,7 +141,7 @@ export const tiuN03PerbandinganXy: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '7. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
+      title: '7. Ringkasan Hafalan Cepat & Daftar Kesalahan yang Perlu Dihindari',
       headers: [
         'Topik / Kasus Khusus',
         'Rumus Pintas & Aturan Kunci',
