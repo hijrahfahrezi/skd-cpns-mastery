@@ -11,23 +11,23 @@ export const tiuN06AritmetikaTabel: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Fondasi Aritmetika Sosial: Untung-Rugi & Diskon Ganda',
+      title: '1. Dasar Aritmetika Sosial: Untung-Rugi & Diskon Ganda',
       fundamentalConcept:
-        'Semua soal untung-rugi bertolak dari satu identitas: $\\text{Harga Jual (HJ)} = \\text{Harga Beli (HB)} \\pm \\text{Laba/Rugi}$. Persentase laba/rugi selalu dihitung terhadap **Harga Beli (modal)**, kecuali soal secara eksplisit menyebutkan "terhadap harga jual". Rumus dasar: $\\%\\text{Laba} = \\frac{\\text{HJ} - \\text{HB}}{\\text{HB}} \\times 100\\%$.\n\nUntuk **diskon bertingkat** (diskon ganda), dua diskon $d_1\\%$ dan $d_2\\%$ **tidak dijumlahkan** secara langsung. Rumus ekuivalen diskon ganda: $D_{\\text{total}} = 1 - (1 - d_1)(1 - d_2)$. Contoh: diskon $20\\% + 10\\%$ bukan $30\\%$, melainkan $1 - (0{,}8)(0{,}9) = 1 - 0{,}72 = 28\\%$.\n\nUntuk **bruto-netto-tara**: $\\text{Bruto} = \\text{Netto} + \\text{Tara}$, dan $\\%\\text{Tara} = \\frac{\\text{Tara}}{\\text{Bruto}} \\times 100\\%$. Pembelian yang berlaku adalah berdasarkan berat **netto** (bersih), sehingga harga aktual $= \\text{Netto} \\times \\text{Harga per kg netto}$.',
+        'Semua soal untung-rugi memakai satu rumus utama: $\\text{Harga Jual (HJ)} = \\text{Harga Beli (HB)} \\pm \\text{Laba/Rugi}$. Persentase **laba** (untung) atau **rugi** selalu dihitung dari **Harga Beli (modal)**, kecuali jika soal menulis jelas "dari harga jual". Rumus dasarnya: $\\%\\text{Laba} = \\frac{\\text{HJ} - \\text{HB}}{\\text{HB}} \\times 100\\%$.\n\nUntuk **diskon bertingkat** (potongan harga dua kali berurutan), dua diskon $d_1\\%$ dan $d_2\\%$ **tidak boleh dijumlahkan langsung**. Rumus gabungan diskon ganda: $D_{\\text{total}} = 1 - (1 - d_1)(1 - d_2)$. Contohnya, diskon $20\\% + 10\\%$ bukan $30\\%$, melainkan $1 - (0{,}8)(0{,}9) = 1 - 0{,}72 = 28\\%$.\n\nUntuk **bruto, netto, dan tara**: **bruto** adalah berat kotor (isi ditambah kemasan), **netto** adalah berat bersih (isi saja), dan **tara** adalah berat kemasan. Rumusnya: $\\text{Bruto} = \\text{Netto} + \\text{Tara}$, dan $\\%\\text{Tara} = \\frac{\\text{Tara}}{\\text{Bruto}} \\times 100\\%$. Pembeli hanya membayar berat **netto**, jadi harga sebenarnya $= \\text{Netto} \\times \\text{Harga per kg netto}$.',
       fastTrick:
-        'Gunakan **faktor pengali (FP)**: jika diskon $20\\%$ maka bayar $80\\% = \\text{FP } 0{,}8$. Diskon $20\\%$ lalu $10\\%$: $\\text{FP} = 0{,}8 \\times 0{,}9 = 0{,}72$, artinya bayar $72\\%$ dari harga asal. Ini jauh lebih cepat daripada menghitung selisih dua kali.',
+        'Pakai **faktor pengali (FP)**, yaitu angka pengali untuk sisa harga yang dibayar. Jika diskon $20\\%$, bagian yang dibayar adalah $80\\%$ sehingga $\\text{FP} = 0{,}8$. Untuk diskon $20\\%$ lalu $10\\%$, kalikan langsung: $\\text{FP} = 0{,}8 \\times 0{,}9 = 0{,}72$, artinya pembeli cukup membayar $72\\%$ dari harga awal. Cara ini jauh lebih cepat daripada menghitung potongan harga dua kali.',
       commonTrap:
-        'Jebakan terbesar: menjumlahkan dua persentase diskon secara langsung ($20\\% + 10\\% = 30\\%$) alih-alih menggunakan faktor pengali berurutan. Jebakan kedua: membagi persentase laba dengan harga jual, bukan harga beli.',
+        'Jebakan pertama: langsung menjumlahkan dua angka diskon ($20\\% + 10\\% = 30\\%$), padahal seharusnya dikalikan berurutan memakai faktor pengali. Jebakan kedua: membagi nilai untung dengan **harga jual**, padahal pembaginya wajib **harga beli (modal)**.',
     },
     {
       type: 'formula_derivation',
       title: '2. Bunga Tunggal & Angsuran',
       fundamentalConcept:
-        'Bunga tunggal (simple interest) dihitung hanya dari **pokok awal** dan tidak berbunga-bunga. Rumus pokok: $B = P \\times r \\times t$, di mana $P$ adalah pokok pinjaman, $r$ adalah suku bunga per periode, dan $t$ adalah jumlah periode. Total akhir: $A = P(1 + rt)$.\n\nUntuk soal angsuran flat, **angsuran pokok** per bulan $= \\frac{P}{n}$ dan **angsuran bunga** per bulan $= P \\times r_{\\text{bulanan}}$ (konstan). Total angsuran per bulan $= \\frac{P}{n} + P \\times r_{\\text{bulanan}}$.\n\nUntuk mencari **bunga total** dalam $n$ bulan: $B_{\\text{total}} = P \\times r_{\\text{bulan}} \\times n$. Berbeda dengan bunga majemuk (compound interest) yang menggunakan $A = P(1 + r)^n$, pada bunga tunggal tidak ada "bunga atas bunga".',
+        '**Bunga tunggal** adalah bunga yang hanya dihitung dari **pokok awal** (uang tabungan atau pinjaman mula-mula), jadi bunganya tidak ikut berbunga lagi. Rumus utamanya: $B = P \\times r \\times t$, dengan $P$ = pokok awal, $r$ = persentase bunga per jangka waktu (bulan atau tahun), dan $t$ = lama menabung atau meminjam. Total uang akhir: $A = P(1 + rt)$.\n\nUntuk soal **angsuran flat** (cicilan yang jumlahnya sama setiap bulan): **angsuran pokok** per bulan $= \\frac{P}{n}$ dan **angsuran bunga** per bulan $= P \\times r_{\\text{bulanan}}$ (selalu tetap). Jadi, total cicilan per bulan $= \\frac{P}{n} + P \\times r_{\\text{bulanan}}$.\n\nUntuk mencari **bunga total** selama $n$ bulan: $B_{\\text{total}} = P \\times r_{\\text{bulan}} \\times n$. Berbeda dengan **bunga majemuk** (bunga berbunga dengan rumus $A = P(1 + r)^n$), pada bunga tunggal tidak ada bunga dari bunga sebelumnya.',
       fastTrick:
-        'Jika soal menyebut "bunga $p\\%$ per tahun selama $m$ bulan", ubah dulu: $r_{\\text{bulan}} = \\frac{p}{12}\\%$, kemudian $B = P \\times \\frac{p}{12}\\% \\times m$. Jangan lupa konversi satuan waktu sebelum dikalikan.',
+        'Jika soal menyebut "bunga $p\\%$ per tahun selama $m$ bulan", ubah dulu bunganya menjadi per bulan: $r_{\\text{bulan}} = \\frac{p}{12}\\%$. Setelah itu, hitung $B = P \\times \\frac{p}{12}\\% \\times m$. Pastikan **satuan waktu** bunga dan lama menabung sudah sama sebelum dikalikan.',
       commonTrap:
-        'Jebakan utama: lupa mengubah satuan waktu (misalnya soal memberi bunga tahunan tetapi meminta total bunga 6 bulan, banyak peserta langsung mengalikan $P \\times r_{\\text{tahunan}}$ tanpa membagi $12$). Jebakan kedua: mengacaukan bunga tunggal dengan bunga majemuk pada soal berlabel "bunga bank".',
+        'Jebakan utama: lupa menyamakan **satuan waktu**. Misalnya, soal memberi bunga per tahun tetapi menanyakan bunga 6 bulan, lalu peserta langsung mengalikan $P \\times r_{\\text{tahunan}}$ tanpa membagi $12$. Jebakan kedua: tertukar memakai rumus bunga majemuk pada soal bertuliskan "bunga bank", padahal soal SKD umumnya memakai **bunga tunggal**.',
     },
     {
       type: 'comparison_table',
@@ -63,15 +63,15 @@ export const tiuN06AritmetikaTabel: StudyModule = {
     },
     {
       type: 'summary',
-      title: '4. Strategi Interpretasi Tabel Data & Statistik Deskriptif Ringan',
+      title: '4. Cara Membaca Tabel Data & Hitungan Statistik Dasar',
       content:
-        'Soal "Analisis Tabel Data" pada SKD menyajikan tabel dengan 2–5 kolom dan meminta peserta menghitung rasio, persentase perubahan, atau nilai tertinggi/terendah. Langkah wajib sebelum menjawab:',
+        'Soal "Analisis Tabel Data" di SKD biasanya menampilkan tabel berisi 2–5 kolom. Peserta diminta menghitung **perbandingan (rasio)**, **persentase perubahan**, atau mencari nilai tertinggi dan terendah. Lakukan langkah berikut sebelum menjawab:',
       keyPoints: [
-        'Baca judul tabel dan satuan setiap kolom terlebih dahulu — sering ada perbedaan satuan (ribu vs juta, meter vs km) yang menjadi jebakan.',
-        'Identifikasi jenis pertanyaan: (a) nilai tunggal, (b) perbandingan dua sel, (c) persentase perubahan $\\frac{\\text{Baru}-\\text{Lama}}{\\text{Lama}} \\times 100\\%$, atau (d) rasio antar-kolom.',
-        'Untuk persentase kenaikan/penurunan: selalu gunakan nilai **lama (periode awal)** sebagai penyebut, bukan nilai baru.',
-        'Jika ditanya "selisih tertinggi", hitung selisih tiap baris terlebih dahulu sebelum membandingkan — jangan hanya mengandalkan perkiraan visual.',
-        'Gunakan estimasi pembulatan untuk eliminasi cepat: jika hasil kasar sudah jauh dari opsi A atau E, langsung coret tanpa hitung detail.',
+        'Baca **judul tabel** dan **satuan tiap kolom** lebih dulu, karena beda satuan (misalnya ribu dengan juta, atau meter dengan km) sering dipakai sebagai jebakan.',
+        'Tentukan dulu apa yang ditanya soal: (a) satu angka tertentu, (b) perbandingan dua angka, (c) persentase perubahan $\\frac{\\text{Baru}-\\text{Lama}}{\\text{Lama}} \\times 100\\%$, atau (d) perbandingan antarkolom.',
+        'Untuk persentase kenaikan atau penurunan, selalu pakai **nilai lama (awal)** sebagai pembagi (penyebut), bukan nilai baru.',
+        'Jika soal menanyakan "selisih tertinggi", hitung selisih tiap baris satu per satu lalu bandingkan. Jangan hanya menebak lewat tampilan angka.',
+        'Pakai **taksiran pembulatan** untuk mencoret pilihan yang salah dengan cepat. Jika hitungan kasar sudah jauh dari pilihan jawaban, langsung lewati tanpa menghitung rinci.',
       ],
     },
     {
