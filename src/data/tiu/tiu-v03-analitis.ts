@@ -11,17 +11,17 @@ export const tiuV03Analitis: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Fondasi Penalaran Analitis: Reduksi Ruang Solusi & Matriks Eliminasi',
+      title: '1. Dasar Penalaran Analitis: Mengurangi Kemungkinan & Tabel Coret',
       fundamentalConcept:
-        'Penalaran analitis pada dasarnya adalah masalah pemenuhan kendala (*Constraint Satisfaction Problem*). Jika terdapat $n$ objek yang harus dipetakan ke $n$ posisi, ruang solusi awal memiliki $n!$ permutasi (untuk $n = 6$, ada $6! = 720$ kemungkinan), atau $(n - 1)!$ pada susunan melingkar (*permutasi siklis*). Setiap syarat dalam soal berfungsi memotong ruang solusi tersebut secara eksponensial melalui dua mekanisme: (1) **Keterurutan Parsial** ($A \\prec B$), yang menutup seluruh permutasi dengan $B$ sebelum $A$; dan (2) **Implikasi Bersyarat** ($p \\Rightarrow q$), yang wajib langsung dipasangkan dengan kontraposisinya ($\\neg q \\Rightarrow \\neg p$) agar tidak ada inferensi yang terlewat.',
+        'Soal penalaran analitis meminta kita mencari susunan yang memenuhi semua syarat. Jika ada $n$ orang atau benda untuk $n$ tempat, jumlah awal susunannya ada $n!$ **permutasi** (susunan berurutan). Misalnya untuk $n = 6$, ada $6! = 720$ kemungkinan. Untuk susunan melingkar (**permutasi siklis**), rumusnya adalah $(n - 1)!$. Setiap syarat di soal langsung mengurangi banyak kemungkinan lewat dua cara: (1) **Urutan sebagian** ($A \\prec B$, artinya $A$ harus sebelum $B$), yang langsung membuang semua susunan dengan $B$ di depan $A$; dan (2) **Syarat jika-maka** atau **implikasi** ($p \\Rightarrow q$), yang harus langsung dipasangkan dengan **kontraposisi** ($\\neg q \\Rightarrow \\neg p$, artinya jika bukan $q$, maka bukan $p$) agar tidak ada kesimpulan yang terlewat.',
       fastTrick:
-        'Terapkan aturan **Anchor-First (Jangkar Terlebih Dahulu)**: selalu gambar kerangka visual ($\\_ \\ \\_ \\ \\_ \\ \\_ \\ \\_$ untuk baris, lingkaran berindeks jam untuk meja bundar, atau tabel grid untuk $\\ge 2$ atribut) lalu masukkan syarat dengan **derajat kebebasan terkecil** lebih dulu (posisi absolut seperti "di ujung" atau "di kursi 4", baru blok terikat seperti "tepat di sebelah", terakhir syarat negatif "tidak bersebelahan").',
+        'Gunakan aturan **Isi Posisi Pasti Lebih Dulu**. Selalu gambar bagan sederhana sebelum membaca pilihan jawaban: buat garis kosong ($\\_ \\ \\_ \\ \\_ \\ \\_ \\ \\_$) untuk urutan sebaris, lingkaran bernomor jam untuk meja bundar, atau tabel baris-kolom jika ada $\\ge 2$ jenis keterangan. Masukkan syarat mulai dari yang pilihannya paling sedikit: (1) **posisi pasti** seperti "di ujung" atau "di kursi 4", (2) **pasangan bersebelahan** seperti "tepat di sebelah", lalu (3) **syarat larangan** seperti "tidak bersebelahan".',
       commonTrap:
-        'Dua jebakan fatal yang paling sering menjatuhkan peserta: (1) **Orientasi Kiri-Kanan Relatif** pada dua baris berhadapan atau meja bundar—jika peserta menghadap ke pusat meja atau saling berhadapan, arah "kanan" dan "kiri" saling berlawanan arah putar; (2) **Asumsi Tidak Tertulis**, seperti menganggap "$A$ lebih tinggi daripada $B$" berarti "$A$ tepat di atas $B$", padahal masih boleh ada objek lain di antara keduanya.',
+        'Ada dua kesalahan yang paling sering mengecoh peserta: (1) **Arah kiri dan kanan berubah** pada dua baris yang berhadapan atau meja bundar. Saat orang menghadap ke tengah meja atau saling berhadapan, arah "kanan" dan "kiri" mereka berlawanan dengan arah pandangan kita di kertas; (2) **Menambah syarat sendiri**, misalnya menganggap "$A$ lebih tinggi daripada $B$" berarti "$A$ tepat di atas $B$", padahal masih boleh ada orang atau benda lain di antara keduanya.',
     },
     {
       type: 'comparison_table',
-      title: '2. Peta 5 Arketipe Penalaran Analitis & Instrumen Visualisasi',
+      title: '2. 5 Jenis Soal Penalaran Analitis dan Cara Menggambarnya',
       headers: [
         'Arketipe Soal',
         'Ciri Struktur & Ruang Solusi',
@@ -57,7 +57,7 @@ export const tiuV03Analitis: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Kamus Kata Kunci Kendala Kritis (Anti-Salah Tafsir)',
+      title: '3. Arti Kata Kunci Penting agar Tidak Salah Baca',
       headers: [
         'Frasa pada Soal',
         'Makna Logis yang Benar',
@@ -93,14 +93,14 @@ export const tiuV03Analitis: StudyModule = {
     },
     {
       type: 'summary',
-      title: '4. Protokol Eksekusi 4 Langkah Bebas Ambiguitas',
+      title: '4. 4 Langkah Cepat dan Jelas Mengerjakan Soal',
       content:
-        'Saat menghadapi soal penalaran analitis HOTS dengan 5–6 syarat berantai di bawah tekanan waktu 50 detik/soal, jalankan urutan kerja disiplin berikut:',
+        'Saat mengerjakan soal analitis yang punya 5–6 syarat berurutan dengan waktu sekitar 50 detik per soal, ikuti urutan langkah berikut:',
       keyPoints: [
-        'Langkah 1 — Kunci Jangkar Absolut: Tulis syarat bernomor/posisi pasti terlebih dahulu (misal: U di urutan ke-4, D di lantai 5, atau A berhadapan dengan C).',
-        'Langkah 2 — Gabungkan Blok Terikat: Satukan pasangan yang harus bersebelahan atau memiliki selisih indeks tetap (misal: M2 = M1 + 2 atau blok [VW]).',
-        'Langkah 3 — Percabangan Terkendali (Maksimal 2–3 Cabang): Jika tersisa ketidakpastian, tulis semua cabang secara ringkas, lalu eliminasi dengan syarat negatif ("tidak boleh di ujung" atau "tidak bersebelahan").',
-        'Langkah 4 — Audit Kontraposisi & Cek Opsi: Sebelum memilih jawaban, pastikan setiap opsi tidak melanggar syarat implikasi terbalik ($\\neg q \\Rightarrow \\neg p$) dan periksa apakah pertanyaan menanyakan kondisi PASTI BENAR, MUNGKIN BENAR, atau PASTI SALAH.',
+        '**Langkah 1 — Isi posisi pasti lebih dulu:** Tulis syarat yang tempatnya sudah jelas lebih dulu (misalnya: U di urutan ke-4, D di lantai 5, atau A berhadapan dengan C).',
+        '**Langkah 2 — Gabungkan pasangan yang bersebelahan:** Satukan pasangan yang harus duduk atau antre bersebelahan atau punya selisih urutan tetap (misalnya: M2 = M1 + 2 atau pasangan berurutan [VW]).',
+        '**Langkah 3 — Tulis kemungkinan secukupnya (paling banyak 2–3 pilihan):** Jika posisi belum pasti semua, tulis semua kemungkinan susunan secara singkat, lalu coret yang melanggar syarat larangan ("tidak boleh di ujung" atau "tidak bersebelahan").',
+        '**Langkah 4 — Cek kebalikan syarat dan jenis pertanyaan:** Pastikan pilihan jawabanmu tidak melanggar **kontraposisi** (kebalikan syarat jika-maka: $\\neg q \\Rightarrow \\neg p$). Periksa juga apakah soal menanyakan pernyataan yang **PASTI BENAR**, **MUNGKIN BENAR**, atau **PASTI SALAH**.',
       ],
     },
     {
@@ -119,7 +119,7 @@ export const tiuV03Analitis: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '6. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      title: '6. Ringkasan Hafalan Cepat dan Cara Coret 15 Detik',
       headers: [
         'Tipe Kendala Analitis',
         'Aturan Matriks & Posisi Kunci',
