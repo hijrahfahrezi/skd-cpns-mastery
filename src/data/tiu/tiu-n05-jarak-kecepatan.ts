@@ -11,17 +11,17 @@ export const tiuN05JarakKecepatan: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Fondasi Kinematika Linear: Hubungan J–K–W',
+      title: '1. Aturan Dasar: Hubungan Jarak, Kecepatan, dan Waktu (J–K–W)',
       fundamentalConcept:
-        'Persamaan dasar kinematika linear adalah $J = K \\times W$, di mana $J$ adalah jarak (km atau meter), $K$ adalah kecepatan (km/jam atau m/s), dan $W$ adalah waktu (jam atau detik). Persamaan ini bersifat reversibel:\n$$K = \\frac{J}{W} \\quad \\Leftrightarrow \\quad W = \\frac{J}{K} \\quad \\Leftrightarrow \\quad J = K \\times W$$\nUntuk dua objek yang bergerak, prinsip superposisi berlaku:\n- **Bergerak searah:** Jarak relatif = $|K_1 - K_2| \\times W$\n- **Bergerak berlawanan arah:** Jarak relatif = $(K_1 + K_2) \\times W$\nDari sini diturunkan seluruh kasus spesifik (berpapasan, susul-menyusul, pertemuan).',
+        'Rumus dasar untuk menghitung gerak lurus adalah $J = K \\times W$. Di sini, $J$ adalah **jarak** (km atau meter), $K$ adalah **kecepatan** (km/jam atau m/detik), dan $W$ adalah **waktu** (jam atau detik).\n\nRumus ini **bisa dibalik** sesuai angka yang dicari:\n$$K = \\frac{J}{W} \\quad \\Leftrightarrow \\quad W = \\frac{J}{K} \\quad \\Leftrightarrow \\quad J = K \\times W$$\n\nJika ada dua orang atau kendaraan yang bergerak, berlaku aturan gabungan kecepatan:\n- **Bergerak searah:** Selisih jarak = $|K_1 - K_2| \\times W$ (kecepatan dikurangkan).\n- **Bergerak berlawanan arah:** Jumlah jarak = $(K_1 + K_2) \\times W$ (kecepatan dijumlahkan).\n\nDari aturan ini, semua jenis soal **berpapasan** dan **susul-menyusul** bisa diselesaikan.',
       fastTrick:
-        'Konversi satuan cepat: $1 \\text{ km/jam} = \\frac{1}{3{,}6} \\text{ m/s} \\approx 0{,}278 \\text{ m/s}$ dan $1 \\text{ m/s} = 3{,}6 \\text{ km/jam}$. Untuk soal campuran, ubah semua ke satuan yang sama sebelum berhitung.',
+        'Cara cepat **ubah satuan**: $1 \\text{ km/jam} = \\frac{1}{3{,}6} \\text{ m/s} \\approx 0{,}278 \\text{ m/s}$, dan $1 \\text{ m/s} = 3{,}6 \\text{ km/jam}$. Jika satuan di soal berbeda, **samakan semua satuan** lebih dulu sebelum mulai menghitung.',
       commonTrap:
-        'Jebakan terbesar: lupa menambahkan "keunggulan jarak" (head-start) pada soal susul-menyusul. Jika objek A berangkat lebih awal $\\Delta t$ jam sebelum objek B, maka pada saat B berangkat, A sudah berjarak $K_A \\times \\Delta t$ km di depan.',
+        'Jebakan yang paling sering muncul adalah lupa menghitung **jarak awal** pada soal susul-menyusul. Jika A berangkat lebih dulu selama $\\Delta t$ jam sebelum B jalan, maka saat B mulai berangkat, A sudah berada sejauh $K_A \\times \\Delta t$ km di depan.',
     },
     {
       type: 'comparison_table',
-      title: '2. Peta 4 Arketipe Soal Jarak–Kecepatan SKD',
+      title: '2. Ringkasan 4 Jenis Soal Jarak dan Kecepatan SKD',
       headers: ['Arketipe', 'Kondisi Soal', 'Rumus Kunci', 'Kata Peringatan Jebakan'],
       rows: [
         [
@@ -52,16 +52,16 @@ export const tiuN05JarakKecepatan: StudyModule = {
     },
     {
       type: 'summary',
-      title: '3. Strategi Master: Template Penyelesaian & Situasi Khusus',
+      title: '3. Cara Mengerjakan dan Kondisi Khusus di Soal',
       content:
-        'Selain 4 arketipe utama, SKD sering memunculkan varian gabungan yang memerlukan penskalaan strategis:',
+        'Selain 4 jenis soal utama di atas, soal SKD sering menggabungkan beberapa kondisi sekaligus. Ikuti langkah berikut agar tidak keliru saat menghitung:',
       keyPoints: [
-        'Template Jembatan: Selalu definisikan variabel jarak ($J$), kecepatan ($K_1, K_2$), dan waktu ($W$) secara eksplisit sebelum membentuk persamaan. Kesalahan fatal biasanya berasal dari variabel yang tidak terdefinisi.',
-        'Situasi Pergi-Pulang: Jika seseorang pergi dengan kecepatan $v_1$ dan pulang dengan kecepatan $v_2$ menempuh rute yang sama, kecepatan rata-rata BUKAN $\\frac{v_1+v_2}{2}$ melainkan rata-rata harmonik $\\frac{2v_1 v_2}{v_1+v_2}$.',
-        'Situasi Istirahat (Rest Time): Jika objek beristirahat $t_{\\text{istirahat}}$ jam, waktu tempuh efektif adalah $W_{\\text{total}} - t_{\\text{istirahat}}$. Hanya waktu efektif yang digunakan dalam $J = K \\times W$.',
-        'Situasi Kecepatan Berubah (Dua Segmen): Gunakan prinsip total jarak = jumlah jarak tiap segmen: $J_{\\text{total}} = K_1 W_1 + K_2 W_2$. Sering dipadukan dengan $W_1 + W_2 = W_{\\text{total}}$ untuk sistem dua persamaan.',
-        'Situasi Pertemuan Ketiga: Setelah dua objek bertemu, keduanya berbalik. Hitung posisi pertemuan pertama, lalu mulai ulang dari posisi tersebut dengan kecepatan terbalik.',
-        'Konversi Praktis: Jika kecepatan dalam km/jam dan waktu dalam menit, konversi waktu dulu: $W (\\text{jam}) = \\frac{W (\\text{menit})}{60}$ sebelum menghitung jarak.',
+        '**Tulis data diketahui lebih dulu:** Tentukan dengan jelas nilai jarak ($J$), kecepatan ($K_1, K_2$), dan waktu ($W$) sebelum menyusun hitungan. Kesalahan hitung paling sering terjadi karena angka tertukar.',
+        '**Perjalanan pergi-pulang:** Jika seseorang pergi dengan kecepatan $v_1$ lalu pulang lewat jalan yang sama dengan kecepatan $v_2$, kecepatan rata-ratanya **bukan** $\\frac{v_1+v_2}{2}$. Pakai **rata-rata harmonik** (rata-rata khusus untuk jarak yang sama), yaitu $\\frac{2v_1 v_2}{v_1+v_2}$.',
+        '**Perjalanan dengan istirahat:** Jika kendaraan berhenti selama $t_{\\text{istirahat}}$ jam, kurangi total waktu dengan lama istirahat: $W_{\\text{efektif}} = W_{\\text{total}} - t_{\\text{istirahat}}$. Hanya **waktu efektif** (waktu saat benar-benar berjalan) yang dimasukkan ke rumus $J = K \\times W$.',
+        '**Kecepatan berubah di tengah jalan:** Jika perjalanan dibagi dua bagian dengan kecepatan berbeda, hitung jarak tiap bagian lalu jumlahkan: $J_{\\text{total}} = K_1 W_1 + K_2 W_2$. Rumus ini sering digabung dengan $W_1 + W_2 = W_{\\text{total}}$ untuk mencari nilai yang belum diketahui.',
+        '**Bertemu lalu berbalik arah:** Jika dua orang bertemu di tengah jalan lalu langsung berbalik pulang ke titik asal masing-masing, hitung dulu titik pertemuan pertama. Setelah itu, hitung waktu pulang dari titik temu tersebut sesuai kecepatan masing-masing.',
+        '**Ubah menit ke jam sebelum menghitung:** Jika kecepatan memakai satuan km/jam sedangkan waktu masih dalam menit, ubah dulu waktunya ke jam dengan rumus $W (\\text{jam}) = \\frac{W (\\text{menit})}{60}$ sebelum mengalikan dengan kecepatan.',
       ],
     },
     {
@@ -102,7 +102,7 @@ export const tiuN05JarakKecepatan: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '6. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
+      title: '6. Ringkasan Hafalan Cepat dan Daftar Jebakan Soal',
       headers: [
         'Topik / Kasus Khusus',
         'Rumus Pintas & Aturan Kunci',
