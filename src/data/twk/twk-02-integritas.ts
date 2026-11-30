@@ -11,21 +11,21 @@ export const twk02Integritas: StudyModule = {
   blueprint: [
     {
       type: 'summary',
-      title: '1. Taksonomi 9 Nilai Integritas KPK & Core Values ASN BerAKHLAK',
+      title: '1. Pengelompokan 9 Nilai Integritas KPK & Nilai Dasar ASN BerAKHLAK',
       content:
-        'Integritas merupakan keselarasan antara hati nurani, ucapan, keyakinan moral, dan tindakan nyata secara konsisten dalam situasi apa pun. Dalam seleksi SKD CPNS, pengujian integritas mengacu pada 9 Nilai Anti-Korupsi Komisi Pemberantasan Korupsi (KPK) yang terbagi dalam 3 klaster, serta Core Values ASN BerAKHLAK yang ditegaskan dalam UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara.',
+        '**Integritas** artinya ucapan, pikiran, dan perbuatan selalu sama dan jujur dalam keadaan apa pun. Di soal SKD CPNS, materi integritas memakai dua acuan utama. Pertama, **9 Nilai Anti-Korupsi KPK** yang dibagi menjadi **3 kelompok**. Kedua, nilai dasar (**Core Values**) ASN **BerAKHLAK** dalam **UU No. 20 Tahun 2023** tentang Aparatur Sipil Negara (ASN).',
       keyPoints: [
-        'Mnemonic KPK "JUMAT BERSEPEDA KK": Jujur, Mandiri, Tanggung Jawab, Berani, Sederhana, Peduli, Disiplin, Adil, Kerja Keras.',
-        'Klaster I — Nilai Inti: (1) Jujur (lurus hati, tidak curang, transparan); (2) Tanggung Jawab (siap menanggung konsekuensi amanah, tidak melempar kesalahan); (3) Disiplin (patuh tata tertib dan waktu).',
-        'Klaster II — Nilai Etos Kerja: (4) Mandiri (tidak bergantung pada orang lain, berdikari); (5) Kerja Keras (ulet, pantang menyerah, daya juang tinggi); (6) Sederhana (bersahaja, proporsional, menjauhi hedonisme dan flexing).',
-        'Klaster III — Nilai Sikap: (7) Berani (berani menolak penyimpangan, berani melapor, berani menegakkan kebenaran); (8) Peduli (memiliki empati sosial, tanggap terhadap lingkungan sekitar); (9) Adil (tidak memihak/imparsial, memperlakukan semua orang sesuai haknya).',
-        'Pondasi BerAKHLAK (UU No. 20 Tahun 2023 ASN): Berorientasi Pelayanan (ramah, solutif, cekatan), Akuntabel (jujur, disiplin, berintegritas tinggi, tidak menyalahgunakan wewenang), Kompeten (belajar dan berkinerja terbaik), Harmonis (saling peduli dan menghargai perbedaan), Loyal (setia pada Pancasila, UUD 1945, NKRI, dan rahasia negara), Adaptif (antusias terhadap inovasi digital), Kolaboratif (sinergi lintas unit demi tujuan bersama).',
-        'Bedakan Suap vs Gratifikasi vs Pemerasan: **Suap** = ada kesepakatan transaksional (*meeting of minds*) aktif-pasif; **Pemerasan** = pejabat memaksa/mengancam meminta sesuatu; **Gratifikasi** = pemberian luas tanpa kesepakatan awal (tapi wajib lapor 30 hari kerja ke KPK).',
+        'Singkatan hafalan KPK **"JUMAT BERSEPEDA KK"**: **Jujur**, **Mandiri**, **Tanggung Jawab**, **Berani**, **Sederhana**, **Peduli**, **Disiplin**, **Adil**, dan **Kerja Keras**.',
+        '**Kelompok 1 — Nilai Inti**: (1) **Jujur**, tidak berbohong, tidak curang, dan terbuka; (2) **Tanggung Jawab**, siap menanggung akibat dari tugas yang diberikan dan tidak menyalahkan orang lain; (3) **Disiplin**, patuh pada aturan dan tepat waktu.',
+        '**Kelompok 2 — Nilai Etos Kerja** (semangat kerja): (4) **Mandiri**, menyelesaikan tugas sendiri tanpa bergantung pada orang lain; (5) **Kerja Keras**, tekun dan bersungguh-sungguh sampai tugas selesai; (6) **Sederhana**, hidup wajar sesuai kebutuhan, tidak boros, dan tidak pamer harta.',
+        '**Kelompok 3 — Nilai Sikap**: (7) **Berani**, berani menolak pelanggaran dan melaporkannya demi kebenaran; (8) **Peduli**, memperhatikan dan cepat membantu orang di sekitar; (9) **Adil**, tidak memihak dan memberi hak setiap orang secara sama.',
+        '**7 Nilai Dasar ASN BerAKHLAK** (UU No. 20 Tahun 2023): **Berorientasi Pelayanan** (ramah, cepat, dan memberi jalan keluar), **Akuntabel** (jujur, disiplin, dan tidak menyalahgunakan jabatan), **Kompeten** (terus belajar dan bekerja sebaik mungkin), **Harmonis** (saling peduli dan menghargai perbedaan), **Loyal** (setia pada Pancasila, UUD 1945, NKRI, dan menjaga rahasia negara), **Adaptif** (cepat menyesuaikan diri dengan perubahan), dan **Kolaboratif** (bekerja sama antarbagian untuk tujuan bersama).',
+        'Beda **Suap**, **Pemerasan**, dan **Gratifikasi**: **Suap** terjadi jika pemberi dan penerima sepakat tukar-menukar kepentingan di awal. **Pemerasan** terjadi jika pejabat memaksa atau mengancam agar diberi sesuatu. **Gratifikasi** adalah pemberian dalam bentuk apa pun tanpa janji di awal, dan penerima wajib melapor ke KPK paling lambat **30 hari kerja**.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Komparasi Yuridis Tindak Pidana Korupsi: Suap vs Gratifikasi vs Pemerasan',
+      title: '2. Perbandingan Hukum Korupsi: Suap, Gratifikasi, dan Pemerasan',
       headers: [
         'Dimensi Pembeda',
         'Penyuapan (Bribery)',
@@ -67,49 +67,49 @@ export const twk02Integritas: StudyModule = {
     },
     {
       type: 'timeline',
-      title: '3. Evolusi Regulasi & Kelembagaan Pemberantasan Korupsi di Indonesia',
+      title: '3. Sejarah Aturan & Lembaga Pemberantasan Korupsi di Indonesia',
       events: [
         {
           date: 'Tahun 1957–1967',
           title: 'Panitia Retooling Aparatur Negara (Paran) & Operasi Budhi',
           significance:
-            'Diinisiasi Jenderal A.H. Nasution melalui Keppres No. 275/1957 untuk menertibkan pejabat negara dengan kewajiban mengisi formulir harta kekayaan, dilanjutkan Operasi Budhi (1963) yang menyita aset korupsi masa Orde Lama.',
+            'Dimulai oleh Jenderal A.H. Nasution lewat **Keppres No. 275/1957**. Pejabat negara wajib mengisi daftar harta kekayaan. Setelah itu, **Operasi Budhi (1963)** dijalankan untuk menyita harta hasil korupsi pada masa Orde Lama.',
         },
         {
           date: 'Tahun 1970–1977',
           title: 'Komisi Empat & Operasi Tertib (Opstib)',
           significance:
-            'Presiden Soeharto membentuk Komisi Empat (Wilopo, I.J. Kasimo, Prof. Johannes, Anwar Tjokroaminoto) dengan penasihat Bung Hatta untuk mengkaji korupsi di Pertamina dan Bulog, dilanjutkan Opstib di bawah Laksamana Soedomo.',
+            'Presiden Soeharto membentuk **Komisi Empat** (Wilopo, I.J. Kasimo, Prof. Johannes, dan Anwar Tjokroaminoto) dengan penasihat Bung Hatta. Tugasnya memeriksa dugaan korupsi di **Pertamina** dan **Bulog**, lalu dilanjutkan dengan **Opstib** di bawah Laksamana Soedomo.',
         },
         {
           date: 'Tahun 1999',
           title: 'Ketetapan MPR No. XI/MPR/1998 & Lahirnya UU No. 28 dan UU No. 31 Tahun 1999',
           significance:
-            'Era Reformasi melahirkan UU No. 28 Tahun 1999 tentang Penyelenggara Negara yang Bersih dan Bebas dari KKN (membentuk KPKPN pemrakarsa LHKPN) dan UU No. 31 Tahun 1999 yang merumuskan 30 bentuk tindak pidana korupsi.',
+            'Pada masa Reformasi, terbit **UU No. 28 Tahun 1999** tentang pejabat negara yang bersih dari KKN. Aturan ini membentuk komisi pemeriksa kekayaan pejabat (**KPKPN**) yang memulai wajib lapor harta (**LHKPN**). Selain itu, terbit **UU No. 31 Tahun 1999** yang menetapkan **30 jenis perbuatan korupsi**.',
         },
         {
           date: 'Tahun 2001',
-          title: 'Pengesahan UU No. 20 Tahun 2001 (Revisi UU Tipikor)',
+          title: 'Pengesahan UU No. 20 Tahun 2001 (Perubahan UU Tipikor)',
           significance:
-            'Memperkenalkan delik gratifikasi (Pasal 12B dan 12C), pembalikan beban pembuktian secara terbatas dan berimbang untuk gratifikasi di atas Rp10 juta, serta penegasan bahwa pengembalian kerugian negara tidak menghapus pidana (Pasal 4).',
+            'Aturan ini menambah pasal tentang **gratifikasi** (**Pasal 12B** dan **12C**). Jika nilai gratifikasi **Rp10 juta ke atas**, penerima yang wajib membuktikan barang itu bukan suap (**pembuktian terbalik**). **Pasal 4** juga menegaskan bahwa mengembalikan uang negara **tidak menghapus hukuman pidana**.',
         },
         {
           date: '27 Desember 2002',
           title: 'Pembentukan Komisi Pemberantasan Korupsi (UU No. 30 Tahun 2002)',
           significance:
-            'Mendirikan KPK sebagai lembaga negara independen dengan fungsi pemicu (*trigger mechanism*), penyelidikan, penyidikan, penuntutan kasus korupsi dengan kerugian negara di atas Rp1 miliar atau melibatkan penegak hukum dan penyelenggara negara.',
+            '**KPK** resmi berdiri sebagai lembaga negara yang mandiri. KPK bertugas mendorong penegak hukum lain (**trigger mechanism**), menyelidiki, menyidik, dan menuntut kasus korupsi yang merugikan negara di atas **Rp1 miliar** atau melibatkan aparat hukum dan pejabat negara.',
         },
         {
           date: 'Tahun 2019–2023',
-          title: 'Revisi UU KPK (UU No. 19 Tahun 2019) & UU No. 20 Tahun 2023 (UU ASN Baru)',
+          title: 'Perubahan UU KPK (UU No. 19 Tahun 2019) & UU No. 20 Tahun 2023 (UU ASN Baru)',
           significance:
-            'UU No. 19/2019 mengubah status kepegawaian KPK menjadi ASN serta membentuk Dewan Pengawas KPK. Selanjutnya UU No. 20/2023 mengintegrasikan nilai integritas ke dalam Core Values ASN BerAKHLAK dan digitalisasi sistem merit pencegahan suap jabatan.',
+            '**UU No. 19/2019** mengubah status pegawai KPK menjadi ASN dan membentuk **Dewan Pengawas KPK**. Berikutnya, **UU No. 20/2023** memasukkan nilai integritas ke dalam nilai dasar ASN **BerAKHLAK** serta memakai **sistem merit** berbasis digital (penilaian prestasi dan kemampuan secara terbuka) untuk mencegah suap jabatan.',
         },
       ],
     },
     {
       type: 'comparison_table',
-      title: '4. Matriks Benturan Kepentingan (Conflict of Interest) & Mekanisme Pengendalian Gratifikasi',
+      title: '4. Contoh Benturan Kepentingan & Cara Mengendalikan Gratifikasi',
       headers: ['Aspek / Situasi', 'Indikator Potensi Pelanggaran', 'Prosedur Mitigasi Etika Sesuai Regulasi'],
       rows: [
         [
@@ -136,7 +136,7 @@ export const twk02Integritas: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Matriks Undang-Undang Anti-Korupsi & Kode Etik ASN (Tipikor, 9 Nilai KPK, Delik Utama & UU ASN 2023)',
+      title: '5. Ringkasan UU Anti-Korupsi & Kode Etik ASN (Tipikor, 9 Nilai KPK, & UU ASN 2023)',
       headers: [
         'Instrumen Hukum / Kerangka Etik',
         'Substansi & Klasifikasi Norma Utama',
@@ -172,7 +172,7 @@ export const twk02Integritas: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '6. Katalog Undang-Undang & Regulasi Langganan TWK',
+      title: '6. Daftar Undang-Undang & Aturan Langganan TWK',
       headers: ['Regulasi / UU', 'Substansi & Ketentuan Wajib Hafal', 'Poin Kunci / Jebakan Soal'],
       rows: [
         [
