@@ -11,21 +11,21 @@ export const tkp02JejaringKerja: StudyModule = {
   blueprint: [
     {
       type: 'summary',
-      title: '1. Hakikat & Indikator Resmi Aspek Jejaring Kerja (PermenPAN-RB & BerAKHLAK)',
+      title: '1. Pengertian & Ciri Utama Aspek Jejaring Kerja (PermenPAN-RB & BerAKHLAK)',
       content:
-        'Aspek Jejaring Kerja mengukur kemampuan ASN dalam membangun dan membina hubungan, bekerja sama, berbagi informasi, serta berkolaborasi dengan orang lain secara efektif—baik di dalam unit kerja, lintas bagian/instansi, maupun bersama mitra eksternal. Dalam kerangka Core Values ASN BerAKHLAK (UU No. 20 Tahun 2023), aspek ini beririsan langsung dengan nilai **Kolaboratif** (memberi kesempatan berbagai pihak berkontribusi, terbuka bekerja sama menghasilkan nilai tambah, menggerakkan pemanfaatan sumber daya bersama) dan **Harmonis** (menghargai perbedaan latar belakang, suka menolong, membangun lingkungan kerja kondusif).',
+        'Aspek Jejaring Kerja menilai kemampuan ASN dalam memulai dan menjaga hubungan kerja, bekerja sama, serta berbagi informasi dengan orang lain secara lancar. Kerja sama ini dilakukan di dalam bagian sendiri, antarbagian, antarinstansi, maupun dengan pihak luar kantor. Dalam nilai dasar (**Core Values**) ASN **BerAKHLAK** sesuai **UU No. 20 Tahun 2023** (Undang-Undang tentang ASN), aspek ini berkaitan langsung dengan dua nilai utama. Pertama, nilai **Kolaboratif**, yaitu memberi kesempatan kepada banyak pihak untuk ikut membantu, terbuka bekerja sama agar hasilnya lebih baik, dan memakai tenaga, alat, atau sarana secara bersama-sama. Kedua, nilai **Harmonis**, yaitu menghargai perbedaan latar belakang, suka menolong, dan menjaga suasana kerja tetap nyaman.',
       keyPoints: [
-        'Menangguhkan Ego Pribadi & Ego Sektoral: Mendahulukan pencapaian target organisasi di atas preferensi pribadi, rasa gengsi, atau batas sempit unit kerja sendiri.',
-        'Komunikasi Asertif & Empatik: Menyampaikan perbedaan pendapat, koreksi, atau teguran secara konstruktif berbasis data serta dilakukan pada forum/ruang yang tepat (tidak mempermalukan rekan di depan umum).',
-        'Keterbukaan Terhadap Kritik & Masukan: Menerima kritik dengan kepala dingin, mengevaluasi secara objektif, dan menjadikannya bahan perbaikan kerja tim.',
-        'Knowledge Sharing & Sinergi Lintas Generasi/Unit: Aktif berbagi pengetahuan, membangun kepercayaan mitra internal-eksternal, dan menjembatani perbedaan gaya kerja demi kelancaran tugas bersama.',
-        'Pada semua soal TKP, aturan emasnya: **Jangan pernah menabrak SOP demi "cepat" atau "kasihan"**, tetapi berikan solusi alternatif yang tetap **memudahkan warga/rekan secara legal dan proaktif**.',
-        'Formula Cepat Kalibrasi TKP: **Skor 5 = Proaktif + Solusi Tuntas + Sesuai SOP + Merangkul/Memberdayakan Orang Lain**. Jika opsi hanya pasif ("diam/menunggu"), menghakimi ("memarahi"), atau melempar tanggung jawab secara halus ("suruh baca sendiri"), skornya turun ke 4 atau 3.',
+        '**Menahan Ego Pribadi dan Ego Sektoral**: Utamakan tujuan bersama kantor di atas keinginan pribadi, rasa gengsi, atau kepentingan bagian sendiri saja (**ego sektoral** artinya hanya mementingkan bagian kerja sendiri).',
+        '**Cara Bicara yang Tegas, Sopan, dan Peduli**: Sampaikan perbedaan pendapat, perbaikan, atau teguran dengan kalimat yang sopan dan membangun. Sertakan bukti atau data nyata, lalu bicarakan di tempat yang tepat agar tidak mempermalukan rekan di depan umum.',
+        '**Terbuka Menerima Kritik dan Masukan**: Dengarkan kritik dengan tenang tanpa marah. Periksa kebenarannya secara adil dan apa adanya, lalu pakai masukan itu untuk memperbaiki hasil kerja tim.',
+        '**Berbagi Pengetahuan dan Kerja Sama Antarpegawai**: Aktiflah membagikan ilmu atau cara kerja kepada rekan satu kantor maupun antarbagian. Jaga kepercayaan rekan di dalam dan di luar kantor, serta selaraskan perbedaan cara kerja antarpegawai beda usia agar tugas bersama tetap lancar.',
+        'Aturan wajib di semua soal TKP: **Jangan pernah melanggar SOP** (Standar Operasional Prosedur atau aturan kerja resmi) hanya demi cepat selesai atau karena kasihan. Berikan jalan keluar lain yang tetap **sah sesuai aturan dan aktif memudahkan warga atau rekan kerja**.',
+        'Rumus cepat memilih jawaban TKP: **Skor 5 = Aktif Bertindak Duluan + Menyelesaikan Masalah Sampai Tuntas + Tetap Ikut SOP + Mengajak dan Membantu Orang Lain Agar Mampu**. Jika pilihan jawaban hanya diam atau menunggu, langsung memarahi, atau mengalihkan tugas ke orang lain (misalnya menyuruh baca sendiri), nilainya turun menjadi 4 atau 3.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Matriks Kalibrasi Skor 5 vs Pengecoh Skor 4 pada Dilema Jejaring Kerja',
+      title: '2. Perbandingan Jawaban Skor 5 dan Pengecoh Skor 4 pada Masalah Jejaring Kerja',
       headers: ['Situasi Dilema Kolaborasi', 'Ciri Opsi Skor 5 (Optimal & Sinergis)', 'Ciri Opsi Skor 4 (Pengecoh Terkuat)'],
       rows: [
         [
@@ -57,7 +57,7 @@ export const tkp02JejaringKerja: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Peta Spektrum Perilaku Jejaring Kerja (Skor 5 hingga Skor 1)',
+      title: '3. Urutan Sikap Jejaring Kerja dari Skor 5 sampai Skor 1',
       headers: ['Dimensi Kolaborasi', 'Skor 5 (Kolaborator Proaktif)', 'Skor 3 (Kooperatif Pasif)', 'Skor 1 (Egois / Destruktif)'],
       rows: [
         [
@@ -88,7 +88,7 @@ export const tkp02JejaringKerja: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '4. Katalog Regulasi ASN, BerAKHLAK, PDP, Disiplin PNS & SKB Radikalisme',
+      title: '4. Daftar Aturan Penting: UU ASN, BerAKHLAK, PDP, Disiplin PNS, dan SKB Radikalisme',
       headers: ['Regulasi / Kerangka', 'Poin Inti & Ketentuan Teknis', 'Implikasi Pilihan Skor 5 di TKP'],
       rows: [
         [
@@ -125,7 +125,7 @@ export const tkp02JejaringKerja: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Kamus Skor 5 vs Jebakan Skor 4 pada 6 Aspek TKP',
+      title: '5. Panduan Ciri Skor 5 dan Jebakan Skor 4 pada 6 Aspek TKP',
       headers: ['Aspek TKP', 'Pola Jawaban SKOR 5 (Optimal & Tuntas)', 'Jebakan SKOR 4 (Tampak Baik tapi Kurang Lengkap)'],
       rows: [
         [
