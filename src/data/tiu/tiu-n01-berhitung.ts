@@ -13,11 +13,11 @@ export const tiuN01Berhitung: StudyModule = {
       type: 'formula_derivation',
       title: '1. Pecahan Istimewa & Persen — Hafal Tanpa Hitung',
       fundamentalConcept:
-        'Setiap pecahan dapat direpresentasikan sebagai bilangan desimal dan persentase. Hubungan fundamentalnya adalah $\\frac{p}{q} = p \\div q$. Namun untuk pecahan *istimewa* yang sering muncul di SKD, proses pembagian panjang itu kontraproduktif. Daripada menghitung $\\frac{3}{8} = 3 \\div 8$, ingatlah bahwa $\\frac{1}{8} = 0{,}125$, sehingga $\\frac{3}{8} = 3 \\times 0{,}125 = 0{,}375$. Strategi ini berangkat dari fakta bahwa seluruh konversi bermuara pada faktor prima $2$ dan $5$: pecahan dengan penyebut hanya memuat faktor $2$ dan/atau $5$ selalu menghasilkan desimal berhingga. Konversi persen dirumuskan sebagai $\\% = \\frac{p}{q} \\times 100$. Untuk meningkatkan nilai $x\\%$ dari bilangan $A$: hasil akhir $= A \\times \\left(1 + \\frac{x}{100}\\right)$. Untuk menurunkan: hasil akhir $= A \\times \\left(1 - \\frac{x}{100}\\right)$.',
+        'Setiap pecahan bisa diubah menjadi bilangan **desimal** dan **persen**. Aturan dasarnya adalah $\\frac{p}{q} = p \\div q$. Untuk pecahan **istimewa** yang sering keluar di soal SKD, membagi bersusun memakan waktu terlalu lama. Lebih cepat hafal nilai dasarnya. Contohnya, daripada menghitung $3 \\div 8$, cukup ingat $\\frac{1}{8} = 0{,}125$. Jadi $\\frac{3}{8} = 3 \\times 0{,}125 = 0{,}375$. Pecahan dengan penyebut yang hanya tersusun dari faktor prima $2$ dan/atau $5$ selalu menghasilkan desimal yang **berhenti** (angkanya tidak bersambung terus). Untuk mengubah pecahan ke persen, gunakan rumus $\\% = \\frac{p}{q} \\times 100$. Jika bilangan $A$ naik $x\\%$, hasil akhirnya $= A \\times \\left(1 + \\frac{x}{100}\\right)$. Jika turun $x\\%$, hasil akhirnya $= A \\times \\left(1 - \\frac{x}{100}\\right)$.',
       fastTrick:
-        'Hafalkan tabel pecahan istimewa ($\\frac{1}{2}$ s.d. $\\frac{1}{25}$) pada bagian di bawah agar tidak perlu membagi ulang di ujian:\n- Trik Komutatif Persen: $a\\% \\text{ dari } b = b\\% \\text{ dari } a$. Contoh: $16\\% \\times 25 = 25\\% \\times 16 = \\frac{1}{4} \\times 16 = 4$.\n- Trik Dekomposisi Persen: $37{,}5\\% \\times 64 = \\frac{3}{8} \\times 64 = 24$; $14{,}28\\% \\times 49 = \\frac{1}{7} \\times 49 = 7$; $83{,}33\\% \\times 36 = \\frac{5}{6} \\times 36 = 30$.\n- Trik Persen di atas $100\\%$: $112{,}5\\% = 1 + \\frac{1}{8} = \\frac{9}{8}$; $133{,}33\\% = 1 + \\frac{1}{3} = \\frac{4}{3}$; $166{,}67\\% = \\frac{5}{3}$.',
+        'Hafalkan tabel pecahan istimewa ($\\frac{1}{2}$ sampai $\\frac{1}{25}$) di bawah ini supaya tidak perlu membagi ulang saat ujian:\n- **Trik Tukar Posisi Persen (sifat komutatif)**: $a\\% \\text{ dari } b = b\\% \\text{ dari } a$. Contoh: $16\\% \\times 25 = 25\\% \\times 16 = \\frac{1}{4} \\times 16 = 4$.\n- **Trik Ubah Persen ke Pecahan**: $37{,}5\\% \\times 64 = \\frac{3}{8} \\times 64 = 24$; $14{,}28\\% \\times 49 = \\frac{1}{7} \\times 49 = 7$; $83{,}33\\% \\times 36 = \\frac{5}{6} \\times 36 = 30$.\n- **Trik Persen di atas** $100\\%$: $112{,}5\\% = 1 + \\frac{1}{8} = \\frac{9}{8}$; $133{,}33\\% = 1 + \\frac{1}{3} = \\frac{4}{3}$; $166{,}67\\% = \\frac{5}{3}$.',
       commonTrap:
-        'Jebakan umum: mengalikan terlebih dahulu sebelum mengonversi ke persen. Contoh: soal menanyakan berapa persen $\\frac{3}{7}$ dari $\\frac{6}{7}$. Peserta sering menghitung $\\frac{3}{7} \\div \\frac{6}{7} = \\frac{3}{6} = \\frac{1}{2} = 50\\%$, tetapi kemudian langsung menjawab $50\\%$ tanpa memastikan arahnya (apakah ditanya "berapa persen A dari B" atau "berapa persen B dari A").',
+        '**Jebakan yang sering terjadi**: salah menentukan angka pembagi saat ditanya persentase perbandingan. Contoh: soal menanyakan berapa persen $\\frac{3}{7}$ dari $\\frac{6}{7}$. Hitungan yang benar adalah $\\frac{3}{7} \\div \\frac{6}{7} = \\frac{3}{6} = \\frac{1}{2} = 50\\%$. Cek lagi kalimat soalnya: jika ditanya "berapa persen A dari B", hitung $\\frac{A}{B} \\times 100\\%$. Jika ditanya "berapa persen B dari A", hitung $\\frac{B}{A} \\times 100\\%$. Jangan langsung menjawab sebelum memastikan urutannya.',
     },
     {
       type: 'comparison_table',
@@ -75,13 +75,13 @@ export const tiuN01Berhitung: StudyModule = {
     },
     {
       type: 'formula_derivation',
-      title: '4. Eksponen & Bentuk Akar — Penyederhanaan Radikal',
+      title: '4. Bilangan Berpangkat (Eksponen) & Bentuk Akar — Cara Menyederhanakan',
       fundamentalConcept:
-        'Hukum eksponen bersumber dari definisi perkalian berulang: $a^n = \\underbrace{a \\times a \\times \\cdots \\times a}_{n \\text{ kali}}$. Dari definisi ini diturunkan:\n1. $a^m \\times a^n = a^{m+n}$ (basis sama, eksponen dijumlah)\n2. $\\frac{a^m}{a^n} = a^{m-n}$ (basis sama, eksponen dikurangi)\n3. $(a^m)^n = a^{mn}$ (eksponen dikalikan)\n4. $a^0 = 1$ untuk $a \\ne 0$ (dari kasus $a^n \\div a^n = a^0 = 1$)\n5. $a^{-n} = \\frac{1}{a^n}$ (eksponen negatif)\n6. $a^{\\frac{1}{n}} = \\sqrt[n]{a}$ (eksponen pecahan = akar)\n\nUntuk bentuk akar, perlu dikuasai teknik **rasionalisasi**: mengalikan $\\frac{p}{\\sqrt{a} - \\sqrt{b}}$ dengan konjugat $\\frac{\\sqrt{a} + \\sqrt{b}}{\\sqrt{a} + \\sqrt{b}}$ untuk mendapatkan $\\frac{p(\\sqrt{a} + \\sqrt{b})}{a - b}$.',
+        '**Eksponen** (bilangan berpangkat) berasal dari perkalian berulang: $a^n = \\underbrace{a \\times a \\times \\cdots \\times a}_{n \\text{ kali}}$. Bilangan $a$ disebut **bilangan pokok (basis)** dan $n$ disebut **pangkat**. Dari arti ini, berlaku enam aturan dasar:\n1. $a^m \\times a^n = a^{m+n}$ (bilangan pokok sama, pangkatnya dijumlah)\n2. $\\frac{a^m}{a^n} = a^{m-n}$ (bilangan pokok sama, pangkatnya dikurang)\n3. $(a^m)^n = a^{mn}$ (pangkat dipangkatkan lagi, pangkatnya dikali)\n4. $a^0 = 1$ untuk $a \\ne 0$ (berasal dari $a^n \\div a^n = a^0 = 1$)\n5. $a^{-n} = \\frac{1}{a^n}$ (pangkat negatif berarti kebalikannya atau satu per)\n6. $a^{\\frac{1}{n}} = \\sqrt[n]{a}$ (pangkat pecahan berubah menjadi bentuk akar)\n\nUntuk bentuk akar di bagian bawah pecahan (penyebut), gunakan cara **rasionalisasi** (menghilangkan tanda akar di penyebut). Caranya, kalikan $\\frac{p}{\\sqrt{a} - \\sqrt{b}}$ dengan **pasangan sekawan (konjugat)**, yaitu $\\frac{\\sqrt{a} + \\sqrt{b}}{\\sqrt{a} + \\sqrt{b}}$ (tanda kurang diubah menjadi tambah), sehingga hasilnya menjadi $\\frac{p(\\sqrt{a} + \\sqrt{b})}{a - b}$.',
       fastTrick:
-        'Teknik cepat eksponen:\n- Ketika basis berbeda tapi memiliki faktor prima yang sama, ubah dulu: $8^x = (2^3)^x = 2^{3x}$.\n- Untuk perbandingan angka besar: $2^{10} = 1024 \\approx 10^3$, digunakan untuk estimasi.\n- Penyederhanaan akar bersarang: $\\sqrt{a + b\\sqrt{c}}$ sering dapat difaktorkan sebagai $(\\sqrt{p} + \\sqrt{q})^2$ jika $p + q = a$ dan $pq = \\frac{b^2 c}{4}$.',
+        'Cara cepat soal pangkat dan akar:\n- **Samakan bilangan pokoknya**: jika bilangan pokok berbeda tetapi punya faktor prima yang sama, ubah dulu. Contoh: $8^x = (2^3)^x = 2^{3x}$.\n- **Patokan taksiran angka besar**: ingat $2^{10} = 1024 \\approx 10^3$. Nilai ini membantu menaksir hasil pangkat besar dengan cepat.\n- **Menyederhanakan akar di dalam akar**: bentuk $\\sqrt{a + b\\sqrt{c}}$ sering bisa disederhanakan karena bagian dalamnya sama dengan $(\\sqrt{p} + \\sqrt{q})^2$, asalkan ketemu dua bilangan $p$ dan $q$ dengan syarat $p + q = a$ dan $pq = \\frac{b^2 c}{4}$.',
       commonTrap:
-        'Jebakan fatal: $(a + b)^2 \\ne a^2 + b^2$. Rumus yang benar adalah $(a + b)^2 = a^2 + 2ab + b^2$. Juga, $\\sqrt{a^2 + b^2} \\ne a + b$. Verifikasi selalu dengan angka kecil sebelum menerapkan "shortcut" yang belum diingat dengan pasti.',
+        '**Jebakan yang sering membuat salah**: $(a + b)^2 \\ne a^2 + b^2$. Rumus yang benar adalah $(a + b)^2 = a^2 + 2ab + b^2$. Begitu juga $\\sqrt{a^2 + b^2} \\ne a + b$. Selalu **uji dulu dengan angka kecil** sebelum memakai cara cepat yang belum Anda ingat dengan pasti.',
     },
     {
       type: 'comparison_table',
@@ -161,19 +161,19 @@ export const tiuN01Berhitung: StudyModule = {
     },
     {
       type: 'summary',
-      title: '8. Strategi 10 Detik untuk Soal Berhitung SKD',
+      title: '8. Langkah Cepat 10 Detik untuk Soal Berhitung SKD',
       content:
-        'Sebelum mulai menghitung panjang, lakukan tiga langkah cepat ini secara berurutan untuk menghemat waktu minimal 60 detik per soal:',
+        'Sebelum mulai menghitung panjang, lakukan tiga langkah berikut secara berurutan. Cara ini menghemat waktu minimal 60 detik untuk setiap soal:',
       keyPoints: [
-        'Langkah 1 — Kenali Pola: Apakah soal mengandung selisih kuadrat $(a^2 - b^2)$, bilangan yang mendekati ratusan/ribuan bulat $(99, 101, 999)$, atau perpangkatan dengan basis sama? Jika ya, gunakan identitas aljabar secara langsung.',
-        'Langkah 2 — Sederhanakan Dulu, Hitung Kemudian: Jangan kalikan dua bilangan besar sebelum mencoba menyederhanakan. Contoh: $\\frac{15^2 - 10^2}{5} = \\frac{(15+10)(15-10)}{5} = \\frac{25 \\times 5}{5} = 25$.',
-        'Langkah 3 — Estimasi & Eliminasi Opsi: Untuk soal pilihan ganda, estimasikan jawaban terlebih dahulu (mis. $\\approx 400$) lalu eliminasi opsi yang terlalu jauh. Seringkali 2–3 opsi bisa langsung disingkirkan tanpa hitung penuh.',
-        'Teknik Perkalian Silang Cepat: Untuk membandingkan dua pecahan $\\frac{a}{b}$ vs $\\frac{c}{d}$, bandingkan $a \\times d$ dengan $b \\times c$ tanpa menghitung nilai desimalnya.',
-        'Jembatan Keledai Siklus 142857: Urutkan digit `1, 2, 4, 5, 7, 8`. Pembilang $1 \\to$ mulai `1` (`14,28%`), pembilang $2 \\to$ mulai `2` (`28,57%`), pembilang $3 \\to$ mulai `4` (`42,85%`), pembilang $4 \\to$ mulai `5` (`57,14%`), pembilang $5 \\to$ mulai `7` (`71,42%`), pembilang $6 \\to$ mulai `8` (`85,71%`).',
-        'Konversi desimal berulang ke pecahan: $0{,}\\overline{ab} = \\frac{ab}{99}$ (contoh $0{,}2727\\dots = \\frac{27}{99} = \\frac{3}{11}$) dan $0{,}\\overline{a} = \\frac{a}{9}$.',
-        'Trik Kuadrat Berakhiran 5: $(a5)^2 = [a(a+1)]25$. Contoh: $25^2 = (2\\times 3)25 = 625$; $65^2 = (6\\times 7)25 = 4225$; $115^2 = (11\\times 12)25 = 13225$.',
-        'Ciri Bilangan Kuadrat Sempurna: digit satuannya TIDAK PERNAH berakhir pada `2, 3, 7, 8`. Jika ujungnya `2, 3, 7, 8`, pasti bukan bilangan kuadrat!',
-        'Pola Selisih Kuadrat Berurutan: $(n+1)^2 - n^2 = 2n + 1$. Contoh: $26^2 - 25^2 = 25 + 26 = 51 \\Rightarrow 26^2 = 625 + 51 = 676$.',
+        '**Langkah 1 — Kenali Pola**: cek apakah soal memuat selisih kuadrat $(a^2 - b^2)$, bilangan yang dekat dengan ratusan atau ribuan bulat ($99, 101, 999$), atau pangkat dengan bilangan pokok yang sama. Jika ada, langsung pakai rumus pasangan aljabar (**identitas aljabar**).',
+        '**Langkah 2 — Sederhanakan Dulu, Baru Hitung**: jangan langsung mengalikan dua bilangan besar sebelum disederhanakan. Contoh: $\\frac{15^2 - 10^2}{5} = \\frac{(15+10)(15-10)}{5} = \\frac{25 \\times 5}{5} = 25$.',
+        '**Langkah 3 — Taksir dan Coret Pilihan**: untuk soal pilihan ganda, perkirakan dulu kisaran jawabannya (misalnya sekitar $400$), lalu coret pilihan yang nilainya terlalu jauh. Cara ini sering langsung membuang 2–3 pilihan salah tanpa menghitung sampai selesai.',
+        '**Perkalian Silang Cepat**: untuk membandingkan dua pecahan $\\frac{a}{b}$ dan $\\frac{c}{d}$, cukup bandingkan hasil $a \\times d$ dengan $b \\times c$ tanpa mengubahnya ke desimal.',
+        '**Cara Hafal Pola Angka 142857 (pecahan per-7)**: urutkan angkanya dari kecil ke besar: `1, 2, 4, 5, 7, 8`. Pembilang $1 \\to$ mulai dari `1` (`14,28%`), pembilang $2 \\to$ mulai dari `2` (`28,57%`), pembilang $3 \\to$ mulai dari `4` (`42,85%`), pembilang $4 \\to$ mulai dari `5` (`57,14%`), pembilang $5 \\to$ mulai dari `7` (`71,42%`), pembilang $6 \\to$ mulai dari `8` (`85,71%`).',
+        '**Ubah Desimal Berulang ke Pecahan**: angka yang berulang terus tinggal dibagi $9$ atau $99$. Rumusnya $0{,}\\overline{ab} = \\frac{ab}{99}$ (contoh: $0{,}2727\\dots = \\frac{27}{99} = \\frac{3}{11}$) dan $0{,}\\overline{a} = \\frac{a}{9}$.',
+        '**Trik Kuadrat Angka Berakhiran 5**: gunakan pola $(a5)^2 = [a(a+1)]25$ (kalikan angka depan dengan angka setelahnya, lalu tulis `25` di belakangnya). Contoh: $25^2 = (2\\times 3)25 = 625$; $65^2 = (6\\times 7)25 = 4225$; $115^2 = (11\\times 12)25 = 13225$.',
+        '**Ciri Bilangan Kuadrat**: angka paling belakang dari hasil kuadrat bilangan bulat **tidak pernah** berakhir dengan `2, 3, 7, 8`. Jika angka satuannya `2, 3, 7, 8`, bilangan itu pasti bukan hasil kuadrat bilangan bulat.',
+        '**Selisih Dua Kuadrat Berurutan**: berlaku $(n+1)^2 - n^2 = 2n + 1$ (jumlahkan kedua bilangan dasarnya). Contoh: $26^2 - 25^2 = 25 + 26 = 51$, jadi $26^2 = 625 + 51 = 676$.',
       ],
     },
   ],
