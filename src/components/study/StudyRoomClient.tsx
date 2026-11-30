@@ -119,6 +119,42 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
     setCardIndex((prev) => (prev + 1) % module.flashcards.length);
   };
 
+  const renderRichContent = (text: string, isOption = false) => {
+    if (!/<svg[\s>]/i.test(text)) {
+      return <MathText text={text} />;
+    }
+
+    const parts = text.split(/(<svg[\s\S]*?<\/svg>)/gi).filter(Boolean);
+    return (
+      <div
+        className={
+          isOption
+            ? 'flex flex-wrap items-center justify-center gap-2'
+            : 'flex flex-wrap items-center gap-2.5'
+        }
+      >
+        {parts.map((part, i) => {
+          if (/^<svg[\s>]/i.test(part.trim())) {
+            return (
+              <span
+                key={i}
+                className="inline-flex items-center justify-center rounded-lg border border-slate-300 dark:border-slate-700 bg-white p-1.5 shadow-2xs [&>svg]:block [&>svg]:max-w-full [&>svg]:h-auto"
+                dangerouslySetInnerHTML={{ __html: part }}
+              />
+            );
+          }
+          const trimmed = part.trim();
+          if (!trimmed) return null;
+          return (
+            <div key={i} className="w-full">
+              <MathText text={trimmed} />
+            </div>
+          );
+        })}
+      </div>
+    );
+  };
+
   const renderWorkedExamples = (
     workedExamples?: BlueprintSection['workedExamples'],
     secIdx = 0
@@ -175,11 +211,21 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
               </div>
 
               <div className="text-sm leading-relaxed text-slate-900 dark:text-slate-100 whitespace-pre-line">
-                <MathText text={ex.question} />
+                {renderRichContent(ex.question)}
               </div>
 
-              {ex.options.length > 0 && (
-                <div className="space-y-1.5">
+              {ex.options.length > 0 && (() => {
+                const hasSvgOptions = ex.options.some((o) =>
+                  /<svg[\s>]/i.test(o)
+                );
+                return (
+                <div
+                  className={
+                    hasSvgOptions
+                      ? 'grid grid-cols-2 sm:grid-cols-5 gap-2'
+                      : 'space-y-1.5'
+                  }
+                >
                   {ex.options.map((rawOpt, optIdx) => {
                     const match = rawOpt.match(/^([A-E])[.)]\s+([\s\S]+)$/);
                     const label = match
@@ -220,21 +266,28 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
                             [exKey]: label,
                           }))
                         }
-                        className={`w-full text-left flex items-start gap-2.5 rounded-lg border px-3 py-2 text-sm transition ${cardCls}`}
+                        className={`w-full text-left flex ${
+                          hasSvgOptions
+                            ? 'flex-col items-center gap-2 p-2.5'
+                            : 'items-start gap-2.5 px-3 py-2'
+                        } rounded-lg border text-sm transition ${cardCls}`}
                       >
                         <span
-                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border text-[11px] font-bold mt-0.5 ${badgeCls}`}
+                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border text-[11px] font-bold ${
+                            hasSvgOptions ? 'self-start' : 'mt-0.5'
+                          } ${badgeCls}`}
                         >
                           {label}
                         </span>
-                        <div className="flex-1 leading-relaxed">
-                          <MathText text={optText} />
+                        <div className="flex-1 leading-relaxed flex items-center justify-center w-full">
+                          {renderRichContent(optText, true)}
                         </div>
                       </button>
                     );
                   })}
                 </div>
-              )}
+                );
+              })()}
 
               {isAnswered && (
                 <div
@@ -275,7 +328,7 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
                     <span className="font-bold text-emerald-800 dark:text-emerald-300 mr-1">
                       Pembahasan:
                     </span>
-                    <MathText text={ex.explanation} />
+                    {renderRichContent(ex.explanation)}
                   </div>
                 </div>
               )}
