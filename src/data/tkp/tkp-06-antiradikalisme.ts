@@ -11,16 +11,16 @@ export const tkp06Antiradikalisme: StudyModule = {
   blueprint: [
     {
       type: 'summary',
-      title: '1. Hakikat & Indikator Resmi Aspek Anti Radikalisme (PermenPAN-RB & SKB 11 K/L)',
+      title: '1. Pengertian & Ciri Resmi Sikap Anti Radikalisme (PermenPAN-RB & SKB 11 K/L)',
       content:
-        'Aspek Anti Radikalisme mengukur kesetiaan ASN terhadap Pancasila, UUD NRI Tahun 1945, NKRI, dan Bhinneka Tunggal Ika, serta kepekaan dalam mendeteksi, mencegah, dan menangani paham intoleran, ekstremis, maupun gerakan yang menghendaki penggantian ideologi negara secara inkonstitusional. Berdasarkan **UU No. 20 Tahun 2023 tentang ASN**, **SKB 11 Kementerian/Lembaga tentang Penanganan Radikalisme ASN**, dan **Core Values BerAKHLAK** (*Loyal* dan *Harmonis*), ASN wajib menjadi garda terdepan perekat bangsa yang waspada sekaligus proporsional dan taat prosedur.',
+        'Penilaian **Anti Radikalisme** mengukur kesetiaan ASN kepada **Pancasila**, **UUD NRI Tahun 1945**, **NKRI**, dan **Bhinneka Tunggal Ika**. Bagian ini juga menguji kepekaan Anda dalam mengenali, mencegah, dan menangani paham yang tidak menghargai perbedaan (intoleran), paham keras yang membenarkan kekerasan (ekstremis), serta ajakan mengganti dasar negara yang melanggar UUD 1945. Berdasarkan **UU No. 20 Tahun 2023 tentang ASN** (undang-undang tentang pegawai negeri), **SKB 11 Kementerian/Lembaga** (aturan bersama penanganan paham radikal di lingkungan ASN), dan nilai dasar **BerAKHLAK** (terutama **Loyal** berarti setia pada negara dan **Harmonis** berarti menjaga kerukunan), setiap ASN wajib menjaga persatuan bangsa dengan sikap waspada, wajar, dan patuh pada aturan resmi.',
       keyPoints: [
-        'Deteksi Dini & Kewaspadaan Aktif: Peka terhadap perubahan perilaku ekstrem, ujaran kebencian, pengafiran sesama warga, serta penyebaran doktrin anti-Pancasila di lingkungan kerja maupun ruang digital.',
-        'Verifikasi & Counter-Narrative Edukatif: Tidak terpancing emosi maupun ikut menyebarkan berita provokatif; segera memverifikasi fakta, meluruskan narasi keliru secara santun berbasis konstitusi, dan meredam polarisasi.',
-        'Pelaporan Berjenjang Sesuai Prosedur: Menghindari tindakan main hakim sendiri atau persekusi; mengumpulkan bukti objektif dan melaporkannya kepada pimpinan unit atau satuan tugas penanganan radikalisme instansi.',
-        'Netralitas & Inklusivitas Pelayanan: Menjamin hak seluruh warga negara tanpa diskriminasi suku, agama, ras, maupun golongan, serta membangun ekosistem kerja yang moderat dan harmonis.',
-        'Pada semua soal TKP, aturan emasnya: **Jangan pernah menabrak SOP demi "cepat" atau "kasihan"**, tetapi berikan solusi alternatif yang tetap **memudahkan warga/rekan secara legal dan proaktif**.',
-        'Formula Cepat Kalibrasi TKP: **Skor 5 = Proaktif + Solusi Tuntas + Sesuai SOP + Merangkul/Memberdayakan Orang Lain**. Jika opsi hanya pasif ("diam/menunggu"), menghakimi ("memarahi"), atau melempar tanggung jawab secara halus ("suruh baca sendiri"), skornya turun ke 4 atau 3.',
+        '**Kenali Tanda Awal dan Tetap Waspada**: Peka terhadap perubahan sikap yang mengarah pada kekerasan, ucapan kebencian, sikap mudah menuduh sesama warga kafir atau sesat, serta penyebaran ajaran anti-Pancasila di kantor maupun media sosial.',
+        '**Cek Kebenaran dan Beri Penjelasan**: Jangan cepat marah dan jangan ikut menyebarkan berita yang memicu perpecahan. Segera **periksa kebenaran kabar tersebut**, perbaiki informasi yang salah dengan bahasa sopan sesuai UUD 1945, dan cegah pertengkaran antarkelompok.',
+        '**Lapor ke Atasan Sesuai Aturan Resmi**: Jangan menghukum pelaku sendiri dan jangan menyerang secara sepihak. Kumpulkan **bukti nyata** (seperti foto, tangkapan layar, atau dokumen temuan), lalu laporkan secara berurutan kepada atasan atau tim resmi penanganan radikalisme di instansi.',
+        '**Bersikap Adil dan Melayani Semua Warga**: Layani seluruh warga negara tanpa membeda-bedakan suku, agama, ras, atau kelompok. Ciptakan suasana kerja yang tenang, terbuka terhadap perbedaan, dan rukun.',
+        '**Aturan Utama Semua Soal TKP**: **Jangan pernah melanggar SOP** (aturan kerja resmi) hanya karena ingin cepat selesai atau merasa kasihan. Berikan **cara lain yang tetap sah menurut aturan** agar warga atau rekan kerja tetap terbantu dengan sigap.',
+        '**Rumus Cepat Memilih Jawaban Skor 5**: **Skor 5 = Sigap Bertindak + Masalah Selesai Tuntas + Sesuai SOP + Membantu dan Mengajak Orang Lain**. Jika pilihan jawaban hanya diam menunggu, memarahi orang lain, atau mengalihkan tanggung jawab (seperti menyuruh rekan membaca panduan sendiri), nilainya turun ke **skor 4 atau 3**.',
       ],
     },
     {
