@@ -14,6 +14,7 @@ import {
   ShieldAlert,
   Sparkles,
   Target,
+  XCircle,
   Zap,
 } from 'lucide-react';
 import { BlueprintSection, OptionKey, Question, StudyModule } from '@/types/skd';
@@ -35,6 +36,7 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
   >({});
   const [cardIndex, setCardIndex] = useState(0);
   const [cardFlipped, setCardFlipped] = useState(false);
+  const [exampleAnswers, setExampleAnswers] = useState<Record<string, string>>({});
 
   useEffect(() => {
     const p = loadProgress();
@@ -118,81 +120,168 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
   };
 
   const renderWorkedExamples = (
-    workedExamples?: BlueprintSection['workedExamples']
+    workedExamples?: BlueprintSection['workedExamples'],
+    secIdx = 0
   ) => {
     if (!workedExamples || workedExamples.length === 0) return null;
 
     return (
       <div className="mt-5 pt-5 border-t border-slate-200 dark:border-slate-800 space-y-4">
-        {workedExamples.map((ex, exIdx) => (
-          <div
-            key={exIdx}
-            className="rounded-xl border border-indigo-200/80 dark:border-indigo-900/70 bg-slate-50/80 dark:bg-slate-950/50 p-4 sm:p-5 space-y-3.5"
-          >
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
-                <BookOpenCheck className="h-4 w-4" />
-                <span>
-                  Contoh Soal SKD
-                  {workedExamples.length > 1 ? ` #${exIdx + 1}` : ''}
-                </span>
-              </div>
-              {ex.pattern && (
-                <span className="inline-flex items-center rounded-md bg-indigo-100 dark:bg-indigo-950/80 border border-indigo-200 dark:border-indigo-800 px-2.5 py-0.5 text-xs font-semibold text-indigo-800 dark:text-indigo-200">
-                  <MathText text={ex.pattern} />
-                </span>
-              )}
-            </div>
+        {workedExamples.map((ex, exIdx) => {
+          const exKey = `${module.id}-${secIdx}-${exIdx}`;
+          const chosen = exampleAnswers[exKey];
+          const isAnswered = Boolean(chosen);
+          const correctLetter =
+            ex.answer.trim().match(/^([A-E])\b/i)?.[1]?.toUpperCase() ??
+            ex.answer.trim().charAt(0).toUpperCase();
+          const isCorrect = chosen === correctLetter;
 
-            <div className="text-sm leading-relaxed text-slate-900 dark:text-slate-100 whitespace-pre-line">
-              <MathText text={ex.question} />
-            </div>
-
-            {ex.options.length > 0 && (
-              <div className="space-y-1.5">
-                {ex.options.map((rawOpt, optIdx) => {
-                  const match = rawOpt.match(/^([A-E])[.)]\s+([\s\S]+)$/);
-                  const label = match
-                    ? match[1]
-                    : String.fromCharCode(65 + optIdx);
-                  const optText = match ? match[2] : rawOpt;
-
-                  return (
-                    <div
-                      key={optIdx}
-                      className="flex items-start gap-2.5 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-700 dark:text-slate-300"
-                    >
-                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-[11px] font-bold text-slate-700 dark:text-slate-200 mt-0.5">
-                        {label}
-                      </span>
-                      <div className="flex-1 leading-relaxed">
-                        <MathText text={optText} />
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            )}
-
-            <div className="rounded-lg border border-emerald-200 dark:border-emerald-900/80 bg-emerald-50/70 dark:bg-emerald-950/30 p-3.5 space-y-2">
-              <div className="flex items-start gap-2 text-xs sm:text-sm font-semibold text-emerald-900 dark:text-emerald-200">
-                <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-                <div>
-                  <span className="uppercase tracking-wider text-[11px] font-bold text-emerald-700 dark:text-emerald-300 mr-1.5">
-                    Jawaban:
+          return (
+            <div
+              key={exKey}
+              className="rounded-xl border border-indigo-200/80 dark:border-indigo-900/70 bg-slate-50/80 dark:bg-slate-950/50 p-4 sm:p-5 space-y-3.5"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
+                  <BookOpenCheck className="h-4 w-4" />
+                  <span>
+                    Contoh Soal SKD
+                    {workedExamples.length > 1 ? ` #${exIdx + 1}` : ''}
                   </span>
-                  <MathText text={ex.answer} />
+                </div>
+                <div className="flex items-center gap-2">
+                  {ex.pattern && (
+                    <span className="inline-flex items-center rounded-md bg-indigo-100 dark:bg-indigo-950/80 border border-indigo-200 dark:border-indigo-800 px-2.5 py-0.5 text-xs font-semibold text-indigo-800 dark:text-indigo-200">
+                      <MathText text={ex.pattern} />
+                    </span>
+                  )}
+                  {isAnswered && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setExampleAnswers((prev) => {
+                          const next = { ...prev };
+                          delete next[exKey];
+                          return next;
+                        })
+                      }
+                      className="inline-flex items-center gap-1 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-0.5 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer"
+                    >
+                      <RotateCw className="h-3 w-3" />
+                      Ulangi
+                    </button>
+                  )}
                 </div>
               </div>
-              <div className="text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-300 border-t border-emerald-200/70 dark:border-emerald-900/60 pt-2 whitespace-pre-line">
-                <span className="font-bold text-emerald-800 dark:text-emerald-300 mr-1">
-                  Pembahasan:
-                </span>
-                <MathText text={ex.explanation} />
+
+              <div className="text-sm leading-relaxed text-slate-900 dark:text-slate-100 whitespace-pre-line">
+                <MathText text={ex.question} />
               </div>
+
+              {ex.options.length > 0 && (
+                <div className="space-y-1.5">
+                  {ex.options.map((rawOpt, optIdx) => {
+                    const match = rawOpt.match(/^([A-E])[.)]\s+([\s\S]+)$/);
+                    const label = match
+                      ? match[1]
+                      : String.fromCharCode(65 + optIdx);
+                    const optText = match ? match[2] : rawOpt;
+
+                    let cardCls =
+                      'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-indigo-400 dark:hover:border-indigo-500/70 hover:bg-indigo-50/40 dark:hover:bg-slate-800/80 cursor-pointer';
+                    let badgeCls =
+                      'border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200';
+
+                    if (isAnswered) {
+                      if (label === correctLetter) {
+                        cardCls =
+                          'border-emerald-500/80 dark:border-emerald-500/70 bg-emerald-50/90 dark:bg-emerald-950/50 text-emerald-950 dark:text-emerald-100 cursor-default';
+                        badgeCls =
+                          'border-emerald-500 bg-emerald-500/20 text-emerald-700 dark:text-emerald-300';
+                      } else if (label === chosen) {
+                        cardCls =
+                          'border-rose-500/80 dark:border-rose-500/70 bg-rose-50/90 dark:bg-rose-950/40 text-rose-950 dark:text-rose-100 cursor-default';
+                        badgeCls =
+                          'border-rose-500 bg-rose-500/20 text-rose-700 dark:text-rose-300';
+                      } else {
+                        cardCls =
+                          'border-slate-200/70 dark:border-slate-800/60 bg-white/60 dark:bg-slate-900/40 text-slate-400 dark:text-slate-500 opacity-65 cursor-default';
+                      }
+                    }
+
+                    return (
+                      <button
+                        key={optIdx}
+                        type="button"
+                        disabled={isAnswered}
+                        onClick={() =>
+                          setExampleAnswers((prev) => ({
+                            ...prev,
+                            [exKey]: label,
+                          }))
+                        }
+                        className={`w-full text-left flex items-start gap-2.5 rounded-lg border px-3 py-2 text-sm transition ${cardCls}`}
+                      >
+                        <span
+                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded border text-[11px] font-bold mt-0.5 ${badgeCls}`}
+                        >
+                          {label}
+                        </span>
+                        <div className="flex-1 leading-relaxed">
+                          <MathText text={optText} />
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+
+              {isAnswered && (
+                <div
+                  className={`rounded-lg border p-3.5 space-y-2 ${
+                    isCorrect
+                      ? 'border-emerald-200 dark:border-emerald-900/80 bg-emerald-50/70 dark:bg-emerald-950/30'
+                      : 'border-amber-200 dark:border-amber-900/80 bg-amber-50/70 dark:bg-amber-950/25'
+                  }`}
+                >
+                  <div
+                    className={`flex items-start gap-2 text-xs sm:text-sm font-semibold ${
+                      isCorrect
+                        ? 'text-emerald-900 dark:text-emerald-200'
+                        : 'text-amber-900 dark:text-amber-200'
+                    }`}
+                  >
+                    {isCorrect ? (
+                      <CheckCircle2 className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                    ) : (
+                      <XCircle className="h-4 w-4 text-rose-600 dark:text-rose-400 shrink-0 mt-0.5" />
+                    )}
+                    <div>
+                      <span
+                        className={`uppercase tracking-wider text-[11px] font-bold mr-1.5 ${
+                          isCorrect
+                            ? 'text-emerald-700 dark:text-emerald-300'
+                            : 'text-amber-700 dark:text-amber-300'
+                        }`}
+                      >
+                        {isCorrect
+                          ? 'Benar — Jawaban:'
+                          : `Kurang Tepat (Pilihanmu: ${chosen}) — Jawaban:`}
+                      </span>
+                      <MathText text={ex.answer} />
+                    </div>
+                  </div>
+                  <div className="text-xs sm:text-sm leading-relaxed text-slate-700 dark:text-slate-300 border-t border-slate-200/80 dark:border-slate-800/80 pt-2 whitespace-pre-line">
+                    <span className="font-bold text-emerald-800 dark:text-emerald-300 mr-1">
+                      Pembahasan:
+                    </span>
+                    <MathText text={ex.explanation} />
+                  </div>
+                </div>
+              )}
             </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
     );
   };
@@ -342,7 +431,7 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
         }`}
       >
         {content}
-        {renderWorkedExamples(sec.workedExamples)}
+        {renderWorkedExamples(sec.workedExamples, idx)}
       </div>
     );
   };
