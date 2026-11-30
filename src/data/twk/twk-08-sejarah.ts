@@ -11,49 +11,49 @@ export const twk08Sejarah: StudyModule = {
   blueprint: [
     {
       type: 'timeline',
-      title: '1. Kronologi Tonggak Pergerakan Nasional & Sumpah Pemuda (1908–1942)',
+      title: '1. Urutan Peristiwa Penting Pergerakan Nasional & Sumpah Pemuda (1901–1942)',
       events: [
         {
           date: '17 September 1901',
-          title: 'Politik Etis (Etische Politiek) Dicanangkan Ratu Wilhelmina',
+          title: 'Politik Etis (Etische Politiek) Diumumkan Ratu Wilhelmina',
           significance:
-            'Dipicu tulisan C.Th. van Deventer "Een Eereschuld" (Utang Kehormatan) di majalah De Gids (1899). Melahirkan Trias van Deventer: Irigasi, Emigrasi/Transmigrasi, dan Edukasi. Unsur edukasi inilah yang secara tidak sengaja melahirkan kaum intelektual pribumi perintis pergerakan nasional.',
+            'Muncul karena tulisan C.Th. van Deventer berjudul **"Een Eereschuld"** (Utang Kehormatan) di majalah De Gids tahun 1899. Program ini disebut **Trias van Deventer**, yaitu **Irigasi** (pengairan sawah), **Emigrasi/Transmigrasi** (perpindahan penduduk), dan **Edukasi** (pendidikan). Bagian pendidikan ini secara tidak sengaja memunculkan **golongan terpelajar asli Indonesia** yang memulai perjuangan kemerdekaan.',
         },
         {
           date: '20 Mei 1908',
-          title: 'Kelahiran Budi Utomo (Hari Kebangkitan Nasional)',
+          title: 'Berdirinya Budi Utomo (Hari Kebangkitan Nasional)',
           significance:
-            'Didirikan oleh para siswa STOVIA atas inisiasi Dr. Wahidin Sudirohusodo dan dipimpin oleh Dr. Soetomo di Batavia. Menjadi organisasi modern pertama di Hindia Belanda yang mengubah strategi perlawanan dari perjuangan fisik kedaerahan menjadi perjuangan terorganisasi berbasis pendidikan dan kebudayaan.',
+            'Didirikan di Jakarta (Batavia) oleh siswa sekolah dokter **STOVIA**, atas dorongan **dr. Wahidin Sudirohusodo** dan dipimpin **Dr. Soetomo**. Ini adalah **organisasi modern pertama** di Indonesia. Perjuangan berubah dari perang senjata di tiap daerah menjadi perjuangan teratur lewat organisasi di bidang **pendidikan dan budaya**.',
         },
         {
           date: '1911–1912',
-          title: 'Sarekat Dagang Islam (SDI) Bertransformasi Menjadi Sarekat Islam (SI)',
+          title: 'Sarekat Dagang Islam (SDI) Berubah Menjadi Sarekat Islam (SI)',
           significance:
-            'Awalnya didirikan H. Samanhudi di Solo (1911) untuk membela pedagang batik pribumi dari monopoli pedagang Tionghoa. Di bawah kepemimpinan H.O.S. Tjokroaminoto (1912), bertransformasi menjadi organisasi massa Islam pertama yang berorientasi sosial-politik dan memiliki jutaan anggota lintas daerah.',
+            'Awalnya didirikan **H. Samanhudi** di Solo (1911) untuk membela pedagang batik pribumi dari penguasaan pasar oleh pedagang Tionghoa. Saat dipimpin **H.O.S. Tjokroaminoto** (1912), organisasi ini berubah menjadi **organisasi rakyat Islam pertama** yang bergerak di bidang sosial dan politik dengan jutaan anggota dari berbagai daerah.',
         },
         {
           date: '25 Desember 1912',
           title: 'Pendirian Indische Partij (IP) oleh Tiga Serangkai',
           significance:
-            'Didirikan oleh E.F.E. Douwes Dekker (Danudirja Setiabudi), Dr. Tjipto Mangoenkoesoemo, dan Suwardi Suryaningrat (Ki Hajar Dewantara) di Bandung. Menjadi partai politik murni pertama yang secara tegas dan radikal menuntut kemerdekaan Hindia Belanda dengan semboyan "Indie voor Indiers".',
+            'Didirikan di Bandung oleh **E.F.E. Douwes Dekker** (Danudirja Setiabudi), **dr. Tjipto Mangoenkoesoemo**, dan **Suwardi Suryaningrat** (Ki Hajar Dewantara). **Indische Partij** adalah **partai politik pertama** yang secara tegas dan tanpa kompromi menuntut kemerdekaan penuh dari Belanda, dengan semboyan **"Indie voor Indiers"** (Hindia untuk orang Hindia).',
         },
         {
           date: '1925',
           title: 'Manifesto Politik Perhimpunan Indonesia (PI) di Belanda',
           significance:
-            'Organisasi mahasiswa Hindia Belanda di Belanda (dipelopori Mohammad Hatta, Iwa Kusumasumantri, Ahmad Subardjo) mempopulerkan nama "Indonesia" di kancah internasional dan mengeluarkan Manifesto 1925 yang memuat 4 prinsip pokok: kesatuan nasional, solidaritas, non-kooperasi, dan kemandirian.',
+            'Organisasi mahasiswa Indonesia di Belanda (dipimpin **Mohammad Hatta**, Iwa Kusumasumantri, dan Ahmad Subardjo) memperkenalkan nama **"Indonesia"** ke seluruh dunia. Mereka mengeluarkan **Manifesto Politik 1925** (pernyataan sikap resmi) dengan 4 aturan utama: **kesatuan nasional** (bersatu tanpa membeda-bedakan daerah), **solidaritas** (rasa setia kawan), **non-kooperasi** (menolak bekerja sama dengan penjajah), dan **kemandirian** (mengandalkan kekuatan sendiri).',
         },
         {
           date: '28 Oktober 1928',
           title: 'Kongres Pemuda II & Ikrar Sumpah Pemuda',
           significance:
-            'Digelar di Gedung Indonesische Clubgebouw (Jalan Kramat Raya 106, Jakarta) dipimpin Soegondo Djojopoespito (PPPI). Melahirkan ikrar bersejarah Satu Nusa, Satu Bangsa, dan Menjunjung Bahasa Persatuan Bahasa Indonesia, serta lagu "Indonesia Raya" ciptaan W.R. Supratman pertama kali diperdengarkan secara instrumental biola.',
+            'Diadakan di Jakarta (Jalan Kramat Raya 106) dan dipimpin **Soegondo Djojopoespito** dari PPPI. Kongres ini menghasilkan janji **Sumpah Pemuda**: **Satu Tanah Air, Satu Bangsa, dan Menjunjung Bahasa Persatuan Bahasa Indonesia**. Di acara ini juga, lagu **"Indonesia Raya"** karya **W.R. Supratman** pertama kali dimainkan dengan biola tanpa lirik.',
         },
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Komparasi Karakteristik Perjuangan Pra-1908 vs Pasca-1908',
+      title: '2. Perbandingan Ciri Perjuangan Sebelum 1908 dan Sesudah 1908',
       headers: [
         'Parameter Analisis',
         'Perjuangan Pra-1908 (Tradisional)',
@@ -89,49 +89,49 @@ export const twk08Sejarah: StudyModule = {
     },
     {
       type: 'timeline',
-      title: '3. Fase Pendudukan Jepang, Detik-Detik Proklamasi & Pembentukan Negara (1942–1945)',
+      title: '3. Masa Penjajahan Jepang, Proklamasi & Pembentukan Negara (1942–1945)',
       events: [
         {
           date: '8 Maret 1942',
           title: 'Perjanjian Kalijati — Belanda Menyerah Tanpa Syarat kepada Jepang',
           significance:
-            'Gubernur Jenderal Tjarda van Starkenborgh Stachouwer dan Panglima KNIL Letjen Hein ter Poorten menandatangani kapitulasi tanpa syarat kepada Letjen Hitoshi Imamura di Kalijati, Subang, mengakhiri 3,5 abad kolonialisme Belanda.',
+            'Gubernur Jenderal Belanda **Tjarda van Starkenborgh** dan Panglima tentara KNIL **Letjen Hein ter Poorten** menandatangani surat menyerah kalah tanpa syarat kepada **Letjen Hitoshi Imamura** di Kalijati, Subang. Peristiwa ini mengakhiri **3,5 abad penjajahan Belanda** di Indonesia.',
         },
         {
           date: '1943–1944',
           title: 'Pembentukan PETA (Pembela Tanah Air) & Janji Koiso',
           significance:
-            'Jepang membentuk PETA (3 Oktober 1943) atas usulan Gatot Mangkoepradja untuk membantu pertahanan militer Jepang. Pada September 1944, PM Kuniaki Koiso mengumumkan Janji Koiso bahwa Hindia Timur akan dimerdekakan di kelak kemudian hari.',
+            'Jepang membentuk pasukan **PETA** pada **3 Oktober 1943** atas usul Gatot Mangkoepradja untuk membantu pertahanan Jepang. Pelatihan tentara ini kelak menjadi bekal pemuda Indonesia membentuk TNI. Pada September 1944, Perdana Menteri **Kuniaki Koiso** mengumumkan **Janji Koiso**, yaitu janji Jepang untuk memerdekakan Indonesia di masa depan karena posisi Jepang mulai terdesak perang.',
         },
         {
           date: '1 Maret & 29 April 1945',
           title: 'Pembentukan BPUPKI (Dokuritsu Junbi Cosakai)',
           significance:
-            'Diumumkan Letjen Kumakichi Harada (1 Maret 1945) dan resmi dilantik 28 Mei 1945 dengan ketua K.R.T. Radjiman Wedyodiningrat. Menghasilkan rumusan dasar negara (Pancasila) dan rancangan Undang-Undang Dasar.',
+            'Pembentukannya diumumkan **Letjen Kumakichi Harada** pada 1 Maret 1945, lalu resmi dilantik 28 Mei 1945 dengan ketua **K.R.T. Radjiman Wedyodiningrat**. Badan ini menyusun **dasar negara (Pancasila)** dan **rancangan Undang-Undang Dasar** sebagai syarat berdirinya negara.',
         },
         {
           date: '16 Agustus 1945',
           title: 'Peristiwa Rengasdengklok',
           significance:
-            'Golongan muda (Sukarni, Chaerul Saleh, Wikana, Yusuf Kunto) mengamankan Soekarno-Hatta ke Rengasdengklok demi menjauhkan keduanya dari pengaruh janji kemerdekaan Jepang. Ahmad Subardjo menjadi penengah dan menjamin proklamasi akan dilaksanakan selambat-lambatnya 17 Agustus 1945.',
+            'Tokoh pemuda (**Sukarni, Chaerul Saleh, Wikana, Yusuf Kunto**) membawa **Soekarno dan Hatta** ke Rengasdengklok agar keduanya jauh dari pengaruh Jepang. Tujuannya agar kemerdekaan diumumkan atas kekuatan bangsa sendiri, bukan hadiah Jepang. **Ahmad Subardjo** datang sebagai penengah dan menjamin proklamasi dilakukan paling lambat **17 Agustus 1945**.',
         },
         {
           date: '17 Agustus 1945',
           title: 'Proklamasi Kemerdekaan Indonesia',
           significance:
-            'Naskah dirumuskan di kediaman Laksamana Tadashi Maeda (Jl. Imam Bonjol No. 1), diketik Sayuti Melik dengan perubahan redaksi, dan dibacakan oleh Soekarno didampingi Hatta di Jl. Pegangsaan Timur 56 Jakarta tepat pukul 10.00 WIB.',
+            'Naskah proklamasi ditulis di rumah **Laksamana Tadashi Maeda** (Jl. Imam Bonjol No. 1, Jakarta), lalu diketik oleh **Sayuti Melik** dengan sedikit perubahan kata. Teks dibacakan oleh **Soekarno** didampingi **Mohammad Hatta** di Jl. Pegangsaan Timur 56 Jakarta tepat pukul **10.00 WIB**.',
         },
         {
           date: '18–19 Agustus 1945',
-          title: 'Sidang PPKI I & II — Peletakan Fundamen Ketatanegaraan',
+          title: 'Sidang PPKI 1 & 2 — Pembentukan Dasar Pemerintahan Negara',
           significance:
-            'Sidang 18 Agustus: Mengesahkan UUD 1945, memilih Ir. Soekarno sebagai Presiden dan Drs. Moh. Hatta sebagai Wakil Presiden, serta membentuk Komite Nasional (KNIP). Sidang 19 Agustus: Menetapkan pembagian 8 provinsi dan membentuk 12 kementerian negara.',
+            '**Sidang 18 Agustus 1945**: Mengesahkan **UUD 1945**, memilih **Ir. Soekarno sebagai Presiden** dan **Drs. Moh. Hatta sebagai Wakil Presiden**, serta membentuk **Komite Nasional (KNIP)** untuk membantu presiden. **Sidang 19 Agustus 1945**: Membagi wilayah Indonesia menjadi **8 provinsi** dan membentuk **12 kementerian**.',
         },
       ],
     },
     {
       type: 'comparison_table',
-      title: '4. Komparasi 4 Perjanjian Diplomasi Mempertahankan Kemerdekaan (1946–1949)',
+      title: '4. Perbandingan 4 Perjanjian Diplomasi Mempertahankan Kemerdekaan (1946–1949)',
       headers: [
         'Nama Perundingan',
         'Waktu & Lokasi',
@@ -172,23 +172,23 @@ export const twk08Sejarah: StudyModule = {
     },
     {
       type: 'summary',
-      title: '5. Dinamika Pasca-Kemerdekaan: Demokrasi Parlementer, Terpimpin, Orba, hingga Reformasi 1998',
+      title: '5. Perubahan Pemerintahan Setelah Merdeka: Parlementer, Terpimpin, Orde Baru, hingga Reformasi 1998',
       content:
-        'Pemahaman transisi sistem pemerintahan pasca-kemerdekaan menjadi materi kunci TWK untuk menguji kemampuan analitis calon ASN terhadap pasang surut ketatanegaraan Indonesia.',
+        'Bagian ini merangkum perubahan sistem pemerintahan Indonesia sejak merdeka hingga Reformasi 1998. Materi ini sering keluar di soal TWK untuk menguji pemahaman Anda tentang sebab dan akibat perubahan aturan negara.',
       keyPoints: [
-        'Demokrasi Parlementer / Liberal (1950–1959): Menggunakan UUDS 1950. Ditandai dengan instabilitas politik ekstrem (terjadi pergantian 7 kabinet dalam 9 tahun: Natsir, Sukiman, Wilopo, Ali Sastroamidjojo I, Burhanuddin Harahap, Ali Sastroamidjojo II, dan Djuanda). Pemilu pertama 1955 sukses memilih DPR dan Konstituante.',
-        'Dekrit Presiden 5 Juli 1959: Dikeluarkan Presiden Soekarno karena kebuntuan Konstituante dalam merumuskan UUD baru. Memuat 3 isi pokok: (1) Pembubaran Konstituante, (2) Berlakunya kembali UUD 1945 dan tidak berlakunya UUDS 1950, (3) Pembentukan MPRS dan DPAS.',
-        'Demokrasi Terpimpin (1959–1965): Kekuasaan terpusat di tangan Presiden Soekarno. Terjadi sejumlah deviasi konstitusional: pengangkatan Presiden Seumur Hidup (Tap MPRS No. III/MPRS/1963), pembubaran DPR hasil Pemilu 1955 dan pembentukan DPR-GR, ajaran NASAKOM, konfrontasi Dwikora (ganyang Malaysia), dan keluarnya Indonesia dari PBB (1965). Berakhir pasca-Tragedi G30S/PKI 1965.',
-        'Masa Transisi & Orde Baru (1966–1998): Diawali dengan Supersemar (11 Maret 1966) yang memberi mandat kepada Letjen Soeharto untuk memulihkan keamanan. Mengusung tekad melaksanakan Pancasila dan UUD 1945 secara murni dan konsekuen. Berfokus pada stabilitas politik, Trilogi Pembangunan (Stabilitas, Pertumbuhan, Pemerataan), fusi partai politik 1973 menjadi 3 kontestan (PPP, Golkar, PDI), dan program Repelita.',
-        'Gerakan Reformasi 1998: Dipicu oleh krisis moneter Asia 1997, inflasi tinggi, korupsi-kolusi-nepotisme (KKN), dan tewasnya 4 mahasiswa Universitas Trisakti (12 Mei 1998). Puncaknya pendudukan Gedung DPR/MPR oleh mahasiswa dan pengunduran diri Soeharto pada 21 Mei 1998 di Istana Merdeka, digantikan B.J. Habibie.',
-        '6 Agenda Pokok Reformasi 1998: (1) Suksesi kepemimpinan nasional, (2) Amandemen UUD 1945, (3) Pemberantasan KKN, (4) Penghapusan Dwi Fungsi ABRI, (5) Penegakan supremasi hukum dan HAM, serta (6) Pelaksanaan Otonomi Daerah seluas-luasnya.',
-        'Urutan 4 Perundingan Diplomasi 1947–1949: **LI-RE-RO-K** (**Li**nggarjati 1947 $\\to$ **Re**nville 1948 $\\to$ **Ro**em-Royen Mei 1949 $\\to$ **K**MB Nov 1949).',
-        'Jangan tertukar: Pemerintah Darurat Republik Indonesia (**PDRI**) dibentuk pada 19 Desember 1948 di Bukittinggi oleh **Sjafruddin Prawiranegara** setelah Agresi Militer II menangkap Soekarno-Hatta.',
+        '**Demokrasi Parlementer / Liberal (1950–1959)**: Memakai aturan **UUDS 1950** (Undang-Undang Dasar Sementara 1950). Pemerintahan sangat sering berganti karena persaingan partai, yaitu **7 kabinet dalam 9 tahun** (Natsir, Sukiman, Wilopo, Ali Sastroamidjojo I, Burhanuddin Harahap, Ali Sastroamidjojo II, dan Djuanda). Meski begitu, **Pemilu pertama tahun 1955** berhasil memilih anggota DPR dan Dewan Konstituante.',
+        '**Dekrit Presiden 5 Juli 1959**: Dikeluarkan Presiden Soekarno karena **Dewan Konstituante gagal sepakat** menyusun UUD baru. Isinya ada 3 poin utama: (1) **Membubarkan Konstituante**, (2) **Memberlakukan kembali UUD 1945** dan mencabut UUDS 1950, serta (3) **Membentuk MPRS dan DPAS** sementara.',
+        '**Demokrasi Terpimpin (1959–1965)**: Kekuasaan negara terpusat pada Presiden Soekarno. Terjadi beberapa **pelanggaran terhadap UUD 1945**, seperti pengangkatan **Presiden Seumur Hidup** (Tap MPRS No. III/MPRS/1963) dan **pembubaran DPR hasil Pemilu 1955** lalu diganti DPR-GR pilihan presiden. Masa ini juga diwarnai paham **NASAKOM** (Nasionalis, Agama, Komunis), operasi **Dwikora** (perselisihan dengan Malaysia), dan **keluarnya Indonesia dari PBB** tahun 1965. Era ini berakhir setelah peristiwa **G30S/PKI tahun 1965**.',
+        '**Masa Peralihan & Orde Baru (1966–1998)**: Dimulai dengan **Supersemar** (Surat Perintah 11 Maret 1966) yang menugaskan Letjen Soeharto memulihkan keamanan. Pemerintah Orde Baru bertujuan menjalankan Pancasila dan UUD 1945 secara lurus dan konsisten. Fokus utamanya adalah **kestabilan politik** lewat **Trilogi Pembangunan** (Stabilitas, Pertumbuhan Ekonomi, Pemerataan), **penggabungan partai politik tahun 1973** menjadi 3 peserta pemilu (**PPP, Golkar, dan PDI**), serta rencana pembangunan **Repelita**.',
+        '**Gerakan Reformasi 1998**: Dipicu oleh **krisis keuangan Asia tahun 1997**, harga barang naik tajam, praktik **KKN** (Korupsi, Kolusi, dan Nepotisme), serta gugurnya 4 mahasiswa **Universitas Trisakti** (12 Mei 1998). Mahasiswa kemudian menduduki Gedung DPR/MPR hingga **Presiden Soeharto mundur pada 21 Mei 1998** di Istana Merdeka dan digantikan oleh Wakil Presiden **B.J. Habibie**.',
+        '**6 Tuntutan Utama Reformasi 1998**: (1) **Pergantian pimpinan nasional** (presiden), (2) **Amandemen UUD 1945** (perubahan dan perbaikan pasal-pasal UUD 1945 agar kekuasaan presiden dibatasi), (3) **Pemberantasan KKN**, (4) **Penghapusan Dwi Fungsi ABRI** (tentara tidak lagi merangkap jabatan politik/pemerintahan sipil), (5) **Penegakan supremasi hukum** (hukum berlaku adil bagi semua) dan **HAM**, serta (6) **Otonomi Daerah** (hak daerah mengurus wilayahnya sendiri).',
+        '**Cara Cepat Hafal Urutan 4 Perundingan (1947–1949)**: Gunakan singkatan **LI-RE-RO-K**, yaitu **Li**nggarjati (1947) $\\to$ **Re**nville (1948) $\\to$ **Ro**em-Royen (Mei 1949) $\\to$ **K**MB (November 1949).',
+        '**Catatan Penting (Jangan Tertukar)**: Saat Agresi Militer Belanda II (19 Desember 1948) menawan Soekarno-Hatta di Yogyakarta, pemerintah tetap berjalan lewat **PDRI** (Pemerintah Darurat Republik Indonesia) yang dibentuk di Bukittinggi oleh **Sjafruddin Prawiranegara**.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '6. Kronologi Sejarah Kebangsaan Indonesia (1901–1998)',
+      title: '6. Urutan Waktu Sejarah Kebangsaan Indonesia (1901–1998)',
       headers: ['Tanggal / Periode', 'Peristiwa & Tokoh Kunci', 'Makna / Dampak Kebangsaan'],
       rows: [
         ['1901', 'Politik Etis (Van Deventer — *Trias Van Deventer*)', 'Irigasi, Edukasi, Emigrasi/Transmigrasi; melahirkan kaum terpelajar bumiputera penggerak kesadaran nasional.'],
