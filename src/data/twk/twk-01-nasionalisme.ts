@@ -11,49 +11,49 @@ export const twk01Nasionalisme: StudyModule = {
   blueprint: [
     {
       type: 'timeline',
-      title: '1. Evolusi Historis Geopolitik Indonesia & Wawasan Nusantara (1945–1982)',
+      title: '1. Sejarah Geopolitik (Politik Wilayah) & Wawasan Nusantara (1945–1982)',
       events: [
         {
           date: '17 Agustus 1945',
-          title: 'Proklamasi Kemerdekaan & Warisan Hukum Laut Kolonial (TZMKO 1939)',
+          title: 'Proklamasi Kemerdekaan & Hukum Laut Zaman Belanda (TZMKO 1939)',
           significance:
-            'Wilayah laut Indonesia pada awal kemerdekaan masih mengacu pada Territoriale Zee en Maritieme Kringen Ordonnantie 1939 warisan Hindia Belanda. Lebar laut teritorial hanya 3 mil laut dari garis air rendah tiap pulau, menyebabkan perairan antarpulau berstatus laut bebas (internasional) yang membelah keutuhan kepulauan Indonesia.',
+            'Saat baru merdeka, aturan laut Indonesia masih memakai **TZMKO 1939** (Territoriale Zee en Maritieme Kringen Ordonnantie), yaitu hukum laut buatan pemerintah Hindia Belanda. Dalam aturan ini, **laut teritorial** (laut wilayah kekuasaan negara) hanya selebar **3 mil laut** dari garis pantai saat air surut pada tiap pulau. Akibatnya, laut di antara pulau-pulau Indonesia berstatus **laut bebas (laut internasional)** sehingga kapal asing bisa melintas bebas di tengah wilayah Indonesia.',
         },
         {
           date: '2 September 1948',
-          title: 'Pidato Drs. Moh. Hatta "Mendayung Antara Dua Karang" (Doktrin Bebas Aktif)',
+          title: 'Pidato Drs. Moh. Hatta "Mendayung Antara Dua Karang" (Prinsip Bebas Aktif)',
           significance:
-            'Di hadapan Badan Pekerja Komite Nasional Indonesia Pusat (BP-KNIP) di Yogyakarta, Hatta menegaskan posisi Indonesia dalam Perang Dingin: bangsa Indonesia tidak boleh menjadi objek pertarungan antara Blok Barat dan Blok Timur, melainkan menjadi subjek yang berhak menentukan sikap sendiri demi perdamaian dunia.',
+            'Di depan Badan Pekerja Komite Nasional Indonesia Pusat (**BP-KNIP**) di Yogyakarta, Moh. Hatta menegaskan sikap Indonesia saat Perang Dingin. Indonesia tidak boleh dikendalikan oleh **Blok Barat** (Amerika Serikat dan sekutunya) maupun **Blok Timur** (Uni Soviet dan sekutunya). Indonesia harus menentukan sikapnya sendiri secara merdeka dan ikut menjaga perdamaian dunia. Sikap inilah yang menjadi dasar **Politik Luar Negeri Bebas Aktif**.',
         },
         {
           date: '18–24 April 1955',
           title: 'Konferensi Asia Afrika (KAA) di Bandung & Dasa Sila Bandung',
           significance:
-            'KAA menjadi tonggak manifestasi Politik Bebas Aktif Indonesia dalam skala global, menggalang solidaritas bangsa-bangsa terjajah di Asia dan Afrika, menolak pangkalan militer asing, serta melahirkan Dasa Sila Bandung yang melandasi berdirinya Gerakan Non-Blok.',
+            '**KAA** menjadi bukti nyata penerapan **Politik Bebas Aktif** Indonesia di tingkat dunia. Pertemuan ini membangun kerja sama antarbangsa yang pernah dijajah di Asia dan Afrika serta menolak pangkalan militer asing. KAA juga menghasilkan **Dasa Sila Bandung** (10 prinsip hidup berdampingan secara damai) yang menjadi dasar berdirinya **Gerakan Non-Blok**.',
         },
         {
           date: '13 Desember 1957',
-          title: 'Deklarasi Djuanda — Lahirnya Konsepsi Negara Kepulauan (Archipelagic State)',
+          title: 'Deklarasi Djuanda — Konsep Negara Kepulauan (Archipelagic State)',
           significance:
-            'Perdana Menteri Ir. R. Djuanda Kartawidjaja mendeklarasikan bahwa batas laut teritorial Indonesia ditarik sejauh 12 mil laut dari garis lurus yang menghubungkan titik-titik terluar pulau-pulau terluar NKRI. Deklarasi ini menyatukan daratan dan perairan nusantara menjadi satu kesatuan kedaulatan mutlak (Tanah Air). Tanggal ini kini diperingati sebagai Hari Nusantara Nasional.',
+            'Perdana Menteri Ir. R. Djuanda Kartawidjaja mengumumkan aturan baru bahwa batas **laut teritorial** Indonesia diukur sejauh **12 mil laut** dari garis lurus yang menghubungkan titik-titik terluar pulau terluar NKRI. Aturan ini menyatukan daratan dan laut di antara pulau-pulau Indonesia menjadi satu wilayah kekuasaan penuh. Tanggal 13 Desember kini diperingati sebagai **Hari Nusantara Nasional**.',
         },
         {
           date: '1–6 September 1961',
           title: 'KTT Gerakan Non-Blok (GNB) I di Beograd, Yugoslavia',
           significance:
-            'Indonesia menjadi salah satu dari 5 negara pemrakarsa GNB (bersama Yugoslavia, Mesir, India, dan Ghana). KTT ini mengukuhkan prinsip non-alignment terhadap pakta militer militer adidaya dunia (NATO vs Pakta Warsawa).',
+            'Indonesia menjadi salah satu dari **5 negara pendiri GNB** bersama Yugoslavia, Mesir, India, dan Ghana. Pertemuan tingkat tinggi (**KTT**) ini menegaskan sikap **tidak memihak** pada persekutuan militer negara terkuat dunia saat itu, yaitu **NATO** (Blok Barat) dan **Pakta Warsawa** (Blok Timur).',
         },
         {
           date: '10 Desember 1982',
-          title: 'Pengesahan UNCLOS 1982 di Montego Bay, Jamaika',
+          title: 'Pengesahan UNCLOS 1982 (Hukum Laut PBB) di Montego Bay, Jamaika',
           significance:
-            'Perjuangan diplomasi maritim Indonesia selama 25 tahun dipimpin Prof. Dr. Mochtar Kusumaatmadja berhasil menggolkan prinsip Negara Kepulauan (Part IV UNCLOS 1982). Indonesia meratifikasinya melalui UU No. 17 Tahun 1985, mengukuhkan wilayah laut Indonesia seluas lebih dari 5,8 juta km² diakui dunia internasional.',
+            'Setelah berunding selama 25 tahun, tim Indonesia yang dipimpin Prof. Dr. Mochtar Kusumaatmadja berhasil membuat prinsip **Negara Kepulauan** masuk ke dalam **UNCLOS 1982** (konvensi hukum laut PBB, tepatnya Bagian IV). Indonesia lalu mengesahkan aturan tersebut ke dalam hukum nasional lewat **UU No. 17 Tahun 1985**. Hasilnya, wilayah laut Indonesia seluas lebih dari **5,8 juta km²** diakui secara resmi oleh dunia.',
         },
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Komparasi Teori Bangsa, Bentuk Nasionalisme & Penyimpangannya',
+      title: '2. Perbandingan Teori Bangsa, Bentuk Nasionalisme & Penyimpangannya',
       headers: ['Pakar / Konsep', 'Inti Gagasan / Definisi', 'Implikasi & Karakteristik Utama'],
       rows: [
         [
@@ -85,22 +85,22 @@ export const twk01Nasionalisme: StudyModule = {
     },
     {
       type: 'summary',
-      title: '3. Anatomi Geostrategi & Ketahanan Nasional: Doktrin Astagrata Lemhannas',
+      title: '3. Geostrategi & Ketahanan Nasional: Konsep Astagrata Lemhannas',
       content:
-        'Ketahanan Nasional (Tannas) Indonesia dirumuskan oleh Lembaga Ketahanan Nasional (Lemhannas) sebagai kondisi dinamis bangsa yang berisi keuletan dan ketangguhan dalam menghadapi segala Bentuk Ancaman, Gangguan, Hambatan, dan Tantangan (AGHT). Geostrategi Indonesia diwujudkan melalui pendekatan Astagrata yang mencakup 8 gatra interdependen.',
+        '**Ketahanan Nasional (Tannas)** dirumuskan oleh Lembaga Ketahanan Nasional (**Lemhannas**) sebagai keadaan bangsa yang terus berkembang, berupa kemampuan bertahan dan kekuatan dalam menghadapi **Ancaman, Gangguan, Hambatan, dan Tantangan (AGHT)**. **Geostrategi** (strategi menjaga wilayah dan tujuan negara) diwujudkan lewat konsep **Astagrata**, yaitu **8 unsur (gatra)** yang saling bergantung satu sama lain.',
       keyPoints: [
-        'Trigatra (Aspek Alamiah / Statis): (1) Gatra Letak & Kedudukan Geografi (posisi silang strategis antara dua benua dan dua samudra); (2) Gatra Keadaan & Kekayaan Alam (potensi darat, laut, udara serta prinsip pengelolaan berkelanjutan); (3) Gatra Keadaan & Kemampuan Penduduk (kuantitas, persebaran, piramida usia, dan kualitas SDM/Human Capital).',
-        'Pancagatra (Aspek Sosial / Dinamis — IPOLEKSOSBUDHANKAM): (1) Gatra Ideologi (Pancasila sebagai pemersatu bangsa); (2) Gatra Politik (demokrasi Pancasila dan stabilitas pemerintahan); (3) Gatra Ekonomi (kemandirian ekonomi berasaskan kekeluargaan Pasal 33 UUD 1945); (4) Gatra Sosial Budaya (kerukunan Bhinneka Tunggal Ika); (5) Gatra Pertahanan & Keamanan (Sishankamrata semesta).',
-        'Anatomi AGHT (Pembedaan Krusial Soal HOTS):',
-        '1. Ancaman: Usaha yang bersifat konsepsional untuk merombak atau mengubah kebijaksanaan secara mendasar (contoh: invasi militer, terorisme bersenjata, spionase asing, separatisme).',
-        '2. Gangguan: Hambatan atau desakan dari LUAR yang bertujuan melemahkan atau menghalangi secara tidak terarah/insidental (contoh: peretasan server publik dari luar negeri, provokasi hoaks media sosial asing).',
-        '3. Hambatan: Faktor yang berasal dari DALAM diri bangsa sendiri yang melemahkan pencapaian tujuan nasional (contoh: korupsi sistemik, rendahnya literasi digital, kesenjangan infrastruktur antardaerah).',
-        '4. Tantangan: Situasi atau dorongan objektif yang menggugah kemampuan bangsa untuk mengatasinya dan memicu lompatan kemajuan (contoh: disrupsi kecerdasan buatan, bonus demografi, transisi energi hijau).',
+        '**Trigatra (3 Unsur Alam yang Tetap):** (1) **Letak Geografis**, yaitu letak Indonesia di antara dua benua dan dua samudra; (2) **Kekayaan Alam**, yaitu sumber daya di darat, laut, dan udara yang harus dikelola agar tidak habis; (3) **Keadaan Penduduk**, yaitu jumlah, persebaran, susunan usia, serta kemampuan dan keterampilan warga.',
+        '**Pancagatra (5 Unsur Sosial yang Mudah Berubah — IPOLEKSOSBUDHANKAM):** (1) **Ideologi** (Pancasila sebagai dasar dan pemersatu bangsa); (2) **Politik** (demokrasi Pancasila dan pemerintahan yang tertib); (3) **Ekonomi** (ekonomi mandiri atas dasar kekeluargaan sesuai **Pasal 33 UUD 1945**); (4) **Sosial Budaya** (hidup rukun dalam keberagaman **Bhinneka Tunggal Ika**); (5) **Pertahanan & Keamanan** (**Sishankamrata**, yaitu sistem pertahanan yang melibatkan TNI, Polri, dan seluruh rakyat).',
+        '**Perbedaan AGHT (Sering Keluar di Soal HOTS):**',
+        '**1. Ancaman:** Usaha yang terencana untuk mengubah dasar negara atau tatanan pemerintahan (contoh: serangan militer negara lain, terorisme bersenjata, mata-mata asing, dan gerakan memisahkan diri dari NKRI).',
+        '**2. Gangguan:** Halangan dari **LUAR** negeri yang sifatnya tidak terarah atau hanya sesekali, tetapi tetap melemahkan negara (contoh: peretasan sistem data pemerintah dari luar negeri dan berita bohong dari akun asing).',
+        '**3. Hambatan:** Masalah dari **DALAM** negeri sendiri yang memperlambat kemajuan bangsa (contoh: korupsi, warga mudah percaya berita bohong, dan pembangunan antardaerah yang belum merata).',
+        '**4. Tantangan:** Keadaan baru yang menuntut kemampuan bangsa untuk menghadapinya agar bisa lebih maju (contoh: perubahan cepat akibat teknologi kecerdasan buatan, banyaknya penduduk usia kerja atau **bonus demografi**, dan peralihan ke energi ramah lingkungan).',
       ],
     },
     {
       type: 'comparison_table',
-      title: '4. Empat Dimensi Perwujudan Wawasan Nusantara dalam Kebijakan Publik',
+      title: '4. Empat Bidang Penerapan Wawasan Nusantara dalam Kebijakan Negara',
       headers: ['Dimensi Kesatuan', 'Doktrin & Landasan Filosofis', 'Wujud Implementasi Nyata dalam Bernegara'],
       rows: [
         [
@@ -127,7 +127,7 @@ export const twk01Nasionalisme: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Matriks Regulasi & Tonggak Nasionalisme (Sumpah Pemuda, UU Kewarganegaraan, UU Kebudayaan & Wawasan Nusantara)',
+      title: '5. Daftar Aturan & Peristiwa Penting Nasionalisme (Sumpah Pemuda, UU Kewarganegaraan, UU Kebudayaan & Wawasan Nusantara)',
       headers: [
         'Tonggak / Regulasi',
         'Landasan Hukum & Pokok Pengaturan',
