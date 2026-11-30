@@ -11,21 +11,21 @@ export const tkp04Tik: StudyModule = {
   blueprint: [
     {
       type: 'summary',
-      title: '1. Hakikat & Indikator Resmi Aspek TIK (PermenPAN-RB, SPBE & UU PDP)',
+      title: '1. Pengertian & Ukuran Penilaian Resmi Aspek TIK (PermenPAN-RB, SPBE & UU PDP)',
       content:
-        'Aspek Teknologi Informasi dan Komunikasi (TIK) mengukur kemampuan memanfaatkan teknologi informasi secara efektif, efisien, inklusif, dan aman untuk meningkatkan kualitas kinerja serta pelayanan publik. Dalam kerangka **Sistem Pemerintahan Berbasis Elektronik (SPBE)**, **Core Values ASN BerAKHLAK** (nilai *Adaptif*, *Kompeten*, dan *Akuntabel*), serta **UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)**, ASN modern wajib menjadi motor transformasi digital yang tetap menjunjung etika siber dan keamanan informasi negara.',
+        'Aspek Teknologi Informasi dan Komunikasi (TIK) mengukur kemampuan Anda memakai teknologi dengan tepat, hemat waktu, aman, dan bermanfaat bagi semua orang. Tujuannya agar mutu kerja kantor dan layanan kepada warga meningkat. Penilaian ini mengacu pada aturan **PermenPAN-RB** (Peraturan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi) serta **Sistem Pemerintahan Berbasis Elektronik (SPBE)**, yaitu penyelenggaraan kerja pemerintah memakai sistem digital. Acuan lainnya adalah **Core Values ASN BerAKHLAK** sebagai nilai dasar kerja ASN (terutama **Adaptif** atau mau menyesuaikan diri, **Kompeten** atau terus belajar, dan **Akuntabel** atau jujur dan dapat dipertanggungjawabkan), serta **UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)** yang mewajibkan kerahasiaan data warga. Karena itu, setiap ASN wajib menjalankan cara kerja digital sambil tetap menjaga sopan santun di dunia digital dan keamanan data negara.',
       keyPoints: [
-        'Adopsi Digital Proaktif: Antusias mempelajari aplikasi baru instansi, beralih dari pola manual ke sistem elektronik (e-Office, TTE, Cloud), dan memanfaatkannya untuk efisiensi terukur.',
-        'Pendampingan Inklusif (No One Left Behind): Tidak mencemooh rekan senior atau warga yang gagap teknologi; aktif membuat panduan ringkas dan membimbing secara sabar hingga mampu mandiri.',
-        'Keamanan Siber & Kerahasiaan Data (Zero Compromise): Pantang membagikan kata sandi, kode OTP, atau PIN Tanda Tangan Elektronik (TTE); tidak mengunggah dokumen rahasia negara ke AI publik atau menggunakan perangkat lunak bajakan.',
-        'Etika Komunikasi Digital & Anti-Hoaks: Menyaring informasi sebelum menyebarkan di grup dinas, menjaga tata kelola kanal komunikasi kerja agar kondusif, dan menggunakan media sosial secara bijak sesuai netralitas ASN.',
-        'Pada semua soal TKP, aturan emasnya: **Jangan pernah menabrak SOP demi "cepat" atau "kasihan"**, tetapi berikan solusi alternatif yang tetap **memudahkan warga/rekan secara legal dan proaktif**.',
-        'Formula Cepat Kalibrasi TKP: **Skor 5 = Proaktif + Solusi Tuntas + Sesuai SOP + Merangkul/Memberdayakan Orang Lain**. Jika opsi hanya pasif ("diam/menunggu"), menghakimi ("memarahi"), atau melempar tanggung jawab secara halus ("suruh baca sendiri"), skornya turun ke 4 atau 3.',
+        '**Aktif memakai sistem digital lebih dulu:** Bersemangat belajar aplikasi baru di kantor sejak awal. Beralihlah dari cara kertas ke sistem elektronik, seperti **e-Office** (aplikasi surat kantor daring), **Tanda Tangan Elektronik (TTE)**, dan **cloud** (penyimpanan berkas daring), supaya kerja lebih cepat dan hasilnya jelas.',
+        '**Membantu rekan dan warga tanpa membeda-bedakan:** Jangan mengejek rekan senior atau warga yang belum lancar memakai teknologi. Buatlah panduan ringkas yang mudah dibaca, lalu bimbing mereka pelan-pelan sampai bisa melakukannya sendiri.',
+        '**Menjaga keamanan digital dan rahasia data tanpa tawar-menawar:** Dilarang memberi tahu kata sandi, kode verifikasi sekali pakai (**OTP**), atau PIN **Tanda Tangan Elektronik (TTE)** kepada siapa pun. Jangan mengunggah dokumen rahasia negara ke layanan kecerdasan buatan (**AI**) umum yang gratis, dan jangan memakai aplikasi bajakan.',
+        '**Sopan saat berkomunikasi digital dan anti berita bohong (hoaks):** Periksa kebenaran kabar sebelum meneruskannya di grup dinas. Jaga grup pesan kantor agar tetap tertib untuk urusan kerja, dan pakai media sosial secara bijak dengan menjaga **netralitas ASN** (tidak memihak kepentingan politik).',
+        '**Aturan utama di semua soal TKP:** Jangan pernah melanggar aturan kerja resmi (**SOP**) dengan alasan ingin cepat atau merasa kasihan. Carilah jalan keluar lain yang sah, sesuai aturan, dan tetap memudahkan warga atau rekan kerja.',
+        '**Rumus cepat memilih jawaban Skor 5:** **Aktif Bertindak + Menyelesaikan Masalah sampai Tuntas + Sesuai Aturan (SOP) + Membimbing Orang Lain hingga Mandiri**. Jika pilihan jawaban hanya diam menunggu, menyalahkan, atau menyuruh orang lain membaca panduan sendiri, nilainya turun ke 4 atau 3.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Matriks Kalibrasi Skor 5 vs Pengecoh Skor 4 pada Dilema TIK',
+      title: '2. Perbandingan Jawaban Skor 5 dan Pengecoh Skor 4 pada Masalah TIK',
       headers: [
         'Situasi Dilema TIK',
         'Ciri Opsi Skor 5 (Adaptif, Aman & Solutif)',
@@ -61,7 +61,7 @@ export const tkp04Tik: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Peta Spektrum Perilaku TIK ASN (Skor 5 hingga Skor 1)',
+      title: '3. Tingkatan Sikap TIK ASN (Skor 5 sampai Skor 1)',
       headers: [
         'Dimensi TIK',
         'Skor 5 (Transformasional & Aman)',
@@ -97,7 +97,7 @@ export const tkp04Tik: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '4. Katalog Regulasi ASN, BerAKHLAK, PDP, Disiplin PNS & SKB Radikalisme',
+      title: '4. Daftar Aturan Resmi ASN, BerAKHLAK, PDP, Disiplin PNS & SKB Radikalisme',
       headers: ['Regulasi / Kerangka', 'Poin Inti & Ketentuan Teknis', 'Implikasi Pilihan Skor 5 di TKP'],
       rows: [
         [
@@ -134,7 +134,7 @@ export const tkp04Tik: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Kamus Skor 5 vs Jebakan Skor 4 pada 6 Aspek TKP',
+      title: '5. Panduan Skor 5 dan Jebakan Skor 4 pada 6 Aspek TKP',
       headers: ['Aspek TKP', 'Pola Jawaban SKOR 5 (Optimal & Tuntas)', 'Jebakan SKOR 4 (Tampak Baik tapi Kurang Lengkap)'],
       rows: [
         [
