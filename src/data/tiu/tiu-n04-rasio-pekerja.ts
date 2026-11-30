@@ -11,17 +11,17 @@ export const tiuN04RasioPekerja: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Fondasi: Laju Kerja & Rumus Universal Subjek-Waktu-Objek (SWO)',
+      title: '1. Dasar Hitungan: Kecepatan Kerja & Rumus Umum Subjek-Waktu-Objek (SWO)',
       fundamentalConcept:
-        'Semua soal perbandingan pekerjaan bertumpu pada satu invariant: **total pekerjaan (W) = kapasitas produksi yang konstan**. Jika seorang pekerja menyelesaikan $W$ satuan pekerjaan dalam $t$ hari, maka **laju kerjanya** adalah $r = \\frac{W}{t}$ satuan/hari. Untuk $n$ pekerja identik bekerja bersama selama $T$ hari, persamaan fundamentalnya adalah:\n$$n \\times T = \\frac{W}{r} = \\text{konstan}$$\nIni disebut **rumus SWO (Subjek-Waktu-Objek)**. Karena $n \\cdot T = W/r$ konstan, hubungan antara jumlah pekerja dan waktu bersifat **berbalik nilai**: jika pekerja berlipat $k \\times$, waktu menyusut menjadi $\\frac{1}{k}$-nya. Sebaliknya, jika pekerjaan berlipat $k \\times$, waktu pun berlipat $k \\times$ (perbandingan senilai terhadap objek). Rumus gabungan:\n$$\\frac{n_1}{n_2} = \\frac{T_2}{T_1} \\quad \\text{(Pekerja vs Waktu, berbalik nilai)}$$\n$$\\frac{W_1}{W_2} = \\frac{T_1}{T_2} \\quad \\text{(Pekerjaan vs Waktu, senilai)}$$',
+        'Semua soal perbandingan pekerjaan memakai satu aturan tetap: **jumlah pekerja dan lama waktu bekerja selalu seimbang dengan besar pekerjaannya**.\n\nJika satu orang menyelesaikan $W$ pekerjaan dalam $t$ hari, maka **kecepatan kerjanya** (laju kerja) adalah $r = \\frac{W}{t}$ pekerjaan per hari. Jika ada $n$ pekerja dengan kemampuan sama bekerja bersama selama $T$ hari, rumus dasarnya adalah:\n$$n \\times T = \\frac{W}{r} = \\text{tetap}$$\n\nAturan ini disebut **rumus SWO (Subjek-Waktu-Objek)**, yaitu Subjek (pekerja), Waktu (hari atau jam), dan Objek (hasil kerja). Dari rumus ini, ada dua hubungan utama:\n- **Perbandingan berbalik nilai** (pekerja dengan waktu): Jika jumlah pekerja dikali $k$, waktu yang dibutuhkan berkurang menjadi $\\frac{1}{k}$ kalinya. Makin banyak pekerja, makin cepat pekerjaan selesai.\n- **Perbandingan senilai** (pekerjaan dengan waktu): Jika jumlah pekerjaan dikali $k$, waktu yang dibutuhkan juga dikali $k$. Makin banyak pekerjaan, makin lama waktu yang dibutuhkan.\n\nRumus perbandingan yang dipakai:\n$$\\frac{n_1}{n_2} = \\frac{T_2}{T_1} \\quad \\text{(Pekerja dan Waktu: berbalik nilai)}$$\n$$\\frac{W_1}{W_2} = \\frac{T_1}{T_2} \\quad \\text{(Pekerjaan dan Waktu: senilai)}$$',
       fastTrick:
-        'Langkah 3-detik: (1) Tetapkan total pekerjaan $W = 1$ (normalized); (2) Hitung laju kerja tiap aktor (mis. $r_A = \\frac{1}{t_A}$); (3) Untuk kerja kolaboratif, **jumlahkan laju**-nya: $r_{\\text{total}} = r_A + r_B + \\cdots$; (4) Hitung waktu total: $T = \\frac{1}{r_{\\text{total}}}$. Untuk proyek terhenti di tengah, hitung **sisa pekerjaan** lalu bagi dengan laju baru.',
+        'Cara cepat 4 langkah: (1) Anggap satu pekerjaan utuh bernilai $W = 1$. (2) Hitung **kecepatan kerja** tiap orang (contoh: $r_A = \\frac{1}{t_A}$). (3) Jika bekerja bersama-sama, **jumlahkan kecepatannya**: $r_{\\text{total}} = r_A + r_B + \\cdots$. (4) Hitung waktu selesai dengan rumus $T = \\frac{1}{r_{\\text{total}}}$. Jika pekerjaan sempat berhenti sebelum selesai, hitung dulu **sisa pekerjaan** yang belum selesai, lalu bagi dengan kecepatan kerja yang baru.',
       commonTrap:
-        'Jebakan terbesar: **berbalik nilai bukan berarti dikurangi**. Jika $6$ pekerja butuh $12$ hari, maka $4$ pekerja **bukan** butuh $12 - 2 = 10$ hari, melainkan $\\frac{6 \\times 12}{4} = 18$ hari. Selalu gunakan persamaan $n_1 T_1 = n_2 T_2$, bukan selisih.',
+        'Jebakan yang paling sering muncul: **berbalik nilai bukan berarti langsung dikurangi**. Jika $6$ pekerja butuh $12$ hari, maka $4$ pekerja **bukan** butuh $12 - 2 = 10$ hari, melainkan $\\frac{6 \\times 12}{4} = 18$ hari. Selalu pakai rumus perkalian tetap $n_1 T_1 = n_2 T_2$, bukan selisih angka.',
     },
     {
       type: 'comparison_table',
-      title: '2. Peta Perbedaan: Perbandingan Senilai vs Berbalik Nilai',
+      title: '2. Perbedaan: Perbandingan Senilai dan Berbalik Nilai',
       headers: [
         'Aspek',
         'Perbandingan Senilai',
@@ -62,16 +62,16 @@ export const tiuN04RasioPekerja: StudyModule = {
     },
     {
       type: 'summary',
-      title: '3. Katalog Arketipe Soal Pekerjaan Wajib Hafal',
+      title: '3. Daftar Pola Soal Pekerjaan yang Wajib Hafal',
       content:
-        'Seluruh soal perbandingan pekerjaan SKD CPNS merupakan variasi dari enam arketipe berikut. Kuasai pola ini untuk menjawab dalam waktu < 60 detik:',
+        'Semua soal perbandingan pekerjaan di SKD CPNS berasal dari enam pola berikut. Pahami polanya supaya kamu bisa menjawab dalam waktu kurang dari 60 detik:',
       keyPoints: [
-        '**Arketipe 1 — Kolaborasi Paralel:** A butuh $a$ hari, B butuh $b$ hari. Bersama: $T = \\frac{ab}{a+b}$ hari. Hafal: "Kali bagi jumlah".',
-        '**Arketipe 2 — Proyek Terhenti (Partial Completion):** A mengerjakan selama $d$ hari lalu berhenti, sisa $1 - d \\cdot r_A$ diselesaikan B atau kolaborasi. Hitung sisa pekerjaan, bagi laju baru.',
-        '**Arketipe 3 — Penambahan/Pengurangan Pekerja Di Tengah:** Hitung berapa pekerjaan sudah selesai di fase 1, lalu terapkan laju baru di fase 2.',
-        '**Arketipe 4 — Pekerjaan Berbeda Kapasitas (Pekerja Anak vs Dewasa):** Tentukan rasio produktivitas, lalu hitung ekuivalensinya. Misal: 1 dewasa = 2 anak, maka $n$ anak = $n/2$ dewasa.',
-        '**Arketipe 5 — Perbandingan Senilai Bertingkat (SWO Tripel):** $\\frac{n_1 T_1}{W_1} = \\frac{n_2 T_2}{W_2}$. Gunakan saat ada tiga variabel sekaligus yang berubah.',
-        '**Arketipe 6 — Target Waktu Diperpendek:** Pekerjaan sedang berjalan, lalu minta selesai lebih cepat. Hitung sisa pekerjaan dan sisa waktu, lalu cari pekerja tambahan yang dibutuhkan: $\\Delta n = \\frac{W_{\\text{sisa}}}{T_{\\text{sisa}} \\cdot r_1} - n_{\\text{sekarang}}$.',
+        '**Pola 1 — Kerja Bersama-sama:** A butuh $a$ hari, B butuh $b$ hari. Jika bekerja bersama, waktu selesainya adalah $T = \\frac{ab}{a+b}$ hari. Ingat cara cepatnya: **kali bagi jumlah**.',
+        '**Pola 2 — Pekerjaan Berhenti di Tengah Waktu:** A bekerja selama $d$ hari lalu berhenti. Sisa pekerjaan sebesar $1 - d \\cdot r_A$ dilanjutkan oleh B atau dikerjakan bersama. Hitung dulu **sisa pekerjaan**, lalu bagi dengan **kecepatan kerja baru**.',
+        '**Pola 3 — Pekerja Ditambah atau Dikurangi di Tengah Waktu:** Hitung dulu bagian pekerjaan yang sudah selesai pada **tahap pertama**, lalu hitung sisanya memakai **kecepatan kerja pekerja baru** pada tahap kedua.',
+        '**Pola 4 — Pekerja Punya Kemampuan Berbeda (Anak dan Dewasa):** Ubah semua pekerja ke satu jenis yang sama sesuai perbandingan tenaganya. Contoh: jika 1 orang dewasa setara dengan 2 anak, maka $n$ anak setara dengan $n/2$ orang dewasa.',
+        '**Pola 5 — Tiga Unsur Berubah Bersamaan (Rumus SWO Lengkap):** Pakai rumus $\\frac{n_1 T_1}{W_1} = \\frac{n_2 T_2}{W_2}$. Gunakan rumus ini saat **jumlah pekerja, waktu, dan hasil kerja** semuanya ikut berubah.',
+        '**Pola 6 — Jadwal Dipercepat:** Pekerjaan sudah berjalan beberapa hari, lalu diminta selesai lebih cepat dari rencana awal. Hitung **sisa pekerjaan** dan **sisa waktu yang ada**, lalu cari tambahan pekerjanya: $\\Delta n = \\frac{W_{\\text{sisa}}}{T_{\\text{sisa}} \\cdot r_1} - n_{\\text{sekarang}}$.',
       ],
     },
     {
