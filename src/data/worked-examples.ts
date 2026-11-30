@@ -2496,5 +2496,1164 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Urutan hierarki **Pasal 7 ayat (1)**: UUD 1945 $\\to$ Tap MPR $\\to$ UU/Perppu $\\to$ PP $\\to$ **Perpres (ke-5)** $\\to$ **Perda Provinsi (ke-6)** $\\to$ Perda Kab/Kota (ke-7)."
       }
     ]
+  },
+  "TWK-07": {
+    "0": [
+      {
+        "question": "Peristiwa bersejarah yang mengukuhkan Bahasa Indonesia sebagai bahasa persatuan pada tanggal 28 Oktober 1928 adalah ....",
+        "options": [
+          "A. Kongres Bahasa Indonesia pertama yang diselenggarakan di Surakarta",
+          "B. Kongres Pemuda kedua yang melahirkan ikrar Sumpah Pemuda",
+          "C. Sidang pertama badan penyelidik usaha persiapan kemerdekaan",
+          "D. Peresmian pemberlakuan Ejaan Republik oleh Menteri Pendidikan",
+          "E. Pengesahan Undang-Undang Dasar Negara Republik Indonesia 1945"
+        ],
+        "answer": "B",
+        "explanation": "Ikrar **Sumpah Pemuda** pada **Kongres Pemuda II tanggal 28 Oktober 1928** secara resmi menetapkan **Bahasa Indonesia** sebagai bahasa persatuan."
+      },
+      {
+        "question": "Pedoman ejaan resmi Bahasa Indonesia yang diberlakukan oleh Badan Pengembangan dan Pembinaan Bahasa sejak tahun 2022 untuk menggantikan PUEBI adalah ....",
+        "options": [
+          "A. Ejaan van Ophuijsen yang disusun pada masa pemerintahan kolonial",
+          "B. Ejaan Suwandi atau Ejaan Republik yang terbit setelah kemerdekaan",
+          "C. Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima (EYD V)",
+          "D. Ejaan Melindo yang dirancang bersama negara serumpun di kawasan",
+          "E. Ejaan Pembaharuan yang diusulkan dalam kongres bahasa di Medan"
+        ],
+        "answer": "C",
+        "explanation": "Sejak tahun **2022**, pemerintah resmi memberlakukan **Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima (EYD V)** menggantikan PUEBI."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Monoftong Baru",
+        "question": "Dalam pedoman EYD Edisi V, monoftong baru \"eu\" melambangkan bunyi vokal tunggal yang banyak ditemukan pada kosakata serapan bahasa daerah seperti ....",
+        "options": [
+          "A. pulau, pantai, kerbau, dan harimau dari bahasa Melayu",
+          "B. amboi, sepoi, koboi, dan boikot dari serapan umum",
+          "C. survei, esai, gulai, dan ramai dalam ragam baku",
+          "D. geulis, eurih, sadeu, dan seuleukeut dari Sunda dan Aceh",
+          "E. autopsi, fauna, saudara, dan aula dalam istilah ilmiah"
+        ],
+        "answer": "D",
+        "explanation": "Monoftong **eu** dalam **EYD V** melambangkan vokal madya tertutup takbundar yang terdapat pada kata serapan daerah seperti **geulis, eurih, sadeu, dan seuleukeut**."
+      },
+      {
+        "pattern": "Bentuk Terikat \"maha-\" dengan Kata Dasar",
+        "question": "Menurut kaidah EYD Edisi V, penulisan bentuk terikat \"maha\" yang diikuti kata dasar sifat Tuhan berikut ini yang benar adalah ....",
+        "options": [
+          "A. Maha Kuasa dan Maha Esa karena keduanya harus dipisah",
+          "B. Mahakuasa dan Mahaesa karena semuanya ditulis serangkai",
+          "C. Mahapengasih dan Mahakuasa karena diikuti kata dasar",
+          "D. Mahapengampun dan Maha Esa karena diawali huruf kapital",
+          "E. Mahakuasa dan Maha Esa karena kata Esa ditulis terpisah"
+        ],
+        "answer": "E",
+        "explanation": "Menurut **EYD V**, bentuk **maha** yang diikuti kata dasar sifat Tuhan ditulis serangkai (**Mahakuasa**, **Mahabijaksana**), kecuali kata **Esa** yang ditulis terpisah (**Maha Esa**)."
+      },
+      {
+        "pattern": "Bentuk Terikat Berimbuhan (Maha + Kata Berimbuhan)",
+        "question": "Penulisan gabungan bentuk terikat \"maha\" dengan kata berimbuhan yang mengacu pada sifat Tuhan sesuai pedoman EYD Edisi V adalah ....",
+        "options": [
+          "A. Tuhan Yang Maha Pengampun dan Maha Penyayang",
+          "B. Tuhan Yang Mahapengampun dan Mahapenyayang",
+          "C. Tuhan Yang Maha pengampun dan Maha penyayang",
+          "D. Tuhan Yang Mahapengasih dan Maha penyayang",
+          "E. Tuhan Yang Maha-Pengampun dan Maha-Penyayang"
+        ],
+        "answer": "A",
+        "explanation": "Apabila **maha** diikuti kata berimbuhan yang mengacu pada sifat Tuhan, penulisannya **dipisah** dan huruf awal kata turunan ditulis kapital (**Maha Pengampun**, **Maha Penyayang**)."
+      },
+      {
+        "pattern": "Penulisan Bentuk Terikat Umum (antar-, pasca-, sub-, non-, pro-)",
+        "question": "Penerapan kaidah penulisan bentuk terikat umum yang seluruhnya tepat menurut EYD Edisi V terdapat pada deretan kata ....",
+        "options": [
+          "A. antar kota, pasca panen, dan non ASN",
+          "B. antarkota, pascapanen, dan non-ASN",
+          "C. antar-kota, pasca-panen, dan nonASN",
+          "D. antarkota, pasca panen, dan non-Asn",
+          "E. antar kota, pascapanen, dan non ASN"
+        ],
+        "answer": "B",
+        "explanation": "Bentuk terikat ditulis serangkai dengan kata dasar (**antarkota**, **pascapanen**), dan memakai tanda hubung jika diikuti singkatan berhuruf kapital (**non-ASN**)."
+      },
+      {
+        "pattern": "Huruf Kapital pada Nama Bangsa/Bahasa sebagai Bentuk Turunan",
+        "question": "Penulisan kata turunan yang berasal dari nama bangsa atau bahasa berikut ini yang sesuai dengan aturan huruf kapital EYD Edisi V adalah ....",
+        "options": [
+          "A. Gaya bicaranya terdengar sangat ke-Inggris-inggrisan",
+          "B. Tim penerjemah sedang meng-Indonesiakan istilah asing",
+          "C. Gaya bicaranya terdengar sangat keinggris-inggrisan",
+          "D. Istilah hukum tersebut perlu di-Belandakan terlebih dahulu",
+          "E. Naskah pidato itu sudah di-Arabkan oleh panitia acara"
+        ],
+        "answer": "C",
+        "explanation": "Menurut **EYD V**, huruf kapital **tidak dipakai** pada nama bangsa, suku, atau bahasa yang menjadi bentuk dasar kata turunan (**keinggris-inggrisan**, **mengindonesiakan**)."
+      },
+      {
+        "pattern": "Tanda Titik Dua (:) pada Rincian",
+        "question": "Penggunaan tanda titik dua (:) pada kalimat perincian berikut ini yang tepat sesuai kaidah EYD Edisi V adalah ....",
+        "options": [
+          "A. Barang yang wajib dibawa peserta meliputi: kartu ujian dan pensil",
+          "B. Perlengkapan rapat yang perlu disiapkan adalah: proyektor dan layar",
+          "C. Syarat pendaftaran pelamar antara lain: ijazah dan surat lamaran",
+          "D. Panitia membutuhkan perlengkapan rapat: proyektor, layar, dan mikrofon",
+          "E. Dokumen yang harus diunggah terdiri atas: pasfoto dan kartu identitas"
+        ],
+        "answer": "D",
+        "explanation": "Tanda **titik dua (:)** dipakai pada akhir pernyataan lengkap yang diikuti perincian, dan **tidak dipakai** jika perincian menjadi pelengkap setelah kata *meliputi*, *adalah*, atau *terdiri atas*."
+      }
+    ],
+    "2": [
+      {
+        "question": "Perhatikan kalimat berikut: \"Para hadirin sekalian dimohon berdiri ketika lagu kebangsaan dinyanyikan.\" Kesalahan kalimat tersebut dari segi keefektifan adalah ....",
+        "options": [
+          "A. pemakaian kata kerja pasif yang tidak memiliki pelaku jelas",
+          "B. ketiadaan predikat utama sehingga gagasan menjadi terputus",
+          "C. penggunaan istilah asing yang belum diserap ke bahasa baku",
+          "D. penempatan keterangan waktu yang berada di akhir kalimat",
+          "E. pemborosan kata karena memakai bentuk jamak secara ganda"
+        ],
+        "answer": "E",
+        "explanation": "Kata **hadirin** sudah bermakna jamak, sehingga penambahan kata **para** dan **sekalian** menimbulkan **pleonasme** (pemborosan kata)."
+      },
+      {
+        "question": "Sebuah paragraf diawali dengan rincian fakta penyebab banjir di perkotaan, lalu ditutup dengan kalimat \"Oleh karena itu, perbaikan saluran drainase menjadi prioritas utama pemerintah daerah.\" Berdasarkan letak kalimat utamanya, paragraf tersebut berjenis ....",
+        "options": [
+          "A. induktif karena kalimat utamanya berada di akhir paragraf",
+          "B. deduktif karena gagasan utamanya terletak di awal paragraf",
+          "C. ineratif karena pokok pikirannya tersisip di tengah bacaan",
+          "D. deskriptif karena hanya menggambarkan suasana lingkungan kota",
+          "E. campuran karena kalimat utamanya diulang pada awal dan akhir"
+        ],
+        "answer": "A",
+        "explanation": "Paragraf yang menyajikan bukti khusus lebih dulu lalu menarik simpulan di akhir (ditandai konjungsi **oleh karena itu**) disebut paragraf **induktif**."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "Alamat Tujuan Surat Dinas",
+        "question": "Penulisan alamat tujuan surat dinas yang benar sesuai kaidah tata naskah dinas dan EYD Edisi V adalah ....",
+        "options": [
+          "A. Kepada Yth. Bapak Kepala Badan Kepegawaian Negara di Jakarta",
+          "B. Yth. Kepala Badan Kepegawaian Negara di Jakarta",
+          "C. Yth. Ibu Kepala Badan Kepegawaian Negara di Tempat",
+          "D. Kepada Yth. Kepala Badan Kepegawaian Negara di Tempat",
+          "E. Yth. Kepala Badan Kepegawaian Negara, di Jakarta."
+        ],
+        "answer": "B",
+        "explanation": "Dalam surat dinas, kata **Kepada** dihapus karena sudah ada **Yth.**, sapaan **Bapak/Ibu** tidak dipakai sebelum nama jabatan, dan frasa **di Tempat** dihindari."
+      },
+      {
+        "pattern": "Penulisan Tanggal Surat Dinas",
+        "question": "Pada surat dinas yang sudah memiliki kepala surat (kop instansi) memuat nama kota, penulisan tanggal surat yang baku adalah ....",
+        "options": [
+          "A. Bandar Lampung, 10 November 2026.",
+          "B. 10 November 2026.",
+          "C. 10 November 2026",
+          "D. Bandar Lampung, 10-11-2026",
+          "E. 10 Nopember 2026"
+        ],
+        "answer": "C",
+        "explanation": "Jika kop surat sudah mencantumkan kota instansi, nama kota tidak ditulis ulang sebelum tanggal, nama bulan ditulis lengkap (**November**), dan **tanpa tanda titik** di akhir."
+      },
+      {
+        "pattern": "Penomoran Naskah & Lampiran",
+        "question": "Penulisan kepala bagian identitas surat dinas di bawah kepala surat yang sesuai aturan tata naskah dinas adalah ....",
+        "options": [
+          "A. No. : 015/BKD/2026 dan Lamp. : 1 berkas",
+          "B. Nomor : 015/BKD/2026 dan Hal : Undangan",
+          "C. Nomor: 015/BKD/2026 dan Perihal: Undangan",
+          "D. Nomor: 015/BKD/2026 dan Lampiran: Satu berkas",
+          "E. No: 015/BKD/2026 dan Lampiran: 1 (satu) berkas"
+        ],
+        "answer": "D",
+        "explanation": "Kata **Nomor**, **Lampiran**, dan **Hal** tidak disingkat, tanda titik dua diketik rapat tanpa spasi sebelum titik dua, serta jumlah satuan huruf ditulis dengan huruf (**Satu berkas**)."
+      },
+      {
+        "pattern": "Diksi Serapan: Huruf -isasi vs -isasi palsu",
+        "question": "Penggunaan kata serapan berakhiran -isasi yang seluruhnya baku dalam kalimat laporan resmi berikut adalah ....",
+        "options": [
+          "A. Instansi melakukan standarisasi layanan dan legalisir berkas",
+          "B. Pemerintah mendorong moderenisasi sistem dan kristalisir nilai",
+          "C. Lembaga tersebut menerapkan standarisasi dan legalisasi arsip",
+          "D. Kantor wilayah melakukan legalisir dokumen dan modernisasi alat",
+          "E. Instansi menerapkan standardisasi layanan dan legalisasi dokumen"
+        ],
+        "answer": "E",
+        "explanation": "Bentuk baku dalam KBBI adalah **standardisasi** (bukan *standarisasi*), **legalisasi** (bukan *legalisir*), **modernisasi**, dan **kristalisasi**."
+      },
+      {
+        "pattern": "Diksi Serapan: Vokal i/e dan u/o",
+        "question": "Deretan kata serapan berikut yang seluruh penulisannya baku sesuai pedoman KBBI dan EYD Edisi V adalah ....",
+        "options": [
+          "A. antre, apotek, atlet, hierarki, dan konkret",
+          "B. antri, apotik, atlit, hirarki, dan kongkret",
+          "C. antre, apotik, atlet, hierarki, dan kongkret",
+          "D. antri, apotek, atlit, hirarki, dan konkret",
+          "E. antre, apotek, atlit, hierarki, dan kongkret"
+        ],
+        "answer": "A",
+        "explanation": "Bentuk baku sesuai KBBI adalah **antre** (bukan *antri*), **apotek** (bukan *apotik*), **atlet** (bukan *atlit*), **hierarki** (bukan *hirarki*), dan **konkret** (bukan *kongkret*)."
+      },
+      {
+        "pattern": "Diksi Hukum/Administrasi Publik",
+        "question": "Dalam penyusunan naskah peraturan dan dokumen hukum resmi, pilihan istilah yang seluruhnya baku adalah ....",
+        "options": [
+          "A. azas, otentik, hakekat, dan subyek hukum",
+          "B. asas, autentik, hakikat, dan subjek hukum",
+          "C. asas, otentik, hakikat, dan obyek hukum",
+          "D. azas, autentik, hakekat, dan subjek hukum",
+          "E. asas, autentik, hakekat, dan subyek hukum"
+        ],
+        "answer": "B",
+        "explanation": "Istilah baku dalam perundang-undangan dan KBBI adalah **asas** (bukan *azas*), **autentik** (bukan *otentik*), **hakikat** (bukan *hakekat*), dan **subjek/objek**."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Bendera Negara: Sang Merah Putih (Pasal 35 UUD 1945 & Pasal 4–24 UU 24/2009)",
+        "question": "Tata cara yang benar saat menurunkan Bendera Negara yang dikibarkan setengah tiang pada hari berkabung nasional menurut UU No. 24 Tahun 2009 adalah ....",
+        "options": [
+          "A. langsung diturunkan perlahan dari posisi tengah menuju dasar tiang",
+          "B. diturunkan separuh lalu dihentikan sejenak sebelum sampai ke bawah",
+          "C. dinaikkan hingga puncak tiang terlebih dahulu baru diturunkan penuh",
+          "D. dilepas langsung dari tali pengerek tanpa dinaikkan ke ujung tiang",
+          "E. dibiarkan terpasang hingga keesokan pagi saat matahari mulai terbit"
+        ],
+        "answer": "C",
+        "explanation": "Menurut **UU No. 24 Tahun 2009**, bendera setengah tiang saat akan diturunkan wajib **dinaikkan hingga puncak tiang terlebih dahulu**, baru kemudian diturunkan."
+      },
+      {
+        "pattern": "Bahasa Negara: Bahasa Indonesia (Pasal 36 UUD 1945 & Pasal 25–45 UU 24/2009 + Perpres 63/2019)",
+        "question": "Berdasarkan UU No. 24 Tahun 2009, penulisan nama bangunan, gedung, jalan, dan merek dagang milik warga negara atau badan hukum Indonesia wajib menggunakan ....",
+        "options": [
+          "A. bahasa Inggris agar mudah dikenal oleh wisatawan mancanegara",
+          "B. bahasa daerah setempat sebagai bentuk pelestarian budaya lokal",
+          "C. bahasa asing yang disertai terjemahan kecil di bagian bawahnya",
+          "D. Bahasa Indonesia sebagai bagian dari identitas dan bahasa negara",
+          "E. bahasa campuran sesuai selera pemilik usaha atau pengelola gedung"
+        ],
+        "answer": "D",
+        "explanation": "**Pasal 36 UU No. 24 Tahun 2009** mewajibkan penggunaan **Bahasa Indonesia** pada nama geografi, bangunan/gedung, jalan, lembaga, usaha, dan merek dagang milik WNI/badan hukum Indonesia."
+      },
+      {
+        "pattern": "Lambang Negara: Garuda Pancasila (Pasal 36A UUD 1945 & Pasal 46–57 UU 24/2009)",
+        "question": "Jika Lambang Negara Garuda Pancasila dipasang di ruang rapat resmi bersama dengan gambar Presiden dan Wakil Presiden, aturan penempatannya menurut UU No. 24 Tahun 2009 adalah ....",
+        "options": [
+          "A. dipasang sejajar di sebelah kiri gambar Wakil Presiden",
+          "B. diletakkan lebih rendah tepat di bawah gambar Presiden",
+          "C. ditempatkan di dinding belakang berseberangan dengan gambar Presiden",
+          "D. dipasang sejajar di sebelah kanan gambar Presiden dan Wakil Presiden",
+          "E. dipasang lebih tinggi di antara gambar Presiden dan Wakil Presiden"
+        ],
+        "answer": "E",
+        "explanation": "Menurut **Pasal 55 UU No. 24 Tahun 2009**, jika Lambang Negara ditempatkan bersama gambar Presiden dan Wakil Presiden, pemasangannya wajib **lebih tinggi di antara keduanya**."
+      },
+      {
+        "pattern": "Lagu Kebangsaan: Indonesia Raya (Pasal 36B UUD 1945 & Pasal 58–64 UU 24/2009)",
+        "question": "Tindakan yang secara tegas dilarang oleh Pasal 64 UU No. 24 Tahun 2009 terkait penggunaan Lagu Kebangsaan Indonesia Raya adalah ....",
+        "options": [
+          "A. memperdengarkan lagu kebangsaan untuk kepentingan iklan komersial",
+          "B. menyanyikan tiga stanza lengkap pada upacara peringatan hari besar",
+          "C. memperdengarkan lagu kebangsaan saat pembukaan sidang paripurna DPR",
+          "D. mengiringi lagu kebangsaan dengan orkestra dalam acara kenegaraan",
+          "E. menyanyikan lagu kebangsaan pada pembukaan ajang olahraga internasional"
+        ],
+        "answer": "A",
+        "explanation": "**Pasal 64 UU No. 24 Tahun 2009** melarang mengubah nada/irama/kata lagu kebangsaan dengan maksud menghina serta menggunakannya untuk **iklan komersial**."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Alternasi Vokal (i/e dan u/o)",
+        "question": "Kalimat berikut yang menggunakan kata baku sesuai aturan alternasi vokal dalam KBBI adalah ....",
+        "options": [
+          "A. Setiap kebijakan baru pasti memiliki resiko yang harus dihitung",
+          "B. Peneliti menyusun hipotesis awal sebelum menguji data lapangan",
+          "C. Petugas medis memberikan nasehat kesehatan kepada para pasien",
+          "D. Sistem pengawasan baru itu berjalan secara efektif dan teoritis",
+          "E. Pejalan kaki wajib menggunakan trotoir yang tersedia di tepi jalan"
+        ],
+        "answer": "B",
+        "explanation": "Kata **hipotesis** adalah bentuk baku (bukan *hipotesa*), sedangkan pada opsi lain terdapat kata tidak baku: *resiko* (risiko), *nasehat* (nasihat), *teoritis* (teoretis), dan *trotoir* (trotoar)."
+      },
+      {
+        "pattern": "Alternasi Konsonan (f/p/v, s/z, k/kh, j/y)",
+        "question": "Perubahan kata sifat berakhiran -if menjadi kata benda berakhiran -ivitas yang tepat dalam Bahasa Indonesia terdapat pada kata ....",
+        "options": [
+          "A. aktifitas dan efektifitas kerja pegawai negeri",
+          "B. produktifitas dan kreatifitas generasi muda",
+          "C. aktivitas dan efektivitas pelaksanaan program kerja",
+          "D. obyektifitas dan subjektifitas dalam penilaian ujian",
+          "E. selektifitas dan aktifitas pengawasan anggaran negara"
+        ],
+        "answer": "C",
+        "explanation": "Kata sifat berakhiran **-if** (*aktif, efektif, produktif*) ketika mendapat akhiran **-itas** berubah menjadi **-ivitas** (**aktivitas**, **efektivitas**, **produktivitas**)."
+      },
+      {
+        "pattern": "Peluluhan Awalan meN- (K-T-S-P)",
+        "question": "Penerapan kaidah peluluhan awalan meN- pada kata dasar berawalan huruf k, t, s, dan p yang seluruhnya benar adalah ....",
+        "options": [
+          "A. mempengaruhi, mensukseskan, dan mengritik kebijakan",
+          "B. mempesona, mengkonsumsi, dan mempraktekkan aturan",
+          "C. mempopulerkan, mengkonfirmasi, dan menyetabilkan harga",
+          "D. memengaruhi, menyukseskan, dan mempraktikkan prosedur",
+          "E. mempengaruhi, menyukseskan, dan mempraktekkan prosedur"
+        ],
+        "answer": "D",
+        "explanation": "Fonem **p** dan **s** yang diikuti vokal luluh (**memengaruhi**, **menyukseskan**), sedangkan gugus konsonan **pr** tidak luluh (**mempraktikkan**)."
+      },
+      {
+        "pattern": "Penulisan Kata Ubah & Kesamping",
+        "question": "Bentuk kata berimbuhan yang baku dari kata dasar \"ubah\" dan gabungan \"ke samping\" dalam kalimat resmi adalah ....",
+        "options": [
+          "A. merubah jadwal rapat dan menyampingkan kepentingan pribadi",
+          "B. merobah peraturan lama dan mengenyampingkan aturan baru",
+          "C. mengubah jadwal rapat dan menyampingkan kepentingan pribadi",
+          "D. merubah peraturan lama dan mengesampingkan kepentingan pribadi",
+          "E. mengubah jadwal rapat dan mengesampingkan kepentingan pribadi"
+        ],
+        "answer": "E",
+        "explanation": "Kata dasarnya adalah **ubah** sehingga menjadi **mengubah** (bukan *merubah*), dan gabungan **ke samping** menjadi **mengesampingkan**."
+      },
+      {
+        "pattern": "Pelafalan & Huruf H / Gugus Kata Serapan",
+        "question": "Kalimat yang seluruh katanya ditulis secara baku tanpa penambahan huruf h yang keliru adalah ....",
+        "options": [
+          "A. Pimpinan mengimbau pegawai agar tidak sekadar menggugurkan kewajiban",
+          "B. Pimpinan menghimbau pegawai agar tidak sekedar menggugurkan kewajiban",
+          "C. Petugas menghisap debu di ruangan sambil melunasi hutang koperasi",
+          "D. Silahkan peserta memasuki ruangan untuk sekedar mengisi daftar hadir",
+          "E. Angin berhembus kencang saat petugas mengimbau warga segera masuk"
+        ],
+        "answer": "A",
+        "explanation": "Bentuk baku dalam KBBI adalah **imbau** (tanpa *h*), **sekadar** (bukan *sekedar*), **isap** (tanpa *h*), **utang** (tanpa *h*), dan **silakan** (bukan *silahkan*)."
+      },
+      {
+        "pattern": "Gabungan Kata, Kata Depan & Partikel (pun / per)",
+        "question": "Penulisan gabungan kata dan partikel \"pun\" yang seluruhnya sesuai dengan kaidah EYD Edisi V adalah ....",
+        "options": [
+          "A. Dokumen itu sudah ditanda tangani meskipun belum dibaca siapapun",
+          "B. Dokumen itu sudah ditandatangani meskipun belum dibaca siapa pun",
+          "C. Dokumen itu sudah di tandatangani meski pun belum dibaca siapapun",
+          "D. Dokumen itu sudah ditandatangani walaupun belum dibaca apapun",
+          "E. Dokumen itu sudah bertandatangan sekalipun belum dibaca siapa pun"
+        ],
+        "answer": "B",
+        "explanation": "Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai (**ditandatangani**), kata penghubung **meskipun** ditulis serangkai, sedangkan **siapa pun** dipisah."
+      },
+      {
+        "pattern": "Pasangan Homofon & Beda Makna Sering Tertukar",
+        "question": "Penggunaan kata \"acuh\" dan \"sanksi\" yang tepat sesuai makna leksikal dalam Kamus Besar Bahasa Indonesia adalah ....",
+        "options": [
+          "A. Warga tampak acuh terhadap imbauan sehingga tidak mau hadir rapat",
+          "B. Atasan merasa sanksi terhadap kejujuran laporan keuangan tersebut",
+          "C. Pegawai yang melanggar disiplin akan dikenai sanksi administratif",
+          "D. Ia bersikap sangat acuh dengan membiarkan sampah menumpuk di jalan",
+          "E. Panitia menjatuhkan sangsi tegas kepada peserta yang terbukti curang"
+        ],
+        "answer": "C",
+        "explanation": "Dalam KBBI, **sanksi** berarti hukuman/tanggungan (sedangkan *sangsi* berarti ragu), dan **acuh** berarti peduli/mengindahkan (bukan cuek)."
+      }
+    ],
+    "6": [
+      {
+        "pattern": "UU No. 24 Tahun 2009",
+        "question": "Perbandingan ukuran resmi lebar dan panjang Bendera Negara Sang Merah Putih yang ditetapkan dalam UU No. 24 Tahun 2009 adalah ....",
+        "options": [
+          "A. satu berbanding dua di seluruh lokasi pengibaran",
+          "B. tiga berbanding empat untuk ukuran lapangan dan ruangan",
+          "C. tiga berbanding lima khusus untuk kendaraan pejabat negara",
+          "D. dua berbanding tiga dengan bagian atas berwarna merah",
+          "E. empat berbanding lima agar terlihat simetris dari kejauhan"
+        ],
+        "answer": "D",
+        "explanation": "**Pasal 4 ayat (1) UU No. 24 Tahun 2009** menetapkan Bendera Negara berbentuk empat persegi panjang dengan ukuran lebar **2/3 (dua pertiga)** dari panjang (**rasio 2:3**)."
+      },
+      {
+        "pattern": "UU No. 3 Tahun 2002",
+        "question": "Dalam UU No. 3 Tahun 2002 tentang Pertahanan Negara, Tentara Nasional Indonesia ditetapkan sebagai Komponen Utama yang bertugas menghadapi ....",
+        "options": [
+          "A. pelanggaran ketertiban umum dan tindak kriminalitas di perkotaan",
+          "B. sengketa perdata antarwarga dan pengawasan administrasi kependudukan",
+          "C. pelanggaran lalu lintas jalan raya dan pengamanan acara olahraga",
+          "D. pemeriksaan laporan keuangan kementerian dan lembaga negara",
+          "E. ancaman militer dan ancaman bersenjata terhadap keutuhan wilayah"
+        ],
+        "answer": "E",
+        "explanation": "**UU No. 3 Tahun 2002** menegaskan **TNI** berperan sebagai alat pertahanan negara untuk menghadapi **ancaman militer dan ancaman bersenjata**."
+      },
+      {
+        "pattern": "UU No. 23 Tahun 2019",
+        "question": "Sifat keikutsertaan warga negara dalam pembentukan Komponen Cadangan (Komcad) menurut UU No. 23 Tahun 2019 adalah ....",
+        "options": [
+          "A. sukarela bagi warga negara yang memenuhi syarat usia dan seleksi",
+          "B. wajib militer bagi seluruh penduduk pria yang telah lulus sekolah",
+          "C. penunjukan langsung oleh kepala daerah tanpa melalui tes kesehatan",
+          "D. otomatis berlaku bagi seluruh pegawai swasta di ibu kota negara",
+          "E. kewajiban mutlak bagi setiap mahasiswa pada semester pertama"
+        ],
+        "answer": "A",
+        "explanation": "Menurut **UU No. 23 Tahun 2019**, keikutsertaan warga negara dalam **Komponen Cadangan (Komcad)** bersifat **sukarela** (usia 18–35 tahun)."
+      },
+      {
+        "pattern": "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001",
+        "question": "Batas waktu maksimal bagi pegawai negeri untuk melaporkan penerimaan gratifikasi kepada KPK agar terbebas dari ancaman pidana suap adalah ....",
+        "options": [
+          "A. tujuh hari kalender sejak barang diterima di kantor",
+          "B. tiga puluh hari kerja terhitung sejak gratifikasi diterima",
+          "C. empat belas hari kerja setelah mendapat teguran atasan",
+          "D. enam puluh hari kalender pada akhir tahun anggaran",
+          "E. sembilan puluh hari kerja sebelum audit keuangan dimulai"
+        ],
+        "answer": "B",
+        "explanation": "Berdasarkan **Pasal 12B UU Tipikor**, gratifikasi tidak dianggap suap apabila penerima melaporkannya kepada KPK paling lambat **30 hari kerja** sejak diterima."
+      },
+      {
+        "pattern": "UU No. 23 Tahun 2014",
+        "question": "Urusan pemerintahan di bidang pendidikan dan kesehatan menurut pembagian kewenangan dalam UU No. 23 Tahun 2014 termasuk kategori ....",
+        "options": [
+          "A. urusan absolut yang sepenuhnya dikelola oleh pemerintah pusat",
+          "B. urusan pilihan yang hanya dijalankan daerah berpendapatan tinggi",
+          "C. urusan konkuren wajib yang berkaitan dengan pelayanan dasar",
+          "D. urusan pemerintahan umum yang menjadi wewenang langsung presiden",
+          "E. urusan khusus yang tidak boleh diatur melalui peraturan daerah"
+        ],
+        "answer": "C",
+        "explanation": "Dalam **UU No. 23 Tahun 2014**, pendidikan dan kesehatan termasuk **urusan konkuren wajib yang berkaitan dengan pelayanan dasar**."
+      },
+      {
+        "pattern": "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022",
+        "question": "Apabila terjadi pertentangan isi antara Peraturan Presiden (Perpres) dan Peraturan Daerah Provinsi, penyelesaian hukum yang berlaku menurut asas hierarki adalah ....",
+        "options": [
+          "A. Peraturan Daerah Provinsi berlaku karena lebih memahami kondisi lokal",
+          "B. kedua peraturan dibatalkan secara otomatis oleh Mahkamah Konstitusi",
+          "C. peraturan yang diterbitkan paling akhir yang dinyatakan tetap berlaku",
+          "D. Peraturan Presiden mengesampingkan Peraturan Daerah karena lebih tinggi",
+          "E. Gubernur berwenang mencabut Peraturan Presiden di wilayah provinsinya"
+        ],
+        "answer": "D",
+        "explanation": "Dalam hierarki **Pasal 7 ayat (1) UU No. 12 Tahun 2011**, **Perpres (urutan ke-5)** lebih tinggi dari **Perda Provinsi (urutan ke-6)** sehingga berlaku asas *Lex Superior Derogat Legi Inferiori*."
+      }
+    ]
+  },
+  "TWK-08": {
+    "0": [
+      {
+        "question": "Partai politik pertama di Hindia Belanda yang didirikan oleh Tiga Serangkai pada tahun 1912 dan secara terbuka menuntut kemerdekaan Indonesia adalah ....",
+        "options": [
+          "A. Budi Utomo yang didirikan oleh pelajar sekolah kedokteran",
+          "B. Sarekat Islam yang berawal dari perkumpulan pedagang batik",
+          "C. Indische Partij yang menanamkan nasionalisme inklusif",
+          "D. Perhimpunan Indonesia yang bergerak di negeri Belanda",
+          "E. Partai Nasional Indonesia yang didirikan oleh Ir. Soekarno"
+        ],
+        "answer": "C",
+        "explanation": "**Indische Partij** (1912) yang didirikan **Tiga Serangkai** merupakan organisasi pergerakan pertama yang secara tegas dan terbuka menuntut kemerdekaan Hindia Belanda."
+      },
+      {
+        "question": "Kongres Pemuda II tanggal 27–28 Oktober 1928 di Batavia dipimpin oleh seorang ketua panitia yang berasal dari organisasi Perhimpunan Pelajar-Pelajar Indonesia, yaitu ....",
+        "options": [
+          "A. Mohammad Yamin sebagai perumus teks ikrar pemuda",
+          "B. Wage Rudolf Supratman sebagai pencipta lagu kebangsaan",
+          "C. Amir Sjarifuddin sebagai wakil ketua panitia kongres",
+          "D. Soegondo Djojopoespito sebagai ketua sidang kongres",
+          "E. Sarmidi Mangoensarkoro sebagai pembicara bidang pendidikan"
+        ],
+        "answer": "D",
+        "explanation": "Ketua **Kongres Pemuda II (1928)** adalah **Soegondo Djojopoespito** dari PPPI, dengan wakil ketua Djoko Marsaid dan sekretaris Mohammad Yamin."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Sifat Perjuangan",
+        "question": "Perbedaan sifat perjuangan bangsa Indonesia sebelum tahun 1908 dibandingkan sesudah tahun 1908 terletak pada ....",
+        "options": [
+          "A. sebelum 1908 bersifat nasional, sesudah 1908 bersifat kedaerahan",
+          "B. sebelum 1908 dipimpin kaum terpelajar, sesudah 1908 dipimpin raja",
+          "C. sebelum 1908 memakai diplomasi modern, sesudah 1908 memakai senjata",
+          "D. sebelum 1908 bersatu lintas pulau, sesudah 1908 terpecah antarwilayah",
+          "E. sebelum 1908 bersifat lokal kedaerahan, sesudah 1908 bersifat nasional"
+        ],
+        "answer": "E",
+        "explanation": "Perjuangan **pra-1908** masih bersifat **lokal/kedaerahan**, sedangkan **pasca-1908** berubah menjadi **nasional** mencakup seluruh wilayah Indonesia."
+      },
+      {
+        "pattern": "Bentuk Kepemimpinan",
+        "question": "Corak kepemimpinan dalam gerakan perjuangan bangsa Indonesia setelah lahirnya Budi Utomo pada tahun 1908 mengalami perubahan menjadi ....",
+        "options": [
+          "A. kepemimpinan organisatoris kolektif oleh kaum cendekiawan terpelajar",
+          "B. kepemimpinan turun-temurun yang bertumpu pada kharisma raja lokal",
+          "C. kepemimpinan tunggal panglima perang yang bergantung pada satu tokoh",
+          "D. kepemimpinan tertutup yang hanya melibatkan kalangan bangsawan istana",
+          "E. kepemimpinan sementara yang bubar saat pemimpin tertangkap kolonial"
+        ],
+        "answer": "A",
+        "explanation": "Pasca-1908, kepemimpinan bergeser dari tokoh feodal/karismatik menjadi **organisatoris kolektif** yang digerakkan oleh **kaum cendekiawan/terpelajar**."
+      },
+      {
+        "pattern": "Metode & Strategi",
+        "question": "Strategi utama yang digunakan oleh organisasi pergerakan nasional setelah tahun 1908 dalam melawan penjajahan Belanda adalah ....",
+        "options": [
+          "A. serangan gerilya terpisah di setiap daerah tanpa koordinasi",
+          "B. jalur organisasi modern, pendidikan, pers, dan diplomasi",
+          "C. boikot perdagangan lokal tanpa membentuk perkumpulan resmi",
+          "D. perang terbuka mengandalkan senjata tradisional di pedalaman",
+          "E. perlawanan fisik semata dengan menolak seluruh bentuk perundingan"
+        ],
+        "answer": "B",
+        "explanation": "Perjuangan **pasca-1908** mengutamakan **organisasi modern, pendidikan, persuratkabaran, dan diplomasi/parlemen** sehingga tidak mudah mati meski pemimpinnya ditangkap."
+      },
+      {
+        "pattern": "Tujuan Perjuangan",
+        "question": "Tujuan utama perjuangan pergerakan nasional Indonesia setelah tahun 1908 berbeda dari perlawanan masa sebelumnya karena diarahkan untuk ....",
+        "options": [
+          "A. mempertahankan hak istimewa kerajaan di masing-masing daerah",
+          "B. mengusir pedagang asing dari pelabuhan dagang setempat saja",
+          "C. mewujudkan kemerdekaan bangsa Indonesia yang berdaulat penuh",
+          "D. menurunkan tarif pajak tanah di wilayah perkebunan tertentu",
+          "E. mengembalikan kekuasaan bangsawan lokal di tingkat kabupaten"
+        ],
+        "answer": "C",
+        "explanation": "Tujuan perjuangan **pasca-1908** adalah mencapai **kemerdekaan bangsa Indonesia secara menyeluruh**, bukan sekadar mengusir penjajah dari satu daerah."
+      },
+      {
+        "pattern": "Kerentanan terhadap Devide et Impera",
+        "question": "Faktor yang membuat perjuangan pasca-1908 lebih tahan terhadap politik adu domba (*devide et impera*) kolonial Belanda dibandingkan perjuangan pra-1908 adalah ....",
+        "options": [
+          "A. bantuan persenjataan modern dari negara-negara Eropa lainnya",
+          "B. dukungan penuh dari gubernur jenderal dalam setiap rapat organisasi",
+          "C. pembatasan anggota organisasi hanya berasal dari satu suku bangsa",
+          "D. tumbuhnya kesadaran persatuan identitas nasional lintas suku dan agama",
+          "E. pemusatan seluruh kegiatan pergerakan di wilayah pedesaan terpencil"
+        ],
+        "answer": "D",
+        "explanation": "Kesadaran **persatuan identitas nasional** lintas suku, etnis, dan agama membuat pergerakan pasca-1908 tidak mudah diadu domba oleh politik *devide et impera*."
+      }
+    ],
+    "2": [
+      {
+        "question": "Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) yang dibentuk pada 1 Maret 1945 diketuai oleh tokoh nasional bernama ....",
+        "options": [
+          "A. Ir. Soekarno yang juga memimpin panitia persiapan kemerdekaan",
+          "B. Drs. Mohammad Hatta yang merumuskan naskah teks proklamasi",
+          "C. Mr. Ahmad Soebardjo yang menjemput tokoh dari Rengasdengklok",
+          "D. Sutan Sjahrir yang mendesak proklamasi segera dilaksanakan",
+          "E. dr. Radjiman Wedyodiningrat yang membuka sidang dasar negara"
+        ],
+        "answer": "E",
+        "explanation": "**BPUPKI** (*Dokuritsu Junbi Cosakai*) diketuai oleh **dr. Radjiman Wedyodiningrat**, sedangkan PPKI diketuai oleh Ir. Soekarno."
+      },
+      {
+        "question": "Naskah teks Proklamasi Kemerdekaan Indonesia yang dibacakan pada 17 Agustus 1945 diketik secara resmi oleh ....",
+        "options": [
+          "A. Sayuti Melik dengan beberapa penyempurnaan ejaan kata",
+          "B. Sukarni yang mengusulkan penandatanganan atas nama bangsa",
+          "C. Latief Hendraningrat yang mengibarkan bendera merah putih",
+          "D. B.M. Diah yang menyimpan naskah asli tulisan tangan Soekarno",
+          "E. Wikana yang menyampaikan desakan golongan muda di Jakarta"
+        ],
+        "answer": "A",
+        "explanation": "**Sayuti Melik** mengetik naskah Proklamasi Kemerdekaan dengan tiga perubahan redaksional dari konsep tulisan tangan Ir. Soekarno."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "Perjanjian Linggarjati",
+        "question": "Delegasi Republik Indonesia yang memimpin perundingan pada Perjanjian Linggarjati tahun 1946 adalah ....",
+        "options": [
+          "A. Amir Sjarifuddin di atas kapal perang Amerika Serikat",
+          "B. Sutan Sjahrir yang didampingi oleh Mohammad Roem",
+          "C. Mohammad Hatta pada konferensi di Den Haag Belanda",
+          "D. Mohammad Roem saat perundingan di Hotel Des Indes",
+          "E. Agus Salim ketika mencari dukungan di negara Timur Tengah"
+        ],
+        "answer": "B",
+        "explanation": "Delegasi Indonesia pada **Perjanjian Linggarjati** dipimpin oleh Perdana Menteri **Sutan Sjahrir**, sedangkan Belanda dipimpin Wim Schermerhorn."
+      },
+      {
+        "pattern": "Perjanjian Renville",
+        "question": "Dampak militer langsung bagi pasukan TNI akibat disepakatinya Garis Status Quo (Garis Van Mook) dalam Perjanjian Renville Januari 1948 adalah ....",
+        "options": [
+          "A. seluruh pasukan Belanda ditarik keluar dari wilayah Jawa dan Sumatra",
+          "B. wilayah kedaulatan Indonesia bertambah luas hingga mencakup Kalimantan",
+          "C. pasukan TNI harus ditarik mundur dari kantong gerilya menuju Yogyakarta",
+          "D. pembentukan angkatan perang bersama antara Indonesia dan Belanda",
+          "E. pengembalian ibu kota pemerintahan Indonesia dari Bukittinggi ke Jakarta"
+        ],
+        "answer": "C",
+        "explanation": "**Perjanjian Renville** memaksa pasukan TNI melakukan **hijrah** meninggalkan wilayah kantong gerilya di Jawa Barat dan Jawa Timur menuju wilayah RI di Yogyakarta."
+      },
+      {
+        "pattern": "Perjanjian Roem-Roijen",
+        "question": "Salah satu kesepakatan penting dalam Perjanjian Roem-Roijen pada 7 Mei 1949 adalah ....",
+        "options": [
+          "A. penyerahan kedaulatan penuh kepada Republik Indonesia Serikat di Belanda",
+          "B. pengakuan kekuasaan de facto Indonesia atas Jawa, Madura, dan Sumatra",
+          "C. penetapan garis demarkasi baru di sepanjang wilayah Jawa Tengah",
+          "D. pengembalian Pemerintah Republik Indonesia ke ibu kota Yogyakarta",
+          "E. penyelesaian status wilayah Irian Barat melalui referendum rakyat"
+        ],
+        "answer": "D",
+        "explanation": "**Perjanjian Roem-Roijen** menyepakati penghentian tembak-menembak, pembebasan tahanan politik, dan **pengembalian Pemerintah RI ke Yogyakarta** (6 Juli 1949)."
+      },
+      {
+        "pattern": "Konferensi Meja Bundar (KMB)",
+        "question": "Masalah wilayah yang penyelesaiannya ditunda selama satu tahun setelah penyerahan kedaulatan dalam hasil Konferensi Meja Bundar (KMB) 1949 adalah ....",
+        "options": [
+          "A. status kepulauan Riau dan Bangka Belitung di Sumatra",
+          "B. batas perairan laut teritorial di sekitar Selat Sunda",
+          "C. status daerah istimewa kesultanan di wilayah Yogyakarta",
+          "D. pembagian wilayah administratif di pulau Kalimantan bagian barat",
+          "E. kedudukan wilayah Irian Barat antara Indonesia dan Belanda"
+        ],
+        "answer": "E",
+        "explanation": "Dalam **KMB (1949)**, Belanda menyerahkan kedaulatan kepada RIS paling lambat 30 Desember 1949, kecuali masalah **Irian Barat** yang ditunda penyelesaiannya selama **1 tahun**."
+      }
+    ],
+    "4": [
+      {
+        "question": "Salah satu penyimpangan konstitusional terhadap UUD 1945 yang terjadi pada masa Demokrasi Terpimpin (1959–1965) adalah ....",
+        "options": [
+          "A. pengangkatan Presiden seumur hidup melalui Ketetapan MPRS",
+          "B. pelaksanaan pemilihan umum presiden secara langsung oleh rakyat",
+          "C. pembatasan masa jabatan presiden maksimal dua kali lima tahun",
+          "D. pembentukan Mahkamah Konstitusi sebagai penguji undang-undang",
+          "E. penerapan sistem banyak partai dengan kabinet parlementer"
+        ],
+        "answer": "A",
+        "explanation": "Pada era **Demokrasi Terpimpin**, MPRS mengeluarkan **Tap MPRS No. III/MPRS/1963** yang mengangkat Ir. Soekarno sebagai **Presiden Seumur Hidup**, bertentangan dengan Pasal 7 UUD 1945."
+      },
+      {
+        "question": "Lembaga negara sementara yang dibentuk di Bukittinggi oleh Sjafruddin Prawiranegara untuk menyelamatkan eksistensi pemerintahan RI saat Yogyakarta diduduki Belanda pada 19 Desember 1948 adalah ....",
+        "options": [
+          "A. Komite Nasional Indonesia Pusat (KNIP)",
+          "B. Pemerintah Darurat Republik Indonesia (PDRI)",
+          "C. Dewan Pertimbangan Agung Sementara (DPAS)",
+          "D. Badan Keamanan Rakyat (BKR) Sumatra Tengah",
+          "E. Majelis Permusyawaratan Rakyat Sementara (MPRS)"
+        ],
+        "answer": "B",
+        "explanation": "Saat Soekarno-Hatta ditawan pada **Agresi Militer Belanda II (19 Desember 1948)**, **Sjafruddin Prawiranegara** membentuk **PDRI** di Bukittinggi untuk menjaga keberlangsungan negara."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "1901",
+        "question": "Tiga program utama dalam kebijakan Politik Etis (Trias Van Deventer) yang mulai diterapkan pemerintah kolonial Belanda pada tahun 1901 adalah ....",
+        "options": [
+          "A. sentralisasi, industrialisasi, dan liberalisasi perdagangan",
+          "B. pajak tanah, kerja rodi, dan penyerahan wajib hasil bumi",
+          "C. irigasi, edukasi, dan emigrasi bagi penduduk bumiputera",
+          "D. otonomi daerah, kebebasan pers, dan pemilihan parlemen",
+          "E. militerisasi, monopoli rempah, dan pelayaran hongi"
+        ],
+        "answer": "C",
+        "explanation": "**Trias Van Deventer** dalam Politik Etis (1901) terdiri atas **irigasi** (pengairan), **edukasi** (pendidikan), dan **emigrasi** (perpindahan penduduk)."
+      },
+      {
+        "pattern": "20 Mei 1908",
+        "question": "Tokoh penggagas utama yang berkeliling Pulau Jawa mengumpulkan dana pendidikan sebelum berdirinya organisasi Budi Utomo pada 20 Mei 1908 adalah ....",
+        "options": [
+          "A. H.O.S. Tjokroaminoto sebagai pemimpin organisasi dagang",
+          "B. Douwes Dekker sebagai pendiri partai politik pertama",
+          "C. Ki Hajar Dewantara sebagai pendiri lembaga pendidikan",
+          "D. dr. Wahidin Sudirohusodo sebagai penggagas dana pelajar",
+          "E. Dr. Cipto Mangunkusumo sebagai tokoh penggerak perlawanan"
+        ],
+        "answer": "D",
+        "explanation": "**dr. Wahidin Sudirohusodo** menggagas pembentukan dana belajar (*studiefonds*) yang kemudian mendorong Dr. Soetomo dan mahasiswa STOVIA mendirikan **Budi Utomo** pada **20 Mei 1908**."
+      },
+      {
+        "pattern": "1911 / 1912",
+        "question": "Organisasi Sarekat Dagang Islam yang didirikan oleh Haji Samanhudi di Solo pada tahun 1911 pada awalnya bertujuan utama untuk ....",
+        "options": [
+          "A. membentuk pasukan bersenjata untuk merebut kantor pemerintah",
+          "B. mengirimkan wakil rakyat duduk di parlemen negeri Belanda",
+          "C. mendirikan sekolah kedokteran khusus bagi pelajar pribumi",
+          "D. menerbitkan surat kabar berbahasa Belanda di kota Batavia",
+          "E. melindungi pedagang batik pribumi dari persaingan monopoli"
+        ],
+        "answer": "E",
+        "explanation": "**Sarekat Dagang Islam** (1911) didirikan **H. Samanhudi** untuk menghimpun dan melindungi pedagang batik pribumi sebelum diubah H.O.S. Tjokroaminoto menjadi **Sarekat Islam** (1912)."
+      },
+      {
+        "pattern": "1922 / 1925",
+        "question": "Asas perjuangan utama yang ditegaskan oleh Perhimpunan Indonesia di Belanda dalam Manifesto Politik 1925 adalah ....",
+        "options": [
+          "A. kemandirian bangsa dan sikap non-kooperasi terhadap penjajah",
+          "B. kerja sama erat dengan pemerintah kolonial di dewan rakyat",
+          "C. pembentukan negara federasi di bawah mahkota kerajaan Belanda",
+          "D. pelestarian budaya daerah tanpa keterlibatan aktivitas politik",
+          "E. pengiriman tenaga kerja terdidik untuk perkebunan pemerintah"
+        ],
+        "answer": "A",
+        "explanation": "**Manifesto Politik 1925** dari **Perhimpunan Indonesia** menekankan persatuan nasional, kesetaraan, dan perjuangan **non-kooperasi** (tidak bekerja sama dengan penjajah) demi kemerdekaan."
+      },
+      {
+        "pattern": "28 Oktober 1928",
+        "question": "Dampak organisatoris langsung setelah diucapkannya ikrar Sumpah Pemuda pada tanggal 28 Oktober 1928 adalah ....",
+        "options": [
+          "A. dibubarkannya seluruh partai politik oleh pemerintah kolonial",
+          "B. meleburnya organisasi pemuda kedaerahan ke dalam Indonesia Muda",
+          "C. terbentuknya badan penyelidik persiapan kemerdekaan Indonesia",
+          "D. diakuinya kedaulatan Indonesia oleh pemerintah kerajaan Belanda",
+          "E. dipindahkannya pusat pemerintahan kolonial dari Batavia ke Bandung"
+        ],
+        "answer": "B",
+        "explanation": "Setelah **Sumpah Pemuda (28 Oktober 1928)**, organisasi pemuda kedaerahan seperti *Jong Java* dan *Jong Sumatranen Bond* melebur menjadi wadah tunggal **Indonesia Muda**."
+      },
+      {
+        "pattern": "1 Maret – 7 Agustus 1945",
+        "question": "Pembubaran BPUPKI dan pembentukan Panitia Persiapan Kemerdekaan Indonesia (PPKI) secara resmi dilakukan pada tanggal ....",
+        "options": [
+          "A. 1 Juni 1945 setelah pidato perumusan dasar negara",
+          "B. 22 Juni 1945 setelah disepakatinya Piagam Jakarta",
+          "C. 7 Agustus 1945 menjelang kekalahan Jepang dalam perang",
+          "D. 14 Agustus 1945 saat Jepang menyerah kepada Sekutu",
+          "E. 18 Agustus 1945 setelah pembacaan teks proklamasi"
+        ],
+        "answer": "C",
+        "explanation": "Pada **7 Agustus 1945**, BPUPKI dibubarkan karena tugasnya selesai dan dibentuk **PPKI** (*Dokuritsu Junbi Inkai*) yang diketuai oleh Ir. Soekarno."
+      },
+      {
+        "pattern": "16–18 Agustus 1945",
+        "question": "Alat kelengkapan negara yang dibentuk pada Sidang PPKI tanggal 18 Agustus 1945 untuk membantu tugas Presiden sebelum terbentuknya MPR dan DPR adalah ....",
+        "options": [
+          "A. Dewan Pertimbangan Agung dan Mahkamah Agung",
+          "B. Badan Keamanan Rakyat dan Tentara Nasional Indonesia",
+          "C. Dewan Konstituante dan Majelis Permusyawaratan Rakyat",
+          "D. Komite Nasional Indonesia Pusat sebagai badan pembantu",
+          "E. Kabinet Presidensial beserta dua belas kementerian negara"
+        ],
+        "answer": "D",
+        "explanation": "Pada **18 Agustus 1945**, PPKI menetapkan UUD 1945, memilih Soekarno-Hatta sebagai Presiden dan Wapres, serta membentuk **Komite Nasional Indonesia Pusat (KNIP)**."
+      },
+      {
+        "pattern": "25 Maret 1947",
+        "question": "Penandatanganan resmi naskah Perjanjian Linggarjati oleh delegasi Indonesia dan Belanda dilaksanakan pada tanggal ....",
+        "options": [
+          "A. 17 Agustus 1945 di gedung perwakilan rakyat Jakarta",
+          "B. 17 Januari 1948 di atas geladak kapal perang Amerika",
+          "C. 7 Mei 1949 di ruang sidang Hotel Des Indes Jakarta",
+          "D. 27 Desember 1949 di istana kerajaan kota Amsterdam",
+          "E. 25 Maret 1947 setelah melalui pembahasan sejak November 1946"
+        ],
+        "answer": "E",
+        "explanation": "Perundingan Linggarjati berlangsung 11–15 November 1946 dan baru **ditandatangani secara resmi pada 25 Maret 1947** di Istana Rijswijk (Istana Merdeka)."
+      },
+      {
+        "pattern": "17 Januari 1948",
+        "question": "Dampak politik langsung di dalam negeri Indonesia setelah ditandatanganinya Perjanjian Renville pada 17 Januari 1948 adalah ....",
+        "options": [
+          "A. jatuhnya Kabinet Amir Sjarifuddin akibat mosi tidak percaya",
+          "B. terbentuknya Republik Indonesia Serikat di seluruh nusantara",
+          "C. kembalinya ibu kota negara dari Yogyakarta ke kota Jakarta",
+          "D. dibubarkannya Dewan Konstituante melalui dekrit presiden",
+          "E. terselenggaranya pemilihan umum pertama untuk memilih DPR"
+        ],
+        "answer": "A",
+        "explanation": "Hasil **Perjanjian Renville (17 Januari 1948)** yang sangat merugikan wilayah RI memicu mosi tidak percaya dari PNI dan Masyumi sehingga **Kabinet Amir Sjarifuddin jatuh**."
+      },
+      {
+        "pattern": "7 Mei 1949",
+        "question": "Pengembalian mandat pemerintahan dari Ketua PDRI Sjafruddin Prawiranegara kepada Presiden Soekarno di Yogyakarta terjadi sebagai tindak lanjut dari ....",
+        "options": [
+          "A. Perjanjian Linggarjati tahun 1947 tentang wilayah de facto",
+          "B. Perjanjian Roem-Royen pada tanggal 7 Mei 1949",
+          "C. Perjanjian Renville tahun 1948 tentang gencatan senjata",
+          "D. Konferensi Inter-Indonesia di kota Yogyakarta dan Jakarta",
+          "E. Dekrit Presiden tanggal 5 Juli 1959 tentang kembali ke UUD 1945"
+        ],
+        "answer": "B",
+        "explanation": "Berkat **Perjanjian Roem-Royen (7 Mei 1949)**, Soekarno-Hatta kembali ke Yogyakarta pada 6 Juli 1949 dan **Sjafruddin Prawiranegara** mengembalikan mandat PDRI pada **13 Juli 1949**."
+      },
+      {
+        "pattern": "2 Nov – 27 Des 1949",
+        "question": "Bentuk negara serikat (RIS) hasil Konferensi Meja Bundar resmi dibubarkan dan Indonesia kembali menjadi Negara Kesatuan Republik Indonesia pada tanggal ....",
+        "options": [
+          "A. 27 Desember 1949 bertepatan dengan pengakuan kedaulatan",
+          "B. 5 Juli 1959 melalui dekrit pemberlakuan kembali UUD 1945",
+          "C. 17 Agustus 1950 dengan memberlakukan UUDS tahun 1950",
+          "D. 13 Desember 1957 saat diumumkannya Deklarasi Djuanda",
+          "E. 11 Maret 1966 setelah diterbitkannya surat perintah pemulihan"
+        ],
+        "answer": "C",
+        "explanation": "Setelah negara-negara bagian RIS meleburkan diri, **RIS resmi bubar dan kembali ke NKRI pada tanggal 17 Agustus 1950** dengan konstitusi UUDS 1950."
+      },
+      {
+        "pattern": "13 Desember 1957",
+        "question": "Prinsip utama yang dicetuskan oleh Perdana Menteri Djuanda Kartawidjaja pada tanggal 13 Desember 1957 adalah bahwa laut di antara pulau-pulau Indonesia merupakan ....",
+        "options": [
+          "A. perairan bebas internasional yang dapat dilalui kapal asing bebas",
+          "B. zona penyangga bersama antara Indonesia dan negara tetangga",
+          "C. wilayah teritorial selebar tiga mil dari garis pantai pulau",
+          "D. bagian utuh wilayah perairan pedalaman yang menyatukan pulau",
+          "E. kawasan perikanan terbuka bagi seluruh negara anggota PBB"
+        ],
+        "answer": "D",
+        "explanation": "**Deklarasi Djuanda (13 Desember 1957)** menegaskan bahwa laut di antara dan di dalam kepulauan Indonesia merupakan **satu kesatuan wilayah** (asas Negara Kepulauan)."
+      },
+      {
+        "pattern": "5 Juli 1959",
+        "question": "Salah satu isi pokok Dekrit Presiden 5 Juli 1959 selain memberlakukan kembali UUD 1945 adalah ....",
+        "options": [
+          "A. mengangkat pimpinan militer sebagai kepala pemerintahan daerah",
+          "B. menggabungkan seluruh partai politik menjadi tiga peserta pemilu",
+          "C. menetapkan anggaran pendidikan minimal dua puluh persen APBN",
+          "D. menghapus kedudukan Dewan Pertimbangan Agung dari konstitusi",
+          "E. membubarkan Dewan Konstituante yang gagal menyusun UUD baru"
+        ],
+        "answer": "E",
+        "explanation": "Isi **Dekrit Presiden 5 Juli 1959**: (1) **membubarkan Konstituante**, (2) memberlakukan kembali UUD 1945 dan mencabut UUDS 1950, serta (3) membentuk MPRS dan DPAS."
+      },
+      {
+        "pattern": "1961–1966 & 1998",
+        "question": "Peristiwa pengunduran diri Presiden Soeharto yang menandai berakhirnya pemerintahan Orde Baru dan dimulainya era Reformasi terjadi pada tanggal ....",
+        "options": [
+          "A. 21 Mei 1998 di Istana Merdeka yang dilanjutkan B.J. Habibie",
+          "B. 12 Mei 1998 bertepatan dengan peristiwa demonstrasi mahasiswa",
+          "C. 11 Maret 1966 saat penyerahan surat perintah pemulihan keamanan",
+          "D. 19 Oktober 1999 pada pengesahan amandemen pertama UUD 1945",
+          "E. 10 November 1998 dalam sidang istimewa majelis permusyawaratan"
+        ],
+        "answer": "A",
+        "explanation": "Presiden Soeharto mengundurkan diri pada **21 Mei 1998** di Istana Merdeka dan digantikan oleh Wakil Presiden **B.J. Habibie**."
+      }
+    ]
+  },
+  "TIU-V01": {
+    "0": [
+      {
+        "question": "KOMPAS : ARAH = ... : ...",
+        "options": [
+          "A. KILOGRAM : MASSA",
+          "B. BAROMETER : TEKANAN UDARA",
+          "C. KECEPATAN : SPIDOMETER",
+          "D. TERMOMETER : DERAJAT",
+          "E. JAM : DETIK"
+        ],
+        "answer": "B",
+        "explanation": "**Kompas** adalah alat untuk menentukan **arah**, sejajar dengan **barometer** sebagai alat untuk mengukur **tekanan udara** (bukan alat dengan satuan)."
+      },
+      {
+        "question": "VAKSINASI : KEKEBALAN = ... : ...",
+        "options": [
+          "A. PENYAKIT : OBAT",
+          "B. BANJIR : TANGGUL",
+          "C. IRIGASI : KESUBURAN",
+          "D. KEMARAU : KEKERINGAN",
+          "E. DOKTER : KESEHATAN"
+        ],
+        "answer": "C",
+        "explanation": "**Vaksinasi** dilakukan untuk menghasilkan **kekebalan**, sejajar dengan **irigasi** yang dilakukan untuk menghasilkan **kesuburan**."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Alat – Besaran / Fungsi",
+        "question": "HIGROMETER : KELEMBAPAN = ... : ...",
+        "options": [
+          "A. AMPERE : ARUS LISTRIK",
+          "B. BAROMETER : MILIBAR",
+          "C. SUHU : TERMOMETER",
+          "D. SEISMOGRAF : GETARAN GEMPA",
+          "E. ANEMOMETER : KNOT"
+        ],
+        "answer": "D",
+        "explanation": "**Higrometer** adalah alat untuk mengukur **kelembapan**, sejajar dengan **seismograf** sebagai alat untuk mengukur **getaran gempa**."
+      },
+      {
+        "pattern": "Sebab – Akibat Langsung",
+        "question": "GEMPA : KERUNTUHAN = ... : ...",
+        "options": [
+          "A. KEBAKARAN : API",
+          "B. KELELAHAN : ISTIRAHAT",
+          "C. LAPAR : MAKANAN",
+          "D. LUKA : PERBAN",
+          "E. KELALAIAN : KECELAKAAN"
+        ],
+        "answer": "E",
+        "explanation": "**Gempa** secara langsung memicu **keruntuhan**, sejajar dengan **kelalaian** yang secara langsung memicu **kecelakaan**."
+      },
+      {
+        "pattern": "Bagian – Keseluruhan",
+        "question": "KELOPAK : BUNGA = ... : ...",
+        "options": [
+          "A. PASAL : UNDANG-UNDANG",
+          "B. BUKU : RAK",
+          "C. BAJU : LEMARI",
+          "D. MOBIL : GARASI",
+          "E. IKAN : AKUARIUM"
+        ],
+        "answer": "A",
+        "explanation": "**Kelopak** adalah bagian penyusun **bunga**, sejajar dengan **pasal** sebagai bagian penyusun **undang-undang** (bukan wadah penyimpanan)."
+      },
+      {
+        "pattern": "Gradasi / Intensitas",
+        "question": "RINTIK : DERAS = ... : ...",
+        "options": [
+          "A. BESAR : LUAS",
+          "B. CEMAS : PANIK",
+          "C. TINGGI : RENDAH",
+          "D. PANAS : DINGIN",
+          "E. CEPAT : KILAT"
+        ],
+        "answer": "B",
+        "explanation": "**Deras** adalah tingkat intensitas lebih tinggi dari **rintik**, sejajar dengan **panik** sebagai tingkat intensitas lebih tinggi dari **cemas**."
+      },
+      {
+        "pattern": "Sifat Khas – Material",
+        "question": "ELASTIS : KARET = ... : ...",
+        "options": [
+          "A. BESI : KERAS",
+          "B. AIR : CAIR",
+          "C. RAPUH : KAPUR",
+          "D. EMPATI : MANUSIA",
+          "E. PECAH : GELAS"
+        ],
+        "answer": "C",
+        "explanation": "**Elastis** adalah sifat fisik inheren pada **karet**, sejajar dengan **rapuh** sebagai sifat fisik inheren pada **kapur**."
+      },
+      {
+        "pattern": "Pencipta – Bidang Karya",
+        "question": "ARSITEK : BANGUNAN = ... : ...",
+        "options": [
+          "A. KONDUKTOR : ORKESTRA",
+          "B. KURATOR : PAMERAN",
+          "C. KRITIKUS : SASTRA",
+          "D. PEMATUNG : ARCA",
+          "E. EDITOR : NASKAH"
+        ],
+        "answer": "D",
+        "explanation": "**Arsitek** merancang dan menciptakan **bangunan**, sejajar dengan **pematung** yang menciptakan **arca** (bukan penilai atau penyunting)."
+      },
+      {
+        "pattern": "Tindakan – Ancaman Dicegah",
+        "question": "IMUNISASI : WABAH = ... : ...",
+        "options": [
+          "A. EVAKUASI : GEMPA",
+          "B. REHABILITASI : BANJIR",
+          "C. PENYELIDIKAN : KEJAHATAN",
+          "D. PEMADAMAN : KEBAKARAN",
+          "E. REBOISASI : LONGSOR"
+        ],
+        "answer": "E",
+        "explanation": "**Imunisasi** dilakukan untuk mencegah terjadinya **wabah**, sejajar dengan **reboisasi** yang dilakukan untuk mencegah terjadinya **longsor**."
+      },
+      {
+        "pattern": "Proses – Wujud Akhir",
+        "question": "MENYUBLIM : GAS = ... : ...",
+        "options": [
+          "A. MENGEMBUN : CAIR",
+          "B. MENCAIR : ES",
+          "C. MEMBEKU : AIR",
+          "D. MENGUAP : AIR",
+          "E. MENGKRISTAL : UAP"
+        ],
+        "answer": "A",
+        "explanation": "Proses **menyublim** menghasilkan wujud akhir **gas**, sejajar dengan proses **mengembun** yang menghasilkan wujud akhir **cair**."
+      },
+      {
+        "pattern": "Transformasi Berantai",
+        "question": "GANDUM : TEPUNG : ROTI = ... : ... : ...",
+        "options": [
+          "A. PADI : BERAS : MANGKUK",
+          "B. KAPAS : BENANG : KAIN",
+          "C. SUSU : KEJU : KULKAS",
+          "D. BUAH : JUS : GELAS",
+          "E. KOPI : BUBUK : CANGKIR"
+        ],
+        "answer": "B",
+        "explanation": "**Gandum** diolah menjadi **tepung** lalu dibuat menjadi **roti**, sejajar dengan **kapas** yang dipintal menjadi **benang** lalu ditenun menjadi **kain**."
+      },
+      {
+        "pattern": "Morfologi Kesengajaan",
+        "question": "MENYENTUH : TERSENTUH = ... : ...",
+        "options": [
+          "A. MEMUKUL : DIPUKUL",
+          "B. MENULIS : TULISAN",
+          "C. MENDORONG : TERDORONG",
+          "D. MEMBACA : BACAAN",
+          "E. MENJAHIT : DIJAHIT"
+        ],
+        "answer": "C",
+        "explanation": "**Menyentuh** adalah tindakan sengaja (*me-*) dan **tersentuh** terjadi tanpa sengaja (*ter-*), sejajar dengan **mendorong : terdorong**."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Model A: Alat & Transformasi Produk",
+        "question": "Kalimat yang memiliki pola hubungan paling sejajar dengan kalimat: \"Pengrajin menggunakan pahat untuk mengukir kayu menjadi patung.\" adalah ....",
+        "options": [
+          "A. Petani menggunakan cangkul untuk bekerja di sawah setiap pagi",
+          "B. Dokter menggunakan stetoskop untuk memeriksa detak jantung pasien",
+          "C. Sopir menggunakan kemudi untuk mengarahkan bus menuju terminal",
+          "D. Koki menggunakan wajan untuk memasak beras menjadi nasi goreng",
+          "E. Siswa menggunakan penggaris untuk mengukur panjang garis di buku"
+        ],
+        "answer": "D",
+        "explanation": "Pola **[Pelaku] menggunakan [Alat] untuk mengolah [Bahan] menjadi [Produk]** terdapat pada **Koki** menggunakan **wajan** mengolah **beras** menjadi **nasi goreng**."
+      },
+      {
+        "pattern": "Model B: Kondisional Konjungtif",
+        "question": "Pernyataan yang memiliki pola penalaran paling sejajar dengan kalimat: \"Sistem jaringan akan lumpuh apabila server utama rusak dan listrik cadangan padam.\" adalah ....",
+        "options": [
+          "A. Panen padi akan berhasil apabila petani rajin memupuk atau hujan turun",
+          "B. Sistem keamanan tetap aktif apabila kata sandi diganti atau jaringan diputus",
+          "C. Pelayanan publik tetap lancar meskipun pegawai terbatas dan jaringan melambat",
+          "D. Anggaran proyek bertambah apabila harga bahan naik atau jadwal diperpanjang",
+          "E. Panen padi akan gagal apabila hama wereng menyerang dan saluran irigasi kering"
+        ],
+        "answer": "E",
+        "explanation": "Pola **[Dampak Negatif] apabila [Pemicu 1] dan [Pemicu 2]** dengan konjungsi **dan** terpenuhi persis pada opsi **E**."
+      },
+      {
+        "pattern": "Model C: Sekuens Perancang–Eksekutor",
+        "question": "Kalimat yang memiliki kesetaraan pola hubungan paling tepat dengan kalimat: \"Sutradara menyusun naskah adegan menggunakan komputer sebelum aktor memerankan tokoh.\" adalah ....",
+        "options": [
+          "A. Komponis menulis partitur lagu menggunakan piano sebelum musisi memainkan melodi",
+          "B. Musisi memainkan melodi lagu menggunakan gitar setelah penonton memasuki gedung",
+          "C. Penjahit memotong pola kain menggunakan gunting setelah pembeli membayar pesanan",
+          "D. Pelukis mewarnai kanvas putih menggunakan kuas sambil mendengarkan musik klasik",
+          "E. Editor memeriksa naskah buku menggunakan aplikasi setelah penulis mencetak sampul"
+        ],
+        "answer": "A",
+        "explanation": "Pola **[Konseptor] membuat [Rancangan] menggunakan [Alat] sebelum [Eksekutor] menjalankan [Karya]** terpenuhi pada **Komponis ... sebelum musisi ...**."
+      },
+      {
+        "pattern": "Model D: Proporsional Berbalik Nilai",
+        "question": "Kalimat yang memiliki pola hubungan logis sejajar dengan: \"Semakin besar hambatan listrik pada rangkaian, semakin kecil arus listrik yang mengalir untuk tegangan tetap.\" adalah ....",
+        "options": [
+          "A. Semakin rajin siswa berlatih soal, semakin tinggi nilai ujian pada mata pelajaran itu",
+          "B. Semakin berat beban muatan truk, semakin lambat laju kendaraan saat tenaga mesin tetap",
+          "C. Semakin luas lahan pertanian ditanami, semakin banyak hasil panen yang dikumpulkan petani",
+          "D. Semakin lama mesin kendaraan menyala, semakin banyak bahan bakar yang terpakai di jalan",
+          "E. Semakin besar daya lampu terpasang, semakin terang cahaya yang menerangi ruang tamu"
+        ],
+        "answer": "B",
+        "explanation": "Pola proporsional **berbalik nilai** (**semakin besar** $X$, **semakin kecil/lambat** $Y$ dengan $Z$ tetap) hanya terdapat pada opsi **B**."
+      },
+      {
+        "pattern": "Model E: Risiko & Proteksi Pengecualian",
+        "question": "Manakah kalimat yang paling sejajar secara logika dengan pernyataan: \"Bangunan gudang berisiko terbakar jika terjadi korsleting listrik, kecuali alat pemadam otomatis menyemprotkan air.\"",
+        "options": [
+          "A. Tanaman anggrek pasti layu jika cuaca terik sehingga petugas menyiram air",
+          "B. Bangunan gudang aman dari api jika petugas berjaga sehingga korsleting dicegah",
+          "C. Tanaman anggrek berisiko layu jika cuaca sangat terik, kecuali alat penyiram otomatis aktif",
+          "D. Berkas arsip mudah rusak jika ruangan lembap karena alat pengatur suhu dimatikan",
+          "E. Perjalanan kereta tertunda jika rel tergenang banjir meskipun petugas memeriksa jalur"
+        ],
+        "answer": "C",
+        "explanation": "Struktur **[Risiko] jika [Pemicu], kecuali [Mitigasi Otomatis]** dengan operator pengecualian **kecuali** terpenuhi pada opsi **C**."
+      }
+    ],
+    "3": [
+      {
+        "question": "DOKTER BEDAH : SKALPEL = ... : ...",
+        "options": [
+          "A. GURU : SEKOLAH",
+          "B. PETANI : SAWAH",
+          "C. KOKI : DAPUR",
+          "D. PEMATUNG : PAHAT",
+          "E. PELAUT : LAUTAN"
+        ],
+        "answer": "D",
+        "explanation": "Penyaringan tingkat kekhususan menyamakan **profesi khusus : alat khusus** (**dokter bedah : skalpel** sejajar dengan **pematung : pahat**, bukan tempat kerja umum)."
+      },
+      {
+        "question": "PENULIS : BUKU = ... : ...",
+        "options": [
+          "A. PERPUSTAKAAN : BUKU",
+          "B. PEMBACA : NOVEL",
+          "C. PENERBIT : KERTAS",
+          "D. TOKO : MAJALAH",
+          "E. PELUKIS : LUKISAN"
+        ],
+        "answer": "E",
+        "explanation": "**Penulis** menciptakan karya berupa **buku**, sejajar dengan **pelukis** menciptakan karya berupa **lukisan** (bukan tempat menyimpan atau pengguna)."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Filter 1: Arah Vektor Relasi ($A \\to B$)",
+        "question": "BAROMETER : TEKANAN = ... : ...",
+        "options": [
+          "A. TERMOMETER : SUHU",
+          "B. BERAT : TIMBANGAN",
+          "C. JARAK : METERAN",
+          "D. WAKTU : ARLOJI",
+          "E. KECEPATAN : SPIDOMETER"
+        ],
+        "answer": "A",
+        "explanation": "Arah relasi **Alat $\\to$ Besaran yang diukur** (**barometer $\\to$ tekanan**) hanya cocok dengan **termometer $\\to$ suhu**, sedangkan opsi lain terbalik."
+      },
+      {
+        "pattern": "Filter 2: Kelas Kata & Spesifik–Umum",
+        "question": "ADEGAN : SANDIWARA = ... : ...",
+        "options": [
+          "A. PAKAIAN : LEMARI",
+          "B. BAIT : SYAIR",
+          "C. PANJANG : METER",
+          "D. UANG : DOMPET",
+          "E. BERAS : KARUNG"
+        ],
+        "answer": "B",
+        "explanation": "**Adegan** adalah bagian struktural penyusun **sandiwara**, sejajar dengan **bait** sebagai bagian penyusun **syair** (bukan wadah simpan atau satuan)."
+      },
+      {
+        "pattern": "Filter 3: Asosiasi Tematik Semu",
+        "question": "KUAS : PELUKIS = ... : ...",
+        "options": [
+          "A. GURU : PAPAN TULIS",
+          "B. PETANI : CANGKUL",
+          "C. STETOSKOP : DOKTER",
+          "D. PENJAHIT : JARUM",
+          "E. NELAYAN : JARING"
+        ],
+        "answer": "C",
+        "explanation": "Urutan **Alat di kiri $\\to$ Profesi di kanan** (**kuas : pelukis**) hanya terpenuhi oleh **stetoskop : dokter**, sementara opsi lain terbalik."
+      },
+      {
+        "pattern": "Jembatan Pencegahan vs Pemulihan",
+        "question": "HELM : CEDERA KEPALA = ... : ...",
+        "options": [
+          "A. PERBAN : LUKA TERBUKA",
+          "B. OBAT : DEMAM TINGGI",
+          "C. TONGKAT : PATAH TULANG",
+          "D. MASKER : PENULARAN VIRUS",
+          "E. INFUS : DEHIDRASI BERAT"
+        ],
+        "answer": "D",
+        "explanation": "**Helm** dipakai untuk **mencegah** cedera kepala (preventif), sejajar dengan **masker** yang dipakai untuk **mencegah** penularan virus (bukan pemulihan)."
+      },
+      {
+        "pattern": "Jembatan Gradasi & Morfologi",
+        "question": "MENYINGGUNG : TERSINGGUNG = ... : ...",
+        "options": [
+          "A. MEMUKUL : DIPUKUL",
+          "B. MENEGUR : TEGURAN",
+          "C. MENJAHIT : DIJAHIT",
+          "D. MENYAPU : DISAPU",
+          "E. MELUKAI : TERLUKA"
+        ],
+        "answer": "E",
+        "explanation": "Pola morfologi **sengaja (*me-*) : tidak sengaja (*ter-*)** pada **menyinggung : tersinggung** sejajar dengan **melukai : terluka**."
+      },
+      {
+        "pattern": "Analogi Kalimat Sejajar (Operator Logika)",
+        "question": "Pernyataan yang paling sejajar secara logika dengan kalimat: \"Kendaraan dilarang melintas apabila jembatan diperbaiki dan rambu penutup dipasang.\" adalah ....",
+        "options": [
+          "A. Pengunjung dilarang masuk apabila museum dibersihkan dan pintu utama dikunci",
+          "B. Pengunjung boleh masuk apabila museum dibuka atau petugas tiket sudah hadir",
+          "C. Kendaraan tetap melintas meskipun jalan diperbaiki dan rambu peringatan dipasang",
+          "D. Peserta ujian wajib keluar apabila waktu habis atau pengawas memberi tanda",
+          "E. Mahasiswa diizinkan pulang apabila kuliah selesai atau dosen berhalangan hadir"
+        ],
+        "answer": "A",
+        "explanation": "Operator logika **[Subjek] dilarang [Predikat] apabila [Syarat 1] dan [Syarat 2]** terpenuhi secara tepat pada opsi **A**."
+      }
+    ]
   }
 };
