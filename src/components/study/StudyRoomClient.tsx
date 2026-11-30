@@ -125,7 +125,7 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
           className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs"
         >
           <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2">
-            {sec.title}
+            <MathText text={sec.title} />
           </h3>
           <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300 mb-4">
             <MathText text={sec.content} />
@@ -152,7 +152,7 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
           className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs overflow-hidden"
         >
           <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-3">
-            {sec.title}
+            <MathText text={sec.title} />
           </h3>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse text-sm">
@@ -192,7 +192,7 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
           className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs"
         >
           <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
-            {sec.title}
+            <MathText text={sec.title} />
           </h3>
           <div className="relative border-l-2 border-indigo-500 ml-3 space-y-5 pl-6">
             {sec.events.map((ev, eIdx) => (
@@ -221,7 +221,7 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
           className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-xs space-y-4"
         >
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-            {sec.title}
+            <MathText text={sec.title} />
           </h3>
           <div className="rounded-lg bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900 p-4">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-300 mb-1.5">

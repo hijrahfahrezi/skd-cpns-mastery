@@ -3,6 +3,84 @@
 import React from 'react';
 import katex from 'katex';
 
+const MATH_TOKEN_REGEX = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g;
+const RICH_TOKEN_REGEX =
+  /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$|\*\*\*[\s\S]+?\*\*\*|\*\*[\s\S]+?\*\*)/g;
+
+function renderKatexSpan(
+  math: string,
+  displayMode: boolean,
+  key: React.Key
+): React.ReactNode {
+  const html = katex.renderToString(math, {
+    displayMode,
+    throwOnError: false,
+  });
+
+  return (
+    <span
+      key={key}
+      className={displayMode ? 'block my-2 overflow-x-auto' : undefined}
+      dangerouslySetInnerHTML={{ __html: html }}
+    />
+  );
+}
+
+/**
+ * Merender ekspresi LaTeX ($...$ dan $$...$$) untuk teks biasa maupun isi <strong>.
+ */
+function renderMathSegments(text: string): React.ReactNode {
+  const parts = text.split(MATH_TOKEN_REGEX);
+
+  return parts.map((part, index) => {
+    if (part.startsWith('$$') && part.endsWith('$$') && part.length > 4) {
+      return renderKatexSpan(part.slice(2, -2), true, index);
+    }
+    if (part.startsWith('$') && part.endsWith('$') && part.length > 2) {
+      return renderKatexSpan(part.slice(1, -1), false, index);
+    }
+    return <React.Fragment key={index}>{part}</React.Fragment>;
+  });
+}
+
+/**
+ * Mengubah pola **teks** (dan ***teks***) menjadi elemen <strong>
+ * sambil mempertahankan ekspresi LaTeX ($...$ / $$...$$), termasuk rumus di dalam teks tebal.
+ */
+function renderRichMathSegments(text: string): React.ReactNode {
+  const parts = text.split(RICH_TOKEN_REGEX);
+
+  return parts.map((part, index) => {
+    if (part.startsWith('$$') && part.endsWith('$$') && part.length > 4) {
+      return renderKatexSpan(part.slice(2, -2), true, index);
+    }
+    if (part.startsWith('$') && part.endsWith('$') && part.length > 2) {
+      return renderKatexSpan(part.slice(1, -1), false, index);
+    }
+    if (part.startsWith('***') && part.endsWith('***') && part.length > 6) {
+      return (
+        <strong
+          key={index}
+          className="font-bold text-slate-900 dark:text-white"
+        >
+          <em>{renderMathSegments(part.slice(3, -3))}</em>
+        </strong>
+      );
+    }
+    if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
+      return (
+        <strong
+          key={index}
+          className="font-bold text-slate-900 dark:text-white"
+        >
+          {renderMathSegments(part.slice(2, -2))}
+        </strong>
+      );
+    }
+    return <React.Fragment key={index}>{part}</React.Fragment>;
+  });
+}
+
 export function MathText({
   text,
   className = '',
@@ -12,41 +90,5 @@ export function MathText({
 }) {
   if (!text) return null;
 
-  // Pisahkan blok $$...$$ dan inline $...$
-  const parts = text.split(/(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g);
-
-  return (
-    <span className={className}>
-      {parts.map((part, index) => {
-        if (part.startsWith('$$') && part.endsWith('$$')) {
-          const math = part.slice(2, -2);
-          const html = katex.renderToString(math, {
-            displayMode: true,
-            throwOnError: false,
-          });
-          return (
-            <span
-              key={index}
-              className="block my-2 overflow-x-auto"
-              dangerouslySetInnerHTML={{ __html: html }}
-            />
-          );
-        }
-        if (part.startsWith('$') && part.endsWith('$')) {
-          const math = part.slice(1, -1);
-          const html = katex.renderToString(math, {
-            displayMode: false,
-            throwOnError: false,
-          });
-          return (
-            <span
-              key={index}
-              dangerouslySetInnerHTML={{ __html: html }}
-            />
-          );
-        }
-        return <React.Fragment key={index}>{part}</React.Fragment>;
-      })}
-    </span>
-  );
+  return <span className={className}>{renderRichMathSegments(text)}</span>;
 }
