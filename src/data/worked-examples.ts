@@ -10770,5 +10770,958 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Pola **skor 5** pada Anti Radikalisme menuntut sikap **dialogis berbasis nilai persatuan ASN serta pelaporan resmi jika berlanjut** (**B**), bukan sekadar keluar forum seperti jebakan **skor 4** pada opsi **A**."
       }
     ]
+  },
+  "TKP-04": {
+    "0": [
+      {
+        "question": "Instansi Anda beralih menggunakan sistem e-Office untuk seluruh proses disposisi surat masuk, tetapi sebagian pegawai masih mencetak surat fisik karena merasa lebih terbiasa. Sikap Anda adalah ....",
+        "options": [
+          "A. Tetap mencetak surat fisik agar pegawai lain mudah membaca isi disposisi di meja kerja",
+          "B. Menggunakan e-Office untuk tugas pribadi dan membiarkan rekan lain memakai cara lama",
+          "C. Menerapkan e-Office secara konsisten serta memandu rekan mempraktikkan alur disposisinya",
+          "D. Melaporkan pegawai yang masih mencetak surat fisik kepada atasan agar segera ditegur",
+          "E. Menunggu seluruh pegawai beralih ke e-Office terlebih dahulu sebelum meninggalkan kertas"
+        ],
+        "answer": "C",
+        "explanation": "Sesuai prinsip **SPBE** dan nilai **Adaptif BerAKHLAK**, ASN perlu aktif memakai sistem digital lebih dulu sekaligus membimbing rekan kerja beradaptasi (**C**, **skor 5**). Opsi **B** hanya menerapkan untuk diri sendiri tanpa membantu rekan lain."
+      },
+      {
+        "question": "Anda menerima pesan singkat dari nomor tidak dikenal yang mengaku sebagai petugas pusat data instansi dan meminta kode OTP yang baru masuk ke ponsel Anda untuk pembaruan akun. Tindakan Anda adalah ....",
+        "options": [
+          "A. Segera memberikan kode OTP tersebut agar pembaruan sistem akun kerja berjalan lancar",
+          "B. Mengabaikan pesan tersebut lalu menanyakan kebenarannya di grup percakapan umum kantor",
+          "C. Menolak memberikan kode OTP, memblokir pengirim, dan melapor ke tim keamanan TI resmi",
+          "D. Meminta pengirim pesan menyebutkan nama atasan Anda sebelum memberikan kode verifikasi",
+          "E. Mengirimkan tangkapan layar kode OTP kepada rekan kerja untuk memastikan keaslian pesan"
+        ],
+        "answer": "C",
+        "explanation": "Menjaga keamanan digital dan rahasia kredensial berarti **dilarang membagikan kode OTP kepada siapa pun** tanpa tawar-menawar. Opsi **C** meraih **skor 5** karena melindungi akun sekaligus melaporkan potensi serangan siber ke saluran TI resmi."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Rekan senior kesulitan beradaptasi dengan aplikasi kerja baru",
+        "question": "Seorang pegawai senior di seksi Anda terlihat bingung memasukkan data indikator kinerja ke aplikasi pelaporan baru yang memiliki banyak menu validasi berlapis. Sikap Anda adalah ....",
+        "options": [
+          "A. Membantu menginputkan seluruh data pekerjaannya agar target waktu unit tidak terhambat",
+          "B. Membuatkan panduan singkat bergambar dan mendampinginya praktik input hingga mahir",
+          "C. Menyarankannya meminta bantuan petugas teknologi informasi setiap kali hendak melapor",
+          "D. Memintanya membaca buku manual aplikasi yang sudah dibagikan di grup percakapan kantor",
+          "E. Mengusulkan pengecualian pelaporan manual khusus bagi pegawai senior di seksi Anda"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** mendapat **skor 5** karena menyusun panduan visual langkah demi langkah dan **mendampingi praktik langsung hingga pegawai senior mandiri**. Opsi **A** adalah pengecoh **skor 4** karena mengambil alih pekerjaan tanpa membangun kemandirian."
+      },
+      {
+        "pattern": "Atasan/rekan meminta kata sandi akun atau PIN TTE karena sedang sibuk",
+        "question": "Rekan satu tim yang sedang mengikuti rapat luar kota meminta kata sandi akun sistem pengadaan milik Anda agar ia dapat mengunggah dokumen penawaran sebelum batas waktu ditutup. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak memberikan kata sandi secara tegas karena melanggar aturan keamanan sistem",
+          "B. Memberikan kata sandi sementara dan langsung menggantinya setelah dokumen terunggah",
+          "C. Menolak berbagi sandi secara santun lalu meminta ia mengirim berkas agar Anda unggah resmi",
+          "D. Menyarankannya memakai akun milik staf tata usaha lain yang sedang berada di ruangan",
+          "E. Meminta izin tertulis dari kepala bagian sebelum membagikan kata sandi akun kerja Anda"
+        ],
+        "answer": "C",
+        "explanation": "Opsi **C** meraih **skor 5** karena menolak berbagi kredensial secara santun demi menjaga jejak audit sistem sekaligus **menawarkan solusi legal** agar berkas tetap terunggah tepat waktu. Opsi **A** adalah pengecoh **skor 4** karena menolak tanpa jalan keluar."
+      },
+      {
+        "pattern": "Aplikasi baru mengalami bug/lambat saat peluncuran perdana",
+        "question": "Aplikasi pencatatan kunjungan tamu dan layanan publik versi terbaru mengalami gangguan tampilan tombol simpan saat digunakan pada hari pertama uji coba di meja depan. Tindakan Anda adalah ....",
+        "options": [
+          "A. Melaporkan gangguan kepada tim TI dan meminta pemohon bersabar menunggu perbaikan sistem",
+          "B. Menghentikan seluruh pencatatan kunjungan tamu hingga aplikasi diperbarui oleh pengembang",
+          "C. Mengambil tangkapan layar galat untuk laporan tim TI sambil mencatat data di buku cadangan",
+          "D. Mengeluhkan kesiapan aplikasi baru tersebut di hadapan para tamu yang sedang mengantre",
+          "E. Mencoba menginstal ulang aplikasi secara mandiri tanpa berkoordinasi dengan pengelola TI"
+        ],
+        "answer": "C",
+        "explanation": "Opsi **C** memperoleh **skor 5** karena mendokumentasikan galat secara rinci bagi tim TI sekaligus **menyiapkan pencatatan cadangan agar layanan tidak macet**. Opsi **A** adalah pengecoh **skor 4** karena melapor tetapi membiarkan layanan berhenti."
+      },
+      {
+        "pattern": "Ditemukan dokumen berisi data pribadi warga terbuka untuk umum di tautan cloud",
+        "question": "Anda mendapati tautan folder cloud laporan kegiatan yang dibagikan ke mitra eksternal ternyata masih memuat subfile berisi nomor rekening dan alamat pribadi penerima bantuan. Sikap Anda adalah ....",
+        "options": [
+          "A. Langsung mengubah pengaturan tautan menjadi privat agar tidak dapat diakses pihak luar",
+          "B. Membatasi akses tautan, memeriksa riwayat unduhan, melapor ke TI, dan menata izin folder",
+          "C. Menghapus subfile data pribadi tersebut secara diam-diam tanpa memberitahu anggota tim",
+          "D. Menghubungi mitra eksternal agar berjanji tidak membuka subfile data pribadi di folder itu",
+          "E. Membiarkan tautan tersebut aktif karena mitra eksternal dianggap sudah terikat kerahasiaan"
+        ],
+        "answer": "B",
+        "explanation": "Sesuai **UU No. 27 Tahun 2022 (UU PDP)**, insiden keterbukaan data pribadi wajib ditangani menyeluruh: **batasi akses, audit riwayat akses, lapor pengelola TI/atasan, dan perbaiki tata kelola** (**B**, **skor 5**). Opsi **A** adalah pengecoh **skor 4**."
+      },
+      {
+        "pattern": "Pekerjaan rekap data berulang menyita waktu dan rawan salah hitung",
+        "question": "Setiap akhir pekan Anda harus menggabungkan laporan kehadiran dan capaian kerja dari lima belas subtim secara manual yang memakan waktu lama dan kerap salah jumlah. Inisiatif Anda adalah ....",
+        "options": [
+          "A. Menggunakan rumus spreadsheet otomatis untuk mempercepat perhitungan laporan milik pribadi",
+          "B. Merancang templat rekap otomatis tervalidasi lalu melatih koordinator subtim memakainya",
+          "C. Meminta tambahan staf administrasi baru untuk membantu menyalin data laporan setiap pekan",
+          "D. Mengusulkan pengurangan frekuensi pelaporan menjadi satu bulan sekali agar tidak melelahkan",
+          "E. Mengerjakan rekapitulasi manual lebih awal di luar jam kantor agar terhindar dari salah hitung"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** meraih **skor 5** karena **merancang otomasi sederhana yang teruji akurasinya lalu berbagi dan melatih rekan tim** agar seluruh unit bekerja lebih efisien. Opsi **A** adalah pengecoh **skor 4** karena hanya dipakai untuk diri sendiri."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Penerapan Sistem & Aplikasi Baru",
+        "question": "Instansi Anda meluncurkan fitur analitik baru pada aplikasi manajemen aset untuk memantau kondisi barang inventaris secara langsung dari ponsel pegawai. Sikap Anda adalah ....",
+        "options": [
+          "A. Menggunakan fitur dasar pencatatan barang saja sebatas memenuhi kewajiban rutin bulanan",
+          "B. Mempelajari seluruh fitur analitik, memberi masukan perbaikan, dan memandu rekan sekantor",
+          "C. Tetap memakai buku inventaris cetak karena pencatatan digital dinilai rawan hilang sinyal",
+          "D. Menunggu pelatihan resmi dari pusat sebelum mencoba memasang aplikasi tersebut di ponsel",
+          "E. Mengeluhkan pembaruan fitur yang dianggap menambah beban kerja administrasi pegawai"
+        ],
+        "answer": "B",
+        "explanation": "Sikap **skor 5** pada dimensi **Penerapan Sistem & Aplikasi Baru** adalah **cepat mempelajari inovasi sistem, memberi umpan balik konstruktif, dan membimbing rekan lain** (**B**)."
+      },
+      {
+        "pattern": "Keamanan Data, Perangkat & AI",
+        "question": "Saat menyusun ringkasan hasil pemeriksaan kesehatan berkala pegawai untuk laporan internal, seorang rekan berniat mengunggah file mentah tersebut ke situs AI gratis agar cepat dirangkum. Sikap Anda adalah ....",
+        "options": [
+          "A. Menyetujui ide tersebut asalkan nama lengkap pegawai dihapus sebagian sebelum diunggah",
+          "B. Mencegah pengunggahan data sensitif ke AI publik dan menyusun ringkasan secara aman",
+          "C. Menggunakan perangkat lunak pembuat ringkasan bajakan yang terpasang di laptop pribadi",
+          "D. Mengunggah file tersebut melalui akun email pribadi agar tidak terlacak jaringan kantor",
+          "E. Membiarkan rekan mengunggah file tersebut karena situs AI menjanjikan privasi pengguna"
+        ],
+        "answer": "B",
+        "explanation": "Data kesehatan merupakan **Data Pribadi Spesifik** yang dilarang keras diunggah ke layanan AI publik gratis. Opsi **B** meraih **skor 5** karena menjaga kerahasiaan data dan memilih pengolahan aman sesuai aturan."
+      },
+      {
+        "pattern": "Kolaborasi & Komunikasi Daring",
+        "question": "Tim lintas bidang Anda kerap kesulitan menemukan versi terbaru draf pedoman kerja di folder bersama karena setiap anggota menyimpan file dengan nama acak tanpa catatan perubahan. Tindakan Anda adalah ....",
+        "options": [
+          "A. Menyimpan salinan draf terbaru di komputer pribadi agar tidak tertukar dengan file rekan lain",
+          "B. Menyusun aturan penamaan berkas, menata folder bersama, dan mengajak tim disiplin mencatat",
+          "C. Mengirimkan draf revisi melalui pesan pribadi ke ketua tim tanpa mengunggahnya ke folder",
+          "D. Menghapus file lama milik rekan kerja di folder bersama tanpa konfirmasi agar terlihat rapi",
+          "E. Menunggu rapat tatap muka mingguan untuk mencocokkan versi dokumen satu per satu"
+        ],
+        "answer": "B",
+        "explanation": "Pada dimensi **Kolaborasi & Komunikasi Daring**, opsi **B** mendapat **skor 5** karena **menata repositori bersama secara rapi dan membangun disiplin penamaan berkas tim**."
+      },
+      {
+        "pattern": "Pendampingan Kesenjangan Digital",
+        "question": "Di loket pendaftaran layanan mandiri berbasis layar sentuh, seorang warga dari desa terpencil tampak ragu menyentuh layar karena takut salah menekan tombol dan merusak data pengajuannya. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengambil alih layar dan menekan seluruh tombol pengisian agar antrean cepat berkurang",
+          "B. Mendampinginya dengan ramah, menjelaskan fungsi tiap tombol, dan memandunya mengisi mandiri",
+          "C. Memintanya bergeser ke samping untuk mengamati cara pemohon lain mengoperasikan layar",
+          "D. Menyarankannya pulang dan meminta bantuan anak muda di desanya untuk mendaftar daring",
+          "E. Tersenyum maklum sambil menyuruhnya membaca petunjuk penggunaan yang tertempel di mesin"
+        ],
+        "answer": "B",
+        "explanation": "Dimensi **Pendampingan Kesenjangan Digital** pada **skor 5** mengutamakan **empati dan bimbingan bertahap untuk membangun kemandirian pengguna** (**B**), bukan mengambil alih terus-menerus atau menyuruh baca sendiri."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "UU No. 20 Tahun 2023 (UU ASN)",
+        "question": "Dalam program pelatihan transformasi digital instansi, muncul usulan agar kuota sertifikasi kompetensi TI diprioritaskan hanya bagi pegawai berstatus PNS dibandingkan pegawai PPPK. Sikap Anda adalah ....",
+        "options": [
+          "A. Mendukung usulan tersebut karena pegawai PNS memiliki masa kerja lebih panjang di instansi",
+          "B. Mengusulkan akses pengembangan kompetensi digital yang setara bagi PNS maupun PPPK",
+          "C. Memberikan materi pelatihan dasar saja kepada PPPK dan materi lanjutan khusus bagi PNS",
+          "D. Menyerahkan pembagian kuota sertifikasi sepenuhnya kepada panitia tanpa memberi masukan",
+          "E. Mengusulkan penundaan pelatihan digital hingga seluruh pegawai memiliki status kepegawaian sama"
+        ],
+        "answer": "B",
+        "explanation": "Sesuai **UU No. 20 Tahun 2023**, PNS dan PPPK memiliki kesetaraan hak pengembangan kompetensi berbasis **Sistem Merit** dalam organisasi pembelajar (*learning organization*) (**B**, **skor 5**)."
+      },
+      {
+        "pattern": "Core Values ASN **BerAKHLAK**",
+        "question": "Unit Anda diminta meningkatkan keterbukaan informasi anggaran kegiatan melalui portal publik instansi agar masyarakat dapat memantau realisasi program secara akuntabel. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengunggah ringkasan data yang akurat, mudah dipahami warga, dan diperbarui tepat waktu",
+          "B. Mengunggah dokumen mentah berformat rumit agar masyarakat tidak banyak mengajukan tanya",
+          "C. Menunda pembaruan data portal hingga akhir tahun anggaran agar angka tidak sering berubah",
+          "D. Menampilkan capaian kegiatan yang berhasil saja untuk menjaga citra positif unit kerja",
+          "E. Menunggu instruksi berulang dari pimpinan sebelum memperbarui informasi pada portal publik"
+        ],
+        "answer": "A",
+        "explanation": "Opsi **A** mencerminkan nilai **Akuntabel, Adaptif, dan Berorientasi Pelayanan** dalam **BerAKHLAK** dengan menyajikan informasi publik yang jujur, transparan, dan mudah diakses masyarakat (**skor 5**)."
+      },
+      {
+        "pattern": "UU No. 25 Tahun 2009 (Pelayanan Publik)",
+        "question": "Sistem pendaftaran layanan daring instansi Anda belum menyediakan panduan suara maupun kontras warna tinggi sehingga menyulitkan pemohon penyandang disabilitas penglihatan. Tindakan Anda adalah ....",
+        "options": [
+          "A. Mengusulkan penambahan fitur aksesibilitas ramah difabel dan menyediakan pendampingan khusus",
+          "B. Meminta pemohon disabilitas selalu datang langsung ke kantor tanpa perlu memakai aplikasi",
+          "C. Menjelaskan bahwa tampilan aplikasi sudah mengikuti standar umum bagi seluruh masyarakat",
+          "D. Menyarankan pemohon meminta bantuan kerabat setiap kali mengakses portal layanan daring",
+          "E. Mengabaikan keluhan tersebut karena jumlah pengguna disabilitas dinilai masih sangat sedikit"
+        ],
+        "answer": "A",
+        "explanation": "Sesuai asas **fasilitas dan perlakuan khusus bagi kelompok rentan** dalam **UU No. 25 Tahun 2009**, layanan digital maupun tatap muka wajib ramah difabel dan didukung pendampingan aktif (**A**, **skor 5**)."
+      },
+      {
+        "pattern": "UU No. 27 Tahun 2022 (Pelindungan Data Pribadi / PDP)",
+        "question": "Tim pengembang aplikasi layanan masyarakat meminta sampel data asli penduduk termasuk nomor induk kependudukan dan data biometrik untuk menguji fitur pencarian sistem baru. Sikap Anda adalah ....",
+        "options": [
+          "A. Memberikan salinan data asli penduduk setelah meminta tim pengembang menjaga kerahasiaannya",
+          "B. Menolak pemberian data asli dan menyiapkan data tiruan anonim untuk keperluan pengujian sistem",
+          "C. Mengirimkan data penduduk dari satu kecamatan saja agar risiko kebocoran data lebih kecil",
+          "D. Meminta tim pengembang menguji sistem langsung pada database utama yang sedang beroperasi",
+          "E. Menyerahkan data penduduk tanpa nomor telepon agar pengujian aplikasi tetap berjalan cepat"
+        ],
+        "answer": "B",
+        "explanation": "Sesuai prinsip **minimalisasi dan kerahasiaan data** dalam **UU No. 27 Tahun 2022 (UU PDP)**, pengujian sistem tidak boleh memakai data pribadi asli warga tanpa dasar sah, melainkan wajib memakai **data tiruan anonim** (**B**, **skor 5**)."
+      },
+      {
+        "pattern": "PP No. 94 Tahun 2021 (Disiplin PNS)",
+        "question": "Saat menjalani tugas kerja jarak jauh resmi, aplikasi presensi berbasis lokasi ponsel Anda mengalami gangguan sinyal sehingga titik koordinat tidak terbaca tepat waktu. Tindakan Anda adalah ....",
+        "options": [
+          "A. Menggunakan aplikasi pengubah lokasi palsu agar presensi tercatat tepat berada di titik tugas",
+          "B. Melapor segera ke atasan dan admin kepegawaian disertai bukti foto kegiatan serta kendala sinyal",
+          "C. Membiarkan presensi kosong hari itu dan baru melapor pada akhir bulan saat rekap tunjangan",
+          "D. Meminta rekan di kantor masuk ke akun presensi Anda untuk melakukan rekam kehadiran",
+          "E. Menghentikan pekerjaan harian hingga gangguan sinyal pada aplikasi presensi kembali normal"
+        ],
+        "answer": "B",
+        "explanation": "Berdasarkan **PP No. 94 Tahun 2021**, kejujuran disiplin kehadiran wajib dijaga tanpa memanipulasi sistem. Opsi **B** meraih **skor 5** karena melapor transparan disertai bukti sah kepada atasan dan admin kepegawaian."
+      },
+      {
+        "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
+        "question": "Anda melihat seorang rekan pegawai membagikan tautan video ceramah yang merendahkan dasar negara Pancasila melalui fitur status media sosial pribadinya yang terhubung dengan banyak rekan kantor. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengajaknya berdiskusi santun untuk mengingatkan aturan netralitas serta melapor ke jalur resmi",
+          "B. Menyebarkan tangkapan layar statusnya ke grup publik warga untuk memberi sanksi sosial",
+          "C. Membiarkan unggahan tersebut karena fitur status media sosial dianggap ruang pribadi pegawai",
+          "D. Menyerang kolom balasannya dengan komentar pedas agar ia malu di hadapan rekan kantor",
+          "E. Memutus pertemanan media sosial dengannya tanpa memberikan pengingat atau laporan resmi"
+        ],
+        "answer": "A",
+        "explanation": "Sesuai **SKB 11 Kementerian/Lembaga**, ASN dilarang menyebarkan konten anti-Pancasila di media sosial. Opsi **A** mendapat **skor 5** karena menggabungkan **edukasi persuasif secara santun dan pelaporan berjenjang ke jalur resmi**."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "1. Pelayanan Publik (`TKP-01`)",
+        "question": "Seorang pemohon mengeluh karena bukti pendaftaran daringnya tidak muncul di loket verifikasi akibat salah memilih kode jenis layanan saat mengisi formulir di rumah. Sikap Anda adalah ....",
+        "options": [
+          "A. Meminta maaf lalu menyuruhnya keluar antrean untuk mendaftar ulang sendiri lewat ponsel",
+          "B. Membantu memperbaiki pilihan kode layanannya di sistem loket dan memproses berkasnya tuntas",
+          "C. Menjelaskan bahwa kesalahan pemilihan kode sepenuhnya menjadi tanggung jawab pemohon",
+          "D. Mengarahkannya ke bagian pengaduan teknologi informasi agar dibuatkan laporan gangguan",
+          "E. Memintanya datang kembali keesokan hari dengan membawa bukti pendaftaran yang baru"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **langsung membantu memberi solusi konkret sesuai SOP hingga tuntas** (**B**), bukan sekadar meminta maaf dan menyuruh warga mengulang sendiri (jebakan **skor 4** pada opsi **A**)."
+      },
+      {
+        "pattern": "2. Jejaring Kerja (`TKP-02`)",
+        "question": "Bagian perencanaan dan bagian keuangan menggunakan aplikasi penganggaran yang belum terhubung otomatis sehingga sering terjadi perbedaan rincian angka kegiatan lintas bidang. Tindakan Anda adalah ....",
+        "options": [
+          "A. Menginisiasi pertemuan teknis kedua bagian untuk menyepakati jadwal sinkronisasi data rutin",
+          "B. Menghindari perdebatan dengan menyusun catatan angka versi unit Anda sendiri secara terpisah",
+          "C. Menunggu bagian teknologi informasi membangun jembatan otomatis sebelum mencocokkan angka",
+          "D. Menyalahkan bagian lain setiap kali ditemukan selisih angka dalam rapat evaluasi anggaran",
+          "E. Meminta staf junior menyalin ulang seluruh angka secara manual tanpa koordinasi antarbagian"
+        ],
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Jejaring Kerja adalah **membuka komunikasi aktif lintas unit dan menyelaraskan alur kerja bersama** (**A**) agar target organisasi tercapai."
+      },
+      {
+        "pattern": "3. Sosial Budaya (`TKP-03`)",
+        "question": "Saat memandu sosialisasi aplikasi layanan warga di kecamatan yang mayoritas penduduknya fasih berbahasa daerah, beberapa warga lansia kesulitan memahami istilah menu berbahasa Inggris di aplikasi. Sikap Anda adalah ....",
+        "options": [
+          "A. Menerjemahkan fungsi tiap menu ke bahasa lokal sederhana sambil memandu warga berlatih",
+          "B. Menyampaikan materi sesuai bahasa buku panduan resmi tanpa menyesuaikan istilah teknisnya",
+          "C. Meminta warga lansia membawa pendamping muda agar tidak memperlambat jalannya sosialisasi",
+          "D. Menghormati warga dengan membagikan brosur cetak saja tanpa mempraktikkan aplikasinya",
+          "E. Mengarahkan warga lansia menghafal istilah bahasa Inggris pada layar agar terbiasa"
+        ],
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Sosial Budaya adalah **beradaptasi aktif dengan bahasa lokal secara empatik** untuk menjembatani kesenjangan pemahaman warga (**A**)."
+      },
+      {
+        "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
+        "question": "Instansi Anda mewajibkan pencadangan otomatis dokumen kerja ke server cloud kantor setiap akhir minggu, namun beberapa rekan belum memahami cara mengatur sinkronisasi foldernya. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengatur sinkronisasi untuk komputer pribadi dan menyuruh rekan membaca panduan sendiri",
+          "B. Mendemonstrasikan langkah pengaturan sinkronisasi dan mengecek hasilnya di komputer rekan",
+          "C. Meminta tim TI mendatangi meja setiap pegawai setiap hari Jumat untuk mencadangkan berkas",
+          "D. Mengumpulkan flashdisk seluruh pegawai setiap pekan untuk Anda salinkan ke cloud kantor",
+          "E. Membiarkan rekan menyimpan berkas di komputer masing-masing selama tidak terjadi kerusakan"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **mengadopsi sistem digital sekaligus membimbing rekan hingga mampu mandiri** (**B**), bukan menyuruh baca panduan sendiri (jebakan **skor 4** pada opsi **A**)."
+      },
+      {
+        "pattern": "5. Profesionalisme (`TKP-05`)",
+        "question": "Ketika Anda tengah mengejar batas waktu pengunggahan laporan realisasi fisik triwulanan ke sistem pusat, seorang rekan meminta bantuan Anda mendesain poster ucapan hari besar kantor. Sikap Anda adalah ....",
+        "options": [
+          "A. Menghentikan sementara pengunggahan laporan triwulanan untuk membantu mendesain poster",
+          "B. Menuntaskan pengunggahan laporan triwulanan sesuai tenggat dulu baru membantu desain poster",
+          "C. Mengeluhkan padatnya jadwal pengunggahan laporan kepada rekan sebelum mulai mengerjakannya",
+          "D. Menolak membantu desain poster meskipun laporan triwulanan sudah selesai diunggah lebih awal",
+          "E. Mengerjakan desain poster bersamaan dengan pengunggahan laporan agar keduanya cepat selesai"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama dan menyusun skala prioritas kerja** (**B**), baru membantu tugas tambahan yang tidak mendesak."
+      },
+      {
+        "pattern": "6. Anti Radikalisme (`TKP-06`)",
+        "question": "Di kolom komentar akun media sosial resmi instansi Anda muncul akun anonim yang menyebarkan narasi hasutan kebencian antargolongan dan mengajak memboikot layanan pemerintah. Tindakan Anda sebagai admin adalah ....",
+        "options": [
+          "A. Menyembunyikan komentar hasutan, menyimpan tangkapan layar bukti, dan melapor ke pimpinan",
+          "B. Langsung menghapus komentar tersebut tanpa menyimpan bukti maupun melaporkannya ke atasan",
+          "C. Membalas komentar akun anonim tersebut dengan kalimat emosional agar ia berhenti menghasut",
+          "D. Menutup seluruh kolom komentar media sosial instansi secara permanen agar tidak ada keributan",
+          "E. Membiarkan komentar hasutan tersebut terbuka agar warganet lain ikut membantahnya sendiri"
+        ],
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **mengamankan bukti digital, mencegah penyebaran provokasi, dan melapor berjenjang lewat jalur resmi** (**A**), bukan sekadar menghapus tanpa laporan (jebakan **skor 4** pada opsi **B**)."
+      }
+    ]
+  },
+  "TKP-05": {
+    "0": [
+      {
+        "question": "Anda ditunjuk menjadi anggota tim penilai proposal bantuan usaha mikro dan mendapati salah satu proposal yang masuk merupakan milik sahabat dekat Anda yang usahanya belum memenuhi syarat izin operasional. Sikap Anda adalah ....",
+        "options": [
+          "A. Tetap menilai proposal sahabat secara objektif sesuai pedoman tanpa memberitahu anggota tim",
+          "B. Melaporkan benturan kepentingan kepada ketua tim dan menarik diri dari penilaian berkas itu",
+          "C. Membantu meloloskan proposal sahabat pada tahap awal agar ia bisa melengkapi izin menyusul",
+          "D. Meminta anggota tim lain meloloskan proposal sahabat dengan jaminan usahanya layak dibantu",
+          "E. Menolak seluruh proposal dari wilayah usaha sahabat agar Anda terhindar dari tuduhan memihak"
+        ],
+        "answer": "B",
+        "explanation": "Untuk menjaga **integritas dan objektivitas keputusan**, ASN wajib **melaporkan benturan kepentingan secara terbuka dan menarik diri dari proses penilaian** pihak yang memiliki kedekatan pribadi (**B**, **skor 5**)."
+      },
+      {
+        "question": "Menjelang akhir triwulan, dua anggota tim Anda jatuh sakit secara bersamaan sehingga beban verifikasi puluhan dokumen pertanggungjawaban kegiatan harus diselesaikan dalam waktu tiga hari kerja. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengerjakan dokumen sesuai porsi awal saja agar kualitas pemeriksaan tetap terjaga baik",
+          "B. Menyusun skala prioritas, berkoordinasi membagi ulang beban kerja, dan menuntaskannya tepat waktu",
+          "C. Mengajukan permohonan penundaan batas waktu pelaporan triwulan hingga rekan sembuh bekerja",
+          "D. Mempercepat pemeriksaan dokumen dengan melewati tahap pengecekan bukti lampiran kecil",
+          "E. Mengeluhkan kekurangan personel tim kepada pimpinan sebelum mulai memeriksa dokumen tersisa"
+        ],
+        "answer": "B",
+        "explanation": "Profesionalisme menuntut ASN tetap **menyelesaikan tugas utama tepat waktu tanpa mengorbankan ketelitian SOP** melalui perencanaan prioritas dan koordinasi tim (**B**, **skor 5**)."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Tugas mendadak berbenturan dengan acara pribadi di luar jam kerja",
+        "question": "Lima belas menit menjelang jam pulang, pimpinan meminta Anda menyiapkan ringkasan data capaian program untuk bahan rapat koordinasi mendadak pukul 07.00 WIB esok hari, bertepatan dengan jadwal makan malam keluarga Anda. Sikap Anda adalah ....",
+        "options": [
+          "A. Meminta izin menunda pengerjaan ringkasan hingga esok pagi agar dapat hadir makan malam tepat waktu",
+          "B. Menuntaskan ringkasan data secara teliti terlebih dahulu dan mengabari keluarga jika hadir terlambat",
+          "C. Menyusun ringkasan data secara cepat seadanya agar tetap bisa berangkat ke acara makan malam",
+          "D. Menyerahkan tugas penyusunan ringkasan data tersebut kepada rekan staf baru yang masih lajang",
+          "E. Menyampaikan kepada pimpinan bahwa tugas mendadak di luar jam kerja mengganggu waktu keluarga"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** meraih **skor 5** karena **mendahulukan kewajiban dinas hingga tuntas berkualitas** sembari menjaga komunikasi santun dengan keluarga. Opsi **A** adalah pengecoh **skor 4** karena menunda tugas kritis esok pagi."
+      },
+      {
+        "pattern": "Mitra/pemohon memberikan bingkisan atau uang tanda terima kasih setelah layanan selesai",
+        "question": "Seorang perwakilan kontraktor mengirimkan bingkisan makanan mahal melalui kurir ke meja kerja Anda setelah proses pencairan termin proyek selesai diverifikasi sesuai prosedur. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengembalikan bingkisan tersebut secara langsung tanpa memberikan penjelasan aturan kepada pengirim",
+          "B. Menolak dan mengembalikan bingkisan secara santun dengan menjelaskan aturan larangan gratifikasi",
+          "C. Membagikan bingkisan makanan tersebut kepada seluruh pegawai ruangan agar tidak mubazir",
+          "D. Menyimpan bingkisan tersebut di ruang rapat untuk hidangan tamu kantor pada keesokan hari",
+          "E. Menerima bingkisan tersebut karena proses pencairan termin sudah selesai dan tidak memengaruhi putusan"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** memperoleh **skor 5** karena **menolak gratifikasi secara sopan disertai edukasi aturan integritas** kepada mitra. Opsi **A** merupakan pengecoh **skor 4** karena menolak tanpa penjelasan edukatif."
+      },
+      {
+        "pattern": "Menemukan kekeliruan data pada laporan yang sudah telanjur dikirim ke pimpinan",
+        "question": "Setelah mengunggah laporan rekapitulasi realisasi anggaran ke portal pimpinan, Anda menyadari terdapat dua transaksi yang tercatat ganda sehingga selisih sebesar lima juta rupiah. Tindakan Anda adalah ....",
+        "options": [
+          "A. Langsung mengganti file laporan di portal secara diam-diam tanpa memberitahu pimpinan unit",
+          "B. Segera melapor secara jujur kepada atasan, mengirim revisi tervalidasi, dan memperbaiki dampaknya",
+          "C. Menunggu hingga rapat evaluasi bulanan untuk menjelaskan kekeliruan pencatatan ganda tersebut",
+          "D. Menyalahkan staf penginput bukti transaksi apabila pimpinan menanyakan selisih angka laporan",
+          "E. Membiarkan angka tersebut karena selisihnya dianggap kecil dibandingkan total pagu anggaran"
+        ],
+        "answer": "B",
+        "explanation": "Integritas menuntut keberanian **mengakui kesalahan secara jujur, segera mengirim revisi valid, dan mengoreksi dampaknya** (**B**, **skor 5**). Opsi **A** adalah pengecoh **skor 4** karena memperbaiki tanpa transparansi."
+      },
+      {
+        "pattern": "Atasan atau kerabat meminta meloloskan berkas yang tidak memenuhi syarat administratif",
+        "question": "Seorang pejabat struktural dari bidang lain meminta Anda meloloskan berkas pengajuan tunjangan kinerja kenalannya yang belum melampirkan bukti kehadiran sah bulan berjalan. Sikap Anda adalah ....",
+        "options": [
+          "A. Menyampaikan berkas belum dapat diproses dan menyarankannya berkonsultasi ke pimpinan Anda",
+          "B. Menolak secara santun dengan menunjukkan dasar aturan serta memandu cara melengkapi buktinya",
+          "C. Meloloskan berkas tersebut sementara waktu dengan syarat bukti kehadiran diserahkan bulan depan",
+          "D. Menolak permintaan tersebut dengan nada keras agar pejabat itu tidak lagi mengintervensi tugas",
+          "E. Meminta rekan verifikator lain memproses berkas tersebut agar bukan Anda yang menandatangani"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** meraih **skor 5** karena **menolak intervensi secara santun berbasis regulasi sekaligus memberi panduan kelengkapan sah**. Opsi **A** adalah pengecoh **skor 4** karena kurang memberi solusi prosedural."
+      },
+      {
+        "pattern": "Mendapat penugasan di bidang baru yang belum pernah ditangani dengan tenggat ketat",
+        "question": "Anda ditugaskan menyusun draf naskah kerja sama lintas kementerian dalam waktu empat hari kerja, padahal selama ini Anda bertugas di bagian pengelolaan barang milik negara. Sikap Anda adalah ....",
+        "options": [
+          "A. Menerima penugasan tersebut dan berupaya mengerjakannya semampu pengetahuan yang dimiliki",
+          "B. Mempelajari regulasi tata naskah, berdiskusi dengan bagian hukum, dan menyusunnya tepat waktu",
+          "C. Mengajukan keberatan kepada pimpinan agar tugas tersebut dialihkan ke bagian hukum saja",
+          "D. Menyalin langsung contoh naskah kerja sama tahun lalu tanpa menyesuaikan isi ketentuannya",
+          "E. Meminta perpanjangan tenggat waktu selama dua minggu sebelum mulai menyusun kerangka naskah"
+        ],
+        "answer": "B",
+        "explanation": "Nilai **Kompeten** dan **Profesional** diwujudkan dengan **proaktif memetakan regulasi, berkonsultasi dengan ahli internal, dan menuntaskan tugas tepat waktu** (**B**, **skor 5**). Opsi **A** adalah pengecoh **skor 4**."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Skor 5",
+        "question": "Dalam pemeriksaan bukti pertanggungjawaban perjalanan dinas, Anda menemukan kuitansi penginapan rekan satu tim yang nominalnya lebih tinggi daripada tarif riil yang tertera di sistem pemesanan. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak pengesahan kuitansi secara santun sesuai aturan dan meminta bukti transaksi yang sah",
+          "B. Mengesahkan kuitansi tersebut karena selisih nominalnya masih berada di bawah batas maksimal",
+          "C. Mengembalikan berkas tanpa penjelasan agar rekan tersebut menyadari sendiri kekeliruannya",
+          "D. Menunggu arahan dari bendahara pengeluaran sebelum memutuskan keabsahan kuitansi tersebut",
+          "E. Memotong langsung selisih dana pada kuitansi tanpa memberitahu rekan yang bersangkutan"
+        ],
+        "answer": "A",
+        "explanation": "Indikator **skor 5** adalah **berani menegakkan aturan secara santun, jujur, dan proaktif memberikan solusi legal** (**A**)."
+      },
+      {
+        "pattern": "Skor 4",
+        "question": "Seorang pemohon izin mendirikan bangunan meminta percepatan penerbitan rekomendasi teknis di luar alur resmi karena jadwal pembangunan proyeknya sudah dimulai minggu ini. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak permintaan percepatan tersebut secara singkat tanpa menjelaskan perkiraan jadwal resmi",
+          "B. Menolak percepatan ilegal secara santun, menjelaskan alur resmi, dan menjadwalkan pemeriksaan",
+          "C. Membantu mempercepat penerbitan rekomendasi agar pembangunan proyek tidak mengalami kerugian",
+          "D. Menyarankan pemohon menemui kepala bidang secara langsung untuk meminta dispensasi khusus",
+          "E. Memproses berkasnya seperti biasa sambil mengabaikan pertanyaan pemohon mengenai jadwal terbit"
+        ],
+        "answer": "B",
+        "explanation": "Pada soal ini, opsi **A** menunjukkan pola **skor 4** (patuh aturan tetapi menolak tanpa memberi penjelasan maupun solusi lanjutan), sedangkan opsi **B** adalah **skor 5** yang tuntas dan solutif."
+      },
+      {
+        "pattern": "Skor 3",
+        "question": "Saat pimpinan unit sedang cuti, muncul permohonan peminjaman aula kantor dari dua lembaga masyarakat untuk hari yang sama dengan tingkat kepentingan yang sama mendesaknya. Tindakan Anda adalah ....",
+        "options": [
+          "A. Menunggu pimpinan kembali dari cuti sebelum memberikan jawaban kepada kedua lembaga tersebut",
+          "B. Mengecek jadwal resmi, memprioritaskan pendaftar lebih awal sesuai SOP, dan memberi opsi jadwal lain",
+          "C. Memberikan izin kepada lembaga yang pengurusnya lebih dikenal oleh pegawai bagian umum",
+          "D. Menolak permohonan kedua lembaga tersebut agar tidak menimbulkan perselisihan di kemudian hari",
+          "E. Menyerahkan surat permohonan kepada petugas keamanan untuk diatur sendiri pada hari pelaksanaan"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **A** mencerminkan sikap **skor 3** (ragu mengambil keputusan sehingga menunda pelayanan). Pilihan **skor 5** adalah **B** karena bertindak tegas sesuai aturan urutan pendaftaran dan memberi solusi alternatif."
+      },
+      {
+        "pattern": "Skor 2",
+        "question": "Pada Jumat sore menjelang akhir pekan, Anda mendapati data transaksi layanan harian pada sistem kasir belum cocok dengan bukti setoran bank sebesar seratus ribu rupiah. Sikap Anda adalah ....",
+        "options": [
+          "A. Menunda pengecekan selisih transaksi hingga hari Senin pagi agar bisa segera pulang beristirahat",
+          "B. Menelusuri ulang seluruh bukti transaksi sore itu juga hingga catatan kasir dan bank seimbang",
+          "C. Menutup selisih tersebut menggunakan uang pribadi agar laporan harian dapat segera dicetak",
+          "D. Membiarkan selisih seratus ribu rupiah tersebut karena nilainya dianggap tidak terlalu besar",
+          "E. Meminta petugas sif berikutnya mencari penyebab selisih transaksi pada jadwal kerja besok"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **A** dan **D** menggambarkan sikap **skor 2** (mendahulukan kenyamanan pribadi dan menunda penyelesaian pekerjaan kritis), sedangkan opsi **B** meraih **skor 5** karena menuntaskan akurasi data hari itu juga."
+      },
+      {
+        "pattern": "Skor 1",
+        "question": "Rekan kerja satu tim mengajak Anda mengubah tanggal pada berita acara serah terima barang agar penyerapan anggaran triwulan ketiga unit Anda terlihat mencapai target maksimal. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak ajakan pemalsuan tanggal secara tegas namun sopan dan mencatat sesuai tanggal riil",
+          "B. Mengikuti ajakan rekan demi menjaga kekompakan tim serta penilaian kinerja pimpinan unit",
+          "C. Mengubah tanggal pada dokumen hanya untuk barang yang nilainya tidak terlalu signifikan",
+          "D. Menandatangani berita acara tanpa mencantumkan tanggal agar dapat diisi oleh bagian keuangan",
+          "E. Meminta rekan lain menandatangani berita acara tersebut supaya Anda tidak menanggung risiko"
+        ],
+        "answer": "A",
+        "explanation": "Opsi **B** adalah pelanggaran berat **skor 1** (memanipulasi dokumen negara demi target semu). Pilihan **skor 5** adalah **A** karena menjaga kejujuran dan akuntabilitas pencatatan resmi."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "UU No. 20 Tahun 2023 (UU ASN)",
+        "question": "Menjelang masa kampanye pemilihan kepala daerah, seorang teman lama yang mencalonkan diri meminta Anda membagikan jadwal kegiatan sosialisasinya di status media sosial Anda. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak permintaan tersebut secara santun karena ASN wajib menjaga netralitas dari politik praktis",
+          "B. Membagikan jadwal kegiatan tersebut pada hari libur akhir pekan di luar jam kerja dinas",
+          "C. Menyukai unggahan kampanyenya saja tanpa ikut membagikan tautan ke halaman profil Anda",
+          "D. Membagikan jadwal tersebut dengan menambahkan keterangan bahwa unggahan bersifat pribadi",
+          "E. Mengarahkan teman tersebut menghubungi rekan kantor lain yang berdomisili di daerah pemilihannya"
+        ],
+        "answer": "A",
+        "explanation": "**UU No. 20 Tahun 2023** menegaskan kewajiban **netralitas ASN dari pengaruh dan kepentingan semua golongan maupun partai politik**. Opsi **A** meraih **skor 5** karena menolak secara santun dan tegas demi menjaga netralitas."
+      },
+      {
+        "pattern": "Core Values ASN **BerAKHLAK**",
+        "question": "Anda ditugaskan mengelola anggaran operasional kegiatan bimbingan teknis dan menemukan peluang efisiensi biaya pencetakan modul dengan memanfaatkan materi digital interaktif. Sikap Anda adalah ....",
+        "options": [
+          "A. Menerapkan modul digital yang efisien, mencatat penggunaan anggaran jujur, dan mengembalikan sisa",
+          "B. Tetap mencetak seluruh modul fisik sesuai pagu awal agar penyerapan anggaran mencapai seratus persen",
+          "C. Menggunakan modul digital lalu mengalihkan sisa anggaran cetak untuk konsumsi tambahan panitia",
+          "D. Menunda penggunaan modul digital hingga tahun anggaran berikutnya agar tidak mengubah rincian",
+          "E. Mencetak sebagian modul fisik saja sambil melaporkan biaya cetak penuh sesuai rencana awal"
+        ],
+        "answer": "A",
+        "explanation": "Opsi **A** memadukan nilai **Akuntabel, Adaptif, dan Kompeten** dalam **BerAKHLAK** melalui inovasi efisiensi kerja sekaligus pengelolaan keuangan negara yang jujur dan transparan (**skor 5**)."
+      },
+      {
+        "pattern": "UU No. 25 Tahun 2009 (Pelayanan Publik)",
+        "question": "Dalam evaluasi standar pelayanan publik, ditemukan bahwa petugas loket sering meminta syarat surat pengantar tambahan yang sebenarnya tidak tercantum dalam maklumat pelayanan resmi. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengingatkan rekan petugas agar mematuhi standar resmi dan menghapus syarat tambahan tidak sah",
+          "B. Tetap meminta surat pengantar tambahan tersebut sebagai bentuk kehati-hatian pemeriksaan berkas",
+          "C. Mengusulkan penambahan syarat baru tersebut ke dalam maklumat pelayanan tanpa kajian hukum",
+          "D. Membiarkan kebiasaan petugas loket selama masyarakat tidak mengajukan keberatan tertulis",
+          "E. Meminta pemohon mengurus surat pengantar tambahan hanya jika berkas utamanya diragukan"
+        ],
+        "answer": "A",
+        "explanation": "Sesuai asas **kepastian hukum dan akuntabilitas** dalam **UU No. 25 Tahun 2009**, petugas dilarang menambah syarat di luar Standar Pelayanan yang ditetapkan (**A**, **skor 5**)."
+      },
+      {
+        "pattern": "UU No. 27 Tahun 2022 (Pelindungan Data Pribadi / PDP)",
+        "question": "Anda menerima tugas memusnahkan arsip fisik lamaran seleksi pegawai tidak tetap tahun lalu yang memuat salinan kartu keluarga, ijazah, dan catatan kesehatan pelamar. Tindakan Anda adalah ....",
+        "options": [
+          "A. Menghancurkan seluruh dokumen menggunakan mesin penghancur kertas sesuai berita acara resmi",
+          "B. Menjual tumpukan kertas arsip tersebut ke pengepul barang bekas untuk menambah kas ruangan",
+          "C. Membuang berkas lamaran tersebut ke tempat sampah umum di halaman belakang gedung kantor",
+          "D. Memanfaatkan bagian belakang kertas arsip lamaran sebagai kertas catatan draf surat internal",
+          "E. Menyimpan seluruh berkas lamaran di gudang terbuka tanpa kunci hingga diminta bagian arsip"
+        ],
+        "answer": "A",
+        "explanation": "Berdasarkan **UU No. 27 Tahun 2022 (UU PDP)**, pemusnahan data pribadi wajib dilakukan secara aman agar informasi pemilik data tidak bocor atau disalahgunakan (**A**, **skor 5**)."
+      },
+      {
+        "pattern": "PP No. 94 Tahun 2021 (Disiplin PNS)",
+        "question": "Atasan langsung Anda memerintahkan Anda menandatangani surat persetujuan pencairan dana hibah untuk lembaga yang belum lolos verifikasi lapangan dengan alasan agar serapan anggaran cepat naik. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak perintah tersebut secara santun dengan menjelaskan risiko pelanggaran hukum dan aturan",
+          "B. Menaati perintah atasan langsung tersebut karena PNS wajib patuh terhadap pimpinan unit kerja",
+          "C. Menandatangani surat persetujuan setelah meminta atasan membuat surat jaminan tanggung jawab",
+          "D. Menunda penandatanganan surat hingga atasan lupa dan mengalihkan berkas ke meja rekan lain",
+          "E. Menandatangani surat tersebut sambil mencatat keberatan pribadi di buku agenda harian Anda"
+        ],
+        "answer": "A",
+        "explanation": "Dalam **PP No. 94 Tahun 2021**, kewajiban menaati perintah atasan hanya berlaku selama perintah tersebut **sah dan tidak bertentangan dengan peraturan perundang-undangan** (**A**, **skor 5**)."
+      },
+      {
+        "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
+        "question": "Saat menyeleksi calon narasumber seminar peningkatan integritas ASN, Anda menemukan rekam jejak digital salah satu kandidat yang pernah menyebarkan ujaran kebencian terhadap dasar negara. Sikap Anda adalah ....",
+        "options": [
+          "A. Menyampaikan temuan bukti digital kepada tim panitia dan mengusulkan penggantian narasumber",
+          "B. Tetap mengundang kandidat tersebut selama materi seminarnya dibatasi pada topik teknis kerja",
+          "C. Mengabaikan rekam jejak digital lama karena dianggap tidak berkaitan dengan tema integritas",
+          "D. Membatalkan seminar peningkatan integritas tahun ini agar tidak memicu polemik di kantor",
+          "E. Menyerahkan keputusan pengundangan sepenuhnya kepada pihak penyedia acara tanpa catatan"
+        ],
+        "answer": "A",
+        "explanation": "Sesuai **SKB 11 Kementerian/Lembaga**, instansi pemerintah wajib mencegah masuknya paham intoleran dan anti-Pancasila ke lingkungan ASN melalui deteksi dini dan pelaporan bukti (**A**, **skor 5**)."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "1. Pelayanan Publik (`TKP-01`)",
+        "question": "Seorang pemohon datang mengurus penggantian kartu kepesertaan yang hilang saat petugas loket sedang mendampingi tamu pimpinan meninjau ruang pelayanan. Sikap Anda adalah ....",
+        "options": [
+          "A. Meminta maaf dengan ramah dan menyarankan pemohon menunggu hingga peninjauan ruang selesai",
+          "B. Segera mengambil alih pelayanan di loket dengan ramah dan memproses penggantian kartu tuntas",
+          "C. Meminta pemohon meninggalkan berkasnya di meja loket tanpa memberikan tanda bukti penerimaan",
+          "D. Menyarankan pemohon datang kembali pada jadwal pelayanan sore hari agar lebih cepat dilayani",
+          "E. Mengarahkan pemohon bertanya kepada petugas keamanan mengenai kapan loket dibuka kembali"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **segera membantu dan menuntaskan kebutuhan pemohon sesuai SOP** (**B**), bukan sekadar meminta maaf dan membuat warga menunggu (jebakan **skor 4** pada opsi **A**)."
+      },
+      {
+        "pattern": "2. Jejaring Kerja (`TKP-02`)",
+        "question": "Penyusunan laporan capaian kinerja instansi terkendala karena dua subbagian menyerahkan data indikator dengan satuan hitung yang berbeda satu sama lain. Tindakan Anda adalah ....",
+        "options": [
+          "A. Menghubungi kedua subbagian untuk menyamakan satuan hitung bersama agar laporan akurat",
+          "B. Mengubah sendiri satuan hitung salah satu subbagian tanpa melakukan konfirmasi terlebih dahulu",
+          "C. Menunggu masing-masing kepala subbagian menyadari perbedaan satuan hitung pada rapat nanti",
+          "D. Melaporkan ketidaksinkronan data kedua subbagian kepada pimpinan agar diberikan sanksi",
+          "E. Mencantumkan kedua angka dengan satuan berbeda dalam laporan tanpa catatan penjelasan"
+        ],
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Jejaring Kerja mengutamakan **komunikasi aktif lintas unit untuk menyelaraskan perbedaan secara konstruktif** (**A**)."
+      },
+      {
+        "pattern": "3. Sosial Budaya (`TKP-03`)",
+        "question": "Saat bertugas di daerah dengan tradisi musyawarah adat yang panjang sebelum pengambilan keputusan warga, jadwal sosialisasi program bantuan Anda mundur dari rencana awal. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengikuti jalannya musyawarah adat dengan hormat lalu menyampaikan inti program secara lugas",
+          "B. Memotong jalannya musyawarah adat agar petugas dinas dapat segera menyampaikan materi",
+          "C. Meninggalkan lokasi sosialisasi dan menjadwalkan ulang pertemuan di kantor kecamatan saja",
+          "D. Duduk menunggu di kendaraan dinas hingga warga selesai bermusyawarah tanpa berinteraksi",
+          "E. Meminta kepala desa membagikan brosur program saja tanpa perlu mengadakan sesi penjelasan"
+        ],
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Sosial Budaya adalah **menghargai adat setempat secara aktif tanpa mengorbankan tujuan utama tugas ASN** (**A**)."
+      },
+      {
+        "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
+        "question": "Unit Anda menerapkan sistem pengarsipan digital berindeks kode batang, tetapi beberapa pegawai masih menumpuk berkas fisik tanpa memindainya ke dalam sistem. Sikap Anda adalah ....",
+        "options": [
+          "A. Memindai seluruh berkas bagian Anda sendiri dan menyuruh rekan membaca panduan pemindaian",
+          "B. Menunjukkan cara pemindaian cepat dan memandu rekan menata arsip digital secara bertahap",
+          "C. Meminta petugas magang memindai seluruh berkas pegawai lain tanpa mengajarkan prosesnya",
+          "D. Melaporkan pegawai yang belum memindai berkas kepada pimpinan agar diberi teguran lisan",
+          "E. Membiarkan berkas fisik menumpuk di lemari selama dokumen aslinya masih tersimpan rapi"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **mengadopsi teknologi sekaligus membimbing rekan agar mampu mengoperasikannya mandiri** (**B**)."
+      },
+      {
+        "pattern": "5. Profesionalisme (`TKP-05`)",
+        "question": "Saat Anda sedang menyelesaikan evaluasi dokumen pengadaan yang tenggatnya pukul 15.00 WIB hari ini, seorang rekan meminta Anda menemaninya mencari perlengkapan acara minggu depan. Sikap Anda adalah ....",
+        "options": [
+          "A. Menuntaskan evaluasi dokumen pengadaan terlebih dahulu baru membantu mencari perlengkapan",
+          "B. Menemani rekan mencari perlengkapan sebentar lalu melanjutkan evaluasi dokumen pengadaan",
+          "C. Mengeluhkan padatnya tenggat evaluasi dokumen kepada rekan sebelum menolak ajakannya",
+          "D. Menolak membantu mencari perlengkapan meskipun evaluasi dokumen sudah selesai lebih awal",
+          "E. Membawa berkas evaluasi dokumen ke luar kantor agar bisa diperiksa sambil mencari barang"
+        ],
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama sesuai tenggat melalui skala prioritas tegas** (**A**), baru membantu kebutuhan sekunder."
+      },
+      {
+        "pattern": "6. Anti Radikalisme (`TKP-06`)",
+        "question": "Di grup percakapan pegawai lintas bidang muncul pesan yang mengajak menolak aturan seragam nasional dengan alasan tidak sesuai dengan pandangan kelompok tertentu. Sikap Anda adalah ....",
+        "options": [
+          "A. Langsung keluar dari grup percakapan tersebut agar tidak terlibat perdebatan aturan dinas",
+          "B. Mengingatkan secara santun kewajiban disiplin ASN sesuai aturan dan melapor bila berlanjut",
+          "C. Menghapus pesan tersebut dari layar ponsel pribadi tanpa memberikan tanggapan di dalam grup",
+          "D. Membalas pesan tersebut dengan ucapan emosional agar pengirimnya merasa malu di grup",
+          "E. Membiarkan pesan tersebut agar anggota grup lain yang lebih senior memberikan tanggapan"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **memberi edukasi dialogis berbasis aturan negara secara santun dan melapor resmi jika berlanjut** (**B**), bukan sekadar keluar grup (jebakan **skor 4** pada opsi **A**)."
+      }
+    ]
+  },
+  "TKP-06": {
+    "0": [
+      {
+        "question": "Anda mendapati tautan buku elektronik berisi ajaran yang membenarkan aksi kekerasan terhadap aparat negara tersimpan di komputer ruang baca umum kantor pelayanan. Tindakan paling tepat Anda adalah ....",
+        "options": [
+          "A. Menghapus tautan buku tersebut secara diam-diam agar tidak dibaca oleh pengunjung kantor",
+          "B. Mengamankan bukti riwayat akses perangkat dan melaporkannya segera kepada pimpinan unit",
+          "C. Membuka dan membagikan isi buku tersebut ke grup kantor untuk menanyakan siapa pengunduhnya",
+          "D. Membiarkan komputer ruang baca tersebut tanpa tindakan karena bukan tanggung jawab bidang Anda",
+          "E. Menegur seluruh pengunjung yang sedang berada di ruang baca dengan suara keras dan curiga"
+        ],
+        "answer": "B",
+        "explanation": "Dalam penanganan paham ekstremis sesuai **SKB 11 Kementerian/Lembaga**, ASN wajib **mengamankan bukti temuan secara hati-hati dan melaporkannya berjenjang kepada atasan** (**B**, **skor 5**) tanpa memicu kepanikan."
+      },
+      {
+        "question": "Saat Anda melayani pendaftaran bantuan sosial di meja depan, seorang pemohon melontarkan ucapan merendahkan pemohon lain dari kelompok agama berbeda yang sedang mengantre di sampingnya. Sikap Anda adalah ....",
+        "options": [
+          "A. Menegur secara santun agar saling menghormati di ruang publik dan tetap melayani sesuai urutan",
+          "B. Menghentikan pelayanan pemohon tersebut dan memintanya keluar dari gedung kantor seketika",
+          "C. Membiarkan ucapan tersebut tanpa tanggapan agar antrean pelayanan tetap berjalan cepat",
+          "D. Mendahulukan pemohon yang direndahkan sebagai bentuk pembelaan di hadapan antrean warga",
+          "E. Membalas ucapan pemohon tersebut dengan nada tinggi agar ia menyadari kesalahan sikapnya"
+        ],
+        "answer": "A",
+        "explanation": "ASN wajib menjaga **kerukunan dan keadilan pelayanan bagi seluruh warga** (**A**, **skor 5**) dengan menegur perilaku intoleran secara santun tanpa melanggar SOP urutan pelayanan."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Rekan kerja menyebarkan pesan provokatif bernuansa kebencian di grup komunikasi kantor",
+        "question": "Seorang rekan kerja mengirimkan potongan berita yang dipelintir untuk memicu kebencian terhadap kelompok masyarakat tertentu di grup koordinasi pegawai kantor. Sikap Anda adalah ....",
+        "options": [
+          "A. Langsung menghapus pesan tersebut dan meminta rekan tidak lagi mengirim konten sensitif di grup",
+          "B. Mengingatkan secara santun, meluruskan fakta dengan sumber valid, dan melapor bila berulang",
+          "C. Keluar dari grup koordinasi kantor agar terhindar dari diskusi yang memicu perpecahan",
+          "D. Membalas pesan tersebut dengan menyalahkan tingkat pemahaman rekan di hadapan semua anggota",
+          "E. Meneruskan pesan tersebut ke grup kantor lain untuk memastikan kebenaran isi beritanya"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** meraih **skor 5** karena menggabungkan **pengingat santun, verifikasi fakta objektif, dan pelaporan prosedural bila berulang**. Opsi **A** adalah pengecoh **skor 4** karena belum meluruskan fakta dan belum memiliki mekanisme eskalasi."
+      },
+      {
+        "pattern": "Menemukan selebaran atau buku berideologi ekstremis anti-Pancasila di ruang kerja",
+        "question": "Ketika membersihkan loker cadangan di ruang arsip pegawai, Anda menemukan beberapa buku saku yang berisi seruan menolak UUD 1945 dan mengganti dasar negara Pancasila. Tindakan Anda adalah ....",
+        "options": [
+          "A. Membuang dan membakar buku saku tersebut agar tidak terbaca oleh pegawai maupun tamu kantor",
+          "B. Mengamankan buku tersebut sebagai bukti awal secara tenang dan melapor berjenjang ke pimpinan",
+          "C. Memfoto halaman buku tersebut lalu mengunggahnya ke media sosial untuk memperingatkan warga",
+          "D. Meletakkan kembali buku tersebut ke dalam loker agar tidak dianggap mencampuri barang pribadi",
+          "E. Mengumpulkan seluruh pegawai ruangan untuk menginterogasi pemilik loker cadangan tersebut"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** memperoleh **skor 5** karena **mengamankan temuan sebagai bukti awal tanpa kepanikan dan melapor berjenjang ke pimpinan**. Opsi **A** adalah pengecoh **skor 4** karena memusnahkan barang bukti tanpa pelaporan resmi."
+      },
+      {
+        "pattern": "Rekan sekantor mengajak mengikuti kajian tertutup yang mempertanyakan keabsahan NKRI",
+        "question": "Rekan satu ruangan mengajak Anda menghadiri pertemuan diskusi malam hari yang menurutnya bertujuan mengkaji ulang bentuk negara NKRI karena dianggap tidak sesuai pandangannya. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak ajakan tersebut secara sopan dengan alasan memiliki kesibukan keluarga di malam hari",
+          "B. Menolak santun sambil menegaskan kesetiaan pada NKRI serta melaporkan indikasinya ke pimpinan",
+          "C. Menghadiri pertemuan tersebut satu kali saja untuk menghormati ajakan rekan satu ruangan",
+          "D. Memarahi rekan tersebut di ruang kerja karena dianggap telah mengkhianati sumpah jabatan",
+          "E. Mengabaikan ajakannya dan menjauhi rekan tersebut dalam seluruh urusan pekerjaan kantor"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** meraih **skor 5** karena **menolak tegas secara santun dengan menegaskan komitmen Pancasila/NKRI sekaligus melaporkan indikasi penyebaran paham tersebut ke pimpinan**. Opsi **A** adalah pengecoh **skor 4** karena menghindar dengan alasan sibuk."
+      },
+      {
+        "pattern": "Warga pemohon layanan melontarkan hasutan antipemerintah di ruang tunggu pelayanan",
+        "question": "Saat menunggu panggilan verifikasi berkas di ruang pelayanan terpadu, seorang warga berpidato menghasut warga lain agar tidak mempercayai program dan aturan pemerintah. Tindakan Anda adalah ....",
+        "options": [
+          "A. Tetap memproses berkas pemohon dengan wajah datar tanpa menanggapi ucapannya sama sekali",
+          "B. Melayani pemohon tenang sesuai SOP sambil meredam hasutan dengan penjelasan faktual tertib",
+          "C. Menolak melayani berkas warga tersebut hingga ia meminta maaf kepada seluruh petugas kantor",
+          "D. Berdebat keras dengan warga tersebut di ruang tunggu untuk membela kebijakan pemerintah",
+          "E. Meninggalkan meja loket dan meminta petugas keamanan mengusir warga tersebut dari gedung"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** memperoleh **skor 5** karena **tetap profesional melayani sesuai SOP sekaligus meredam provokasi secara faktual dan tenang** agar antrean tetap kondusif. Opsi **A** adalah pengecoh **skor 4** karena membiarkan hasutan meluas."
+      },
+      {
+        "pattern": "Anggota keluarga mulai terpapar konten radikalisme daring dan membenarkan kekerasan",
+        "question": "Keponakan Anda yang tinggal serumah mulai rutin menonton kanal video ekstremis dan melontarkan pandangan bahwa kekerasan terhadap kelompok berbeda dapat dibenarkan. Sikap Anda adalah ....",
+        "options": [
+          "A. Memblokir akses internet dan menyita gawainya agar ia tidak lagi membuka situs ekstremis",
+          "B. Berdialog empatik, meluruskan pemahaman moderat, dan berkonsultasi ke lembaga deradikalisasi",
+          "C. Membiarkan pandangannya berubah sendiri seiring bertambahnya usia dan pengalaman bergaul",
+          "D. Memarahinya di hadapan keluarga besar agar ia takut mengulangi pernyataan ekstrem tersebut",
+          "E. Menghindari pembahasan topik kebangsaan di rumah agar tidak memicu pertengkaran keluarga"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **B** meraih **skor 5** karena **membuka dialog empatik tanpa menghakimi, meluruskan dengan rujukan moderat, dan menggandeng lembaga pendamping**. Opsi **A** adalah pengecoh **skor 4** karena hanya memblokir akses tanpa menyentuh akar pemikiran."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Skor 5",
+        "question": "Anda menerima pesan berantai berisi ajakan memboikot produk dan usaha milik kelompok etnis tertentu yang disertai tuduhan palsu terhadap aparatur negara. Tindakan paling tepat Anda adalah ....",
+        "options": [
+          "A. Memverifikasi fakta resmi, meluruskan informasi secara santun, dan melapor bila menyebar luas",
+          "B. Menghapus pesan tersebut dari ponsel pribadi tanpa memberikan klarifikasi kepada pengirimnya",
+          "C. Meneruskan pesan tersebut ke grup rekan kerja untuk menanyakan kebenaran tuduhan tersebut",
+          "D. Membiarkan pesan tersebut beredar karena masyarakat dianggap sudah cerdas menyaring berita",
+          "E. Membalas pengirim pesan dengan umpatan keras agar ia berhenti menyebarkan berita hasutan"
+        ],
+        "answer": "A",
+        "explanation": "Indikator **skor 5** adalah **deteksi dini, verifikasi fakta, edukasi persuasif, dan pelaporan prosedural** (**A**)."
+      },
+      {
+        "pattern": "Skor 4",
+        "question": "Di papan pengumuman umum kantor pelayanan tertempel selebaran liar berisi ujaran intoleran yang mendiskreditkan kelompok minoritas tertentu. Sikap Anda adalah ....",
+        "options": [
+          "A. Mencopot dan membuang selebaran liar tersebut ke tempat sampah tanpa melapor ke pimpinan",
+          "B. Mendokumentasikan selebaran, mencopotnya agar tidak terbaca, dan melapor ke pimpinan unit",
+          "C. Membiarkan selebaran tersebut terpasang hingga petugas kebersihan kantor membersihkannya",
+          "D. Memfoto selebaran tersebut lalu menyebarkannya ke grup percakapan umum warga sekitar",
+          "E. Menegur seluruh pegawai yang melintas di depan papan pengumuman dengan nada curiga"
+        ],
+        "answer": "B",
+        "explanation": "Pada soal ini, opsi **A** mencerminkan pola **skor 4** (menolak konten intoleran tetapi membuang materi tanpa pelaporan resmi), sedangkan opsi **B** adalah **skor 5** yang mengamankan bukti sekaligus melapor."
+      },
+      {
+        "pattern": "Skor 3",
+        "question": "Dalam rapat koordinasi persiapan hari kemerdekaan, seorang rekan mengusulkan menghapus pembacaan teks Pancasila dengan alasan menghemat durasi acara. Sikap Anda adalah ....",
+        "options": [
+          "A. Membiarkan usulan tersebut dibahas anggota lain karena tidak ingin memicu perdebatan rapat",
+          "B. Menolak usulan secara santun dan menegaskan pentingnya pembacaan Pancasila dalam acara resmi",
+          "C. Mendukung penghapusan pembacaan Pancasila agar susunan acara berlangsung lebih ringkas",
+          "D. Keluar dari ruang rapat sebelum pemungutan suara dilakukan agar tidak perlu memilih sikap",
+          "E. Menyarankan penggantian pembacaan Pancasila dengan sambutan panjang dari panitia pelaksana"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **A** dan **D** menggambarkan sikap **skor 3** (pasif atau menghindar dari isu ideologi negara), sedangkan opsi **B** meraih **skor 5** karena menegakkan simbol dan nilai kebangsaan secara santun."
+      },
+      {
+        "pattern": "Skor 2",
+        "question": "Seorang rekan kerja mengunggah komentar yang merendahkan tradisi budaya daerah lain di grup percakapan resmi kantor sehingga memicu ketegangan antaranggota. Tindakan Anda adalah ....",
+        "options": [
+          "A. Mempermalukan rekan tersebut dengan sindiran tajam di depan seluruh anggota grup percakapan",
+          "B. Mengingatkan secara santun untuk menjaga kerukunan dan mengalihkan grup ke fokus pekerjaan",
+          "C. Meneruskan tangkapan layar komentarnya ke grup luar kantor untuk meminta penilaian orang lain",
+          "D. Mendukung komentar rekan tersebut agar perdebatan di grup percakapan cepat berakhir",
+          "E. Mengabaikan ketegangan di grup percakapan karena bukan Anda yang memulai pembahasan itu"
+        ],
+        "answer": "B",
+        "explanation": "Opsi **A** dan **C** menunjukkan sikap **skor 2** (reaktif emosional dan memperluas konflik), sedangkan opsi **B** meraih **skor 5** karena meredam konflik secara santun dan menjaga persatuan."
+      },
+      {
+        "pattern": "Skor 1",
+        "question": "Kenalan lama Anda mengajak bergabung dalam organisasi kemasyarakatan yang secara terbuka menolak pengakuan terhadap UUD 1945 dan sistem pemerintahan sah Indonesia. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak ajakan tersebut secara tegas dan melaporkan aktivitas organisasi terlarang ke jalur resmi",
+          "B. Ikut mendaftar sebagai anggota pasif sekadar untuk menjaga hubungan pertemanan masa sekolah",
+          "C. Menghormati pilihan organisasi kenalan tersebut dengan menyumbangkan dana kegiatan rutinnya",
+          "D. Menyarankan rekan kantor lain yang memiliki pandangan serupa untuk bergabung ke organisasi itu",
+          "E. Meminta izin pimpinan untuk menjadi penghubung kerja sama antara kantor dan organisasi itu"
+        ],
+        "answer": "A",
+        "explanation": "Opsi **B** dan **C** mencerminkan pelanggaran berat **skor 1** (simpatik dan terlibat dalam organisasi anti-konstitusi). Pilihan **skor 5** adalah **A** karena menolak tegas dan melapor lewat jalur resmi."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "UU No. 20 Tahun 2023 (UU ASN)",
+        "question": "Dalam seleksi pengisian jabatan pimpinan pratama di instansi Anda, muncul kampanye terselubung yang mengajak memilih kandidat berdasarkan kesamaan kelompok agama tertentu. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak politik identitas dan mendukung penilaian kandidat berbasis rekam jejak sistem merit",
+          "B. Ikut menyebarkan pesan dukungan berbasis kesamaan kelompok agar kandidat pilihan menang",
+          "C. Membiarkan pesan kampanye identitas tersebut beredar selama tidak mengganggu pekerjaan harian",
+          "D. Mengusulkan pembatalan seluruh proses seleksi jabatan hingga isu kelompok mereda sendiri",
+          "E. Memilih kandidat berdasarkan kedekatan asal daerah tanpa melihat hasil uji kompetensinya"
+        ],
+        "answer": "A",
+        "explanation": "**UU No. 20 Tahun 2023** menegakkan **Sistem Merit, profesionalitas, dan netralitas ASN** dari segala bentuk diskriminasi maupun politik identitas (**A**, **skor 5**)."
+      },
+      {
+        "pattern": "Core Values ASN **BerAKHLAK**",
+        "question": "Anda ditugaskan menjadi fasilitator forum musyawarah warga lintas agama dan suku untuk menyepakati lokasi pembangunan taman bacaan masyarakat di kelurahan. Sikap Anda adalah ....",
+        "options": [
+          "A. Mendengarkan aspirasi semua kelompok secara adil dan memandu kesepakatan yang bermanfaat",
+          "B. Menentukan lokasi taman bacaan secara sepihak berdasarkan usulan kelompok mayoritas saja",
+          "C. Menyerahkan perdebatan antarwarga tanpa arah hingga mereka menemukan kesepakatan sendiri",
+          "D. Memilih lokasi yang paling menguntungkan pengurus kelurahan tanpa mempertimbangkan warga",
+          "E. Membatalkan pembangunan taman bacaan karena warga memiliki perbedaan pendapat di awal"
+        ],
+        "answer": "A",
+        "explanation": "Nilai **Harmonis, Kolaboratif, dan Loyal** dalam **BerAKHLAK** diwujudkan dengan **menghargai perbedaan dan menyatukan masyarakat secara adil** (**A**, **skor 5**)."
+      },
+      {
+        "pattern": "UU No. 25 Tahun 2009 (Pelayanan Publik)",
+        "question": "Saat bertugas di loket pendaftaran layanan kependudukan, Anda melihat seorang pemohon mengenakan atribut keagamaan minoritas tampak ragu mendekati loket karena khawatir dipersulit. Sikap Anda adalah ....",
+        "options": [
+          "A. Menyambutnya dengan ramah, melayani secara setara sesuai SOP, dan menuntaskan berkasnya",
+          "B. Memintanya menunggu hingga seluruh pemohon lain selesai dilayani agar tidak menarik perhatian",
+          "C. Melayaninya dengan sikap kaku tanpa senyum untuk menunjukkan netralitas petugas loket",
+          "D. Menyarankannya mengurus dokumen melalui pendaftaran daring saja agar tidak perlu ke kantor",
+          "E. Mengarahkannya ke loket lain yang petugasnya memiliki kesamaan latar belakang dengannya"
+        ],
+        "answer": "A",
+        "explanation": "Asas **kesamaan hak dan persamaan perlakuan tanpa diskriminasi** dalam **UU No. 25 Tahun 2009** menuntut ASN menyambut dan melayani setiap warga secara ramah dan setara (**A**, **skor 5**)."
+      },
+      {
+        "pattern": "UU No. 27 Tahun 2022 (Pelindungan Data Pribadi / PDP)",
+        "question": "Seorang pengurus kelompok masyarakat meminta daftar nama, alamat, dan agama seluruh penerima bantuan sosial di kelurahan Anda untuk dijadikan sasaran dakwah khusus kelompoknya. Sikap Anda adalah ....",
+        "options": [
+          "A. Menolak permintaan tersebut secara santun karena data pribadi warga wajib dijaga kerahasiaannya",
+          "B. Memberikan daftar nama dan alamat warga saja tanpa mencantumkan kolom agama masing-masing",
+          "C. Menyerahkan salinan data warga setelah pengurus kelompok berjanji menjaga ketertiban umum",
+          "D. Meminta pengurus kelompok mencatat sendiri data warga dari papan pengumuman sementara",
+          "E. Mengarahkan pengurus kelompok meminta data tersebut langsung kepada petugas pendata lapangan"
+        ],
+        "answer": "A",
+        "explanation": "Berdasarkan **UU No. 27 Tahun 2022 (UU PDP)**, data pribadi warga termasuk agama dan alamat dilindungi hukum sehingga tidak boleh diserahkan kepada pihak lain tanpa dasar sah (**A**, **skor 5**)."
+      },
+      {
+        "pattern": "PP No. 94 Tahun 2021 (Disiplin PNS)",
+        "question": "Seorang rekan kerja meminta izin meninggalkan kantor setiap hari Jumat selama tiga jam dengan alasan mengikuti kegiatan kelompoknya di luar tanpa mengajukan izin resmi. Sikap Anda adalah ....",
+        "options": [
+          "A. Mengingatkan secara sopan aturan disiplin jam kerja dan menyarankan pengajuan izin resmi",
+          "B. Menutupi ketidakhadirannya selama jam kerja sebagai bentuk penghormatan atas kegiatannya",
+          "C. Membiarkan kebiasaan rekan tersebut selama tugas-tugas pokoknya tetap dikumpulkan tepat waktu",
+          "D. Ikut meninggalkan kantor pada jam kerja karena pimpinan unit jarang memeriksa ruangan siang hari",
+          "E. Memarahi rekan tersebut di depan tamu pelayanan karena dianggap melanggar disiplin kerja"
+        ],
+        "answer": "A",
+        "explanation": "Sesuai **PP No. 94 Tahun 2021**, setiap PNS wajib menaati ketentuan jam kerja dan prosedur perizinan resmi. Opsi **A** meraih **skor 5** karena mengingatkan secara santun sesuai ketentuan disiplin."
+      },
+      {
+        "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
+        "question": "Anda mengetahui seorang rekan pegawai aktif menjadi pengurus organisasi yang telah resmi dilarang pemerintah karena terbukti menyebarkan paham radikalisme anti-Pancasila. Tindakan Anda adalah ....",
+        "options": [
+          "A. Mengumpulkan informasi awal secara objektif dan melaporkannya melalui portal aduanasn.id",
+          "B. Membiarkan keterlibatannya selama ia tidak pernah membicarakan hal tersebut di ruang kantor",
+          "C. Mengonfrontasi rekan tersebut secara terbuka di halaman kantor saat apel pagi berlangsung",
+          "D. Menyebarkan identitas dan foto rekan tersebut ke media sosial agar masyarakat mewaspadainya",
+          "E. Meminta rekan lain menjauhinya secara diam-diam tanpa melaporkannya kepada pimpinan instansi"
+        ],
+        "answer": "A",
+        "explanation": "Sesuai **SKB 11 Kementerian/Lembaga**, ASN dilarang bergabung dengan organisasi terlarang dan pelaporan indikasi radikalisme dilakukan melalui atasan berwenang atau portal resmi **aduanasn.id** (**A**, **skor 5**)."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "1. Pelayanan Publik (`TKP-01`)",
+        "question": "Seorang warga difabel netra datang mengurus surat keterangan domisili usaha di loket pelayanan yang sedang padat pengunjung. Sikap Anda adalah ....",
+        "options": [
+          "A. Meminta maaf atas ramainya antrean dan menyarankannya menunggu hingga ruang tunggu lengang",
+          "B. Segera mendampinginya ke jalur prioritas, membacakan formulir, dan memprosesnya tuntas",
+          "C. Mengarahkannya mengambil nomor antrean reguler seperti warga lainnya agar tidak memicu protes",
+          "D. Menyarankannya pulang terlebih dahulu untuk mengajak pendamping keluarga yang bisa melihat",
+          "E. Meminta pemohon lain di antrean sebelah untuk membantu mengisikan formulir warga tersebut"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **memberikan fasilitas dan pendampingan prioritas bagi kelompok rentan secara tertib hingga tuntas** (**B**)."
+      },
+      {
+        "pattern": "2. Jejaring Kerja (`TKP-02`)",
+        "question": "Dua unit kerja yang berkolaborasi menyelenggarakan seminar wawasan kebangsaan berbeda pendapat mengenai pembagian anggaran narasumber dan publikasi acara. Tindakan Anda adalah ....",
+        "options": [
+          "A. Mengajak perwakilan kedua unit berdiskusi bersama menyusun ulang rincian anggaran secara adil",
+          "B. Mengalah pasif dengan menyerahkan seluruh anggaran unit Anda agar perdebatan cepat selesai",
+          "C. Menjalankan publikasi seminar secara terpisah tanpa berkoordinasi dengan unit kerja mitra",
+          "D. Melaporkan ketidaksepakatan anggaran kedua unit kepada pimpinan sebelum mencari titik temu",
+          "E. Menunda persiapan seminar hingga salah satu unit bersedia menurunkan usulan anggarannya"
+        ],
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Jejaring Kerja mengutamakan **komunikasi konstruktif lintas unit untuk menyelaraskan peran dan target bersama** (**A**)."
+      },
+      {
+        "pattern": "3. Sosial Budaya (`TKP-03`)",
+        "question": "Saat bertugas di wilayah yang warganya memiliki kebiasaan gotong royong membersihkan lingkungan setiap Minggu pagi, Anda diajak pengurus warga ikut berpartisipasi. Sikap Anda adalah ....",
+        "options": [
+          "A. Menghormati kegiatan warga dari rumah saja tanpa ikut turun membersihkan lingkungan sekitar",
+          "B. Ikut berpartisipasi aktif bergotong royong bersama warga untuk membangun kedekatan sosial",
+          "C. Menolak ajakan tersebut karena hari Minggu merupakan waktu istirahat pribadi pegawai negeri",
+          "D. Mengirimkan bantuan makanan ringan saja tanpa perlu hadir berbaur dengan warga setempat",
+          "E. Mengusulkan pengubahan jadwal gotong royong warga menjadi hari Jumat agar sesuai jam kantor"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada Sosial Budaya adalah **berpartisipasi aktif secara proporsional dalam kegiatan sosial lokal** untuk memperkuat kebersamaan (**B**), bukan sekadar menghormati secara pasif (jebakan **skor 4** pada opsi **A**)."
+      },
+      {
+        "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
+        "question": "Kantor Anda memperbarui sistem keamanan akun surel dinas menggunakan autentikasi dua faktor, namun beberapa rekan kesulitan memasang aplikasi autentikatornya. Sikap Anda adalah ....",
+        "options": [
+          "A. Memasang autentikasi untuk akun sendiri dan menyuruh rekan membaca panduan dari tim TI",
+          "B. Membantu memandu rekan memasang aplikasi autentikator dan menguji masuk surel bersama",
+          "C. Meminta tim TI mematikan fitur autentikasi dua faktor karena dianggap merepotkan pegawai",
+          "D. Mengumpulkan ponsel seluruh rekan kerja untuk Anda aturkan sendiri tanpa memberi penjelasan",
+          "E. Menyarankan rekan tetap memakai surel pribadi untuk mengirim dokumen resmi kantor"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **menerapkan keamanan digital sekaligus membimbing rekan hingga mahir mandiri** (**B**)."
+      },
+      {
+        "pattern": "5. Profesionalisme (`TKP-05`)",
+        "question": "Menjelang batas waktu penyerahan laporan pertanggungjawaban keuangan kegiatan, seorang rekan meminta Anda membantu menyusun konsep dekorasi ruangan acara bulan depan. Sikap Anda adalah ....",
+        "options": [
+          "A. Menuntaskan laporan pertanggungjawaban keuangan tepat waktu dulu baru membantu konsep dekorasi",
+          "B. Menghentikan sementara penyusunan laporan keuangan untuk membantu merancang konsep dekorasi",
+          "C. Mengeluhkan padatnya jadwal pemeriksaan bukti keuangan sebelum menolak permintaan rekan",
+          "D. Menolak membantu konsep dekorasi meskipun laporan keuangan sudah selesai diperiksa lebih awal",
+          "E. Mengerjakan konsep dekorasi bersamaan dengan penghitungan laporan agar keduanya cepat selesai"
+        ],
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama melalui skala prioritas yang jelas** (**A**)."
+      },
+      {
+        "pattern": "6. Anti Radikalisme (`TKP-06`)",
+        "question": "Dalam grup diskusi daring komunitas pemuda binaan instansi, seorang anggota membagikan narasi bahwa kekerasan dibenarkan untuk memaksakan pandangan kelompok. Sikap Anda adalah ....",
+        "options": [
+          "A. Langsung keluar dari grup komunitas pemuda tersebut agar tidak terlibat perdebatan ideologi",
+          "B. Meluruskan narasi secara dialogis berbasis nilai Pancasila dan melapor ke pimpinan pembina",
+          "C. Menghapus pesan tersebut dari riwayat obrolan pribadi tanpa memberikan edukasi di forum",
+          "D. Membalas pesan tersebut dengan nada marah agar pengirimnya merasa takut di hadapan anggota",
+          "E. Membiarkan pesan tersebut berlalu dengan harapan anggota pemuda lain tidak terpengaruh"
+        ],
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **memberi pemahaman moderat berbasis Pancasila secara dialogis sekaligus melapor ke jalur resmi** (**B**), bukan sekadar keluar grup (jebakan **skor 4** pada opsi **A**)."
+      }
+    ]
   }
 };
