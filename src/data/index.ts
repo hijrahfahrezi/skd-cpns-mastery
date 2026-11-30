@@ -354,3 +354,6 @@ export const ALL_MODULES: StudyModule[] = [
 export function getModuleById(id: string): StudyModule | undefined {
   return ALL_MODULES.find((m) => m.id.toUpperCase() === id.toUpperCase());
 }
+
+import { WORKED_EXAMPLES } from "./worked-examples";
+ALL_MODULES.forEach((m) => { const map = WORKED_EXAMPLES[m.id]; if (map) m.blueprint.forEach((sec, i) => { if (map[i]) (sec as any).workedExamples = map[i]; }); });
