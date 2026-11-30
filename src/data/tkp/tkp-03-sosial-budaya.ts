@@ -11,21 +11,21 @@ export const tkp03SosialBudaya: StudyModule = {
   blueprint: [
     {
       type: 'summary',
-      title: '1. Hakikat & Indikator Resmi Aspek Sosial Budaya (PermenPAN-RB & UU ASN)',
+      title: '1. Pengertian & Ciri Penilaian Resmi Aspek Sosial Budaya (PermenPAN-RB & UU ASN)',
       content:
-        'Aspek Sosial Budaya mengukur kemampuan beradaptasi dan bekerja secara efektif dalam masyarakat majemuk yang terdiri atas beragam agama, suku, budaya, bahasa, dan kondisi fisik. Dalam kerangka **Core Values ASN BerAKHLAK** (UU No. 20 Tahun 2023) dan fungsi ASN sebagai **Perekat dan Pemersatu Bangsa**, pegawai dituntut menjunjung tinggi nilai **Harmonis** (menghargai setiap orang apa pun latar belakangnya, membangun lingkungan kerja kondusif) dan **Adaptif** (cepat menyesuaikan diri menghadapi perubahan lingkungan sosial-kultural tanpa kehilangan integritas regulasi).',
+        'Aspek Sosial Budaya menilai kemampuan Anda menyesuaikan diri dan bekerja dengan baik di tengah masyarakat yang beragam agama, suku, budaya, bahasa, serta kondisi fisik. Dalam **Core Values ASN BerAKHLAK** (nilai dasar pegawai negeri sesuai **UU No. 20 Tahun 2023** tentang ASN) dan peran ASN sebagai **Perekat dan Pemersatu Bangsa**, pegawai wajib menerapkan dua nilai utama. Pertama, nilai **Harmonis**, yaitu menghargai setiap orang tanpa memandang latar belakang dan menjaga suasana kerja tetap nyaman serta rukun. Kedua, nilai **Adaptif**, yaitu cepat menyesuaikan diri dengan kebiasaan dan budaya di lingkungan baru tanpa melanggar aturan hukum dan kejujuran kerja.',
       keyPoints: [
-        'Adaptasi Kultural Aktif: Mempelajari bahasa, tata krama, serta kearifan lokal saat ditempatkan di daerah baru tanpa memaksakan standar budaya daerah asal.',
-        'Toleransi Aktif & Inklusif: Tidak sekadar diam membiarkan, tetapi aktif memfasilitasi hak beribadah, kebutuhan penyandang disabilitas, dan partisipasi kelompok minoritas.',
-        'Menjaga Batas Adat vs Regulasi Negara: Menghormati tradisi dan tokoh adat secara santun, namun tetap tegas menolak praktik yang melanggar hukum (seperti gratifikasi berkedok adat, diskriminasi layanan, atau perusakan lingkungan) melalui edukasi kultural.',
-        'Anti-Stereotip & Anti-Eksklusivitas: Menolak candaan bernuansa SARA, mencegah terbentuknya kelompok kerja eksklusif berbasis suku/bahasa daerah di kantor, serta menjadi penengah netral saat terjadi gesekan budaya.',
-        'Pada semua soal TKP, aturan emasnya: **Jangan pernah menabrak SOP demi "cepat" atau "kasihan"**, tetapi berikan solusi alternatif yang tetap **memudahkan warga/rekan secara legal dan proaktif**.',
-        'Formula Cepat Kalibrasi TKP: **Skor 5 = Proaktif + Solusi Tuntas + Sesuai SOP + Merangkul/Memberdayakan Orang Lain**. Jika opsi hanya pasif ("diam/menunggu"), menghakimi ("memarahi"), atau melempar tanggung jawab secara halus ("suruh baca sendiri"), skornya turun ke 4 atau 3.',
+        '**Menyesuaikan Diri secara Aktif:** Pelajari bahasa daerah, sopan santun, dan kebiasaan baik warga setempat saat bertugas di tempat baru. Jangan memaksakan kebiasaan dari daerah asal Anda kepada warga di sana.',
+        '**Toleransi Aktif dan Terbuka (Inklusif):** Jangan hanya diam atau tidak mengganggu. Ikut bantu memenuhi hak beribadah orang lain, kebutuhan **penyandang disabilitas** (warga dengan keterbatasan fisik atau sensorik), dan keikutsertaan kelompok yang jumlahnya lebih sedikit.',
+        '**Membedakan Adat dan Aturan Hukum Negara:** Hormati kebiasaan adat dan tokoh adat dengan sopan. Namun, tolak dengan tegas tindakan yang melanggar hukum, seperti **gratifikasi** (pemberian hadiah terkait jabatan) yang memakai alasan adat, layanan yang membeda-bedakan warga, atau perusakan alam. Berikan penjelasan yang sopan agar warga paham alasan aturannya.',
+        '**Menolak Prasangka dan Kelompok Tertutup:** Tolak candaan yang mengejek suku, agama, ras, atau golongan (**SARA**). Cegah terbentuknya kelompok kerja tertutup di kantor yang hanya memakai satu bahasa atau asal daerah tertentu. Jadilah penengah yang adil dan tidak memihak saat muncul perselisihan karena perbedaan budaya.',
+        '**Aturan Utama Soal TKP:** **Jangan pernah melanggar SOP** (aturan kerja resmi) hanya karena ingin cepat selesai atau merasa kasihan. Berikan cara lain yang tetap **sah menurut aturan** dan **langsung membantu memudahkan warga atau rekan kerja**.',
+        '**Rumus Cepat Memilih Skor 5:** **Skor 5 = Aktif Bertindak Duluan + Masalah Selesai Tuntas + Sesuai SOP + Mengajak atau Membantu Orang Lain**. Jika pilihan jawaban hanya diam menunggu, menyalahkan atau memarahi, atau mengalihkan tugas secara halus (seperti menyuruh orang lain baca sendiri), nilainya turun menjadi **skor 4 atau 3**.',
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Matriks Kalibrasi Skor 5 vs Pengecoh Skor 4 pada Dilema Sosial Budaya',
+      title: '2. Perbandingan Jawaban Skor 5 dan Jebakan Skor 4 pada Masalah Sosial Budaya',
       headers: [
         'Situasi Dilema Kultural',
         'Ciri Opsi Skor 5 (Inklusif & Perekat Bangsa)',
@@ -61,7 +61,7 @@ export const tkp03SosialBudaya: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Peta Spektrum Perilaku Sosial Budaya (Skor 5 hingga Skor 1)',
+      title: '3. Urutan Sikap Sosial Budaya dari Skor 5 sampai Skor 1',
       headers: [
         'Dimensi Keberagaman',
         'Skor 5 (Inklusif & Adaptif)',
@@ -97,7 +97,7 @@ export const tkp03SosialBudaya: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '4. Katalog Regulasi ASN, BerAKHLAK, PDP, Disiplin PNS & SKB Radikalisme',
+      title: '4. Daftar Aturan ASN, BerAKHLAK, PDP, Disiplin PNS & SKB Radikalisme',
       headers: ['Regulasi / Kerangka', 'Poin Inti & Ketentuan Teknis', 'Implikasi Pilihan Skor 5 di TKP'],
       rows: [
         [
@@ -134,7 +134,7 @@ export const tkp03SosialBudaya: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Kamus Skor 5 vs Jebakan Skor 4 pada 6 Aspek TKP',
+      title: '5. Panduan Skor 5 dan Jebakan Skor 4 pada 6 Aspek TKP',
       headers: ['Aspek TKP', 'Pola Jawaban SKOR 5 (Optimal & Tuntas)', 'Jebakan SKOR 4 (Tampak Baik tapi Kurang Lengkap)'],
       rows: [
         [
