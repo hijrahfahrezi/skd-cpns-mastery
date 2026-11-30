@@ -11,17 +11,17 @@ export const tiuF01AnalogiGambar: StudyModule = {
   blueprint: [
     {
       type: 'formula_derivation',
-      title: '1. Konsep Fondasional Transformasi Geometri pada Figural SKD',
+      title: '1. Konsep Dasar Perubahan Gambar pada Soal Analogi Figural SKD',
       fundamentalConcept:
-        'Soal analogi gambar $A : B = C : D$ menguji kemampuan mengidentifikasi fungsi transformasi $T$ sedemikian rupa sehingga $B = T(A)$, lalu menerapkan fungsi $T$ yang identik pada objek $C$ untuk memperoleh $D = T(C)$. Secara matematis, setiap transformasi figural merupakan komposisi dari isometri (rotasi $\\theta$, refleksi sumbu-$x$/sumbu-$y$, translasi posisi) dan perubahan atribut topologis (jumlah sisi poligon $n \\pm k$, inversi arsiran, atau pertukaran lapisan dalam-luar).',
+        'Pada soal analogi gambar $A : B = C : D$, kita mencari aturan perubahan $T$ dari gambar $A$ ke gambar $B$, yaitu $B = T(A)$. Setelah itu, pakai aturan $T$ yang **sama persis** pada gambar $C$ untuk mendapat gambar $D$, yaitu $D = T(C)$. Umumnya, perubahan gambar adalah gabungan dari dua hal. Pertama, **perubahan letak dan arah**: putaran sudut $\\theta$ (**rotasi**), pencerminan kiri-kanan atau atas-bawah pada sumbu-$x$/sumbu-$y$ (**refleksi**), dan pergeseran posisi (**translasi**). Kedua, **perubahan bentuk dan isi**: tambah atau kurang jumlah sisi bangun ($n \\pm k$), balik warna atau arsiran (**inversi**), dan tukar tempat bagian dalam dengan luar.',
       fastTrick:
-        'Gunakan **Metode Eliminasi 1 Parameter**: jangan menganalisis seluruh gambar sekaligus. Pilih **satu elemen paling mencolok** (misal arah panah atau warna titik), tentukan kondisinya pada gambar $D$, lalu langsung coret 2–3 opsi jawaban yang salah sebelum memeriksa parameter kedua.',
+        'Pakai **Cara Coret Satu Ciri**: jangan memeriksa semua bagian gambar sekaligus. Pilih **satu bagian paling mencolok** (misalnya arah panah atau warna titik). Tentukan bentuknya pada gambar $D$, lalu langsung coret 2–3 pilihan jawaban yang salah sebelum mengecek ciri kedua.',
       commonTrap:
-        'Jebakan klasik adalah tertukar antara **rotasi $180^\\circ$** dengan **pencerminan horizontal (`flipX`)**. Pada bentuk asimetris, rotasi memutar seluruh orientasi titik sudut, sedangkan pencerminan membalik sisi kiri-kanan tanpa mengubah posisi atas-bawah.',
+        'Jebakan yang sering muncul adalah tertukar antara **putar $180^\\circ$ (rotasi)** dan **cermin kiri-kanan (refleksi `flipX`)**. Pada bentuk yang sisi kiri-kanannya tidak sama, **putar $180^\\circ$** membalik arah atas-bawah sekaligus kiri-kanan. Sementara itu, **cermin kiri-kanan** hanya menukar posisi kiri dan kanan tanpa mengubah posisi atas-bawah.',
     },
     {
       type: 'comparison_table',
-      title: '2. Matriks 6 Parameter Perubahan Wajib Cek',
+      title: '2. Tabel 6 Ciri Perubahan yang Wajib Dicek',
       headers: ['Parameter', 'Contoh Pola A ke B', 'Cara Verifikasi Cepat'],
       rows: [
         [
@@ -58,7 +58,7 @@ export const tiuF01AnalogiGambar: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '3. Peta Dimensi Transformasi Analogi Figural ($A : B = C : D$) & Protokol Eliminasi',
+      title: '3. Jenis Perubahan Analogi Gambar ($A : B = C : D$) dan Cara Coret Jawaban',
       headers: ['Dimensi Perubahan', 'Ciri Visual ($A \\rightarrow B$)', 'Jebakan Umum & Cara Cek Cepat'],
       rows: [
         [
@@ -104,7 +104,7 @@ export const tiuF01AnalogiGambar: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '5. Lembar Hafalan Cepat & Peta Pola Eliminasi 15 Detik',
+      title: '5. Ringkasan Hafalan Cepat dan Langkah Cek 15 Detik',
       headers: [
         'Langkah / Parameter Audit SVG',
         'Protokol Eliminasi 15 Detik ($A : B = C : D$)',
