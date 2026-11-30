@@ -11,43 +11,43 @@ export const twk05Uud1945: StudyModule = {
   blueprint: [
     {
       type: 'timeline',
-      title: '1. Kronologi Sejarah Konstitusi Indonesia & Amandemen UUD 1945 (1945–2002)',
+      title: '1. Urutan Sejarah Konstitusi Indonesia & Amandemen UUD 1945 (1945–2002)',
       events: [
         {
           date: '18 Agustus 1945 – 27 Desember 1949',
           title: 'UUD 1945 (Periode Proklamasi)',
           significance:
-            'Disahkan oleh PPKI pada 18 Agustus 1945. Terdiri atas Pembukaan, Batang Tubuh (16 bab, 37 pasal, 49 ayat, 4 pasal Aturan Peralihan, 2 ayat Aturan Tambahan), dan Penjelasan. Bentuk negara Republik Kesatuan dengan sistem pemerintahan presidensial, namun sempat bergeser ke parlementer lewat Maklumat Wakil Presiden No. X dan Maklumat Pemerintah 14 November 1945.',
+            'PPKI mengesahkan UUD 1945 (**konstitusi** atau hukum dasar tertulis Indonesia) pada **18 Agustus 1945**. Isinya terdiri atas Pembukaan, Batang Tubuh (**16 bab, 37 pasal, 49 ayat**, 4 pasal Aturan Peralihan, dan 2 ayat Aturan Tambahan), serta bagian Penjelasan. Indonesia berbentuk **negara kesatuan** dengan sistem **presidensial** (presiden memimpin negara sekaligus pemerintahan). Namun, praktiknya sempat berubah ke sistem **parlementer** (pemerintahan dipimpin perdana menteri) melalui **Maklumat Wakil Presiden No. X** dan **Maklumat Pemerintah 14 November 1945**.',
         },
         {
           date: '27 Desember 1949 – 17 Agustus 1950',
           title: 'Konstitusi RIS 1949',
           significance:
-            'Sebagai konsekuensi Konferensi Meja Bundar (KMB), Indonesia berubah menjadi Republik Indonesia Serikat (RIS) berbentuk federasi yang terdiri dari negara-negara bagian, dengan sistem pemerintahan parlementer semu (quasi parlementer) di mana Perdana Menteri memimpin kabinet.',
+            'Akibat hasil **Konferensi Meja Bundar (KMB)**, Indonesia berubah menjadi **Republik Indonesia Serikat (RIS)**. Bentuk negaranya menjadi **federasi** (negara gabungan dari beberapa negara bagian). Sistem pemerintahannya memakai **parlementer semu** (istilah resmi: **quasi parlementer**, artinya presiden menjadi kepala negara, tetapi **Perdana Menteri** memimpin para menteri dalam kabinet).',
         },
         {
           date: '17 Agustus 1950 – 5 Juli 1959',
           title: 'Undang-Undang Dasar Sementara (UUDS) 1950',
           significance:
-            'Indonesia kembali ke bentuk negara kesatuan dengan menganut sistem parlementer murni. Jatuh bangunnya kabinet (7 kabinet dalam 9 tahun) dan kegagalan Dewan Konstituante menetapkan UUD baru memicu instabilitas nasional.',
+            'Indonesia kembali menjadi **negara kesatuan** dan memakai sistem **parlementer murni** (pemerintahan penuh di tangan Perdana Menteri dan menteri yang bertanggung jawab kepada DPR). Pada masa ini, kabinet sering berganti (**7 kabinet dalam 9 tahun**). Selain itu, **Dewan Konstituante** (badan pembuat UUD) gagal menetapkan UUD baru sehingga keadaan negara menjadi tidak stabil.',
         },
         {
           date: '5 Juli 1959 – 1999',
           title: 'Dekrit Presiden 5 Juli 1959 & UUD 1945 Pra-Amandemen',
           significance:
-            'Presiden Soekarno mengeluarkan Dekrit Presiden yang membubarkan Konstituante, menetapkan berlakunya kembali UUD 1945, serta membatalkan UUDS 1950. Era ini mencakup Demokrasi Terpimpin (Orde Lama) dan Orde Baru di mana UUD 1945 dijadikan dokumen sakral yang tidak boleh diubah.',
+            'Presiden Soekarno mengeluarkan **Dekrit Presiden 5 Juli 1959** untuk membubarkan Konstituante, memberlakukan kembali **UUD 1945**, dan membatalkan **UUDS 1950**. Masa ini meliputi era **Demokrasi Terpimpin (Orde Lama)** dan **Orde Baru**. Selama masa tersebut, UUD 1945 dijadikan aturan yang tidak boleh diubah sama sekali.',
         },
         {
           date: '1999 – 2002',
           title: 'Amandemen UUD 1945 Tahap I–IV oleh MPR',
           significance:
-            'Pasca-reformasi 1998, MPR melakukan 4 kali amandemen bertahap: Tahap I (1999: pembatasan kekuasaan presiden), Tahap II (2000: DPR, Pemda, HAM), Tahap III (2001: Pemilu, DPD, MK, BPK, Pemakzulan), dan Tahap IV (2002: Pendidikan, Perekonomian, Aturan Peralihan/Tambahan, penghapusan DPA). Penjelasan resmi ditiadakan dan materi normatifnya dimasukkan ke pasal-pasal.',
+            'Setelah Reformasi 1998, **MPR** melakukan **4 kali amandemen** (perubahan resmi isi UUD) secara bertahap. **Tahap I (1999)** membatasi kekuasaan presiden. **Tahap II (2000)** mengatur DPR, pemerintah daerah, dan HAM. **Tahap III (2001)** mengatur Pemilu, DPD, MK, BPK, dan **pemakzulan** (pemberhentian presiden). **Tahap IV (2002)** mengatur pendidikan, perekonomian, aturan peralihan/tambahan, serta menghapus **DPA** (Dewan Pertimbangan Agung). Bagian Penjelasan resmi juga dihapus, lalu aturan pentingnya dimasukkan ke dalam pasal-pasal.',
         },
       ],
     },
     {
       type: 'comparison_table',
-      title: '2. Komparasi Struktur Ketatanegaraan RI: Pra-Amandemen vs Pasca-Amandemen',
+      title: '2. Perbandingan Susunan Lembaga Negara RI: Sebelum (Pra) vs Sesudah (Pasca) Amandemen',
       headers: [
         'Aspek Ketatanegaraan',
         'UUD 1945 Pra-Amandemen',
@@ -88,20 +88,20 @@ export const twk05Uud1945: StudyModule = {
     },
     {
       type: 'summary',
-      title: '3. Makna Filosofis 4 Alinea Pembukaan UUD 1945 & Pokok-Pokok Pikiran',
+      title: '3. Arti 4 Alinea Pembukaan UUD 1945 & Pokok Pikiran',
       content:
-        'Pembukaan UUD 1945 menempati kedudukan sebagai Staatsfundamentalnorm (pokok kaidah negara yang fundamental). Para pendiri bangsa dan kesepakatan MPR sepakat bahwa Pembukaan tidak boleh diubah karena mengubah Pembukaan sama dengan membubarkan Negara Kesatuan Republik Indonesia.',
+        'Pembukaan UUD 1945 berkedudukan sebagai **Staatsfundamentalnorm** (aturan dasar paling tinggi yang menjadi dasar berdirinya negara). Para pendiri bangsa dan **MPR** sepakat bahwa **Pembukaan UUD 1945 tidak boleh diubah**. Mengubah Pembukaan sama artinya dengan membubarkan Negara Kesatuan Republik Indonesia.',
       keyPoints: [
-        'Alinea I: Memuat dalil objektif ("bahwa penjajahan di atas dunia harus dihapuskan karena tidak sesuai dengan peri-kemanusiaan dan peri-keadilan") dan dalil subjektif (aspirasi bangsa Indonesia untuk membebaskan diri dari penjajahan).',
-        'Alinea II: Memuat pengakuan atas perjuangan pergerakan kemerdekaan yang telah sampai pada saat yang berbahagia, serta cita-cita negara Indonesia: "merdeka, bersatu, berdaulat, adil dan makmur".',
-        'Alinea III: Memuat motivasi spiritual yang luhur bahwa kemerdekaan Indonesia dicapai "atas berkat rahmat Allah Yang Maha Kuasa" dan didorong oleh keinginan luhur bangsa untuk berkehidupan kebangsaan yang bebas.',
-        'Alinea IV: Memuat prinsip fundamental penyelenggaraan negara: (1) 4 Tujuan Negara (melindungi segenap bangsa & seluruh tumpah darah, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, melaksanakan ketertiban dunia), (2) Ketentuan pembentukan UUD, (3) Bentuk negara Republik berkedaulatan rakyat, dan (4) Dasar falsafah negara Pancasila.',
-        '4 Pokok Pikiran Pembukaan: (I) Pokok Pikiran Persatuan (Sila 3), (II) Pokok Pikiran Keadilan Sosial (Sila 5), (III) Pokok Pikiran Kedaulatan Rakyat (Sila 4), (IV) Pokok Pikiran Ketuhanan & Kemanusiaan yang adil dan beradab (Sila 1 & Sila 2).',
+        '**Alinea I**: Berisi **dalil objektif** (alasan umum yang berlaku bagi semua bangsa: penjajahan di dunia harus dihapus karena tidak sesuai dengan kemanusiaan dan keadilan) dan **dalil subjektif** (keinginan bangsa Indonesia sendiri untuk bebas dari penjajahan).',
+        '**Alinea II**: Mengakui bahwa perjuangan kemerdekaan Indonesia sudah sampai pada waktu yang tepat. Alinea ini juga memuat **5 cita-cita negara Indonesia**, yaitu **merdeka, bersatu, berdaulat, adil, dan makmur**.',
+        '**Alinea III**: Memuat dorongan keyakinan kepada Tuhan bahwa kemerdekaan Indonesia tercapai **atas berkat rahmat Allah Yang Maha Kuasa**, serta didorong oleh keinginan mulia bangsa untuk hidup bebas sebagai negara sendiri.',
+        '**Alinea IV**: Memuat 4 aturan dasar menjalankan negara: (1) **4 Tujuan Negara** (melindungi seluruh bangsa dan wilayah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut menjaga ketertiban dunia), (2) perintah membentuk UUD, (3) bentuk negara **Republik yang berkedaulatan rakyat** (kekuasaan tertinggi di tangan rakyat), dan (4) dasar negara **Pancasila**.',
+        '**4 Pokok Pikiran Pembukaan UUD 1945** dan hubungannya dengan Pancasila: **Pokok Pikiran I** = Persatuan (**Sila 3**); **Pokok Pikiran II** = Keadilan Sosial (**Sila 5**); **Pokok Pikiran III** = Kedaulatan Rakyat (**Sila 4**); **Pokok Pikiran IV** = Ketuhanan & Kemanusiaan yang adil dan beradab (**Sila 1 & Sila 2**).',
       ],
     },
     {
       type: 'comparison_table',
-      title: '4. Peta Wewenang Lembaga Negara & Mekanisme Pengawasan Silang (Checks and Balances)',
+      title: '4. Daftar Wewenang Lembaga Negara & Cara Saling Mengawasi (Checks and Balances)',
       headers: ['Lembaga Negara', 'Dasar Konstitusional', 'Tugas & Wewenang Utama', 'Batas Wewenang / Mekanisme Kontrol'],
       rows: [
         [
@@ -156,23 +156,23 @@ export const twk05Uud1945: StudyModule = {
     },
     {
       type: 'summary',
-      title: '5. Klaster Hak Asasi Manusia (Pasal 28A–28J) & Derogable vs Non-Derogable Rights',
+      title: '5. Kelompok Hak Asasi Manusia (Pasal 28A–28J): Hak yang Tidak Bisa vs Bisa Dibatasi',
       content:
-        'Bab XA UUD 1945 hasil Amandemen Kedua (2000) mengadopsi standar Universal Declaration of Human Rights (UDHR) ke dalam hukum positif Indonesia.',
+        '**Bab XA UUD 1945** hasil **Amandemen Kedua (2000)** memasukkan aturan hak asasi manusia dari **Universal Declaration of Human Rights (UDHR)** (deklarasi HAM sedunia oleh PBB) ke dalam hukum resmi yang berlaku di Indonesia.',
       keyPoints: [
-        'Non-Derogable Rights (Pasal 28I ayat 1): Hak-hak yang tidak dapat dikurangi dalam keadaan apa pun (bahkan dalam keadaan darurat/perang): (1) Hak untuk hidup, (2) Hak untuk tidak disiksa, (3) Hak kemerdekaan pikiran dan hati nurani, (4) Hak beragama, (5) Hak untuk tidak diperbudak, (6) Hak diakui sebagai pribadi di hadapan hukum, (7) Hak untuk tidak dituntut atas dasar hukum yang berlaku surut (*non-retroaktif*).',
-        'Derogable Rights: Hak asasi yang pemenuhannya dapat dibatasi atau ditangguhkan oleh negara dalam kondisi tertentu (misalnya hak kebebasan berkumpul, berserikat, berekspresi, dan mobilitas gerak).',
-        'Prinsip Pembatasan Hak (Pasal 28J ayat 2): Pembatasan hak asasi HANYA BISA dilakukan dengan dan berdasarkan UNDANG-UNDANG, semata-mata demi menjamin penghormatan atas hak orang lain, moral, nilai-nilai agama, keamanan, dan ketertiban umum dalam masyarakat demokratis.',
-        'Hierarki Peraturan Perundang-undangan (Pasal 7 UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022): (1) UUD 1945 -> (2) Ketetapan MPR -> (3) UU / Perppu -> (4) Peraturan Pemerintah (PP) -> (5) Peraturan Presiden (Perpres) -> (6) Perda Provinsi -> (7) Perda Kabupaten/Kota.',
-        'Jembatan Keledai Pertimbangan Pasal 14: **MA** untuk **G**rasi & **R**ehabilitasi (`MA-GR`); **DPR** untuk **A**mnesti & **A**bolisi (`DPR-AA`).',
-        'Pasal yang **TIDAK PERNAH DIAMANDEMEN** (selain Pembukaan): Pasal 4, 10, 12, 22, 25, 29, 35, dan 36.',
-        'Ringkasan Fokus Amandemen I–IV: **I = Presiden & DPR** (1999); **II = Daerah, HAM, TNI/Polri** (2000); **III = Lembaga Baru & Pilpres Langsung** (2001); **IV = Hapus DPA, Pendidikan 20%, Ekonomi & Aturan** (2002).',
-        'Jumlah naskah setelah Amandemen IV: **21 Bab, 73 Pasal, 170 Ayat**, 3 Pasal Aturan Peralihan, dan 2 Pasal Aturan Tambahan (sebelumnya 16 Bab, 37 Pasal, 49 Ayat).',
+        '**Non-Derogable Rights (Pasal 28I ayat 1)**: Hak yang **tidak boleh dikurangi dalam keadaan apa pun**, termasuk saat negara darurat atau perang. Ada **7 hak**: (1) hak untuk hidup, (2) hak untuk tidak disiksa, (3) hak bebas berpikir dan berhati nurani, (4) hak beragama, (5) hak untuk tidak diperbudak, (6) hak diakui sebagai pribadi di depan hukum, dan (7) hak untuk tidak dituntut memakai hukum yang berlaku mundur (**non-retroaktif**, artinya aturan baru tidak bisa menghukum kejadian masa lalu sebelum aturan itu ada).',
+        '**Derogable Rights**: Hak asasi yang **boleh dibatasi atau ditunda sementara** oleh negara dalam keadaan tertentu. Contohnya hak berkumpul, berserikat (membentuk organisasi), menyampaikan pendapat, dan kebebasan berpindah tempat.',
+        '**Aturan Pembatasan Hak (Pasal 28J ayat 2)**: Negara **hanya boleh membatasi hak asasi melalui Undang-Undang** (tidak boleh hanya lewat Peraturan Presiden atau Peraturan Daerah). Tujuannya hanya untuk menghormati hak orang lain serta menjaga kesusilaan, nilai agama, keamanan, dan ketertiban umum.',
+        '**Urutan Tingkatan Peraturan (Hierarki)** menurut **Pasal 7 UU No. 12 Tahun 2011** yang diperbarui oleh **UU No. 13 Tahun 2022** (dari paling tinggi ke paling rendah): (1) **UUD 1945** -> (2) **Ketetapan MPR** -> (3) **UU / Perppu** -> (4) **Peraturan Pemerintah (PP)** -> (5) **Peraturan Presiden (Perpres)** -> (6) **Perda Provinsi** -> (7) **Perda Kabupaten/Kota**.',
+        '**Cara Cepat Menghafal Pertimbangan Pasal 14**: **MA** memberi pertimbangan untuk **Grasi** (pengurangan atau penghapusan hukuman terpidana) dan **Rehabilitasi** (pemulihan nama baik) = **MA-GR**. **DPR** memberi pertimbangan untuk **Amnesti** (pengampunan untuk banyak orang) dan **Abolisi** (penghentian proses pengadilan) = **DPR-AA**.',
+        '**Pasal yang Tidak Pernah Diubah (Diamandemen)** selain Pembukaan: **Pasal 4, 10, 12, 22, 25, 29, 35, dan 36**.',
+        '**Ringkasan Isi Pokok Amandemen I–IV**: **Tahap I (1999)** = batasi kuasa Presiden & kuatkan DPR; **Tahap II (2000)** = otonomi daerah, HAM, serta pisahkan tugas TNI dan Polri; **Tahap III (2001)** = lembaga baru (DPD, MK, KY) & Pilpres langsung; **Tahap IV (2002)** = hapus DPA, dana pendidikan minimal 20%, ekonomi, dan aturan penutup.',
+        '**Jumlah Isi UUD 1945 Setelah Amandemen IV**: **21 Bab, 73 Pasal, 170 Ayat**, 3 Pasal Aturan Peralihan, dan 2 Pasal Aturan Tambahan (naik dari sebelumnya **16 Bab, 37 Pasal, 49 Ayat**).',
       ],
     },
     {
       type: 'comparison_table',
-      title: '6. Matriks Lengkap Pasal Kunci UUD 1945 (Pasal 1–37 + Aturan Tambahan)',
+      title: '6. Tabel Lengkap Pasal Kunci UUD 1945 (Pasal 1–37 + Aturan Tambahan)',
       headers: ['Pasal / Bab', 'Pokok Pengaturan & Ayat Kunci', 'Status Amandemen'],
       rows: [
         ['Pasal 1 (Ayat 1–3)', '(1) Negara kesatuan berbentuk Republik; (2) Kedaulatan di tangan rakyat & dilaksanakan menurut UUD; (3) Negara hukum (*rechtstaat*).', 'Ayat 2 (III), Ayat 3 (III)'],
@@ -230,7 +230,7 @@ export const twk05Uud1945: StudyModule = {
     },
     {
       type: 'comparison_table',
-      title: '8. Hierarki Peraturan Perundang-undangan & Asas Hukum (UU No. 12/2011 jo. UU No. 13/2022)',
+      title: '8. Urutan (Hierarki) Peraturan Perundang-undangan & Asas Hukum (UU No. 12/2011 jo. UU No. 13/2022)',
       headers: [
         'Tingkatan / Ketentuan',
         'Lembaga Pembentuk & Kedudukan Yuridis',
