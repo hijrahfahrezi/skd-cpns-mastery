@@ -71,6 +71,26 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
     setSelectedAnswers((prev) => ({ ...prev, [question.id]: optKey }));
   };
 
+  const handleResetQuestion = (questionId: string) => {
+    setSelectedAnswers((prev) => {
+      const next = { ...prev };
+      delete next[questionId];
+      return next;
+    });
+    setRevealedQuestions((prev) => {
+      const next = { ...prev };
+      delete next[questionId];
+      return next;
+    });
+    if (progress) {
+      const nextAnswered = { ...progress.answeredQuestions };
+      delete nextAnswered[questionId];
+      const updated: UserProgress = { ...progress, answeredQuestions: nextAnswered };
+      setProgress(updated);
+      saveProgress(updated);
+    }
+  };
+
   const handleCheckAnswer = (question: Question) => {
     const chosen = selectedAnswers[question.id];
     if (!chosen || !progress) return;
@@ -510,7 +530,19 @@ export function StudyRoomClient({ module }: { module: StudyModule }) {
                   {q.subTopicTag}
                 </span>
               </div>
-              <span className="text-xs font-mono text-slate-400">{q.id}</span>
+              <div className="flex items-center gap-2">
+                  <span className="text-xs font-mono text-slate-400">{q.id}</span>
+                  {isRevealed && (
+                    <button
+                      type="button"
+                      onClick={() => handleResetQuestion(q.id)}
+                      className="inline-flex items-center gap-1 rounded-md border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2 py-0.5 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition cursor-pointer"
+                    >
+                      <RotateCw className="h-3 w-3" />
+                      Ulangi
+                    </button>
+                  )}
+                </div>
             </div>
 
             <div className="text-sm sm:text-base leading-relaxed text-slate-900 dark:text-slate-100 mb-4">
