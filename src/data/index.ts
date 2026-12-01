@@ -357,3 +357,6 @@ export function getModuleById(id: string): StudyModule | undefined {
 
 import { WORKED_EXAMPLES } from "./worked-examples";
 ALL_MODULES.forEach((m) => { const map = WORKED_EXAMPLES[m.id]; if (map) m.blueprint.forEach((sec, i) => { if (map[i]) (sec as any).workedExamples = map[i]; }); });
+
+import { HOTS_OVERRIDES } from "./hots-overrides";
+ALL_MODULES.forEach((m) => { if (HOTS_OVERRIDES[m.id]?.length) { m.hotsQuestions = HOTS_OVERRIDES[m.id]; } });
