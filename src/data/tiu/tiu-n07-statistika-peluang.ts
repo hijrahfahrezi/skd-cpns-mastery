@@ -9,123 +9,209 @@ export const tiuN07StatistikaPerluang: StudyModule = {
     'Rata-rata gabungan, diagram Venn 2–3 himpunan, kaidah pencacahan, permutasi, kombinasi, dan peluang.',
   estimatedMinutes: 60,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Rata-Rata Gabungan & Statistika Dasar',
-      fundamentalConcept:
-        '**Rata-rata** (**mean**) dihitung dengan menjumlahkan semua data lalu dibagi banyaknya data: $\\bar{x} = \\frac{\\sum x_i}{n}$. Saat dua kelompok digabung, **rata-rata gabungan** tidak boleh dihitung dengan menjumlahkan kedua rata-rata lalu dibagi $2$. Hitung dulu total nilai tiap kelompok, lalu bagi dengan total seluruh anggota:\n$$\\bar{x}_{\\text{gabungan}} = \\frac{n_1 \\bar{x}_1 + n_2 \\bar{x}_2}{n_1 + n_2}$$\n**Median** adalah nilai tengah setelah data diurutkan dari yang paling kecil. Jika jumlah data ($n$) genap, ambil rata-rata dari dua nilai di tengah: $\\text{Median} = \\frac{U_{n/2} + U_{n/2+1}}{2}$. **Modus** adalah nilai yang paling sering muncul. **Jangkauan** (**range**) adalah nilai terbesar dikurangi nilai terkecil ($x_{\\text{maks}} - x_{\\text{min}}$).',
-      fastTrick:
-        'Untuk soal rata-rata gabungan, pakai **rumus total nilai**: $n_1 \\bar{x}_1 + n_2 \\bar{x}_2 = (n_1 + n_2) \\bar{x}_{\\text{gabungan}}$. Jika tiga angka sudah diketahui di soal, langsung masukkan ke rumus ini untuk mencari satu angka yang ditanya.',
-      commonTrap:
-        '**Jebakan paling sering:** menjumlahkan rata-rata dua kelompok lalu langsung dibagi $2$ ($\\frac{\\bar{x}_1 + \\bar{x}_2}{2}$). Cara ini salah jika jumlah anggota kedua kelompok berbeda ($n_1 \\ne n_2$), karena hasilnya pasti berbeda dari hitungan sebenarnya. Selalu hitung total nilai tiap kelompok dulu ($n \\times \\bar{x}$) sebelum digabung.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Diagram Venn: Himpunan 2 dan 3 Lingkaran',
-      headers: ['Situasi', 'Rumus Dasar', 'Variabel Kunci'],
-      rows: [
-        [
-          '2 Himpunan ($A$ dan $B$)',
-          '$|A \\cup B| = |A| + |B| - |A \\cap B|$',
-          '$|A \\cap B|$ = anggota yang masuk **kedua** himpunan sekaligus (irisan)',
-        ],
-        [
-          'Komplemen 2 Himpunan',
-          '$|\\text{hanya } A| = |A| - |A \\cap B|$',
-          'Bedakan "anggota A saja" vs "anggota A termasuk irisan"',
-        ],
-        [
-          '3 Himpunan ($A$, $B$, $C$)',
-          '$|A \\cup B \\cup C| = |A| + |B| + |C| - |A \\cap B| - |A \\cap C| - |B \\cap C| + |A \\cap B \\cap C|$',
-          '$|A \\cap B \\cap C|$ = anggota yang masuk **ketiga** himpunan sekaligus',
-        ],
-        [
-          'Tidak termasuk satu pun himpunan',
-          '$|\\text{di luar semua}| = |\\text{Semesta}| - |A \\cup B \\cup C|$',
-          'Hitung total yang masuk union dulu, baru kurangi dari semesta',
-        ],
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Statistika, Himpunan, dan Peluang dari Nol",
+    "content": "Dalam kehidupan sehari-hari, kita sebenarnya sudah sering memakai **statistika**, **himpunan**, dan **peluang** tanpa menyadarinya. Saat menghitung nilai rata-rata rapor dari beberapa mata pelajaran, Anda sedang memakai **statistika**. Saat mendata warga di sebuah RT untuk melihat siapa yang memiliki kartu BPJS, siapa yang memiliki NPWP, dan siapa yang memiliki keduanya, Anda sedang memakai **himpunan**. Saat memperkirakan kemungkinan hujan turun hari ini atau kemungkinan menang undian berhadiah, Anda sedang menghitung **peluang**.\n\nPada ujian SKD CPNS bagian TIU, soal-soal dari topik ini bukan menguji kemampuan menghafal rumus yang panjang. Soal SKD menguji ketelitian Anda dalam membaca informasi cerita, mengelompokkan orang atau benda agar tidak terhitung dua kali, menyusun pilihan secara teratur, serta memperkirakan besar kemungkinan suatu kejadian. Semuanya bisa dikerjakan cepat jika Anda memahami logika dasarnya satu per satu.\n\nSebelum masuk ke hitungan, kenali tiga simbol paling dasar yang akan sering muncul di modul ini:\n1. Simbol `$\\bar{x}$` (berbentuk huruf x dengan garis datar di atasnya, dibaca **eks bar**): artinya **nilai rata-rata** dari sekumpulan angka. Contoh kalimat: \"Nilai `$\\bar{x}$` ujian lima peserta adalah 80\", artinya rata-rata nilai kelima peserta itu adalah 80.\n2. Simbol `$n$` (huruf n kecil, dibaca **en**): artinya **banyaknya data** atau **jumlah anggota**. Contoh kalimat: \"Ada `$n = 10$` siswa di ruangan\", artinya jumlah siswa ada 10 orang.\n3. Simbol `$P(A)$` (huruf P besar diikuti huruf A dalam kurung, dibaca **peluang kejadian A**): artinya **kemungkinan terjadinya peristiwa A**. Contoh kalimat: \"`$P(\\text{hujan}) = \\frac{1}{2}$`\", artinya peluang turun hujan adalah setengah atau 50 persen.",
+    "keyPoints": [
+      "**Statistika** adalah cara mengolah sekumpulan data angka untuk menemukan nilai wakil, nilai tengah, atau nilai yang paling sering muncul.",
+      "**Himpunan** adalah cara mengelompokkan objek atau orang berdasarkan ciri tertentu agar tidak ada yang terhitung ganda.",
+      "**Peluang** adalah cara mengukur seberapa besar kemungkinan suatu peristiwa terjadi menggunakan perbandingan pecahan antara `0` sampai `1`.",
+      "Kamus simbol awal: `$\\bar{x}$` dibaca **eks bar** (rata-rata), `$n$` dibaca **en** (banyak data), dan `$P(A)$` dibaca **peluang A**."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Statistika Dasar (Mean, Median, Modus, dan Jangkauan)",
+    "content": "Jika Anda memiliki sekelompok data angka, misalnya daftar nilai ujian 7 orang peserta, ada empat ukuran dasar yang sering ditanyakan di soal SKD. Ukuran pertama adalah **mean** (bahasa Indonesia: **rata-rata hitung**), yaitu hasil penjumlahan seluruh angka dibagi dengan banyaknya data. Ukuran kedua adalah **modus**, yaitu angka yang paling sering muncul dalam daftar tersebut. Ukuran ketiga adalah **jangkauan** (sering disebut **range**, dibaca *reinj*), yaitu selisih antara nilai paling besar dikurangi nilai paling kecil.\n\nUkuran keempat adalah **median**, yaitu **nilai yang berada tepat di tengah** setelah seluruh data **diurutkan dari yang terkecil ke terbesar**. Mengapa data wajib diurutkan lebih dulu? Bayangkan 5 orang berdiri acak berdasarkan tinggi badan; orang yang kebetulan berdiri di tengah barisan belum tentu memiliki tinggi badan menengah. Agar adil dan benar-benar menjadi nilai tengah, semua angka harus disusun berurutan lebih dahulu.\n\nSetelah data diurutkan dari kecil ke besar, cara menentukan posisi median terbagi dua:\n1. Jika jumlah data **ganjil** (misalnya 7 data), ada satu angka tepat di tengah. Posisinya ada di urutan ke-`$\\frac{n + 1}{2}$` (untuk 7 data, posisinya adalah urutan ke-4).\n2. Jika jumlah data **genap** (misalnya 8 data), tidak ada satu angka tunggal di tengah, melainkan ada dua angka di tengah (untuk 8 data, yaitu data ke-4 dan data ke-5). Cara menghitungnya adalah menjumlahkan kedua angka tengah tersebut lalu membagi dua.",
+    "keyPoints": [
+      "**Mean** (rata-rata): `$\\bar{x} = \\frac{\\text{Jumlah seluruh nilai}}{\\text{Banyak data } (n)}$`.",
+      "**Median** (nilai tengah): **wajib urutkan data** dari terkecil ke terbesar sebelum mencari posisi tengah.",
+      "Untuk jumlah data **ganjil**, median = data tepat di tengah. Untuk jumlah data **genap**, median = rata-rata dari dua data di tengah.",
+      "**Modus** = nilai dengan frekuensi kemunculan terbanyak; **Jangkauan** (*range*) = nilai terbesar dikurangi nilai terkecil."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Rata-Rata Gabungan, Data Keluar-Masuk, dan Metode Selisih Silang",
+    "content": "Misalkan di sebuah sekolah, nilai rata-rata kelas A adalah `80` dan kelas B adalah `70`. Banyak peserta ujian langsung mengira rata-rata gabungan keduanya adalah `75` (`(80 + 70) / 2`). Cara itu **salah** jika jumlah siswa di kelas A dan kelas B tidak sama. Kelas yang jumlah siswanya lebih banyak akan menarik rata-rata gabungan mendekati nilainya. Karena itu, setiap kelompok harus dikalikan dulu dengan jumlah anggotanya agar mendapatkan **total nilai** masing-masing kelompok.\n\nAturan yang sama berlaku saat ada satu anggota **masuk** atau **keluar** dari kelompok. Nilai anggota yang keluar adalah selisih antara **total nilai awal** dikurangi **total nilai sisa**. Sebelum menghitung, pahami dua simbol baru berikut:\n1. Simbol `$\\bar{x}_{\\text{gab}}$` (huruf x bar dengan tulisan kecil \"gab\" di kanan bawah, dibaca **eks bar gabungan**): artinya rata-rata seluruh data setelah dua kelompok digabung. Contoh: `$\\bar{x}_{\\text{gab}} = \\frac{n_1 \\cdot \\bar{x}_1 + n_2 \\cdot \\bar{x}_2}{n_1 + n_2}$` (tanda titik `$\\cdot$` atau tanda kurung berarti perkalian).\n2. Simbol `$|a - b|$` (dua garis tegak mengapit angka, dibaca **nilai mutlak dari a dikurangi b**): artinya selisih antara kedua angka dengan hasil yang **selalu positif** (angka besar dikurangi angka kecil). Contoh: `$|77 - 82| = 5$`, bukan `-5`.\n\nJika soal justru menanyakan **perbandingan jumlah anggota** dua kelompok (misalnya perbandingan jumlah pria dan wanita) saat diketahui rata-rata masing-masing dan rata-rata gabungan, Anda bisa memakai **metode selisih silang**. Caranya sangat cepat: perbandingan jumlah kelompok 1 terhadap kelompok 2 sama dengan selisih nilai kelompok 2 terhadap rata-rata gabungan berbanding selisih nilai kelompok 1 terhadap rata-rata gabungan, yaitu `$n_1 : n_2 = |\\bar{x}_{\\text{gab}} - \\bar{x}_2| : |\\bar{x}_{\\text{gab}} - \\bar{x}_1|$`.",
+    "keyPoints": [
+      "**Rata-rata gabungan**: `$\\bar{x}_{\\text{gab}} = \\frac{n_1 \\cdot \\bar{x}_1 + n_2 \\cdot \\bar{x}_2}{n_1 + n_2}$`. Jangan pernah merata-ratakan langsung tanpa mengalikan dengan jumlah anggota.",
+      "**Anggota keluar**: `$\\text{Nilai keluar} = (n_{\\text{awal}} \\times \\bar{x}_{\\text{awal}}) - (n_{\\text{sisa}} \\times \\bar{x}_{\\text{sisa}})$`.",
+      "**Anggota masuk**: `$\\text{Nilai masuk} = (n_{\\text{baru}} \\times \\bar{x}_{\\text{baru}}) - (n_{\\text{awal}} \\times \\bar{x}_{\\text{awal}})$`.",
+      "**Metode selisih silang** untuk mencari perbandingan jumlah: `$n_1 : n_2 = |\\bar{x}_{\\text{gab}} - \\bar{x}_2| : |\\bar{x}_{\\text{gab}} - \\bar{x}_1|$` (selisih selalu dibuat positif)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Mengenal Himpunan, Kamus Simbol, dan Diagram Venn 2 Lingkaran",
+    "content": "Bayangkan di sebuah kantor ada 20 pegawai: 12 orang minum kopi setiap pagi dan 10 orang minum teh setiap pagi. Jika dijumlahkan, `12 + 10 = 22` orang, padahal jumlah pegawai di kantor itu hanya 20 orang. Mengapa bisa lebih? Karena ada pegawai yang minum **kopi sekaligus teh**, sehingga mereka terhitung dua kali—sekali di kelompok kopi dan sekali lagi di kelompok teh. Masalah menghitung agar tidak ada yang dobel inilah yang diselesaikan dengan **Diagram Venn**.\n\nAgar Anda tidak bingung membaca rumus himpunan, pelajari kamus simbol berikut terlebih dahulu:\n1. Huruf `$S$` (dibaca **semesta**): artinya **total seluruh orang atau objek** yang didata dalam soal.\n2. Simbol `$|A|$` atau `$n(A)$` (huruf A di antara dua garis tegak, dibaca **banyak anggota himpunan A**): artinya jumlah orang yang masuk kelompok A. Contoh: `$|\\text{Kopi}| = 12$` berarti ada 12 peminum kopi.\n3. Simbol `$\\cup$` (berbentuk mangkuk terbuka ke atas, dibaca **gabungan** atau kata **\"atau\"**): `$A \\cup B$` berarti anggota yang masuk kelompok A, atau masuk kelompok B, atau masuk keduanya.\n4. Simbol `$\\cap$` (berbentuk mangkuk terbalik, dibaca **irisan** atau kata **\"dan\" / \"keduanya\"**): `$A \\cap B$` berarti anggota yang masuk kelompok A **sekaligus** kelompok B (bagian tengah yang bertumpuk).\n\nUntuk menghitung banyak orang yang menyukai A **atau** B, kita harus mengurangi bagian yang terhitung dua kali: `$|A \\cup B| = |A| + |B| - |A \\cap B|$`. Jika ada orang yang **tidak masuk keduanya** (kita beri huruf `$T$`), seluruh semesta memenuhi rumus pintas **S + I = A + B + T**, dengan `$S$` = total semua orang, `$I$` = irisan (yang suka keduanya), `$A$` = total kelompok A, `$B$` = total kelompok B, dan `$T$` = tidak suka keduanya. Hati-hati jika soal bertanya **\"hanya A saja\"**: jawabannya bukan `$A$`, melainkan `$A - I$` karena yang suka keduanya harus dikeluarkan.",
+    "keyPoints": [
+      "Kamus simbol: `$S$` = seluruh peserta, `$|A|$` = banyak anggota A, `$\\cup$` = gabungan (**atau**), `$\\cap$` = irisan (**dan/keduanya**).",
+      "Orang yang suka keduanya terhitung 2 kali saat `$|A|$` dan `$|B|$` dijumlahkan, sehingga harus dikurangi `$|A \\cap B|$` satu kali.",
+      "**Rumus pintas 2 himpunan**: `$S + I = A + B + T$` (Semesta + Irisan = Kelompok A + Kelompok B + Tidak keduanya).",
+      "**Hanya A saja** (tidak ikut B) = `$A - I$`. Selalu cek apakah soal memakai kata **\"hanya\"** atau tidak."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Diagram Venn 3 Lingkaran (Prinsip Tambah-Kurang-Tambah)",
+    "content": "Bagaimana jika ada **tiga kelompok** yang saling bertumpuk, misalnya survei pembaca tiga portal berita A, B, dan C? Jika kita langsung menjumlahkan `$|A| + |B| + |C|$`, masalah penghitungan ganda menjadi lebih bertingkat. Orang yang membaca 2 portal berita terhitung sebanyak 2 kali, sedangkan orang yang membaca **ketiga portal sekaligus** terhitung sebanyak **3 kali**.\n\nUntuk membersihkan hitungan ganda tersebut, kita kurangi semua irisan dua kelompok, yaitu `$|A \\cap B|$`, `$|B \\cap C|$`, dan `$|A \\cap C|$`. Namun perhatikan apa yang terjadi pada orang yang membaca **ketiga portal** (`$|A \\cap B \\cap C|$`): awalnya mereka terhitung 3 kali, lalu mereka ikut masuk ke dalam tiga irisan pasangan tadi sehingga ikut dikurangi 3 kali (`3 - 3 = 0`). Akibatnya, orang yang membaca ketiganya malah **hilang sama sekali** dari hitungan!\n\nKarena itulah, pada langkah terakhir kita wajib **menambahkan kembali** satu kali bagian tengah yang menyukai ketiganya (`$+ |A \\cap B \\cap C|$`). Dengan pola **Tambah 1-an, Kurang 2-an, Tambah 3-an**, setiap orang di dalam lingkaran pasti terhitung tepat satu kali. Jika digabungkan dengan orang yang tidak memilih satu pun (`$T$`), rumusnya menjadi `$S = (|A| + |B| + |C|) - (|A \\cap B| + |B \\cap C| + |A \\cap C|) + |A \\cap B \\cap C| + T$`.",
+    "keyPoints": [
+      "Pola 3 himpunan: **Tambah semua satuan**, lalu **kurangi semua pasangan ganda**, lalu **tambah kembali yang ikut ketiganya**.",
+      "Rumus gabungan 3 himpunan (minimal satu): `$|A \\cup B \\cup C| = |A| + |B| + |C| - |A \\cap B| - |B \\cap C| - |A \\cap C| + |A \\cap B \\cap C|$`.",
+      "Jika mencari yang **tidak ikut satu pun (`$T$`)**, kurangi jumlah semesta (`$S$`) dengan hasil gabungan 3 himpunan tersebut.",
+      "Pastikan membaca teliti apakah data pasangan di soal sudah merupakan irisan murni atau masih mencakup yang suka ketiganya (umumnya dalam rumus di atas memakai total irisan dua kelompok)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Kaidah Pencacahan (Aturan Perkalian dan Pengisian Tempat)",
+    "content": "Jika Anda memiliki 3 baju dan 2 celana, lalu ditanya ada berapa pasangan pakaian berbeda yang bisa dipakai, Anda tidak perlu menggambar semua pasangannya satu per satu. Cukup kalikan `3 × 2 = 6` pasangan. Prinsip inilah yang disebut **kaidah pencacahan** menggunakan **aturan perkalian**. Aturan perkalian dipakai apabila beberapa pilihan harus dilakukan **secara berurutan atau bersamaan** (dihubungkan dengan kata **\"dan\"**).\n\nSebaliknya, jika pilihannya bersifat **saling terpisah** dan Anda hanya boleh memilih salah satu saja (dihubungkan dengan kata **\"atau\"**), misalnya pergi ke kantor naik salah satu dari 3 pilihan bus atau 2 pilihan kereta, maka jumlah pilihannya **dijumlahkan**: `3 + 2 = 5` cara. Aturan ini disebut **aturan penjumlahan**.\n\nDalam soal SKD, aturan perkalian paling sering digunakan lewat metode **kotak pengisian tempat**, misalnya menyusun bilangan ratusan (3 kotak: ratusan, puluhan, satuan) dari angka `1, 2, 3, 4, 5, 6`. Jika syaratnya **\"angka boleh berulang\"**, setiap kotak memiliki pilihan sebanyak 6 angka. Namun jika syaratnya **\"angka berbeda\"** (tidak boleh ada angka kembar), setiap kali 1 angka sudah dipakai di satu kotak, pilihan untuk kotak berikutnya berkurang 1 (menjadi `6 × 5 × 4`). Jika ada kotak bersyarat khusus, misalnya bilangan harus **genap**, isi kotak satuan yang bersyarat genap tersebut **lebih dulu**, baru isi kotak lainnya.",
+    "keyPoints": [
+      "**Aturan perkalian** (kata kunci **\"dan\" / bertahap**): kalikan banyak pilihan di setiap posisi kotak.",
+      "**Aturan penjumlahan** (kata kunci **\"atau\" / alternatif tunggal**): jumlahkan banyak pilihan dari tiap jalur terpisah.",
+      "Jika soal menyebut **\"angka berbeda\"**, kurangi jumlah pilihan sebanyak 1 setiap berpindah ke kotak berikutnya.",
+      "Jika ada syarat khusus (misalnya bilangan genap, ganjil, atau angka 0 tidak boleh di depan), **isi kotak yang memiliki syarat terlebih dahulu**."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Permutasi (Susunan yang Memperhatikan Urutan)",
+    "content": "Bayangkan dari 8 calon pengurus akan dipilih **Ketua, Wakil Ketua, dan Bendahara**. Jika Andi menjadi Ketua dan Budi menjadi Wakil, susunan itu jelas **berbeda** dengan jika Budi yang menjadi Ketua dan Andi yang menjadi Wakil. Ketika perubahan posisi atau urutan menghasilkan susunan baru yang dianggap berbeda (`AB ≠ BA`), kita menggunakan konsep **permutasi**.\n\nSebelum memakai rumus permutasi, kenali simbol baru bernama **faktorial**:\n- Simbol `$n!$` (angka diikuti tanda seru, dibaca **n faktorial**): artinya mengalikan bilangan bulat dari `$n$` secara menurun hingga angka `1`. Contoh kalimat: \"`$5!$` artinya `5 × 4 × 3 × 2 × 1 = 120`\". Catatan khusus yang wajib diingat: nilai dari `$0!$` ditetapkan sama dengan `1`.\n- Simbol `$P(n, r)$` (dibaca **permutasi r unsur dari n unsur**): artinya banyak cara menyusun `$r$` objek dari total `$n$` objek yang tersedia dengan **memperhatikan urutan**.\n\nRumus resminya adalah `$P(n, r) = \\frac{n!}{(n - r)!}$`. Namun dalam pengerjaan cepat di SKD, Anda tidak perlu menulis faktorial panjang. Cukup kalikan secara menurun mulai dari `$n$` sebanyak `$r$` angka saja. Contohnya, memilih 3 jabatan dari 8 calon adalah `$P(8, 3)$`: cukup kalikan 3 angka menurun mulai dari 8, yaitu `8 × 7 × 6 = 336` susunan.",
+    "keyPoints": [
+      "Gunakan **permutasi** jika **urutan sangat berpengaruh** (contoh: jabatan ketua-sekretaris, juara 1-2-3, susunan huruf, nomor PIN).",
+      "Kamus simbol: `$n!$` dibaca **n faktorial**, yaitu perkalian menurun dari `$n$` sampai `1` (dan `$0! = 1$`).",
+      "Rumus cepat `$P(n, r)$`: kalikan mundur dari angka `$n$` sebanyak `$r$` langkah.",
+      "Contoh cepat: `$P(6, 3) = 6 \\times 5 \\times 4 = 120$`."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Permutasi Khusus (Unsur yang Sama dan Susunan Melingkar)",
+    "content": "Ada dua bentuk variasi permutasi yang sangat sering muncul di soal SKD. Variasi pertama adalah **permutasi dengan unsur yang sama**, misalnya menyusun huruf-huruf pada kata **MALAM**. Kata ini memiliki 5 huruf, tetapi ada 2 huruf **M** yang kembar dan 2 huruf **A** yang kembar. Jika kedua huruf M bertukar tempat, hasilnya tetap terbaca **MALAM**, bukan kata baru. Agar susunan yang kembar tidak terhitung ulang, hasil `$n!$` harus dibagi dengan faktorial dari jumlah masing-masing huruf kembarnya: `$P = \\frac{n!}{k_1! \\times k_2! \\times \\dots}$`.\n\nVariasi kedua adalah **permutasi siklis** (susunan duduk melingkar, seperti mengelilingi meja bundar). Pada barisan lurus, memindahkan orang paling kanan ke paling kiri menghasilkan susunan baru. Namun di meja bundar, jika semua orang bergeser satu kursi searah jarum jam, posisi tetangga kiri dan kanan setiap orang tetap sama persis. Karena itu, satu orang dianggap sebagai patokan tetap agar tidak berputar sia-sia, sehingga rumusnya berkurang satu menjadi `$P_{\\text{siklis}} = (n - 1)!$`.\n\nSering kali soal meja bundar menambahkan syarat: **\"2 orang tertentu harus selalu duduk berdampingan\"**. Trik cepatnya adalah **mengikat 2 orang tersebut menjadi 1 blok** terlebih dahulu. Jika awalnya ada 6 orang lalu 2 orang diikat menjadi 1 blok, maka sekarang seolah-olah hanya ada 5 objek melingkar (4 orang lain + 1 blok). Banyak susunan melingkarnya adalah `$(5 - 1)! = 4! = 24$`. Jangan lupa, 2 orang di dalam ikatan tadi masih bisa bertukar posisi kiri-kanan sebanyak `$2! = 2$` cara, sehingga total susunannya adalah `24 × 2 = 48` susunan.",
+    "keyPoints": [
+      "**Permutasi unsur sama**: `$P = \\frac{n!}{k_1! \\times k_2! \\times \\dots}$`, dengan `$k_1, k_2$` adalah jumlah masing-masing unsur yang kembar.",
+      "**Permutasi siklis** (meja bundar): `$P_{\\text{siklis}} = (n - 1)!$`.",
+      "**Syarat duduk berdampingan**: ikat kelompok yang harus berdampingan menjadi **1 objek tunggal**, hitung permutasinya, lalu **kalikan** dengan faktorial jumlah orang di dalam ikatan tersebut (misalnya dikali `$2!$` jika 2 orang)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Kombinasi (Pemilihan yang Mengabaikan Urutan)",
+    "content": "Sekarang bandingkan dengan situasi berikut: dari 9 orang anggota divisi, akan dipilih 4 orang menjadi **panitia acara tanpa pembagian jabatan**. Jika yang terpilih adalah Andi, Budi, Citra, dan Doni, apakah susunannya berbeda dengan Doni, Citra, Budi, dan Andi? Tidak, panitianya tetap sama persis! Ketika pertukaran urutan **tidak mengubah hasil** (`AB = BA`), kita wajib memakai **kombinasi**, bukan permutasi.\n\nSimbol kombinasi adalah `$C(n, r)$` (dibaca **kombinasi r unsur dari n unsur**). Rumusnya adalah `$C(n, r) = \\frac{n!}{r! \\times (n - r)!}$`. Mengapa rumus kombinasi memiliki pembagi tambahan `$r!$` dibandingkan permutasi? Karena `$r!$` berfungsi untuk menghapus semua pengulangan urutan dari kelompok orang yang sama. Untuk hitungan cepat, cukup tulis perkalian mundur sebanyak `$r$` angka di pembilang, lalu bagi dengan `$r!$` di penyebut.\n\nAda tiga trik kombinasi yang wajib dikuasai peserta SKD:\n1. **Sifat simetri**: `$C(n, r) = C(n, n - r)$`. Contohnya, memilih 7 soal dari 10 soal (`$C(10, 7)$`) sama persis dengan memilih 3 soal yang ditinggalkan (`$C(10, 3)$`), sehingga angkanya jauh lebih kecil dan cepat dihitung.\n2. **Syarat \"minimal X\"**: Jika tim berisi 3 orang harus punya **minimal 2 wanita**, pecah menjadi semua kemungkinan yang sah lalu jumlahkan: (kasus 2 wanita dan 1 pria) **ditambah** (kasus 3 wanita dan 0 pria).\n3. **Pembagian tim tanpa nama**: Jika 6 orang dibagi menjadi 2 kelompok beranggota 3 orang yang setara dan **tidak diberi nama** (bukan Tim A dan Tim B), hasil perkalian kombinasinya harus dibagi `$2!$` agar pertukaran kedua kelompok tidak terhitung dua kali.",
+    "keyPoints": [
+      "Gunakan **kombinasi** jika **urutan diabaikan** (contoh: memilih panitia tanpa jabatan, berjabat tangan, mengambil bola sekaligus, memilih soal ujian).",
+      "Rumus cepat `$C(n, r)$`: bagi hasil perkalian mundur `$r$` langkah dari `$n$` dengan `$r!$`.",
+      "**Sifat simetri**: `$C(10, 7) = C(10, 3)$` (pilih angka pengurang yang lebih kecil agar hitungan cepat).",
+      "Syarat **\"minimal\"** dihitung per kasus lalu dijumlahkan; pembagian `$k$` tim berukuran sama **tanpa nama** dibagi `$k!$`."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Peluang Dasar, Aturan Komplemen, dan Frekuensi Harapan",
+    "content": "Dalam kehidupan sehari-hari, saat melempar satu buah dadu bermata enam, ada 6 kemungkinan hasil yang bisa muncul (`1, 2, 3, 4, 5, 6`). Kumpulan seluruh hasil yang mungkin terjadi itu disebut **ruang sampel**, ditulis dengan simbol `$n(S)$`. Jika Anda mengharapkan muncul angka genap (`2, 4, 6`), banyaknya hasil yang diinginkan disebut `$n(A) = 3$`. Maka peluang kejadiannya adalah `$P(A) = \\frac{n(A)}{n(S)} = \\frac{3}{6} = \\frac{1}{2}$`.\n\nNilai peluang selalu berada pada rentang `$0 \\le P(A) \\le 1$` (simbol `$\\le$` dibaca **kurang dari atau sama dengan**). Peluang `0` artinya peristiwa itu mustahil terjadi (misalnya muncul mata dadu 7 pada dadu biasa), sedangkan peluang `1` artinya peristiwa itu pasti terjadi. Tidak ada nilai peluang yang lebih besar dari `1` atau bernilai negatif.\n\nKenali dua konsep turunan yang sangat sering menghemat waktu di SKD:\n1. **Aturan Komplemen** dengan simbol `$A^c$` (huruf A dengan huruf c kecil di kanan atas, dibaca **komplemen A**, artinya peristiwa **\"bukan A\"**): Peluang kejadian A dan bukan A jika dijumlahkan selalu sama dengan `1`, sehingga `$P(A) = 1 - P(A^c)$`. Rumus ini sangat ampuh untuk soal berbunyi **\"paling sedikit satu\"**. Misalnya melempar 3 koin dan dicari peluang muncul *paling sedikit satu gambar*: daripada menghitung 7 kombinasi yang memuat gambar, cukup hitung kebalikannya (semua muncul angka = `$\\frac{1}{8}$`), lalu kurangkan dari `1` (`$1 - \\frac{1}{8} = \\frac{7}{8}$`).\n2. **Frekuensi Harapan** dengan simbol `$F_h$` (dibaca **frekuensi harapan**): artinya perkiraan berapa kali suatu kejadian muncul jika percobaan diulang sebanyak `$N$` kali, dengan rumus `$F_h = P(A) \\times N$`.",
+    "keyPoints": [
+      "**Peluang dasar**: `$P(A) = \\frac{n(A)}{n(S)}$`, nilainya selalu di antara `0` dan `1` (`$0 \\le P(A) \\le 1$`).",
+      "**Aturan komplemen**: `$P(A) = 1 - P(A^c)$`, dengan `$A^c$` adalah kejadian kebalikan (lawan) dari A.",
+      "Kata kunci **\"paling sedikit satu\"** paling cepat diselesaikan dengan cara menghitung `$1 - \\text{peluang tidak ada sama sekali}$`.",
+      "**Frekuensi harapan**: `$F_h = P(A) \\times N$` (peluang sekali percobaan dikali jumlah total pengulangan)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Peluang Kejadian Majemuk (Sekaligus vs Tanpa Pengembalian)",
+    "content": "Dalam soal peluang SKD, ada dua jenis pengambilan benda dari dalam kotak yang harus Anda bedakan dengan sangat jeli karena cara menghitungnya berbeda. Jenis pertama adalah **pengambilan sekaligus** (misalnya langsung mengambil 3 bola sekaligus dengan satu genggam). Karena semua bola diambil bersamaan, urutannya tidak penting. Cara paling aman menyelesaikannya adalah memakai **kombinasi**: hitung banyak cara terambil sesuai syarat `$n(A)$`, lalu bagi dengan seluruh kemungkinan kombinasi pengambilan `$n(S)$`.\n\nJenis kedua adalah **pengambilan satu per satu tanpa pengembalian** (misalnya mengambil 2 bola berturut-turut, bola pertama tidak dimasukkan lagi ke dalam kotak). Di sini kejadian berlangsung bertahap (bola pertama **dan** bola kedua), sehingga peluang setiap tahap **dikalikan**. Karena bola pertama sudah diambil dan tidak dikembalikan, jumlah total bola di dalam kotak untuk pengambilan kedua **berkurang 1**. Misalnya awalnya ada 10 bola, maka pada pengambilan kedua penyebutnya tinggal 9.\n\nSelain kata hubung **\"dan\"** yang berarti **dikalikan**, perhatikan pula kata hubung **\"atau\"**. Jika dua kejadian tidak mungkin terjadi bersamaan (disebut **saling lepas**, misalnya muncul mata dadu 2 *atau* 5 dalam satu lemparan), maka peluang keduanya tinggal **dijumlahkan**: `$P(A \\text{ atau } B) = P(A) + P(B)$`.",
+    "keyPoints": [
+      "**Pengambilan sekaligus**: gunakan **kombinasi** untuk pembilang `$n(A)$` dan penyebut `$n(S)$`.",
+      "**Satu per satu tanpa pengembalian**: **kalikan** peluang tiap tahap, dan ingat **penyebut selalu berkurang 1** setelah pengambilan sebelumnya.",
+      "**Satu per satu dengan pengembalian** (independen/saling bebas): peluang dikalikan, tetapi jumlah total benda di penyebut **tetap sama**.",
+      "Kata hubung **\"dan\"** berarti peluang **dikali**, sedangkan **\"atau\"** (saling lepas) berarti peluang **dijumlahkan**."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Rumus Pintas Aritmetika Sosial (Diskon Ganda dan Untung-Rugi)",
+    "content": "Selain statistika, himpunan, dan peluang, bagian numerik SKD sering menyelipkan hitungan cepat belanja dan perdagangan. Kesalahan paling umum terjadi pada **diskon ganda** (diskon bertingkat), misalnya diskon `30% + 10%`. Banyak orang langsung menjumlahkannya menjadi `40%`. Anggapan itu **keliru**, karena diskon kedua sebesar `10%` dihitung dari **harga setelah diskon pertama**, bukan dari harga awal. Jika harga awal baju Rp100.000, setelah diskon 30% harganya menjadi Rp70.000. Diskon tambahan 10% dipotong dari Rp70.000 (yaitu Rp7.000), sehingga harga akhirnya Rp63.000—total diskonnya hanya **37%**, bukan 40%. Rumus cepatnya adalah `$D_{\\text{total}} = d_1 + d_2 - \\frac{d_1 \\times d_2}{100}$` (dalam persen).\n\nJebakan kedua terjadi saat mencari **harga beli** (`$H_B$`) dari **harga jual** (`$H_J$`) yang sudah diketahui persentase untung atau ruginya. Misalkan sebuah barang dijual Rp6.600.000 dengan keuntungan `10%`. Jangan pernah mengurangi Rp6.600.000 dengan `10%`! Mengapa? Karena persentase untung atau rugi selalu dihitung berdasarkan **harga beli** (`$H_B = 100\\%$`), bukan harga jual. Jika untung `10%`, artinya harga jual bernilai `110%` dari harga beli (`100% + 10%`).\n\nKarena `$H_J$` mewakili `110%`, maka untuk mencari harga beli (`100%`), gunakan perbandingan pecahan: `$H_B = \\frac{100}{100 + \\%\\text{Untung}} \\times H_J$`. Sebaliknya, jika pedagang mengalami kerugian, ganti tanda tambah menjadi kurang pada penyebutnya: `$H_B = \\frac{100}{100 - \\%\\text{Rugi}} \\times H_J$`.",
+    "keyPoints": [
+      "Simbol `\\%` dibaca **persen** (artinya per seratus, misalnya `30%` = `$\\frac{30}{100}$`).",
+      "**Diskon ganda** (`$d_1\\%$` lalu `$d_2\\%$`): `$D_{\\text{total}} = d_1 + d_2 - \\frac{d_1 \\times d_2}{100}$` (hasil selalu lebih kecil dari `$d_1 + d_2$`).",
+      "**Mencari harga beli (`$H_B$`) saat untung**: `$H_B = \\frac{100}{100 + \\%\\text{Untung}} \\times H_J$`.",
+      "**Mencari harga beli (`$H_B$`) saat rugi**: `$H_B = \\frac{100}{100 - \\%\\text{Rugi}} \\times H_J$`."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Rumus Pintas Aritmetika Sosial (Bruto-Netto-Tara dan Bunga Tunggal)",
+    "content": "Masih dalam topik hitung cepat perdagangan dan perbankan sehari-hari, ada dua aturan lain yang sangat mudah ditebak polanya. Pertama adalah hubungan berat barang kemasan: **bruto**, **netto**, dan **tara**. Bayangkan Anda membeli sekarung beras. Berat seluruh karung beserta beras di dalamnya disebut **bruto** (berat kotor). Berat isi berasnya saja tanpa karung disebut **netto** (berat bersih). Sementara itu, berat karung atau kemasannya saja disebut **tara**.\n\nHubungan ketiganya sangat logis: `$\\text{Bruto} = \\text{Netto} + \\text{Tara}$`. Dalam soal SKD, tara sering diberikan dalam bentuk persentase (misalnya tara `2,5%`). Persentase tara selalu dihitung dari **bruto** (berat kotor keseluruhan = `100%`), sehingga untuk langsung mencari berat bersihnya cukup gunakan `$\\text{Netto} = (100\\% - \\%\\text{Tara}) \\times \\text{Bruto}$`.\n\nKedua adalah **bunga tunggal bank**. Jika Anda menabung sejumlah uang awal atau **modal** (`$M$`) di bank dengan suku bunga tunggal sebesar `$p\\%$` per tahun, artinya Anda mendapat bunga penuh sebesar `$M \\times p\\%$` jika menabung tepat **12 bulan**. Apabila Anda hanya menabung selama `$t$` bulan (misalnya 6 bulan atau 8 bulan), bunga yang diterima sebanding dengan lama menabungnya: `$I = M \\times p\\% \\times \\frac{t}{12}$`, dengan `$I$` adalah besar bunga dalam rupiah dan `$t$` adalah lama menabung dalam satuan bulan.",
+    "keyPoints": [
+      "**Bruto** = berat kotor (isi + wadah); **Netto** = berat bersih (isi saja); **Tara** = berat wadah/kemasan.",
+      "Rumus cepat Netto dari persentase tara: `$\\text{Netto} = (100\\% - \\%\\text{Tara}) \\times \\text{Bruto}$`.",
+      "**Bunga tunggal bank** (`$I$`): `$I = M \\times p\\% \\times \\frac{t}{12}$` (dengan `$M$` = modal awal, `$p\\%$` = suku bunga per tahun, dan `$t$` = lama menabung dalam bulan).",
+      "Selalu pastikan satuan waktu suku bunga (biasanya **per tahun**) disesuaikan dengan lama menabung (`$\\frac{\\text{bulan}}{12}$`)."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Rangkuman Rumus & Matriks Anti-Jebakan TIU-N07",
+    "headers": [
+      "Topik",
+      "Kapan Dipakai / Kata Kunci",
+      "Rumus & Aturan Inti",
+      "Jebakan Terbesar yang Harus Dihindari"
+    ],
+    "rows": [
+      [
+        "**Statistika Dasar (Median)**",
+        "Mencari nilai tengah dari daftar data tunggal",
+        "Urutkan data kecil ke besar; ganjil = tepat tengah, genap = rata-rata 2 nilai tengah",
+        "Langsung mengambil angka tengah tanpa mengurutkan data terlebih dahulu"
       ],
-    },
-    {
-      type: 'formula_derivation',
-      title: '3. Kaidah Pencacahan, Permutasi, Kombinasi & Peluang',
-      fundamentalConcept:
-        '**Kaidah Pencacahan (Aturan Perkalian):** cara menghitung banyak kemungkinan susunan. Jika pilihan pertama punya $m$ cara dan pilihan kedua punya $n$ cara, banyak cara memilih keduanya berurutan adalah $m \\times n$ cara.\n\n**Permutasi** (urutan diperhatikan, misalnya susunan juara atau jabatan):\n$$P(n, r) = \\frac{n!}{(n-r)!}$$\n**Permutasi melingkar** (susunan melingkar seperti duduk di meja bundar): $(n-1)!$\n\n**Kombinasi** (urutan tidak diperhatikan, misalnya memilih anggota tim tanpa jabatan):\n$$C(n, r) = \\binom{n}{r} = \\frac{n!}{r!(n-r)!}$$\n\n**Peluang** (kemungkinan terjadinya suatu kejadian):\n$$P(A) = \\frac{|A|}{|S|}$$\nKeterangan: $|A|$ = banyak hasil yang diinginkan, dan $|S|$ = banyak seluruh hasil yang mungkin terjadi (**ruang sampel**).\n- **Peluang komplemen** (peluang kebalikan, yaitu kejadian $A$ tidak terjadi): $P(A^c) = 1 - P(A)$\n- **Kejadian saling lepas** (tidak mungkin terjadi bersamaan, $A \\cap B = \\emptyset$): $P(A \\cup B) = P(A) + P(B)$\n- **Kejadian tidak saling lepas** (bisa terjadi bersamaan): $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$',
-      fastTrick:
-        'Cara cepat membedakan **Permutasi** dan **Kombinasi**: cek **apakah urutan mengubah hasil**. Jika urutan penting, pakai **Permutasi** (contoh: memilih ketua, sekretaris, dan bendahara). Jika urutan tidak berpengaruh, pakai **Kombinasi** (contoh: memilih $3$ anggota panitia biasa).',
-      commonTrap:
-        'Pada soal susunan melingkar, peserta sering keliru memakai $n!$, padahal rumusnya $(n-1)!$. Alasannya, satu posisi ditetapkan sebagai patokan tetap, sehingga tinggal $n-1$ posisi yang bisa berpindah. Selain itu, jika soal peluang menanyakan **"paling sedikit satu"**, jangan hitung satu per satu. Gunakan rumus kebalikan (**komplemen**): $P(\\text{paling sedikit 1}) = 1 - P(\\text{tidak ada satu pun})$.',
-    },
-    {
-      type: 'comparison_table',
-      title: '4. Rumus Pintas TIU: Aritmetika Sosial, Statistika, Venn & Peluang',
-      headers: ['Topik', 'Rumus Pintas', 'Catatan & Anti-Jebakan'],
-      rows: [
-        ['Diskon Ganda ($d_1\\%$ lalu $d_2\\%$)', '$D_{\\text{total}} = d_1 + d_2 - \\frac{d_1 \\cdot d_2}{100}\\%$', 'Harga akhir: $H_{\\text{akhir}} = H_0 (1 - d_1)(1 - d_2)$. Diskon $50\\% + 20\\% = 60\\%$ (bukan $70\\%$!)'],
-        ['Persentase Untung & Rugi', '$\\%U = \\frac{H_J - H_B}{H_B} \\times 100\\%$', 'Selalu bagi dengan **Harga Beli ($H_B$)**! Cari $H_B$: $H_B = \\frac{100}{100 + \\%U} \\times H_J$'],
-        ['Bruto, Netto & Tara', '$\\text{Bruto} = \\text{Netto} + \\text{Tara}$', '$\\text{Tara} = \\%\\text{Tara} \\times \\text{Bruto}$; $\\text{Netto} = (100\\% - \\%\\text{Tara}) \\times \\text{Bruto}$'],
-        ['Bunga Tunggal Bank', '$I = M \\times i \\times \\frac{t}{12}$ (bulan)', 'Jika $t$ dalam tahun: $I = M \\times i \\times t$; Tabungan akhir $= M + I$'],
-        ['Rata-Rata Gabungan', '$\\bar{x}_{\\text{gab}} = \\frac{n_1 \\bar{x}_1 + n_2 \\bar{x}_2}{n_1 + n_2}$', 'Trik Jungkat-Jungkit: $\\frac{n_1}{n_2} = \\frac{|\\bar{x}_{\\text{gab}} - \\bar{x}_2|}{|\\bar{x}_{\\text{gab}} - \\bar{x}_1|}$'],
-        ['Diagram Venn 2 Himpunan', '$S + I = A + B + T$', '$S$ = semesta, $I = n(A \\cap B)$ (keduanya), $T$ = tidak keduanya'],
-        ['Diagram Venn 3 Himpunan', '$n(A\\cup B\\cup C) = n(A)+n(B)+n(C) - n(A\\cap B) - n(A\\cap C) - n(B\\cap C) + n(A\\cap B\\cap C)$', 'Versi Semesta: $S = \\sum n(X) - \\sum n(X\\cap Y) + n(A\\cap B\\cap C) + T$'],
-        ['Permutasi (Urutan Penting)', '$P(n, r) = \\frac{n!}{(n - r)!}$', 'Jabatan (ketua-sekretaris-bendahara), sandi/kode angka, susunan berbaris'],
-        ['Permutasi Siklis & Unsur Sama', '$P_{\\text{siklis}} = (n - 1)!$ ; $P_{\\text{sama}} = \\frac{n!}{k_1!\\,k_2!\\dots}$', 'Meja bundar = siklis; jika $k$ orang wajib berdampingan, ikat jadi $1$ blok!'],
-        ['Kombinasi (Urutan Diabaikan)', '$C(n, r) = \\frac{n!}{r!\\,(n - r)!}$', 'Pemilihan tim/panitia tanpa jabatan, jabat tangan: $C(n, 2) = \\frac{n(n-1)}{2}$'],
-        ['Peluang & Frekuensi Harapan', '$P(A) = \\frac{n(A)}{n(S)}$ ; $P(A^c) = 1 - P(A)$', '$F_h = P(A) \\times N$; Saling lepas: $P(A\\cup B) = P(A)+P(B)$; Bebas: $P(A\\cap B)=P(A)P(B)$'],
+      [
+        "**Rata-Rata Gabungan**",
+        "Menggabung 2 kelompok atau mencari perbandingan jumlah anggota",
+        "`$\\bar{x}_{\\text{gab}} = \\frac{n_1\\bar{x}_1 + n_2\\bar{x}_2}{n_1 + n_2}$` atau selisih silang `$n_1 : n_2 = |\\bar{x}_{\\text{gab}} - \\bar{x}_2| : |\\bar{x}_{\\text{gab}} - \\bar{x}_1|$`",
+        "Menjumlahkan dua rata-rata lalu dibagi 2 padahal jumlah anggotanya berbeda"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
-      headers: [
-        'Topik / Kasus Khusus',
-        'Rumus Pintas & Aturan Kunci',
-        'Jebakan Hitungan & Cara Menghindarinya',
+      [
+        "**Diagram Venn 2 & 3 Himpunan**",
+        "Survei kelompok yang bertumpuk (suka A, B, keduanya, tidak keduanya)",
+        "2 Himpunan: `$S + I = A + B + T$`; 3 Himpunan: tambah satuan, kurang pasangan, tambah irisan tiga",
+        "Lupa mengurangi `$I$` saat soal bertanya **\"hanya A saja\"** (`$A - I$`)"
       ],
-      rows: [
-        [
-          'Statistika Dasar (Mean, Median, Modus, Range)',
-          'Mean $\\bar{x} = \\frac{\\sum x_i}{n}$; Median genap $= \\frac{U_{n/2} + U_{n/2+1}}{2}$; Jangkauan $= x_{\\text{maks}} - x_{\\text{min}}$',
-          'Wajib URUTKAN data dari terkecil ke terbesar sebelum mencari median! Jika tabel frekuensi diberikan, pakai frekuensi kumulatif untuk menemukan posisi $n/2$.',
-        ],
-        [
-          'Rata-Rata Gabungan & Trik Jungkat-Jungkit',
-          '$\\bar{x}_{\\text{gab}} = \\frac{n_1 \\bar{x}_1 + n_2 \\bar{x}_2}{n_1 + n_2}$; Trik Jungkat-Jungkit (Aligasi): $\\frac{n_1}{n_2} = \\frac{|\\bar{x}_{\\text{gab}} - \\bar{x}_2|}{|\\bar{x}_{\\text{gab}} - \\bar{x}_1|}$',
-          'Jangan pernah mengambil rata-rata sederhana $\\frac{\\bar{x}_1 + \\bar{x}_2}{2}$ kecuali $n_1 = n_2$! Pada trik jungkat-jungkit, rasio jumlah anggota BERBANDING TERBALIK dengan jarak ke rata-rata gabungan.',
-        ],
-        [
-          'Diagram Venn 2 & 3 Himpunan',
-          '$2$ himpunan: $S + I = A + B + T$ ($I = n(A\\cap B)$, $T =$ tidak keduanya); $3$ himpunan: $S = \\sum n(X) - \\sum n(X\\cap Y) + n(A\\cap B\\cap C) + T$',
-          'Bedakan "hanya A" ($n(A) - I$) vs "suka A"; pada 3 himpunan, irisan dua himpunan $n(A\\cap B)$ masih mencakup irisan ketiganya—jika soal menyebut "tepat dua", kurangi $n(A\\cap B\\cap C)$.',
-        ],
-        [
-          'Permutasi (Urutan Penting), Siklis & Unsur Sama',
-          '$P(n,r) = \\frac{n!}{(n-r)!}$; Siklis: $P_{\\text{siklis}} = (n-1)!$; Unsur sama: $P = \\frac{n!}{k_1!\\,k_2!\\dots}$; blok $k$ orang berdampingan: ikat jadi $1$ objek lalu $\\times k!$',
-          'Meja bundar wajib pakai $(n-1)!$, bukan $n!$. Jika $k$ orang duduk melingkar dan wajib berdampingan: banyak cara $= (n - k)! \\times k!$ (jangan lupa permutasi internal $k!$).',
-        ],
-        [
-          'Kombinasi (Urutan Diabaikan) & Pembagian Tim',
-          '$C(n,r) = \\frac{n!}{r!\\,(n-r)!}$; jabat tangan: $C(n,2) = \\frac{n(n-1)}{2}$; pembagian $m$ tim setara tak bernama: bagi hasil perkalian kombinasi dengan $m!$',
-          'Bedakan dalam 2 detik: Ketua-Wakil/Sandi = Permutasi; Panitia/Salaman = Kombinasi. Saat membagi $2n$ orang menjadi $2$ tim tanpa nama, wajib bagi $2!$ agar tidak terhitung ganda.',
-        ],
-        [
-          'Kombinasi Syarat "Minimal X" & Pembatasan Posisi',
-          'Syarat wajib terambil $k$ dari $m$: kurangi slot dan pool jadi $C(n-k, r-k)$; syarat "minimal X": jumlahkan kasus valid atau pakai Total $-$ kasus gagal',
-          'Jangan mengalikan kombinasi pemilihan tambahan dengan slot yang sudah dikunci; pada penyusunan angka (ribuan/genap/ganjil), isi slot berkendala (ribuan $\\neq 0$, satuan genap/ganjil) paling awal.',
-        ],
-        [
-          'Peluang Dasar, Komplemen & Frekuensi Harapan',
-          '$P(A) = \\frac{n(A)}{n(S)}$; $P(A^c) = 1 - P(A)$; Frekuensi Harapan: $F_h = P(A) \\times N$',
-          'Untuk soal "paling sedikit 1 berhasil/muncul", hitung $1 - P(\\text{semua gagal})$ jauh lebih cepat dan bebas dari risiko terlewat kasus.',
-        ],
-        [
-          'Saling Lepas, Independen & Tanpa Pengembalian',
-          'Saling lepas: $P(A\\cup B) = P(A)+P(B)$; Tidak saling lepas: $P(A\\cup B) = P(A)+P(B)-P(A\\cap B)$; Bebas: $P(A\\cap B)=P(A)P(B)$',
-          'Pengambilan TANPA pengembalian membuat penyebut (dan pembilang jika sejenis) turun $1$ di langkah kedua, atau gunakan kombinasi $\\frac{C(\\dots)}{C(n_{\\text{total}}, r)}$.',
-        ],
+      [
+        "**Permutasi vs Kombinasi**",
+        "Memilih atau menyusun objek dari sekumpulan pilihan",
+        "Urutan penting (jabatan/juara) = **Permutasi**; urutan bebas (panitia/tim) = **Kombinasi**",
+        "Memakai permutasi saat urutan tidak penting, sehingga hasil terlalu besar"
       ],
-    },
-  ],
+      [
+        "**Permutasi Siklis & Tim Tanpa Nama**",
+        "Duduk meja bundar atau membagi kelompok setara tanpa label",
+        "Melingkar = `$(n - 1)!$` (ikat blok jika berdampingan); `$k$` tim tanpa nama dibagi `$k!$`",
+        "Lupa mengalikan `$2!$` untuk posisi dalam blok atau lupa membagi `$k!$` pada tim setara"
+      ],
+      [
+        "**Peluang & Komplemen**",
+        "Kemungkinan kejadian atau kalimat **\"paling sedikit satu\"**",
+        "`$P(A) = \\frac{n(A)}{n(S)}$`, `$P(A) = 1 - P(A^c)$`, dan `$F_h = P(A) \\times N$`",
+        "Menghitung manual seluruh kasus \"paling sedikit satu\" sehingga boros waktu"
+      ],
+      [
+        "**Sekaligus vs Tanpa Pengembalian**",
+        "Mengambil beberapa bola/kartu dari dalam satu wadah",
+        "Sekaligus = Kombinasi; satu per satu tanpa kembali = kali tiap tahap, penyebut kurang 1",
+        "Penyebut tetap sama pada pengambilan kedua padahal bola tidak dikembalikan"
+      ],
+      [
+        "**Aritmetika Sosial (Diskon, Untung, Tara, Bunga)**",
+        "Diskon bertingkat, harga beli, berat bersih, dan bunga bank",
+        "Diskon: `$d_1 + d_2 - \\frac{d_1 d_2}{100}$`; `$H_B = \\frac{100}{100 \\pm \\%U/R} \\times H_J$`; Bunga: `$M \\times p\\% \\times \\frac{t}{12}$`",
+        "Menjumlahkan diskon ganda langsung atau menghitung untung/rugi dari harga jual"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-N07-MD-01',

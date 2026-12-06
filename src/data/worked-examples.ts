@@ -6788,18 +6788,35 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-N07": {
     "0": [
       {
-        "question": "Nilai rata-rata ujian $18$ siswa kelas IPA adalah $80$, sedangkan rata-rata $12$ siswa kelas IPS adalah $70$. Berapa nilai rata-rata gabungan kedua kelas tersebut?",
+        "pattern": "Rata-Rata Data Tunggal",
+        "question": "Nilai ujian $5$ peserta seleksi berturut-turut adalah $70, 75, 80, 85, 90$. Berapakah nilai rata-rata kelima peserta tersebut?",
         "options": [
-          "A. $74$",
-          "B. $75$",
-          "C. $76$",
-          "D. $77$",
-          "E. $78$"
+          "A. $75$",
+          "B. $78$",
+          "C. $80$",
+          "D. $82$",
+          "E. $85$"
         ],
         "answer": "C",
-        "explanation": "Gunakan rumus **rata-rata gabungan**: $\\bar{x}_{\\text{gab}} = \\frac{18(80) + 12(70)}{18 + 12} = \\frac{1440 + 840}{30} = \\frac{2280}{30} = 76$."
+        "explanation": "Jumlahkan seluruh data lalu bagi dengan banyak peserta ($n = 5$): $\\bar{x} = \\frac{70 + 75 + 80 + 85 + 90}{5} = \\frac{400}{5} = 80$."
       },
       {
+        "pattern": "Peluang Kejadian Sederhana",
+        "question": "Sebuah kantong berisi $3$ bola merah dan $7$ bola biru. Jika diambil $1$ bola secara acak, berapa peluang terambilnya bola merah?",
+        "options": [
+          "A. $\\dfrac{1}{10}$",
+          "B. $\\dfrac{3}{10}$",
+          "C. $\\dfrac{3}{7}$",
+          "D. $\\dfrac{7}{10}$",
+          "E. $\\dfrac{7}{3}$"
+        ],
+        "answer": "B",
+        "explanation": "Total seluruh bola adalah $n(S) = 3 + 7 = 10$ dan banyak bola merah adalah $n(A) = 3$. Maka peluang terambil bola merah adalah $P(A) = \\frac{n(A)}{n(S)} = \\frac{3}{10}$."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Median Data Ganjil",
         "question": "Diketahui data nilai kuis $7$ peserta seleksi sebagai berikut: $75, 82, 68, 90, 85, 78, 82$. Berapakah median dari data nilai tersebut?",
         "options": [
           "A. $78$",
@@ -6809,10 +6826,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $90$"
         ],
         "answer": "C",
-        "explanation": "Urutkan data dari terkecil ke terbesar: $68, 75, 78, 82, 82, 85, 90$. Karena ada $7$ data (ganjil), **median** terletak pada data ke-$4$, yaitu $82$."
+        "explanation": "Urutkan data dari terkecil ke terbesar: $68, 75, 78, 82, 82, 85, 90$. Karena ada $7$ data (ganjil), **median** terletak tepat di posisi ke-$4$, yaitu $82$."
       },
       {
-        "question": "Rata-rata tinggi badan $9$ pemain basket adalah $182$ cm. Setelah satu pemain keluar dari tim, rata-rata tinggi badan pemain yang tersisa menjadi $181$ cm. Berapa sentimeter tinggi badan pemain yang keluar tersebut?",
+        "pattern": "Median Data Genap",
+        "question": "Diketahui data nilai ujian $8$ peserta sebagai berikut: $72, 84, 66, 90, 78, 80, 74, 88$. Berapakah median dari data tersebut?",
+        "options": [
+          "A. $77$",
+          "B. $78$",
+          "C. $79$",
+          "D. $80$",
+          "E. $81$"
+        ],
+        "answer": "C",
+        "explanation": "Urutkan data dari terkecil ke terbesar: $66, 72, 74, 78, 80, 84, 88, 90$. Karena jumlah data genap ($8$), **median** adalah rata-rata data ke-$4$ dan ke-$5$: $\\frac{78 + 80}{2} = 79$."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Rata-Rata Data Keluar",
+        "question": "Rata-rata tinggi badan $9$ pemain basket adalah $182\\text{ cm}$. Setelah satu pemain keluar dari tim, rata-rata tinggi badan pemain yang tersisa menjadi $181\\text{ cm}$. Berapa sentimeter tinggi badan pemain yang keluar tersebut?",
         "options": [
           "A. $185\\text{ cm}$",
           "B. $188\\text{ cm}$",
@@ -6822,168 +6855,24 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         ],
         "answer": "D",
         "explanation": "Total tinggi awal $= 9 \\times 182 = 1638\\text{ cm}$, sedangkan total tinggi sisa $= 8 \\times 181 = 1448\\text{ cm}$. Tinggi pemain yang keluar adalah $1638 - 1448 = 190\\text{ cm}$."
-      }
-    ],
-    "1": [
-      {
-        "pattern": "2 Himpunan ($A$ dan $B$)",
-        "question": "Dalam sebuah kelas terdapat $36$ siswa. Sebanyak $24$ siswa gemar matematika, $18$ siswa gemar fisika, dan $10$ siswa gemar keduanya. Berapa banyak siswa yang gemar matematika atau fisika?",
-        "options": [
-          "A. $28\\text{ siswa}$",
-          "B. $30\\text{ siswa}$",
-          "C. $32\\text{ siswa}$",
-          "D. $34\\text{ siswa}$",
-          "E. $36\\text{ siswa}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus gabungan **2 himpunan**: $|A \\cup B| = |A| + |B| - |A \\cap B| = 24 + 18 - 10 = 32\\text{ siswa}$."
       },
       {
-        "pattern": "Komplemen 2 Himpunan",
-        "question": "Dari $50$ peserta lokakarya, $32$ orang menguasai Excel, $27$ orang menguasai Python, dan $14$ orang menguasai keduanya. Berapa orang yang **hanya** menguasai Python saja?",
+        "pattern": "Metode Selisih Silang",
+        "question": "Rata-rata nilai peserta pria adalah $74$ dan peserta wanita adalah $82$. Jika rata-rata gabungan seluruh peserta adalah $77$, berapakah perbandingan jumlah peserta pria dan wanita?",
         "options": [
-          "A. $11\\text{ orang}$",
-          "B. $13\\text{ orang}$",
-          "C. $15\\text{ orang}$",
-          "D. $18\\text{ orang}$",
-          "E. $27\\text{ orang}$"
-        ],
-        "answer": "B",
-        "explanation": "Kurangi jumlah anggota himpunan Python dengan **irisan keduanya**: $|\\text{hanya Python}| = 27 - 14 = 13\\text{ orang}$."
-      },
-      {
-        "pattern": "3 Himpunan ($A$, $B$, $C$)",
-        "question": "Dalam survei $90$ pembaca berita: $45$ membaca portal A, $40$ membaca portal B, dan $35$ membaca portal C. Sebanyak $15$ orang membaca A dan B, $12$ membaca B dan C, $10$ membaca A dan C, serta $5$ membaca ketiganya. Berapa orang yang membaca paling sedikit satu dari ketiga portal tersebut?",
-        "options": [
-          "A. $83\\text{ orang}$",
-          "B. $85\\text{ orang}$",
-          "C. $88\\text{ orang}$",
-          "D. $90\\text{ orang}$",
-          "E. $95\\text{ orang}$"
+          "A. $3 : 5$",
+          "B. $4 : 3$",
+          "C. $5 : 3$",
+          "D. $5 : 4$",
+          "E. $7 : 4$"
         ],
         "answer": "C",
-        "explanation": "Gunakan rumus gabungan **3 himpunan**: $|A \\cup B \\cup C| = 45 + 40 + 35 - 15 - 12 - 10 + 5 = 88\\text{ orang}$."
-      },
-      {
-        "pattern": "Tidak termasuk satu pun himpunan",
-        "question": "Dari $70$ pelamar kerja, $42$ memiliki sertifikat komputer, $35$ memiliki sertifikat bahasa Inggris, dan $18$ memiliki kedua sertifikat tersebut. Berapa pelamar yang tidak memiliki satu pun dari kedua sertifikat itu?",
-        "options": [
-          "A. $9\\text{ orang}$",
-          "B. $11\\text{ orang}$",
-          "C. $13\\text{ orang}$",
-          "D. $15\\text{ orang}$",
-          "E. $18\\text{ orang}$"
-        ],
-        "answer": "B",
-        "explanation": "Hitung dulu yang memiliki minimal satu sertifikat: $|A \\cup B| = 42 + 35 - 18 = 59\\text{ orang}$. Kurangi dari semesta: $70 - 59 = 11\\text{ orang}$."
-      }
-    ],
-    "2": [
-      {
-        "question": "Dari angka-angka $1, 2, 3, 4, 5, 6$ akan disusun bilangan ratusan yang terdiri atas $3$ angka berbeda. Berapa banyak bilangan berbeda yang dapat dibentuk?",
-        "options": [
-          "A. $20\\text{ bilangan}$",
-          "B. $60\\text{ bilangan}$",
-          "C. $120\\text{ bilangan}$",
-          "D. $180\\text{ bilangan}$",
-          "E. $216\\text{ bilangan}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan **kaidah pencacahan** (aturan perkalian) untuk $3$ posisi berbeda dari $6$ pilihan angka: $6 \\times 5 \\times 4 = 120\\text{ bilangan}$."
-      },
-      {
-        "question": "Dalam sebuah kotak terdapat $6$ bola hijau dan $4$ bola kuning. Jika diambil $3$ bola sekaligus secara acak, berapa peluang terambilnya $2$ bola hijau dan $1$ bola kuning?",
-        "options": [
-          "A. $\\dfrac{1}{4}$",
-          "B. $\\dfrac{2}{5}$",
-          "C. $\\dfrac{1}{2}$",
-          "D. $\\dfrac{3}{5}$",
-          "E. $\\dfrac{3}{4}$"
-        ],
-        "answer": "C",
-        "explanation": "Total ruang sampel $n(S) = C(10, 3) = \\frac{10 \\times 9 \\times 8}{6} = 120$. Banyak kejadian $2$ hijau dan $1$ kuning adalah $n(A) = C(6, 2) \\times C(4, 1) = 15 \\times 4 = 60$. Maka peluangnya $P(A) = \\frac{60}{120} = \\frac{1}{2}$."
-      },
-      {
-        "question": "Dari $9$ anggota divisi, akan dipilih $4$ orang untuk menjadi panitia acara tanpa pembagian jabatan. Berapa banyak cara pemilihan panitia tersebut?",
-        "options": [
-          "A. $36\\text{ cara}$",
-          "B. $84\\text{ cara}$",
-          "C. $126\\text{ cara}$",
-          "D. $252\\text{ cara}$",
-          "E. $3.024\\text{ cara}$"
-        ],
-        "answer": "C",
-        "explanation": "Karena pemilihan panitia tanpa jabatan **mengabaikan urutan**, gunakan **kombinasi**: $C(9, 4) = \\frac{9 \\times 8 \\times 7 \\times 6}{4 \\times 3 \\times 2 \\times 1} = 126\\text{ cara}$."
+        "explanation": "Gunakan **metode selisih silang**: $\\frac{n_{\\text{pria}}}{n_{\\text{wanita}}} = \\frac{|77 - 82|}{|77 - 74|} = \\frac{5}{3}$, sehingga perbandingannya adalah $5 : 3$."
       }
     ],
     "3": [
       {
-        "pattern": "Diskon Ganda ($d_1\\%$ lalu $d_2\\%$)",
-        "question": "Sebuah jaket mendapat diskon bertingkat $30\\%$ lalu diskon tambahan $10\\%$. Berapa persen total diskon tunggal yang setara dengan diskon tersebut?",
-        "options": [
-          "A. $33\\%$",
-          "B. $35\\%$",
-          "C. $37\\%$",
-          "D. $40\\%$",
-          "E. $43\\%$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus **diskon ganda**: $D_{\\text{total}} = 30 + 10 - \\frac{30 \\times 10}{100} = 40 - 3 = 37\\%$."
-      },
-      {
-        "pattern": "Persentase Untung & Rugi",
-        "question": "Sebuah laptop dijual seharga Rp6.600.000 dengan keuntungan $10\\%$ dari harga beli. Berapakah harga beli laptop tersebut?",
-        "options": [
-          "A. $\\text{Rp}5.940.000$",
-          "B. $\\text{Rp}6.000.000$",
-          "C. $\\text{Rp}6.100.000$",
-          "D. $\\text{Rp}6.200.000$",
-          "E. $\\text{Rp}6.300.000$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan rumus $H_B = \\frac{100}{100 + 10} \\times 6.600.000 = \\frac{10}{11} \\times 6.600.000 = \\text{Rp}6.000.000$."
-      },
-      {
-        "pattern": "Bruto, Netto & Tara",
-        "question": "Sekarung beras memiliki bruto $40$ kg dan tara $2{,}5\\%$. Berapa kilogram berat bersih (netto) beras tersebut?",
-        "options": [
-          "A. $37{,}5\\text{ kg}$",
-          "B. $38{,}0\\text{ kg}$",
-          "C. $39{,}0\\text{ kg}$",
-          "D. $39{,}5\\text{ kg}$",
-          "E. $41{,}0\\text{ kg}$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung berat bersih dari bruto: $\\text{Netto} = (100\\% - 2{,}5\\%) \\times 40 = 97{,}5\\% \\times 40 = 39{,}0\\text{ kg}$."
-      },
-      {
-        "pattern": "Bunga Tunggal Bank",
-        "question": "Modal Rp12.000.000 disimpan di bank dengan bunga tunggal $7\\%$ per tahun. Berapa rupiah bunga yang diperoleh setelah $6$ bulan?",
-        "options": [
-          "A. $\\text{Rp}350.000$",
-          "B. $\\text{Rp}400.000$",
-          "C. $\\text{Rp}420.000$",
-          "D. $\\text{Rp}480.000$",
-          "E. $\\text{Rp}840.000$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung bunga selama $6$ bulan: $I = 12.000.000 \\times 7\\% \\times \\frac{6}{12} = 12.000.000 \\times 3{,}5\\% = \\text{Rp}420.000$."
-      },
-      {
-        "pattern": "Rata-Rata Gabungan",
-        "question": "Rata-rata nilai kelompok X ($15$ orang) adalah $78$ dan kelompok Y ($5$ orang) adalah $86$. Berapa rata-rata gabungan kedua kelompok tersebut?",
-        "options": [
-          "A. $79$",
-          "B. $80$",
-          "C. $81$",
-          "D. $82$",
-          "E. $84$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan rumus **rata-rata gabungan**: $\\bar{x}_{\\text{gab}} = \\frac{15(78) + 5(86)}{15 + 5} = \\frac{1170 + 430}{20} = \\frac{1600}{20} = 80$."
-      },
-      {
-        "pattern": "Diagram Venn 2 Himpunan",
+        "pattern": "Rumus Pintas 2 Himpunan",
         "question": "Dari $65$ warga, $40$ berlangganan koran, $35$ berlangganan majalah, dan $10$ tidak berlangganan keduanya. Berapa warga yang berlangganan keduanya?",
         "options": [
           "A. $10\\text{ warga}$",
@@ -6996,7 +6885,35 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Gunakan rumus pintas $S + I = A + B + T$: $65 + I = 40 + 35 + 10 \\implies 65 + I = 85 \\implies I = 20\\text{ warga}$."
       },
       {
-        "pattern": "Diagram Venn 3 Himpunan",
+        "pattern": "Hanya Satu Himpunan Saja",
+        "question": "Dari $55$ pegawai, $32$ menyukai kopi, $28$ menyukai teh, dan $9$ tidak menyukai keduanya. Berapa pegawai yang hanya menyukai kopi saja?",
+        "options": [
+          "A. $14\\text{ pegawai}$",
+          "B. $16\\text{ pegawai}$",
+          "C. $18\\text{ pegawai}$",
+          "D. $20\\text{ pegawai}$",
+          "E. $23\\text{ pegawai}$"
+        ],
+        "answer": "C",
+        "explanation": "Cari dulu yang menyukai keduanya ($I$): $55 + I = 32 + 28 + 9 \\implies I = 69 - 55 = 14$. Maka yang **hanya menyukai kopi** adalah $32 - 14 = 18\\text{ pegawai}$."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Gabungan 3 Himpunan",
+        "question": "Dalam survei $90$ pembaca berita: $45$ membaca portal A, $40$ membaca portal B, dan $35$ membaca portal C. Sebanyak $15$ orang membaca A dan B, $12$ membaca B dan C, $10$ membaca A dan C, serta $5$ membaca ketiganya. Berapa orang yang membaca paling sedikit satu dari ketiga portal tersebut?",
+        "options": [
+          "A. $83\\text{ orang}$",
+          "B. $85\\text{ orang}$",
+          "C. $88\\text{ orang}$",
+          "D. $90\\text{ orang}$",
+          "E. $95\\text{ orang}$"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan rumus gabungan **3 himpunan**: $|A \\cup B \\cup C| = 45 + 40 + 35 - 15 - 12 - 10 + 5 = 120 - 37 + 5 = 88\\text{ orang}$."
+      },
+      {
+        "pattern": "Komplemen 3 Himpunan",
         "question": "Dari $80$ siswa: $40$ suka bakso, $35$ suka soto, dan $30$ suka sate. Sebanyak $15$ suka bakso dan soto, $12$ suka soto dan sate, $10$ suka bakso dan sate, serta $6$ suka ketiganya. Berapa siswa yang tidak suka satu pun dari ketiga makanan tersebut?",
         "options": [
           "A. $4\\text{ siswa}$",
@@ -7007,9 +6924,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         ],
         "answer": "B",
         "explanation": "Gunakan rumus semesta 3 himpunan: $80 = (40 + 35 + 30) - (15 + 12 + 10) + 6 + T \\implies 80 = 105 - 37 + 6 + T \\implies 80 = 74 + T \\implies T = 6\\text{ siswa}$."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Pengisian Tempat Angka Berbeda",
+        "question": "Dari angka-angka $1, 2, 3, 4, 5, 6$ akan disusun bilangan ratusan yang terdiri atas $3$ angka berbeda. Berapa banyak bilangan berbeda yang dapat dibentuk?",
+        "options": [
+          "A. $20\\text{ bilangan}$",
+          "B. $60\\text{ bilangan}$",
+          "C. $120\\text{ bilangan}$",
+          "D. $180\\text{ bilangan}$",
+          "E. $216\\text{ bilangan}$"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan **aturan perkalian** untuk $3$ kotak posisi dengan angka berbeda dari $6$ pilihan angka: $6 \\times 5 \\times 4 = 120\\text{ bilangan}$."
       },
       {
-        "pattern": "Permutasi (Urutan Penting)",
+        "pattern": "Pengisian Tempat Bersyarat Genap",
+        "question": "Dari angka-angka $1, 2, 3, 4, 5$ akan dibentuk bilangan ratusan genap yang terdiri atas $3$ angka berbeda. Berapa banyak bilangan genap yang dapat dibentuk?",
+        "options": [
+          "A. $12\\text{ bilangan}$",
+          "B. $18\\text{ bilangan}$",
+          "C. $24\\text{ bilangan}$",
+          "D. $36\\text{ bilangan}$",
+          "E. $60\\text{ bilangan}$"
+        ],
+        "answer": "C",
+        "explanation": "Isi kotak **satuan** lebih dulu agar genap, pilihannya hanya angka $2$ atau $4$ ($2$ pilihan). Sisa $4$ angka untuk ratusan dan $3$ angka untuk puluhan. Total bilangan $= 4 \\times 3 \\times 2 = 24\\text{ bilangan}$."
+      }
+    ],
+    "6": [
+      {
+        "pattern": "Permutasi Jabatan Berbeda",
         "question": "Dari $8$ calon pengurus OSIS, akan dipilih Ketua, Wakil Ketua, dan Bendahara. Berapa banyak susunan pengurus yang mungkin terbentuk?",
         "options": [
           "A. $56\\text{ susunan}$",
@@ -7022,7 +6969,35 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Karena jabatan berbeda memperhatikan **urutan**, gunakan **permutasi**: $P(8, 3) = 8 \\times 7 \\times 6 = 336\\text{ susunan}$."
       },
       {
-        "pattern": "Permutasi Siklis & Unsur Sama",
+        "pattern": "Permutasi Peringkat Lomba",
+        "question": "Sebanyak $6$ pelari masuk ke babak final lomba lari $100\\text{ meter}$. Berapa banyak kemungkinan susunan pemenang juara $1$, juara $2$, dan juara $3$?",
+        "options": [
+          "A. $20\\text{ susunan}$",
+          "B. $60\\text{ susunan}$",
+          "C. $120\\text{ susunan}$",
+          "D. $180\\text{ susunan}$",
+          "E. $216\\text{ susunan}$"
+        ],
+        "answer": "C",
+        "explanation": "Posisi juara $1, 2,$ dan $3$ memperhatikan **urutan**, sehingga memakai **permutasi**: $P(6, 3) = 6 \\times 5 \\times 4 = 120\\text{ susunan}$."
+      }
+    ],
+    "7": [
+      {
+        "pattern": "Permutasi Unsur Sama",
+        "question": "Berapa banyak susunan kata berbeda yang dapat dibentuk dari semua huruf pada kata **MALAM**?",
+        "options": [
+          "A. $15\\text{ susunan}$",
+          "B. $24\\text{ susunan}$",
+          "C. $30\\text{ susunan}$",
+          "D. $60\\text{ susunan}$",
+          "E. $120\\text{ susunan}$"
+        ],
+        "answer": "C",
+        "explanation": "Kata MALAM memiliki $5$ huruf dengan huruf M kembar $2$ kali dan huruf A kembar $2$ kali. Gunakan **permutasi unsur sama**: $P = \\frac{5!}{2! \\times 2!} = \\frac{120}{2 \\times 2} = 30\\text{ susunan}$."
+      },
+      {
+        "pattern": "Permutasi Siklis Berdampingan",
         "question": "Sebanyak $6$ orang rapat mengelilingi meja bundar dengan $2$ orang tertentu harus selalu duduk berdampingan. Berapa banyak susunan duduk yang mungkin?",
         "options": [
           "A. $24\\text{ susunan}$",
@@ -7033,9 +7008,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         ],
         "answer": "C",
         "explanation": "Ikat $2$ orang yang berdampingan menjadi $1$ blok, sehingga tersisa $5$ objek melingkar. Banyak susunan $= (5 - 1)! \\times 2! = 24 \\times 2 = 48\\text{ susunan}$."
-      },
+      }
+    ],
+    "8": [
       {
-        "pattern": "Kombinasi (Urutan Diabaikan)",
+        "pattern": "Sifat Simetri Kombinasi",
         "question": "Dari $10$ soal ujian yang tersedia, peserta wajib mengerjakan $7$ soal saja. Berapa banyak pilihan kombinasi soal yang dapat dikerjakan?",
         "options": [
           "A. $70\\text{ pilihan}$",
@@ -7048,7 +7025,35 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Gunakan sifat simetri **kombinasi**: $C(10, 7) = C(10, 3) = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120\\text{ pilihan}$."
       },
       {
-        "pattern": "Peluang & Frekuensi Harapan",
+        "pattern": "Kombinasi Syarat Minimal",
+        "question": "Dari $7$ kandidat yang terdiri atas $4$ pria dan $3$ wanita, akan dipilih tim beranggotakan $3$ orang yang harus memiliki minimal $2$ wanita. Berapa banyak cara pembentukan tim tersebut?",
+        "options": [
+          "A. $9\\text{ cara}$",
+          "B. $12\\text{ cara}$",
+          "C. $13\\text{ cara}$",
+          "D. $15\\text{ cara}$",
+          "E. $18\\text{ cara}$"
+        ],
+        "answer": "C",
+        "explanation": "Hitung dua kasus yang memenuhi syarat: ($2$ wanita, $1$ pria) $= C(3, 2) \\times C(4, 1) = 3 \\times 4 = 12\\text{ cara}$, ditambah ($3$ wanita, $0$ pria) $= C(3, 3) \\times C(4, 0) = 1 \\times 1 = 1\\text{ cara}$. Total $= 12 + 1 = 13\\text{ cara}$."
+      }
+    ],
+    "9": [
+      {
+        "pattern": "Peluang Komplemen",
+        "question": "Tiga keping uang logam setimbang dilempar bersamaan sekali. Berapa peluang munculnya paling sedikit satu sisi gambar?",
+        "options": [
+          "A. $\\dfrac{3}{8}$",
+          "B. $\\dfrac{1}{2}$",
+          "C. $\\dfrac{3}{4}$",
+          "D. $\\dfrac{7}{8}$",
+          "E. $\\dfrac{5}{6}$"
+        ],
+        "answer": "D",
+        "explanation": "Gunakan **aturan komplemen**: total ruang sampel $3$ koin adalah $2^3 = 8$, dan peluang semua muncul angka (tidak ada gambar sama sekali) adalah $\\frac{1}{8}$. Maka peluang muncul paling sedikit satu gambar adalah $1 - \\frac{1}{8} = \\frac{7}{8}$."
+      },
+      {
+        "pattern": "Frekuensi Harapan",
         "question": "Sebuah dadu bermata enam dilempar sebanyak $180$ kali. Berapa frekuensi harapan munculnya mata dadu faktor dari $6$?",
         "options": [
           "A. $60\\text{ kali}$",
@@ -7061,101 +7066,23 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Mata dadu faktor dari $6$ ada $4$ angka ($1, 2, 3, 6$), sehingga $P(A) = \\frac{4}{6} = \\frac{2}{3}$. **Frekuensi harapan** $F_h = \\frac{2}{3} \\times 180 = 120\\text{ kali}$."
       }
     ],
-    "4": [
+    "10": [
       {
-        "pattern": "Statistika Dasar (Mean, Median, Modus, Range)",
-        "question": "Diketahui data nilai ujian $8$ peserta sebagai berikut: $72, 84, 66, 90, 78, 80, 74, 88$. Berapakah median dari data tersebut?",
+        "pattern": "Peluang Pengambilan Sekaligus",
+        "question": "Dalam sebuah kotak terdapat $6$ bola hijau dan $4$ bola kuning. Jika diambil $3$ bola sekaligus secara acak, berapa peluang terambilnya $2$ bola hijau dan $1$ bola kuning?",
         "options": [
-          "A. $77$",
-          "B. $78$",
-          "C. $79$",
-          "D. $80$",
-          "E. $81$"
+          "A. $\\dfrac{1}{4}$",
+          "B. $\\dfrac{2}{5}$",
+          "C. $\\dfrac{1}{2}$",
+          "D. $\\dfrac{3}{5}$",
+          "E. $\\dfrac{3}{4}$"
         ],
         "answer": "C",
-        "explanation": "Urutkan data dari terkecil ke terbesar: $66, 72, 74, 78, 80, 84, 88, 90$. Karena jumlah data genap ($8$), **median** adalah rata-rata data ke-$4$ dan ke-$5$: $\\frac{78 + 80}{2} = 79$."
+        "explanation": "Total ruang sampel $n(S) = C(10, 3) = \\frac{10 \\times 9 \\times 8}{6} = 120$. Banyak kejadian $2$ hijau dan $1$ kuning adalah $n(A) = C(6, 2) \\times C(4, 1) = 15 \\times 4 = 60$. Maka peluangnya $P(A) = \\frac{60}{120} = \\frac{1}{2}$."
       },
       {
-        "pattern": "Rata-Rata Gabungan & Trik Jungkat-Jungkit",
-        "question": "Rata-rata nilai peserta pria adalah $74$ dan peserta wanita adalah $82$. Jika rata-rata gabungan seluruh peserta adalah $77$, berapakah perbandingan jumlah peserta pria dan wanita?",
-        "options": [
-          "A. $3 : 5$",
-          "B. $4 : 3$",
-          "C. $5 : 3$",
-          "D. $5 : 4$",
-          "E. $7 : 4$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan **trik jungkat-jungkit** (selisih silang): $\\frac{n_{\\text{pria}}}{n_{\\text{wanita}}} = \\frac{|77 - 82|}{|77 - 74|} = \\frac{5}{3}$, yaitu $5 : 3$."
-      },
-      {
-        "pattern": "Diagram Venn 2 & 3 Himpunan",
-        "question": "Dari $55$ pegawai, $32$ menyukai kopi, $28$ menyukai teh, dan $9$ tidak menyukai keduanya. Berapa pegawai yang **hanya** menyukai kopi saja?",
-        "options": [
-          "A. $14\\text{ pegawai}$",
-          "B. $16\\text{ pegawai}$",
-          "C. $18\\text{ pegawai}$",
-          "D. $20\\text{ pegawai}$",
-          "E. $23\\text{ pegawai}$"
-        ],
-        "answer": "C",
-        "explanation": "Cari dulu yang menyukai keduanya: $55 + I = 32 + 28 + 9 \\implies I = 69 - 55 = 14$. Maka yang **hanya menyukai kopi** adalah $32 - 14 = 18\\text{ pegawai}$."
-      },
-      {
-        "pattern": "Permutasi (Urutan Penting), Siklis & Unsur Sama",
-        "question": "Sebanyak $7$ peserta rapat duduk mengelilingi sebuah meja bundar. Berapa banyak susunan tempat duduk melingkar yang berbeda?",
-        "options": [
-          "A. $120\\text{ susunan}$",
-          "B. $360\\text{ susunan}$",
-          "C. $720\\text{ susunan}$",
-          "D. $2.520\\text{ susunan}$",
-          "E. $5.040\\text{ susunan}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus **permutasi siklis** untuk meja bundar: $P_{\\text{siklis}} = (7 - 1)! = 6! = 720\\text{ susunan}$."
-      },
-      {
-        "pattern": "Kombinasi (Urutan Diabaikan) & Pembagian Tim",
-        "question": "Sebanyak $6$ orang akan dibagi menjadi $2$ kelompok belajar yang masing-masing beranggotakan $3$ orang tanpa nama kelompok. Berapa banyak cara pembagian kelompok tersebut?",
-        "options": [
-          "A. $6\\text{ cara}$",
-          "B. $10\\text{ cara}$",
-          "C. $15\\text{ cara}$",
-          "D. $20\\text{ cara}$",
-          "E. $40\\text{ cara}$"
-        ],
-        "answer": "B",
-        "explanation": "Karena kedua kelompok setara dan **tidak bernama**, bagi hasil perkalian kombinasi dengan $2!$: $\\frac{C(6, 3) \\times C(3, 3)}{2!} = \\frac{20 \\times 1}{2} = 10\\text{ cara}$."
-      },
-      {
-        "pattern": "Kombinasi Syarat \"Minimal X\" & Pembatasan Posisi",
-        "question": "Dari $7$ kandidat yang terdiri atas $4$ pria dan $3$ wanita, akan dipilih tim beranggotakan $3$ orang yang harus memiliki **minimal $2$ wanita**. Berapa banyak cara pembentukan tim tersebut?",
-        "options": [
-          "A. $9\\text{ cara}$",
-          "B. $12\\text{ cara}$",
-          "C. $13\\text{ cara}$",
-          "D. $15\\text{ cara}$",
-          "E. $18\\text{ cara}$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung dua kasus valid: ($2$ wanita, $1$ pria) $= C(3, 2) \\times C(4, 1) = 3 \\times 4 = 12\\text{ cara}$, ditambah ($3$ wanita, $0$ pria) $= C(3, 3) \\times C(4, 0) = 1 \\times 1 = 1\\text{ cara}$. Total $= 12 + 1 = 13\\text{ cara}$."
-      },
-      {
-        "pattern": "Peluang Dasar, Komplemen & Frekuensi Harapan",
-        "question": "Tiga keping uang logam setimbang dilempar bersamaan sekali. Berapa peluang munculnya **paling sedikit satu sisi gambar**?",
-        "options": [
-          "A. $\\dfrac{3}{8}$",
-          "B. $\\dfrac{1}{2}$",
-          "C. $\\dfrac{3}{4}$",
-          "D. $\\dfrac{7}{8}$",
-          "E. $\\dfrac{5}{6}$"
-        ],
-        "answer": "D",
-        "explanation": "Gunakan **aturan komplemen**: peluang semua muncul angka adalah $\\frac{1}{8}$. Maka peluang muncul paling sedikit satu gambar adalah $1 - \\frac{1}{8} = \\frac{7}{8}$."
-      },
-      {
-        "pattern": "Saling Lepas, Independen & Tanpa Pengembalian",
-        "question": "Sebuah kotak berisi $4$ bola putih dan $6$ bola hitam. Diambil $2$ bola satu per satu **tanpa pengembalian**. Berapa peluang terambilnya bola pertama putih dan bola kedua hitam?",
+        "pattern": "Peluang Tanpa Pengembalian",
+        "question": "Sebuah kotak berisi $4$ bola putih dan $6$ bola hitam. Diambil $2$ bola satu per satu tanpa pengembalian. Berapa peluang terambilnya bola pertama putih dan bola kedua hitam?",
         "options": [
           "A. $\\dfrac{2}{15}$",
           "B. $\\dfrac{6}{25}$",
@@ -7165,6 +7092,90 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         ],
         "answer": "C",
         "explanation": "Peluang bola pertama putih adalah $\\frac{4}{10}$. Karena **tanpa pengembalian**, tersisa $9$ bola dengan $6$ bola hitam, sehingga peluang bola kedua hitam adalah $\\frac{6}{9}$. Peluang gabungannya $= \\frac{4}{10} \\times \\frac{6}{9} = \\frac{24}{90} = \\frac{4}{15}$."
+      }
+    ],
+    "11": [
+      {
+        "pattern": "Diskon Ganda",
+        "question": "Sebuah jaket mendapat diskon bertingkat $30\\%$ lalu diskon tambahan $10\\%$. Berapa persen total diskon tunggal yang setara dengan diskon tersebut?",
+        "options": [
+          "A. $33\\%$",
+          "B. $35\\%$",
+          "C. $37\\%$",
+          "D. $40\\%$",
+          "E. $43\\%$"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan rumus **diskon ganda**: $D_{\\text{total}} = 30 + 10 - \\frac{30 \\times 10}{100} = 40 - 3 = 37\\%$."
+      },
+      {
+        "pattern": "Mencari Harga Beli dari Untung",
+        "question": "Sebuah laptop dijual seharga $\\text{Rp}6.600.000$ dengan keuntungan $10\\%$ dari harga beli. Berapakah harga beli laptop tersebut?",
+        "options": [
+          "A. $\\text{Rp}5.940.000$",
+          "B. $\\text{Rp}6.000.000$",
+          "C. $\\text{Rp}6.100.000$",
+          "D. $\\text{Rp}6.200.000$",
+          "E. $\\text{Rp}6.300.000$"
+        ],
+        "answer": "B",
+        "explanation": "Gunakan rumus harga beli saat untung: $H_B = \\frac{100}{100 + 10} \\times 6.600.000 = \\frac{10}{11} \\times 6.600.000 = \\text{Rp}6.000.000$."
+      }
+    ],
+    "12": [
+      {
+        "pattern": "Bruto, Netto, dan Tara",
+        "question": "Sekarung beras memiliki bruto $40\\text{ kg}$ dan tara $2{,}5\\%$. Berapa kilogram berat bersih (netto) beras tersebut?",
+        "options": [
+          "A. $37{,}5\\text{ kg}$",
+          "B. $38{,}0\\text{ kg}$",
+          "C. $39{,}0\\text{ kg}$",
+          "D. $39{,}5\\text{ kg}$",
+          "E. $41{,}0\\text{ kg}$"
+        ],
+        "answer": "C",
+        "explanation": "Hitung berat bersih dari bruto: $\\text{Netto} = (100\\% - 2{,}5\\%) \\times 40 = 97{,}5\\% \\times 40 = 39{,}0\\text{ kg}$."
+      },
+      {
+        "pattern": "Bunga Tunggal Bank",
+        "question": "Modal $\\text{Rp}12.000.000$ disimpan di bank dengan bunga tunggal $7\\%$ per tahun. Berapa rupiah bunga yang diperoleh setelah $6$ bulan?",
+        "options": [
+          "A. $\\text{Rp}350.000$",
+          "B. $\\text{Rp}400.000$",
+          "C. $\\text{Rp}420.000$",
+          "D. $\\text{Rp}480.000$",
+          "E. $\\text{Rp}840.000$"
+        ],
+        "answer": "C",
+        "explanation": "Hitung bunga selama $6$ bulan: $I = 12.000.000 \\times 7\\% \\times \\frac{6}{12} = 12.000.000 \\times 3{,}5\\% = \\text{Rp}420.000$."
+      }
+    ],
+    "13": [
+      {
+        "pattern": "Pembagian Tim Tanpa Nama",
+        "question": "Sebanyak $6$ orang akan dibagi menjadi $2$ kelompok belajar yang masing-masing beranggotakan $3$ orang tanpa nama kelompok. Berapa banyak cara pembagian kelompok tersebut?",
+        "options": [
+          "A. $6\\text{ cara}$",
+          "B. $10\\text{ cara}$",
+          "C. $15\\text{ cara}$",
+          "D. $20\\text{ cara}$",
+          "E. $40\\text{ cara}$"
+        ],
+        "answer": "B",
+        "explanation": "Karena kedua kelompok berukuran sama dan **tidak bernama**, bagi hasil perkalian kombinasi dengan $2!$: $\\frac{C(6, 3) \\times C(3, 3)}{2!} = \\frac{20 \\times 1}{2} = 10\\text{ cara}$."
+      },
+      {
+        "pattern": "Anti-Jebakan Permutasi vs Kombinasi",
+        "question": "Dari $9$ anggota divisi, akan dipilih $4$ orang untuk menjadi panitia acara tanpa pembagian jabatan. Berapa banyak cara pemilihan panitia tersebut?",
+        "options": [
+          "A. $36\\text{ cara}$",
+          "B. $84\\text{ cara}$",
+          "C. $126\\text{ cara}$",
+          "D. $252\\text{ cara}$",
+          "E. $3.024\\text{ cara}$"
+        ],
+        "answer": "C",
+        "explanation": "Karena pemilihan panitia tanpa jabatan **mengabaikan urutan**, gunakan **kombinasi** (bukan permutasi $3.024$): $C(9, 4) = \\frac{9 \\times 8 \\times 7 \\times 6}{4 \\times 3 \\times 2 \\times 1} = 126\\text{ cara}$."
       }
     ]
   },
