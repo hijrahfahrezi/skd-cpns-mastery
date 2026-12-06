@@ -9,178 +9,241 @@ export const tiuV01Analogi: StudyModule = {
     'Pemetaan relasi logis pasangan kata dan pola kalimat sejajar (sebab-akibat, syarat-hasil, alat-fungsi).',
   estimatedMinutes: 45,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Cara Kerja Analogi & Teknik Kalimat Penghubung',
-      fundamentalConcept:
-        'Soal analogi $A : B = C : D$ menguji **kesamaan pola hubungan** $R(A, B) \\cong R(C, D)$, artinya hubungan dari kata pertama ke kata kedua harus sama dengan hubungan dari kata ketiga ke kata keempat. Dua pasangan kata atau dua kalimat disebut sejajar jika tiga syarat ini terpenuhi secara **bersamaan**: (1) **Jenis hubungannya sama** ($R_1 = R_2$, misalnya sama-sama **alat dan kegunaan** atau **sebab dan akibat**); (2) **Urutan arahnya sama** ($A \\to B$ harus dipasangkan dengan $C \\to D$, bukan terbalik menjadi $D \\to C$); dan (3) **Jenis katanya sama** (misalnya **kata benda (nomina) : kata sifat (adjektiva)** harus berpasangan dengan **kata benda : kata sifat**). Pada soal **analogi kalimat sejajar**, aturan yang sama berlaku untuk susunan bagian kalimat $(S_1, P_1, O_1, K_1) \\cong (S_2, P_2, O_2, K_2)$, termasuk **kata hubung** yang dipakai ("apabila", "sebelum", "kecuali", "semakin").',
-      fastTrick:
-        'Gunakan **Langkah Cepat 15 Detik**: (1) Hubungkan kata $A$ dan $B$ memakai **kata kerja penghubung yang paling jelas**, jangan pakai kata yang terlalu umum seperti "berkaitan dengan"; (2) Pastikan **urutan arah** $A \\to B$ sudah benar; (3) Masukkan setiap pilihan jawaban $C$ dan $D$ ke dalam kalimat penghubung yang sama. Jika kalimatnya terdengar aneh atau posisi subjek dan objeknya terbalik, langsung **singkirkan pilihan itu**.',
-      commonTrap:
-        'Ada tiga jebakan yang paling sering muncul di SKD: (1) **Urutan Arah Terbalik ($B \\to A$)**, misalnya soal $\\text{Pelukis} : \\text{Kuas}$ dijawab $\\text{Stetoskop} : \\text{Dokter}$; (2) **Terkecoh Bidang yang Sama**, yaitu memilih jawaban hanya karena masih satu bidang ilmu (misalnya sama-sama alat musik), padahal jenis hubungannya berbeda; (3) **Tertukar Besaran dan Satuan**, misalnya $\\text{Termometer} : \\text{Suhu}$ (alat dan besaran yang diukur) dijebak dengan $\\text{Timbangan} : \\text{Kilogram}$ (alat dan satuan ukur).',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. 10 Pola Hubungan Kata yang Wajib Dikuasai',
-      headers: [
-        'Arketipe Relasi',
-        'Template Jembatan Kalimat ($A \\to B$)',
-        'Contoh Pasangan ($A : B \\cong C : D$)',
-        'Jebakan yang Sering Mengecoh',
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Analogi dan Masalah yang Diuji di SKD CPNS",
+    "content": "Dalam kehidupan sehari-hari, Anda sebenarnya sudah sering menggunakan cara berpikir **analogi** tanpa menyadarinya. Misalnya, saat menjelaskan fungsi benda baru kepada orang lain, Anda berkata bahwa **kompas** berguna untuk menunjukkan **arah**, sama seperti **jam tangan** yang berguna untuk menunjukkan **waktu**. Di sini, Anda tidak menyamakan bentuk kompas dengan bentuk jam tangan, melainkan menyamakan **cara kerja** atau **hubungan** antara kedua pasang benda tersebut.\n\nPada ujian Tes Intelegensia Umum (TIU) SKD CPNS, masalah yang sebenarnya diuji bukanlah hafalan kamus atau tebakan kata yang topiknya sama. Panitia ujian menguji ketelitian Anda dalam memindahkan **pola hubungan yang persis sama** dari pasangan kata atau kalimat acuan ke dalam pilihan jawaban. Peserta sering gagal bukan karena tidak tahu arti kata, melainkan karena memilih jawaban yang hanya mirip topiknya padahal hubungan logikanya berbeda.\n\nSetiap soal analogi kata terdiri atas tiga bagian dasar yang harus Anda kenali sejak awal. Pertama adalah **pasangan acuan** di sisi kiri sebagai patokan aturan, kedua adalah **tanda pemisah** di tengah sebagai jembatan kesamaan pola, dan ketiga adalah **pasangan rumpang** di sisi kanan yang harus diisi dari lima pilihan jawaban (`A` sampai `E`).",
+    "keyPoints": [
+      "Analogi membandingkan **kesamaan pola hubungan**, bukan kesamaan arti kata atau tema benda.",
+      "Pasangan kata di sisi kiri adalah **patokan mutlak** yang aturannya wajib ditiru oleh pasangan di sisi kanan.",
+      "Jangan pernah memilih jawaban hanya karena kata-katanya berada di bidang yang sama, seperti sama-sama di rumah sakit atau sekolah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Kamus Simbol Analogi dan Cara Membacanya",
+    "content": "Sebelum mengerjakan soal, Anda wajib mengenal lima simbol dasar yang terus muncul pada soal analogi kata maupun kalimat sejajar. Simbol pertama adalah tanda titik dua (`:`) yang diletakkan di antara dua kata. Simbol `:` artinya **berhubungan dengan** atau **dipasangkan dengan**. Contohnya, tulisan `BAROMETER : TEKANAN` dibaca dalam kalimat sehari-hari sebagai: **barometer berhubungan dengan tekanan**.\n\nSimbol kedua adalah tanda sama dengan (`=`) yang berada di tengah soal, dan simbol ketiga adalah tanda titik tiga yang dipisahkan titik dua (`... : ...`) di sisi kanan. Simbol `=` dibaca sebagai **memiliki pola hubungan yang sama dengan** atau **sejajar dengan**, sedangkan `... : ...` dibaca sebagai **pasangan kata kosong yang harus dicari**. Jadi, soal `BAROMETER : TEKANAN = ... : ...` dibaca utuh: **barometer berhubungan dengan tekanan memiliki pola hubungan yang sama dengan pasangan kata apa berhubungan dengan apa**.\n\nSimbol keempat adalah tanda panah ke kanan (`→`), dan simbol kelima adalah kurung siku (`[...]`) serta huruf penanda (`A`, `B`, `X`, `Y`). Tanda `→` menunjukkan **arah hubungan** dari kata pertama (`A`) menuju kata kedua (`B`), ditulis `A → B` dan dibaca **dari A menuju B**, agar urutan kata tidak terbalik. Sementara itu, tanda `[...]` dipakai sebagai wadah peran kata pada kalimat sejajar, misalnya `[Pelaku]` dan `[Alat]`, untuk menandai posisi setiap kata di dalam kalimat.",
+    "keyPoints": [
+      "Simbol `:` berarti **berhubungan dengan**; contoh `KUAS : PELUKIS` dibaca **kuas berhubungan dengan pelukis**.",
+      "Simbol `=` berarti **memiliki pola hubungan yang sama dengan**; simbol `... : ...` menandakan **pasangan kosong yang dicari**.",
+      "Simbol `A → B` menunjukkan **arah hubungan dari kata kiri (`A`) ke kata kanan (`B`)** supaya posisi kata tidak tertukar.",
+      "Simbol `[...]` menandai **peran kata dalam kalimat**, misalnya `[Pelaku]`, `[Alat]`, `[Bahan]`, atau `[Produk]`."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Teknik Kalimat Penghubung untuk Mengunci Hubungan dan Arah",
+    "content": "Setelah memahami simbolnya, aturan pertama yang harus Anda kuasai adalah **Teknik Kalimat Penghubung**. Caranya sangat sederhana: buatlah satu kalimat pendek yang pasti benar untuk menyambungkan kata kiri (`A`) dan kata kanan (`B`) pada pasangan acuan. Setelah kalimat itu jadi, masukkan setiap pilihan jawaban `A` sampai `E` ke dalam kalimat yang persis sama tanpa mengubah satu kata penghubung pun atau menukar posisi kiri dan kanannya.\n\nMengapa aturan ini sangat penting dan selalu berhasil? Jika Anda hanya membaca pasangan kata sambil menebak di dalam kepala, otak Anda mudah tertipu oleh pilihan jawaban yang kata-katanya terbalik atau hubungannya melenceng sedikit. Dengan mengunci susunan kata ke dalam satu kalimat penghubung yang tetap, pilihan yang terbalik arahnya atau berbeda jenis hubungannya akan langsung terdengar janggal.\n\nSebagai ilustrasi sehari-hari, perhatikan pasangan acuan `VAKSINASI : KEKEBALAN`. Kalimat penghubung yang tepat adalah: **`[A]` dilakukan untuk menghasilkan `[B]`**, sehingga berbunyi **vaksinasi dilakukan untuk menghasilkan kekebalan**. Jika Anda masukkan pasangan `PENYAKIT : OBAT`, bunyinya menjadi **penyakit dilakukan untuk menghasilkan obat**, yang jelas salah. Sebaliknya, `IRIGASI : KESUBURAN` berbunyi **irigasi dilakukan untuk menghasilkan kesuburan**, yang masuk akal dan tepat.",
+    "keyPoints": [
+      "Buat **satu kalimat penghubung pendek** yang memuat kata kiri terlebih dahulu lalu kata kanan (`A` lalu `B`).",
+      "Uji kelima pilihan ke dalam **kalimat yang persis sama** tanpa membalik urutan kata atau mengganti kata kerja penghubungnya.",
+      "Pilih kalimat penghubung yang **paling khusus dan tajam** (misalnya **alat untuk mengukur**, bukan sekadar **berkaitan dengan**)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Pola Hubungan Alat dengan Besaran yang Diukur",
+    "content": "Salah satu pola kata yang paling sering muncul di SKD CPNS adalah **pola alat dengan besaran yang diukur**. Pada pola ini, kata di sisi kiri adalah nama alat ukur resmi, sedangkan kata di sisi kanan adalah nama besaran atau gejala fisik yang langsung diukur oleh alat tersebut. Kalimat penghubungnya berbunyi: **`[A]` adalah alat untuk mengukur `[B]`**.\n\nAturan utama pada pola ini adalah membedakan antara **besaran yang diukur** dengan **satuan ukur**. Pembuat soal hampir selalu menaruh pengecoh berupa pasangan alat dengan satuannya, misalnya `BAROMETER : MILIBAR` atau `TERMOMETER : DERAJAT`. Sekilas keduanya terasa benar karena berhubungan, padahal milibar dan derajat adalah **satuan angka** hasil pembacaan, bukan **besaran** seperti tekanan udara atau suhu.\n\nSebagai contoh nyata dalam kehidupan sehari-hari, pengukur kecepatan pada sepeda motor adalah **spidometer**, dan besaran yang diukurnya adalah **kecepatan**, bukan kilometer per jam. Jadi, jika soal menulis `HIGROMETER : KELEMBAPAN`, Anda harus mencari pasangan alat pengukur dan nama besarannya, seperti `SEISMOGRAF : GETARAN GEMPA`, dan langsung mencoret opsi yang menyebutkan satuan seperti `KNOT` atau `AMPERE`.",
+    "keyPoints": [
+      "Gunakan kalimat penghubung: **`[A]` adalah alat untuk mengukur besaran `[B]`**.",
+      "Pisahkan dengan tegas antara **besaran yang diukur** (suhu, tekanan, kelembapan) dan **satuan ukur** (derajat, milibar, ampere, knot).",
+      "Periksa ulang arahnya: **alat harus berada di sisi yang sama** dengan posisi alat pada pasangan acuan."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Pola Bagian–Keseluruhan dan Sifat Asli Benda",
+    "content": "Pola berikutnya membahas hubungan yang melekat pada suatu benda, yaitu **bagian terhadap keseluruhan** serta **sifat asli terhadap bendanya**. Pada hubungan bagian–keseluruhan, kata pertama merupakan unsur pembentuk utama yang menyatu dengan kata kedua sebagai wadah utuhnya. Kalimat penghubungnya adalah: **`[A]` merupakan bagian penyusun dari `[B]`**.\n\nPada bagian ini Anda wajib waspada terhadap jebakan **wadah penyimpanan**. Misalnya, `KELOPAK : BUNGA` berarti kelopak adalah bagian penyusun bunga. Pengecohnya sering berupa `BUKU : RAK` atau `BAJU : LEMARI`. Buku bukan bagian yang membentuk rak, melainkan benda terpisah yang hanya disimpan di dalam rak. Jadi, pasangan yang sejajar dengan `KELOPAK : BUNGA` adalah `PASAL : UNDANG-UNDANG` karena pasal membentuk undang-undang.\n\nSelain bagian penyusun, pola lain yang juga melekat pada benda adalah **sifat asli yang dimiliki benda** (misalnya `ELASTIS : KARET`). Karet secara alami selalu memiliki sifat lentur atau elastis. Anda harus membedakan sifat asli benda seperti `RAPUH : KAPUR` dari keadaan sementara yang dialami benda akibat tindakan luar, seperti `PECAH : GELAS` karena gelas yang utuh belum tentu dalam keadaan pecah.",
+    "keyPoints": [
+      "Untuk pola bagian–keseluruhan, uji dengan kalimat: **`[A]` adalah bagian pembentuk `[B]`**, bukan sekadar benda yang disimpan di dalam `[B]`.",
+      "Untuk pola sifat asli benda, uji dengan kalimat: **`[A]` adalah sifat tetap yang secara alami dimiliki oleh `[B]`**.",
+      "Singkirkan pilihan yang hanya menunjukkan **keadaan sementara** atau **kejadian yang menimpa benda**, seperti gelas pecah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Pola Pencipta–Karya dan Pengolahan Berantai Tiga Tahap",
+    "content": "Pada pola **pencipta dan karya**, soal memasangkan nama profesi pembuat langsung dengan hasil karya yang diciptakannya, seperti `ARSITEK : BANGUNAN`. Kalimat penghubungnya adalah: **`[A]` merancang dan menciptakan `[B]`**. Pengecoh pada pola ini biasanya memakai profesi yang hanya **menilai**, **mengatur**, atau **menyunting** karya buatan orang lain, seperti `KURATOR : PAMERAN` atau `EDITOR : NASKAH`.\n\nKetika soal diperluas menjadi **tiga kata berantai** (`A : B : C`), aturan yang dipakai adalah **urutan pengolahan bertahap** dari bahan mentah menjadi bahan setengah jadi hingga produk akhir. Tanda titik dua berulang (`A : B : C`) dibaca: **`[A]` diolah menjadi `[B]`, lalu `[B]` diolah lagi menjadi `[C]`**.\n\nContoh paling mudah dalam kehidupan sehari-hari adalah `GANDUM : TEPUNG : ROTI`. Biji gandum digiling menjadi tepung, lalu tepung dipanggang menjadi roti. Pengecoh pada pola tiga kata biasanya mengganti kata ketiga dengan **wadah saji** atau **tempat penyimpanan**, seperti `KOPI : BUBUK : CANGKIR` atau `SUSU : KEJU : KULKAS`. Cangkir dan kulkas bukan hasil olahan, sehingga langsung salah.",
+    "keyPoints": [
+      "Bedakan **pencipta karya** (arsitek, pematung, pelukis) dengan **penilai atau penyunting** (kritikus, editor, kurator).",
+      "Pada pola tiga kata (`A : B : C`), pastikan kata ketiga adalah **hasil olahan nyata**, bukan wadah makan atau tempat menyimpan.",
+      "Uji urutan langkahnya dari kiri ke kanan: **bahan mentah → bahan setengah jadi → produk akhir**."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Pola Sebab–Akibat Langsung dan Tindakan Pencegahan Ancaman",
+    "content": "Pola hubungan peristiwa dibagi menjadi dua aturan penting yang sering tertukar oleh peserta ujian: **sebab–akibat langsung** dan **tindakan pencegahan ancaman**. Pada pola sebab–akibat langsung, kejadian di sisi kiri secara langsung memicu peristiwa di sisi kanan. Kalimat penghubungnya berbunyi: **`[A]` secara langsung memicu terjadinya `[B]`**, misalnya `GEMPA : KERUNTUHAN` yang sejajar dengan `KELALAIAN : KECELAKAAN`.\n\nSementara itu, pada pola **tindakan pencegahan**, kegiatan atau benda di sisi kiri dilakukan **sebelum** hal buruk di sisi kanan terjadi agar ancaman itu dapat dicegah. Kalimat penghubungnya adalah: **`[A]` dilakukan untuk mencegah terjadinya `[B]`**, seperti `IMUNISASI : WABAH` dan `REBOISASI : LONGSOR`.\n\nJebakan paling sering muncul pada pola pencegahan adalah pilihan jawaban yang berisi **tindakan pemulihan sesudah kejadian**. Sebagai contoh, `PEMADAMAN : KEBAKARAN` atau `EVAKUASI : GEMPA` dilakukan **setelah** kebakaran atau gempa terjadi, bukan untuk mencegahnya sejak awal. Perbedaan waktu **sebelum terjadi** melawan **sesudah terjadi** inilah yang menentukan jawaban benar.",
+    "keyPoints": [
+      "Pada pola **sebab–akibat**, peristiwa kiri adalah pemicu langsung munculnya peristiwa kanan (bukan solusi untuk mengatasinya).",
+      "Pada pola **pencegahan**, tindakan kiri dilakukan **sebelum** ancaman kanan muncul agar tidak terjadi.",
+      "Tolak pilihan yang berisi **tindakan penanganan setelah kejadian**, seperti perban untuk luka atau obat untuk demam."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Pola Tingkat Kekuatan (Gradasi) dan Proses Perubahan Wujud",
+    "content": "Pola **tingkat kekuatan (gradasi)** menghubungkan dua kata yang memiliki sifat yang sama, tetapi berbeda tingkatannya dari ringan menjadi lebih berat atau dari kecil menjadi lebih besar. Misalnya pada pasangan `RINTIK : DERAS`, keduanya sama-sama menggambarkan hujan, hanya saja deras lebih kuat daripada rintik. Kalimat penghubungnya adalah: **`[B]` adalah tingkat yang jauh lebih kuat daripada `[A]`**.\n\nJebakan terbesar pada pola gradasi adalah **lawan kata**. Pasangan seperti `TINGGI : RENDAH` atau `PANAS : DINGIN` berlawanan arah maknanya, bukan meningkat dalam satu sifat yang sama. Jadi, pasangan yang tepat untuk `RINTIK : DERAS` adalah `CEMAS : PANIK` karena panik merupakan tingkatan yang lebih berat dari rasa cemas.\n\nAdapun pada pola **proses dan wujud akhir**, kata pertama merupakan nama proses perubahan bentuk benda, sedangkan kata kedua adalah hasil wujud zat pada akhir proses tersebut. Contohnya, `MENYUBLIM : GAS` berarti proses menyublim menghasilkan wujud akhir **gas** (dari padat menjadi gas). Pengecohnya sering memasangkan nama proses dengan **wujud asalnya sebelum berubah**, seperti `MEMBEKU : AIR` atau `MENCAIR : ES`.",
+    "keyPoints": [
+      "Pada pola **gradasi**, kedua kata harus berada pada **satu sifat yang sama** dengan peningkatan tingkat kekuatan (bukan lawan kata).",
+      "Pada pola **perubahan wujud**, kata di sisi kanan wajib berupa **wujud akhir setelah proses selesai**, bukan wujud awal sebelum berubah.",
+      "Uji pola proses dengan kalimat: **proses `[A]` menghasilkan wujud akhir berupa `[B]`**."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Kamus Imbuhan Kesengajaan (me-, ter-, di-) pada Analogi Kata",
+    "content": "Terkadang soal analogi menguji perbedaan makna **imbuhan kata kerja**, terutama pasangan kata yang memakai awalan `me-` dan `ter-`. Anda wajib mengenal arti ketiga penanda imbuhan berikut ini agar tidak keliru. Awalan `me-` pada kata seperti `menyentuh` menandakan **tindakan aktif yang dilakukan dengan sengaja** oleh pelaku. Awalan `ter-` pada kata seperti `tersentuh` menandakan **kejadian yang terjadi tanpa sengaja** atau tiba-tiba. Sementara itu, awalan `di-` pada kata seperti `disentuh` hanya berarti **tindakan pasif biasa yang dikenai pekerjaan**, tanpa menekankan unsur ketidaksengajaan.\n\nDalam kalimat Indonesia sehari-hari, perbedaannya sangat jelas. Bandingkan kalimat **Andi menyentuh gelas itu** (Andi melakukannya dengan sengaja) dengan **gelas itu tersentuh oleh siku Andi** (terjadi tanpa sengaja). Jika seseorang berkata **gelas itu disentuh Andi**, kata `disentuh` umumnya masih berarti dikenai tindakan secara sadar oleh pelaku.\n\nOleh karena itu, apabila pasangan acuan berbunyi `MENYENTUH : TERSENTUH`, pola yang diuji adalah **perbuatan sengaja (`me-`) berpasangan dengan kejadian tidak sengaja (`ter-`)**. Pasangan seperti `MEMUKUL : DIPUKUL` atau `MENULIS : TULISAN` salah karena pasangan pertama memakai akhiran pasif biasa (`di-`), sedangkan pasangan kedua berubah menjadi kata benda (`-an`).",
+    "keyPoints": [
+      "Imbuhan `me-` menunjukkan **perbuatan aktif yang dilakukan secara sengaja** (contoh: mendorong, melukai).",
+      "Imbuhan `ter-` menunjukkan **kejadian yang berlangsung tanpa sengaja** (contoh: terdorong, terluka).",
+      "Singkirkan pilihan yang memakai imbuhan pasif `di-` (`dipukul`, `dijahit`) atau akhiran kata benda `-an` (`tulisan`, `bacaan`)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Analogi Kalimat Sejajar — Pola Peran Kata dan Urutan Waktu",
+    "content": "Pada model soal SKD CPNS terbaru, analogi tidak lagi hanya berbentuk dua kata, melainkan satu kalimat utuh. Untuk memecahkannya tanpa bingung oleh panjang kalimat, gunakan penanda kurung siku `[...]` guna memberi label peran setiap kata di dalam kalimat acuan. Pada pola **alat dan pengolahan produk (Model A)**, susunannya adalah: **`[Pelaku] menggunakan [Alat] untuk mengolah [Bahan] menjadi [Produk]`**.\n\nPerhatikan contoh kalimat: **Pengrajin menggunakan pahat untuk mengukir kayu menjadi patung**. Di sini, **pengrajin** adalah `[Pelaku]`, **pahat** adalah `[Alat]`, **kayu** adalah `[Bahan]`, dan **patung** adalah `[Produk]`. Banyak pilihan pengecoh memakai pola **menggunakan `[Alat]` untuk memeriksa atau bekerja di `[Tempat]`**, yang tidak memiliki `[Bahan]` yang diubah menjadi `[Produk]`.\n\nModel kalimat kedua yang masih berkaitan dengan peran dan waktu adalah **urutan perancang sebelum pelaksana (Model C)** dengan kata penghubung waktu `sebelum` atau `setelah`. Susunannya adalah: **`[Perancang] membuat [Rancangan] menggunakan [Alat] sebelum [Pelaksana] menjalankan [Karya]`**. Kata kunci `sebelum` memastikan kegiatan merancang selalu terjadi lebih dulu daripada kegiatan melaksanakan, sehingga pilihan yang memakai kata `setelah` atau `sambil` langsung gugur.",
+    "keyPoints": [
+      "Tandai setiap unsur kalimat acuan dengan wadah peran `[Pelaku]`, `[Alat]`, `[Bahan]`, dan `[Produk]` agar tidak tertukar.",
+      "Pastikan ada perubahan nyata dari **`[Bahan]` menjadi `[Produk]`**, bukan sekadar kegiatan memakai alat di suatu tempat.",
+      "Pada kalimat berurutan waktu, periksa kata penghubung **`sebelum`**, **`setelah`**, atau **`sambil`** karena ketiganya mengubah urutan kejadian."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Analogi Kalimat Sejajar — Kata Penghubung Logika (dan, atau, kecuali)",
+    "content": "Jenis soal kalimat sejajar berikutnya menguji ketepatan membaca **kata penghubung logika**, yaitu kata `dan`, `atau`, serta `kecuali`. Pertama, pada **pola syarat gabungan (Model B)**, kalimat memakai bentuk: **`[Dampak] apabila [Syarat 1] dan [Syarat 2]`**. Kata `dan` artinya **kedua syarat wajib terjadi bersama-sama** agar dampak muncul. Jika pilihan jawaban mengganti kata `dan` menjadi `atau`, artinya cukup satu syarat saja yang terjadi, sehingga logikanya tidak lagi sejajar.\n\nKedua, selain kata `dan` melawan `atau`, Anda juga harus memeriksa **arah keselarasan kalimat**. Jika kalimat acuan menyatakan kondisi negatif menyebabkan kegagalan (`lumpuh apabila rusak dan padam`), pilihan jawaban yang tepat juga harus menghubungkan kondisi pemicu dengan akibatnya secara selaras, bukan malah memakai kata `meskipun` yang menyatakan pertentangan.\n\nKetiga, pada **pola risiko dan pengecualian (Model E)**, kalimat memakai bentuk: **`[Subjek] berisiko [Dampak Buruk] jika [Pemicu], kecuali [Pencegahan Otomatis]`**. Kata `kecuali` dibaca sebagai **syarat pembatal**, yaitu hal yang menghentikan terjadinya dampak buruk tersebut. Pilihan yang mengganti `kecuali` dengan kata `sehingga` atau `karena` otomatis salah karena mengubah pembatal risiko menjadi akibat atau alasan.",
+    "keyPoints": [
+      "Kata penghubung **`dan`** berarti kedua syarat harus terpenuhi bersama, sedangkan **`atau`** berarti cukup salah satu syarat saja.",
+      "Kata penghubung **`kecuali`** menandakan syarat yang **membatalkan risiko**, berbeda jauh dengan **`sehingga`** atau **`meskipun`**.",
+      "Selalu lingkari atau perhatikan kata penghubung terlebih dahulu sebelum membaca isi topik kalimatnya."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Analogi Kalimat Sejajar — Perbandingan Searah vs Berbalik Nilai",
+    "content": "Pada model soal kalimat perbandingan **(Model D)**, kalimat membandingkan naik-turunnya dua hal ketika satu hal lain dijaga tetap. Agar mudah dipahami, kita dapat menyebut besaran pertama sebagai **`X`**, besaran kedua sebagai **`Y`**, dan kondisi yang dijaga tetap sebagai **`Z`**. Kalimat `semakin besar X, semakin kecil Y untuk Z tetap` dibaca dalam bahasa sehari-hari sebagai: **jika kondisi `X` bertambah naik, hasil `Y` justru bertambah turun, selama keadaan `Z` tidak berubah**.\n\nAturan terpenting di sini adalah membedakan **perbandingan berbalik nilai** (naik berlawanan dengan turun) dari **perbandingan searah** (naik diikuti oleh naik). Dalam kehidupan nyata, jika muatan truk (`X`) semakin berat, laju truk (`Y`) menjadi semakin lambat selama tenaga mesin (`Z`) tetap. Ini disebut berbalik nilai karena satu hal naik dan hal lainnya turun.\n\nSebaliknya, kalimat seperti **semakin rajin belajar (`X`), semakin tinggi nilai ujian (`Y`)** adalah perbandingan searah karena keduanya sama-sama naik. Pada soal TIU SKD CPNS, empat dari lima pilihan jawaban biasanya sengaja dibuat searah untuk mengecoh peserta yang tidak memperhatikan kata sifat **besar**, **kecil**, **tinggi**, **rendah**, **cepat**, atau **singkat**.",
+    "keyPoints": [
+      "Gunakan tanda **`X`** (penyebab yang berubah), **`Y`** (hasil yang berubah), dan **`Z`** (keadaan yang dijaga tetap).",
+      "Pada pola **berbalik nilai**, jika **`X` naik** maka **`Y` wajib turun** (besar → kecil, berat → lambat, cepat → singkat).",
+      "Pastikan kalimat pilihan juga menyertakan **syarat keadaan tetap (`Z`)** di bagian akhir atau tengah kalimat."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Menyaring Dua Jawaban Mirip dan Eliminasi Cepat 15 Detik",
+    "content": "Saat mengerjakan soal asli di ruang ujian, Anda sering kali sudah mencoret tiga pilihan salah dan menyisakan dua pilihan yang sama-sama tampak masuk akal. Untuk memilih satu jawaban yang paling benar dalam waktu sekitar **15 detik**, gunakan **tiga lapis penyaringan** secara berurutan dari yang paling cepat.\n\n**Penyaring 1 adalah arah hubungan (`A → B`)**. Periksa letak kata kiri dan kanan; pilihan yang terbalik posisinya (`B → A`) harus langsung dicoret tanpa perlu dipikirkan lagi. **Penyaring 2 adalah kelas kata dan tingkat kekhususan**. Cocokkan jenis katanya (kata benda, kata kerja, atau kata sifat) serta kecocokan perannya, misalnya membedakan alat khusus profesi (`dokter bedah : skalpel`) dari tempat kerja umum (`guru : ruang kelas`).\n\n**Penyaring 3 adalah menolak jebakan topik yang sama**. Jangan memilih pasangan hanya karena kata-katanya berasal dari bidang pekerjaan atau tempat yang sama. Pada soal kalimat sejajar, strategi 15 detik dimulai dengan **memindai kata penghubung logika** (`dan`, `atau`, `kecuali`, `sebelum`, `semakin ... semakin ...`) terlebih dahulu. Dengan mengecek kata penghubung dan arahnya saja, Anda bisa langsung menyingkirkan 3 hingga 4 opsi salah sebelum membaca seluruh kalimat berulang kali.",
+    "keyPoints": [
+      "**Lapisan 1 (Arah `A → B`):** Coret seketika pilihan yang posisinya terbalik antara kata kiri dan kata kanan.",
+      "**Lapisan 2 (Kelas Kata & Kekhususan):** Samakan jenis kata (benda, sifat, kerja) dan tingkat kekhususan perannya.",
+      "**Lapisan 3 (Tolak Topik Semu):** Jangan terkecoh oleh kata yang masih satu bidang tetapi beda fungsi (seperti wadah vs bagian).",
+      "**Pintasan Kalimat Sejajar:** Cek kata penghubung (`dan`, `kecuali`, `sebelum`, arah `semakin`) dulu untuk membuang 3–4 opsi dalam 10 detik."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Rangkuman Pola Analogi Kata & Kalimat Sejajar",
+    "headers": [
+      "Nama Pola",
+      "Kalimat Penghubung / Rumus Kunci",
+      "Contoh Benar",
+      "Jebakan Utama yang Harus Ditolak"
+    ],
+    "rows": [
+      [
+        "Alat – Besaran Ukur",
+        "[A] adalah alat untuk mengukur besaran [B]",
+        "Higrometer : Kelembapan = Seismograf : Getaran Gempa",
+        "Alat dipasangkan dengan satuan angka (Barometer : Milibar)"
       ],
-      rows: [
-        [
-          'Alat – Besaran / Fungsi',
-          '$A$ digunakan untuk mengukur/melakukan $B$',
-          '$\\text{Termometer} : \\text{Suhu} \\cong \\text{Anemometer} : \\text{Kecepatan Angin}$',
-          'Tertukar dengan **satuan** (mis. $\\text{Timbangan} : \\text{Kilogram}$).',
-        ],
-        [
-          'Sebab – Akibat Langsung',
-          '$A$ secara langsung memicu/mengakibatkan $B$',
-          '$\\text{Berlatih} : \\text{Terampil} \\cong \\text{Belajar} : \\text{Pandai}$',
-          'Urutan terbalik (akibat ditaruh di kiri) atau hanya kondisi berurutan.',
-        ],
-        [
-          'Bagian – Keseluruhan',
-          'Kumpulan $A$ menyusun struktur utuh $B$',
-          '$\\text{Bait} : \\text{Puisi} \\cong \\text{Babak} : \\text{Drama}$',
-          'Tertukar dengan **tempat penyimpanan** (mis. $\\text{Buku} : \\text{Perpustakaan}$).',
-        ],
-        [
-          'Gradasi / Intensitas',
-          '$B$ merupakan tingkat intensitas lebih tinggi dari $A$',
-          '$\\text{Hangat} : \\text{Panas} \\cong \\text{Marah} : \\text{Murka}$',
-          'Tertukar dengan **sinonim setara** ($\\text{Cerdas} : \\text{Pintar}$) atau gradasi menurun.',
-        ],
-        [
-          'Sifat Khas – Material',
-          '$A$ adalah sifat fisik inheren yang dimiliki benda $B$',
-          '$\\text{Getas} : \\text{Kaca} \\cong \\text{Lentur} : \\text{Rotan}$',
-          'Membalik posisi menjadi $\\text{Benda} : \\text{Sifat}$ atau memakai nomina hasil kerusakan.',
-        ],
-        [
-          'Pencipta – Bidang Karya',
-          '$A$ adalah orang yang merancang/menciptakan karya $B$',
-          '$\\text{Koreografer} : \\text{Tari} \\cong \\text{Komponis} : \\text{Musik}$',
-          'Tertukar dengan **pemimpin/penyeleksi/penilai** (konduktor, kurator, kritikus).',
-        ],
-        [
-          'Tindakan – Ancaman Dicegah',
-          '$A$ dilakukan untuk mencegah/memutus terjadinya $B$',
-          '$\\text{Karantina} : \\text{Penularan} \\cong \\text{Sterilisasi} : \\text{Kontaminasi}$',
-          'Tertukar dengan tindakan **pemulihan pasca-kejadian** ($\\text{Rehabilitasi} : \\text{Bencana}$).',
-        ],
-        [
-          'Proses – Wujud Akhir',
-          'Proses $A$ mengubah materi menghasilkan wujud akhir $B$',
-          '$\\text{Menguap} : \\text{Gas} \\cong \\text{Membeku} : \\text{Padat}$',
-          'Memilih **wujud awal** sebelum proses (mis. $\\text{Mencair} : \\text{Es}$).',
-        ],
-        [
-          'Transformasi Berantai',
-          '$A$ diolah menjadi $B$, lalu $B$ dirakit/diolah menjadi $C$',
-          '$\\text{Benang} : \\text{Kain} : \\text{Baju} \\cong \\text{Kayu} : \\text{Papan} : \\text{Lemari}$',
-          'Menyelipkan **wadah** di posisi $C$ (mis. $\\text{Beras} : \\text{Nasi} : \\text{Piring}$).',
-        ],
-        [
-          'Morfologi Kesengajaan',
-          '$A$ dilakukan sengaja ($me-$), $B$ terjadi tanpa sengaja ($ter-$)',
-          '$\\text{Memakan} : \\text{Termakan} \\cong \\text{Membawa} : \\text{Terbawa}$',
-          'Memakai bentuk pasif sengaja ($di-$) atau nomina hasil ($-an$).',
-        ],
+      [
+        "Bagian – Keseluruhan",
+        "[A] merupakan bagian penyusun dari [B]",
+        "Kelopak : Bunga = Pasal : Undang-Undang",
+        "Wadah penyimpanan terpisah (Buku : Rak, Baju : Lemari)"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '3. Daftar Pola Analogi Kalimat Sejajar (Model Soal Terbaru)',
-      headers: [
-        'Model Struktur Kalimat',
-        'Notasi Kerangka Logika',
-        'Fokus Pengecekan Utama',
+      [
+        "Sifat Asli – Benda",
+        "[A] adalah sifat alami tetap milik [B]",
+        "Elastis : Karet = Rapuh : Kapur",
+        "Keadaan sementara akibat kejadian luar (Pecah : Gelas)"
       ],
-      rows: [
-        [
-          'Model A: Alat & Transformasi Produk',
-          '$[\\text{Pelaku}] + \\text{menggunakan} + [\\text{Alat}] + \\text{mengolah} + [\\text{Bahan}] \\to [\\text{Produk}]$',
-          'Pastikan ada transformasi bahan menjadi produk, bukan sekadar keterangan tempat.',
-        ],
-        [
-          'Model B: Kondisional Konjungtif',
-          '$[\\text{Dampak Negatif}] \\leftarrow \\text{apabila} \\ ([\\text{Pemicu}_1] \\land [\\text{Pemicu}_2])$',
-          'Periksa kata hubung **dan** vs **atau**, serta konsistensi valensi sebab–akibat.',
-        ],
-        [
-          'Model C: Sekuens Perancang–Eksekutor',
-          '$[\\text{Konseptor}] \\to [\\text{Rancangan}] + \\text{sebelum} + [\\text{Eksekutor}] \\to [\\text{Karya}]$',
-          'Kunci urutan waktu (**sebelum** vs **setelah**) dan pemisahan peran pembuat konsep vs pelaksana.',
-        ],
-        [
-          'Model D: Proporsional Berbalik Nilai',
-          '$\\text{Semakin tinggi } X \\implies \\text{semakin rendah } Y \\ (\\text{dengan } Z \\text{ tetap})$',
-          'Bedakan korelasi **berbalik nilai** ($\\uparrow \\Rightarrow \\downarrow$) dari **senilai** ($\\uparrow \\Rightarrow \\uparrow$).',
-        ],
-        [
-          'Model E: Risiko & Proteksi Pengecualian',
-          '$[\\text{Risiko}] \\text{ jika } [\\text{Lalai}], \\text{ kecuali } [\\text{Mitigasi Otomatis}]$',
-          'Jangan tertukar antara syarat pemicu risiko dan klausa pengecualian (**kecuali** vs **sehingga**).',
-        ],
+      [
+        "Pencipta – Karya",
+        "[A] merancang dan membuat langsung [B]",
+        "Arsitek : Bangunan = Pematung : Arca",
+        "Profesi penilai atau penyunting (Editor : Naskah)"
       ],
-    },
-    {
-      type: 'summary',
-      title: '4. Cara Menyaring Jawaban Jika Ada Dua Pilihan yang Mirip',
-      content:
-        'Jika ada dua pilihan jawaban yang sama-sama terlihat benar saat diuji dengan kalimat penghubung, gunakan **empat langkah penyaringan** ini secara berurutan:',
-      keyPoints: [
-        '**Pilih kata kerja penghubung yang tepat**: Jangan pakai kata kerja yang terlalu umum seperti "membutuhkan". Ganti dengan kata kerja yang lebih jelas, misalnya "mengukur", "mencegah", "memperbaiki", atau "mengolah menjadi".',
-        '**Samakan jenis kata**: Kata benda (nomina) harus berpasangan dengan kata benda. Kata kerja (verba) dengan kata kerja. Kata sifat (adjektiva) dengan kata sifat.',
-        '**Samakan tingkat umum dan khususnya**: Kata yang khusus harus berpasangan dengan yang sama-sama khusus, bukan dengan yang terlalu umum. Contohnya **Profesi Khusus : Alat Khusus**, bukan **Profesi : Ruangan Umum**.',
-        '**Uji dengan cara dibalik**: Coba baca pilihan jawaban secara terbalik ($B \\to A$). Jika terasa lebih masuk akal saat dibalik, berarti **urutan arah** pilihan itu terbalik dari soal.',
+      [
+        "Sebab – Akibat Langsung",
+        "[A] secara langsung memicu terjadinya [B]",
+        "Gempa : Keruntuhan = Kelalaian : Kecelakaan",
+        "Benda pemulih setelah kejadian (Luka : Perban)"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Ringkasan Hafalan & Cara Menyingkirkan Pilihan Salah dalam 15 Detik',
-      headers: [
-        'Pola Relasi / Filter Uji',
-        'Aturan Jembatan Verbal & Eliminasi Cepat',
-        'Jebakan Klasik & Cara Menghindarinya',
+      [
+        "Tindakan – Pencegahan",
+        "[A] dilakukan sebelum [B] agar [B] tidak terjadi",
+        "Imunisasi : Wabah = Reboisasi : Longsor",
+        "Tindakan penanganan sesudah terjadi (Pemadaman : Kebakaran)"
       ],
-      rows: [
-        [
-          'Filter 1: Arah Vektor Relasi ($A \\to B$)',
-          'Kunci urutan **Kiri $\\to$ Kanan** dengan verba aktif spesifik ($A$ mengukur/memicu/menyusun $B$), lalu terapkan arah identik pada $C \\to D$.',
-          'Opsi pengecoh memakai pasangan kata tepat tetapi arahnya terbalik ($B \\to A$), misal $\\text{Termometer}:\\text{Suhu}$ dijawab $\\text{Kilogram}:\\text{Timbangan}$.',
-        ],
-        [
-          'Filter 2: Kelas Kata & Spesifik–Umum',
-          'Setarakan kelas kata (**Nomina : Adjektiva**, **Verba : Adjektiva**, dst.) dan samakan level taksonomi (spesialis vs umum).',
-          'Tertukar antara **Besaran vs Satuan** ($\\text{Suhu}$ vs $\\text{Celcius}$), atau **Bagian Penyusun** ($\\text{Bait}:\\text{Puisi}$) vs **Wadah Simpan** ($\\text{Buku}:\\text{Perpustakaan}$).',
-        ],
-        [
-          'Filter 3: Asosiasi Tematik Semu',
-          'Eliminasi instan opsi yang sekadar satu bidang ilmu jika verba jembatannya tidak cocok saat disubstitusi.',
-          'Memilih $\\text{Dokter}:\\text{Stetoskop}$ sebagai padanan $\\text{Kuas}:\\text{Pelukis}$ hanya karena sama-sama profesi–alat, padahal arahnya terbalik.',
-        ],
-        [
-          'Jembatan Pencegahan vs Pemulihan',
-          'Pisahkan tegas relasi **Preventif** ($A$ mencegah terjadinya $B$, mis. $\\text{Karantina}:\\text{Penularan}$) dari **Kuratif** (mengobati setelah terjadi).',
-          'Jebakan mencampur tindakan pencegahan dengan tindakan rehabilitasi pasca-bencana atau pemulihan pasca-sakit.',
-        ],
-        [
-          'Jembatan Gradasi & Morfologi',
-          'Cek arah intensitas (**naik** vs **turun**, mis. $\\text{Hangat} \\to \\text{Panas}$) serta imbuhan sengaja ($me-$) vs tidak sengaja ($ter-$).',
-          'Tertukar dengan sinonim setara ($\\text{Cerdas}:\\text{Pintar}$) atau bentuk pasif disengaja ($\\text{di-}$) pada pola morfologi kesengajaan.',
-        ],
-        [
-          'Analogi Kalimat Sejajar (Operator Logika)',
-          'Petakan kerangka $[S_1, P_1, O_1]$ dan kunci konjungsi (**apabila**, **sebelum**, **semakin**, **kecuali**, **dan** vs **atau**).',
-          'Mengabaikan pembalikan hubungan **senilai vs berbalik nilai** atau tertukar antara syarat pemicu dan klausa pengecualian (**kecuali**).',
-        ],
+      [
+        "Gradasi Kekuatan",
+        "[B] adalah tingkat lebih kuat dari sifat [A]",
+        "Rintik : Deras = Cemas : Panik",
+        "Lawan kata yang berlawanan makna (Tinggi : Rendah)"
       ],
-    },
-  ],
+      [
+        "Proses – Wujud Akhir",
+        "Proses [A] menghasilkan wujud akhir zat [B]",
+        "Menyublim : Gas = Mengembun : Cair",
+        "Proses dipasangkan dengan wujud awal (Membeku : Air)"
+      ],
+      [
+        "Pengolahan Berantai",
+        "[A] diolah menjadi [B], lalu diolah menjadi [C]",
+        "Gandum : Tepung : Roti = Kapas : Benang : Kain",
+        "Kata ketiga berupa wadah saji atau simpan (Kopi : Bubuk : Cangkir)"
+      ],
+      [
+        "Imbuhan Kesengajaan",
+        "[A] (me- sengaja) berpasangan dengan [B] (ter- tidak sengaja)",
+        "Menyentuh : Tersentuh = Mendorong : Terdorong",
+        "Imbuhan pasif biasa di- atau kata benda -an (Memukul : Dipukul)"
+      ],
+      [
+        "Kalimat: Alat & Produk (Model A)",
+        "[Pelaku] memakai [Alat] mengolah [Bahan] menjadi [Produk]",
+        "Koki memakai wajan memasak beras menjadi nasi goreng",
+        "Memakai alat untuk memeriksa atau bekerja di suatu tempat"
+      ],
+      [
+        "Kalimat: Syarat Gabungan (Model B)",
+        "[Dampak] apabila [Syarat 1] dan [Syarat 2]",
+        "Panen gagal apabila hama menyerang dan irigasi kering",
+        "Memakai kata 'atau' maupun pertentangan 'meskipun'"
+      ],
+      [
+        "Kalimat: Urutan Waktu (Model C)",
+        "[Perancang] membuat [Rancangan] sebelum [Pelaksana] bekerja",
+        "Komponis menulis partitur sebelum musisi memainkan melodi",
+        "Mengganti urutan waktu dengan 'setelah' atau 'sambil'"
+      ],
+      [
+        "Kalimat: Berbalik Nilai (Model D)",
+        "Semakin besar [X], semakin kecil [Y] untuk [Z] tetap",
+        "Semakin berat muatan, semakin lambat laju saat tenaga tetap",
+        "Perbandingan searah (semakin besar X, semakin besar Y)"
+      ],
+      [
+        "Kalimat: Pengecualian (Model E)",
+        "[Risiko] jika [Pemicu], kecuali [Pencegahan Otomatis]",
+        "Anggrek layu jika terik, kecuali penyiram otomatis aktif",
+        "Mengubah 'kecuali' menjadi 'sehingga' atau 'karena'"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-V01-MD-01',

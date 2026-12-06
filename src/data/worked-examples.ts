@@ -3326,284 +3326,48 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-V01": {
     "0": [
       {
+        "pattern": "Pengenalan Konsep Kesamaan Pola",
         "question": "KOMPAS : ARAH = ... : ...",
         "options": [
-          "A. KILOGRAM : MASSA",
+          "A. KILOGRAM : MASSA BENDA",
           "B. BAROMETER : TEKANAN UDARA",
           "C. KECEPATAN : SPIDOMETER",
-          "D. TERMOMETER : DERAJAT",
-          "E. JAM : DETIK"
+          "D. TERMOMETER : SATUAN DERAJAT",
+          "E. PENGGARIS : SENTIMETER"
         ],
         "answer": "B",
-        "explanation": "**Kompas** adalah alat untuk menentukan **arah**, sejajar dengan **barometer** sebagai alat untuk mengukur **tekanan udara** (bukan alat dengan satuan)."
+        "explanation": "**Kompas** adalah alat untuk mengetahui atau menentukan **arah**, sehingga pola yang sama adalah **barometer** sebagai alat untuk mengukur **tekanan udara**. Opsi A dan C terbalik urutannya, sedangkan D dan E memasangkan alat dengan satuan ukur."
       },
       {
-        "question": "VAKSINASI : KEKEBALAN = ... : ...",
+        "pattern": "Kesamaan Hubungan Pembuat dan Hasil",
+        "question": "PENULIS : BUKU = ... : ...",
         "options": [
-          "A. PENYAKIT : OBAT",
-          "B. BANJIR : TANGGUL",
-          "C. IRIGASI : KESUBURAN",
-          "D. KEMARAU : KEKERINGAN",
-          "E. DOKTER : KESEHATAN"
+          "A. GUDANG : KERTAS",
+          "B. PEMBACA : NOVEL",
+          "C. PENERBIT : KERTAS",
+          "D. KIOS : MAJALAH",
+          "E. PELUKIS : LUKISAN"
         ],
-        "answer": "C",
-        "explanation": "**Vaksinasi** dilakukan untuk menghasilkan **kekebalan**, sejajar dengan **irigasi** yang dilakukan untuk menghasilkan **kesuburan**."
+        "answer": "E",
+        "explanation": "**Penulis** adalah orang yang menciptakan karya berupa **buku**, sejajar dengan **pelukis** yang menciptakan karya berupa **lukisan** (bukan tempat menyimpan, bahan dasar, atau orang yang menikmati karya)."
       }
     ],
     "1": [
       {
-        "pattern": "Alat – Besaran / Fungsi",
-        "question": "HIGROMETER : KELEMBAPAN = ... : ...",
-        "options": [
-          "A. AMPERE : ARUS LISTRIK",
-          "B. BAROMETER : MILIBAR",
-          "C. SUHU : TERMOMETER",
-          "D. SEISMOGRAF : GETARAN GEMPA",
-          "E. ANEMOMETER : KNOT"
-        ],
-        "answer": "D",
-        "explanation": "**Higrometer** adalah alat untuk mengukur **kelembapan**, sejajar dengan **seismograf** sebagai alat untuk mengukur **getaran gempa**."
-      },
-      {
-        "pattern": "Sebab – Akibat Langsung",
-        "question": "GEMPA : KERUNTUHAN = ... : ...",
-        "options": [
-          "A. KEBAKARAN : API",
-          "B. KELELAHAN : ISTIRAHAT",
-          "C. LAPAR : MAKANAN",
-          "D. LUKA : PERBAN",
-          "E. KELALAIAN : KECELAKAAN"
-        ],
-        "answer": "E",
-        "explanation": "**Gempa** secara langsung memicu **keruntuhan**, sejajar dengan **kelalaian** yang secara langsung memicu **kecelakaan**."
-      },
-      {
-        "pattern": "Bagian – Keseluruhan",
-        "question": "KELOPAK : BUNGA = ... : ...",
-        "options": [
-          "A. PASAL : UNDANG-UNDANG",
-          "B. BUKU : RAK",
-          "C. BAJU : LEMARI",
-          "D. MOBIL : GARASI",
-          "E. IKAN : AKUARIUM"
-        ],
-        "answer": "A",
-        "explanation": "**Kelopak** adalah bagian penyusun **bunga**, sejajar dengan **pasal** sebagai bagian penyusun **undang-undang** (bukan wadah penyimpanan)."
-      },
-      {
-        "pattern": "Gradasi / Intensitas",
-        "question": "RINTIK : DERAS = ... : ...",
-        "options": [
-          "A. BESAR : LUAS",
-          "B. CEMAS : PANIK",
-          "C. TINGGI : RENDAH",
-          "D. PANAS : DINGIN",
-          "E. CEPAT : KILAT"
-        ],
-        "answer": "B",
-        "explanation": "**Deras** adalah tingkat intensitas lebih tinggi dari **rintik**, sejajar dengan **panik** sebagai tingkat intensitas lebih tinggi dari **cemas**."
-      },
-      {
-        "pattern": "Sifat Khas – Material",
-        "question": "ELASTIS : KARET = ... : ...",
-        "options": [
-          "A. BESI : KERAS",
-          "B. AIR : CAIR",
-          "C. RAPUH : KAPUR",
-          "D. EMPATI : MANUSIA",
-          "E. PECAH : GELAS"
-        ],
-        "answer": "C",
-        "explanation": "**Elastis** adalah sifat fisik inheren pada **karet**, sejajar dengan **rapuh** sebagai sifat fisik inheren pada **kapur**."
-      },
-      {
-        "pattern": "Pencipta – Bidang Karya",
-        "question": "ARSITEK : BANGUNAN = ... : ...",
-        "options": [
-          "A. KONDUKTOR : ORKESTRA",
-          "B. KURATOR : PAMERAN",
-          "C. KRITIKUS : SASTRA",
-          "D. PEMATUNG : ARCA",
-          "E. EDITOR : NASKAH"
-        ],
-        "answer": "D",
-        "explanation": "**Arsitek** merancang dan menciptakan **bangunan**, sejajar dengan **pematung** yang menciptakan **arca** (bukan penilai atau penyunting)."
-      },
-      {
-        "pattern": "Tindakan – Ancaman Dicegah",
-        "question": "IMUNISASI : WABAH = ... : ...",
-        "options": [
-          "A. EVAKUASI : GEMPA",
-          "B. REHABILITASI : BANJIR",
-          "C. PENYELIDIKAN : KEJAHATAN",
-          "D. PEMADAMAN : KEBAKARAN",
-          "E. REBOISASI : LONGSOR"
-        ],
-        "answer": "E",
-        "explanation": "**Imunisasi** dilakukan untuk mencegah terjadinya **wabah**, sejajar dengan **reboisasi** yang dilakukan untuk mencegah terjadinya **longsor**."
-      },
-      {
-        "pattern": "Proses – Wujud Akhir",
-        "question": "MENYUBLIM : GAS = ... : ...",
-        "options": [
-          "A. MENGEMBUN : CAIR",
-          "B. MENCAIR : ES",
-          "C. MEMBEKU : AIR",
-          "D. MENGUAP : AIR",
-          "E. MENGKRISTAL : UAP"
-        ],
-        "answer": "A",
-        "explanation": "Proses **menyublim** menghasilkan wujud akhir **gas**, sejajar dengan proses **mengembun** yang menghasilkan wujud akhir **cair**."
-      },
-      {
-        "pattern": "Transformasi Berantai",
-        "question": "GANDUM : TEPUNG : ROTI = ... : ... : ...",
-        "options": [
-          "A. PADI : BERAS : MANGKUK",
-          "B. KAPAS : BENANG : KAIN",
-          "C. SUSU : KEJU : KULKAS",
-          "D. BUAH : JUS : GELAS",
-          "E. KOPI : BUBUK : CANGKIR"
-        ],
-        "answer": "B",
-        "explanation": "**Gandum** diolah menjadi **tepung** lalu dibuat menjadi **roti**, sejajar dengan **kapas** yang dipintal menjadi **benang** lalu ditenun menjadi **kain**."
-      },
-      {
-        "pattern": "Morfologi Kesengajaan",
-        "question": "MENYENTUH : TERSENTUH = ... : ...",
-        "options": [
-          "A. MEMUKUL : DIPUKUL",
-          "B. MENULIS : TULISAN",
-          "C. MENDORONG : TERDORONG",
-          "D. MEMBACA : BACAAN",
-          "E. MENJAHIT : DIJAHIT"
-        ],
-        "answer": "C",
-        "explanation": "**Menyentuh** adalah tindakan sengaja (*me-*) dan **tersentuh** terjadi tanpa sengaja (*ter-*), sejajar dengan **mendorong : terdorong**."
-      }
-    ],
-    "2": [
-      {
-        "pattern": "Model A: Alat & Transformasi Produk",
-        "question": "Kalimat yang memiliki pola hubungan paling sejajar dengan kalimat: \"Pengrajin menggunakan pahat untuk mengukir kayu menjadi patung.\" adalah ....",
-        "options": [
-          "A. Petani menggunakan cangkul untuk bekerja di sawah setiap pagi",
-          "B. Dokter menggunakan stetoskop untuk memeriksa detak jantung pasien",
-          "C. Sopir menggunakan kemudi untuk mengarahkan bus menuju terminal",
-          "D. Koki menggunakan wajan untuk memasak beras menjadi nasi goreng",
-          "E. Siswa menggunakan penggaris untuk mengukur panjang garis di buku"
-        ],
-        "answer": "D",
-        "explanation": "Pola **[Pelaku] menggunakan [Alat] untuk mengolah [Bahan] menjadi [Produk]** terdapat pada **Koki** menggunakan **wajan** mengolah **beras** menjadi **nasi goreng**."
-      },
-      {
-        "pattern": "Model B: Kondisional Konjungtif",
-        "question": "Pernyataan yang memiliki pola penalaran paling sejajar dengan kalimat: \"Sistem jaringan akan lumpuh apabila server utama rusak dan listrik cadangan padam.\" adalah ....",
-        "options": [
-          "A. Panen padi akan berhasil apabila petani rajin memupuk atau hujan turun",
-          "B. Sistem keamanan tetap aktif apabila kata sandi diganti atau jaringan diputus",
-          "C. Pelayanan publik tetap lancar meskipun pegawai terbatas dan jaringan melambat",
-          "D. Anggaran proyek bertambah apabila harga bahan naik atau jadwal diperpanjang",
-          "E. Panen padi akan gagal apabila hama wereng menyerang dan saluran irigasi kering"
-        ],
-        "answer": "E",
-        "explanation": "Pola **[Dampak Negatif] apabila [Pemicu 1] dan [Pemicu 2]** dengan konjungsi **dan** terpenuhi persis pada opsi **E**."
-      },
-      {
-        "pattern": "Model C: Sekuens Perancang–Eksekutor",
-        "question": "Kalimat yang memiliki kesetaraan pola hubungan paling tepat dengan kalimat: \"Sutradara menyusun naskah adegan menggunakan komputer sebelum aktor memerankan tokoh.\" adalah ....",
-        "options": [
-          "A. Komponis menulis partitur lagu menggunakan piano sebelum musisi memainkan melodi",
-          "B. Musisi memainkan melodi lagu menggunakan gitar setelah penonton memasuki gedung",
-          "C. Penjahit memotong pola kain menggunakan gunting setelah pembeli membayar pesanan",
-          "D. Pelukis mewarnai kanvas putih menggunakan kuas sambil mendengarkan musik klasik",
-          "E. Editor memeriksa naskah buku menggunakan aplikasi setelah penulis mencetak sampul"
-        ],
-        "answer": "A",
-        "explanation": "Pola **[Konseptor] membuat [Rancangan] menggunakan [Alat] sebelum [Eksekutor] menjalankan [Karya]** terpenuhi pada **Komponis ... sebelum musisi ...**."
-      },
-      {
-        "pattern": "Model D: Proporsional Berbalik Nilai",
-        "question": "Kalimat yang memiliki pola hubungan logis sejajar dengan: \"Semakin besar hambatan listrik pada rangkaian, semakin kecil arus listrik yang mengalir untuk tegangan tetap.\" adalah ....",
-        "options": [
-          "A. Semakin rajin siswa berlatih soal, semakin tinggi nilai ujian pada mata pelajaran itu",
-          "B. Semakin berat beban muatan truk, semakin lambat laju kendaraan saat tenaga mesin tetap",
-          "C. Semakin luas lahan pertanian ditanami, semakin banyak hasil panen yang dikumpulkan petani",
-          "D. Semakin lama mesin kendaraan menyala, semakin banyak bahan bakar yang terpakai di jalan",
-          "E. Semakin besar daya lampu terpasang, semakin terang cahaya yang menerangi ruang tamu"
-        ],
-        "answer": "B",
-        "explanation": "Pola proporsional **berbalik nilai** (**semakin besar** $X$, **semakin kecil/lambat** $Y$ dengan $Z$ tetap) hanya terdapat pada opsi **B**."
-      },
-      {
-        "pattern": "Model E: Risiko & Proteksi Pengecualian",
-        "question": "Manakah kalimat yang paling sejajar secara logika dengan pernyataan: \"Bangunan gudang berisiko terbakar jika terjadi korsleting listrik, kecuali alat pemadam otomatis menyemprotkan air.\"",
-        "options": [
-          "A. Tanaman anggrek pasti layu jika cuaca terik sehingga petugas menyiram air",
-          "B. Bangunan gudang aman dari api jika petugas berjaga sehingga korsleting dicegah",
-          "C. Tanaman anggrek berisiko layu jika cuaca sangat terik, kecuali alat penyiram otomatis aktif",
-          "D. Berkas arsip mudah rusak jika ruangan lembap karena alat pengatur suhu dimatikan",
-          "E. Perjalanan kereta tertunda jika rel tergenang banjir meskipun petugas memeriksa jalur"
-        ],
-        "answer": "C",
-        "explanation": "Struktur **[Risiko] jika [Pemicu], kecuali [Mitigasi Otomatis]** dengan operator pengecualian **kecuali** terpenuhi pada opsi **C**."
-      }
-    ],
-    "3": [
-      {
-        "question": "DOKTER BEDAH : SKALPEL = ... : ...",
-        "options": [
-          "A. GURU : SEKOLAH",
-          "B. PETANI : SAWAH",
-          "C. KOKI : DAPUR",
-          "D. PEMATUNG : PAHAT",
-          "E. PELAUT : LAUTAN"
-        ],
-        "answer": "D",
-        "explanation": "Penyaringan tingkat kekhususan menyamakan **profesi khusus : alat khusus** (**dokter bedah : skalpel** sejajar dengan **pematung : pahat**, bukan tempat kerja umum)."
-      },
-      {
-        "question": "PENULIS : BUKU = ... : ...",
-        "options": [
-          "A. PERPUSTAKAAN : BUKU",
-          "B. PEMBACA : NOVEL",
-          "C. PENERBIT : KERTAS",
-          "D. TOKO : MAJALAH",
-          "E. PELUKIS : LUKISAN"
-        ],
-        "answer": "E",
-        "explanation": "**Penulis** menciptakan karya berupa **buku**, sejajar dengan **pelukis** menciptakan karya berupa **lukisan** (bukan tempat menyimpan atau pengguna)."
-      }
-    ],
-    "4": [
-      {
-        "pattern": "Filter 1: Arah Vektor Relasi ($A \\to B$)",
+        "pattern": "Arah Baca Simbol A → B",
         "question": "BAROMETER : TEKANAN = ... : ...",
         "options": [
           "A. TERMOMETER : SUHU",
           "B. BERAT : TIMBANGAN",
           "C. JARAK : METERAN",
           "D. WAKTU : ARLOJI",
-          "E. KECEPATAN : SPIDOMETER"
+          "E. LAJU : SPIDOMETER"
         ],
         "answer": "A",
-        "explanation": "Arah relasi **Alat $\\to$ Besaran yang diukur** (**barometer $\\to$ tekanan**) hanya cocok dengan **termometer $\\to$ suhu**, sedangkan opsi lain terbalik."
+        "explanation": "Arah hubungan acuan dari kiri ke kanan (`A → B`) adalah **alat di kiri → besaran yang diukur di kanan** (`barometer → tekanan`). Hanya **termometer : suhu** yang mengikuti arah yang tepat, sedangkan opsi B, C, D, dan E terbalik arahnya."
       },
       {
-        "pattern": "Filter 2: Kelas Kata & Spesifik–Umum",
-        "question": "ADEGAN : SANDIWARA = ... : ...",
-        "options": [
-          "A. PAKAIAN : LEMARI",
-          "B. BAIT : SYAIR",
-          "C. PANJANG : METER",
-          "D. UANG : DOMPET",
-          "E. BERAS : KARUNG"
-        ],
-        "answer": "B",
-        "explanation": "**Adegan** adalah bagian struktural penyusun **sandiwara**, sejajar dengan **bait** sebagai bagian penyusun **syair** (bukan wadah simpan atau satuan)."
-      },
-      {
-        "pattern": "Filter 3: Asosiasi Tematik Semu",
+        "pattern": "Konsistensi Posisi Alat di Kiri",
         "question": "KUAS : PELUKIS = ... : ...",
         "options": [
           "A. GURU : PAPAN TULIS",
@@ -3613,23 +3377,193 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. NELAYAN : JARING"
         ],
         "answer": "C",
-        "explanation": "Urutan **Alat di kiri $\\to$ Profesi di kanan** (**kuas : pelukis**) hanya terpenuhi oleh **stetoskop : dokter**, sementara opsi lain terbalik."
+        "explanation": "Arah pasangan acuan adalah **alat di kiri → profesi pengguna di kanan** (`kuas → pelukis`). Posisi yang sama persis hanya ada pada **stetoskop : dokter**, sedangkan empat pilihan lainnya menempatkan profesi di kiri dan alat di kanan."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Kalimat Penghubung Tindakan & Hasil",
+        "question": "VAKSINASI : KEKEBALAN = ... : ...",
+        "options": [
+          "A. PENYAKIT : OBAT",
+          "B. BANJIR : TANGGUL",
+          "C. IRIGASI : KESUBURAN",
+          "D. KEMARAU : KEKERINGAN",
+          "E. DOKTER : KESEHATAN"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan kalimat penghubung: **`[A]` dilakukan untuk menghasilkan `[B]`**. Kalimat **vaksinasi dilakukan untuk menghasilkan kekebalan** sejajar dengan **irigasi dilakukan untuk menghasilkan kesuburan**. Opsi lain gagal saat dimasukkan ke kalimat yang sama."
       },
       {
-        "pattern": "Jembatan Pencegahan vs Pemulihan",
-        "question": "HELM : CEDERA KEPALA = ... : ...",
+        "pattern": "Kalimat Penghubung Profesi Khusus",
+        "question": "DOKTER BEDAH : SKALPEL = ... : ...",
         "options": [
-          "A. PERBAN : LUKA TERBUKA",
-          "B. OBAT : DEMAM TINGGI",
-          "C. TONGKAT : PATAH TULANG",
-          "D. MASKER : PENULARAN VIRUS",
-          "E. INFUS : DEHIDRASI BERAT"
+          "A. GURU : RUANG KELAS",
+          "B. PETANI : LAHAN SAWAH",
+          "C. KOKI : RUANG DAPUR",
+          "D. PEMATUNG : PAHAT",
+          "E. PELAUT : LAUT LEPAS"
         ],
         "answer": "D",
-        "explanation": "**Helm** dipakai untuk **mencegah** cedera kepala (preventif), sejajar dengan **masker** yang dipakai untuk **mencegah** penularan virus (bukan pemulihan)."
+        "explanation": "Kalimat penghubungnya adalah: **`[A]` menggunakan alat kerja khusus berupa `[B]`**. Kalimat **dokter bedah menggunakan alat kerja khusus berupa skalpel** hanya cocok dengan **pematung menggunakan alat kerja khusus berupa pahat**, sedangkan opsi lain menyebut tempat kerja."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "Alat Ukur vs Jebakan Satuan",
+        "question": "HIGROMETER : KELEMBAPAN = ... : ...",
+        "options": [
+          "A. AMPERE : KUAT ARUS LISTRIK",
+          "B. BAROMETER : SATUAN MILIBAR",
+          "C. DERAJAT SUHU : TERMOMETER",
+          "D. SEISMOGRAF : GETARAN GEMPA",
+          "E. ANEMOMETER : SATUAN KNOT"
+        ],
+        "answer": "D",
+        "explanation": "**Higrometer** adalah alat untuk mengukur besaran **kelembapan**, sejajar dengan **seismograf** sebagai alat untuk mengukur **getaran gempa**. Opsi B dan E salah karena menyebut satuan ukur (`milibar` dan `knot`), sedangkan A dan C terbalik."
       },
       {
-        "pattern": "Jembatan Gradasi & Morfologi",
+        "pattern": "Ketepatan Alat dan Besaran Fisik",
+        "question": "ALTIMETER : KETINGGIAN = ... : ...",
+        "options": [
+          "A. ANEMOMETER : KECEPATAN ANGIN",
+          "B. TERMOMETER : DERAJAT CELCIUS",
+          "C. KECEPATAN : JARUM SPIDOMETER",
+          "D. AMPEREMETER : SATUAN AMPERE",
+          "E. KILOMETER : JARAK TEMPUH JALAN"
+        ],
+        "answer": "A",
+        "explanation": "**Altimeter** berfungsi untuk mengukur besaran **ketinggian**, sejajar dengan **anemometer** yang berfungsi untuk mengukur **kecepatan angin**. Opsi B dan D menjebak dengan satuan ukur, sedangkan C dan E menempatkan alat bukan di posisi kiri."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Bagian Penyusun vs Wadah Simpan",
+        "question": "KELOPAK : BUNGA = ... : ...",
+        "options": [
+          "A. PASAL : UNDANG-UNDANG",
+          "B. BUKU : RAK PENYIMPAN",
+          "C. BAJU : LEMARI KAYU",
+          "D. MOBIL : GARASI RUMAH",
+          "E. IKAN : KOLAM AKUARIUM"
+        ],
+        "answer": "A",
+        "explanation": "**Kelopak** adalah bagian pembentuk dari **bunga**, sejajar dengan **pasal** sebagai bagian pembentuk dari **undang-undang**. Opsi B, C, D, dan E salah karena rak, lemari, garasi, dan akuarium hanya merupakan tempat penyimpanan."
+      },
+      {
+        "pattern": "Sifat Alami Melekat pada Benda",
+        "question": "ELASTIS : KARET = ... : ...",
+        "options": [
+          "A. BESI : KERAS",
+          "B. AIR : CAIR",
+          "C. RAPUH : KAPUR",
+          "D. EMPATI : ORANG",
+          "E. PECAH : GELAS"
+        ],
+        "answer": "C",
+        "explanation": "**Elastis** adalah sifat fisik alami yang berada di sisi kiri untuk benda **karet** di sisi kanan. Pola **sifat asli → benda** terpenuhi oleh **rapuh : kapur**, sedangkan opsi A dan B terbalik posisinya serta E adalah kejadian sementara."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Pencipta Karya vs Penilai Karya",
+        "question": "ARSITEK : BANGUNAN = ... : ...",
+        "options": [
+          "A. KONDUKTOR : ORKESTRA",
+          "B. KURATOR : PAMERAN",
+          "C. KRITIKUS : SASTRA",
+          "D. PEMATUNG : ARCA",
+          "E. EDITOR : NASKAH"
+        ],
+        "answer": "D",
+        "explanation": "**Arsitek** merancang dan menciptakan langsung **bangunan**, sejajar dengan **pematung** yang menciptakan langsung **arca**. Konduktor hanya memimpin, kurator mengelola pameran, kritikus menilai karya, dan editor menyunting tulisan orang lain."
+      },
+      {
+        "pattern": "Rantai Pengolahan Tiga Tahap",
+        "question": "GANDUM : TEPUNG : ROTI = ... : ... : ...",
+        "options": [
+          "A. PADI : BERAS : MANGKUK",
+          "B. KAPAS : BENANG : KAIN",
+          "C. SUSU : KEJU : KULKAS",
+          "D. BUAH : JUS : GELAS",
+          "E. KOPI : BUBUK : CANGKIR"
+        ],
+        "answer": "B",
+        "explanation": "**Gandum** diolah menjadi **tepung**, lalu tepung diolah lagi menjadi **roti**. Rantai pengolahan tiga tahap itu sejajar dengan **kapas** yang dipintal menjadi **benang**, lalu ditenun menjadi **kain**. Opsi lain memakai wadah di posisi ketiga."
+      }
+    ],
+    "6": [
+      {
+        "pattern": "Sebab dan Akibat Langsung",
+        "question": "GEMPA : KERUNTUHAN = ... : ...",
+        "options": [
+          "A. KEBAKARAN : NYALA API",
+          "B. KELELAHAN : ISTIRAHAT",
+          "C. RASA LAPAR : MAKANAN",
+          "D. LUKA RINGAN : PERBAN",
+          "E. KELALAIAN : KECELAKAAN"
+        ],
+        "answer": "E",
+        "explanation": "**Gempa** secara langsung memicu terjadinya **keruntuhan**, sejajar dengan **kelalaian** yang secara langsung memicu terjadinya **kecelakaan**. Opsi B, C, dan D justru merupakan tindakan atau benda untuk mengatasi kondisi di sebelah kiri."
+      },
+      {
+        "pattern": "Tindakan Pencegahan vs Pemulihan",
+        "question": "IMUNISASI : WABAH = ... : ...",
+        "options": [
+          "A. EVAKUASI : GEMPA BUMI",
+          "B. REHABILITASI : BANJIR",
+          "C. PENYELIDIKAN : KEJAHATAN",
+          "D. PEMADAMAN : KEBAKARAN",
+          "E. REBOISASI : LONGSOR"
+        ],
+        "answer": "E",
+        "explanation": "**Imunisasi** dilakukan sebelum penyakit menyebar untuk mencegah **wabah**, sejajar dengan **reboisasi** (penghijauan kembali) yang dilakukan untuk mencegah **longsor**. Pilihan lain dilakukan setelah bencana atau kejahatan sudah terjadi."
+      }
+    ],
+    "7": [
+      {
+        "pattern": "Gradasi Tingkat Kekuatan",
+        "question": "RINTIK : DERAS = ... : ...",
+        "options": [
+          "A. BESAR : LUAS",
+          "B. CEMAS : PANIK",
+          "C. TINGGI : RENDAH",
+          "D. PANAS : DINGIN",
+          "E. RAMAI : SUNYI"
+        ],
+        "answer": "B",
+        "explanation": "**Deras** adalah tingkat kekuatan yang jauh lebih tinggi dari **rintik** dalam satu sifat yang sama, sejajar dengan **panik** yang merupakan tingkat lebih kuat dari **cemas**. Opsi C, D, dan E salah karena merupakan pasangan lawan kata."
+      },
+      {
+        "pattern": "Proses dan Wujud Akhir Zat",
+        "question": "MENYUBLIM : GAS = ... : ...",
+        "options": [
+          "A. MENGEMBUN : CAIR",
+          "B. MENCAIR : ES BATU",
+          "C. MEMBEKU : AIR",
+          "D. MENGUAP : AIR",
+          "E. MENGKRISTAL : UAP"
+        ],
+        "answer": "A",
+        "explanation": "Proses **menyublim** menghasilkan wujud akhir berupa **gas**, sejajar dengan proses **mengembun** yang menghasilkan wujud akhir berupa **cair**. Opsi B, C, D, dan E menjebak karena memasangkan nama proses dengan wujud zat awalnya."
+      }
+    ],
+    "8": [
+      {
+        "pattern": "Imbuhan Sengaja (me-) vs Tidak Sengaja (ter-)",
+        "question": "MENYENTUH : TERSENTUH = ... : ...",
+        "options": [
+          "A. MEMUKUL : DIPUKUL",
+          "B. MENULIS : TULISAN",
+          "C. MENDORONG : TERDORONG",
+          "D. MEMBACA : BACAAN",
+          "E. MENJAHIT : DIJAHIT"
+        ],
+        "answer": "C",
+        "explanation": "**Menyentuh** (`me-`) berarti dilakukan dengan sengaja, sedangkan **tersentuh** (`ter-`) berarti terjadi tanpa sengaja. Pola imbuhan yang sama persis hanya ada pada **mendorong : terdorong**, bukan pasif `di-` atau kata benda `-an`."
+      },
+      {
+        "pattern": "Konsistensi Awalan me- dan ter-",
         "question": "MENYINGGUNG : TERSINGGUNG = ... : ...",
         "options": [
           "A. MEMUKUL : DIPUKUL",
@@ -3639,10 +3573,124 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. MELUKAI : TERLUKA"
         ],
         "answer": "E",
-        "explanation": "Pola morfologi **sengaja (*me-*) : tidak sengaja (*ter-*)** pada **menyinggung : tersinggung** sejajar dengan **melukai : terluka**."
+        "explanation": "**Menyinggung** adalah perbuatan sengaja (`me-`) dan **tersinggung** adalah keadaan yang terjadi tanpa sengaja (`ter-`), sejajar dengan **melukai : terluka**. Opsi A, C, dan D memakai awalan pasif biasa `di-`, sedangkan B berubah menjadi kata benda."
+      }
+    ],
+    "9": [
+      {
+        "pattern": "Model A: Peran Pelaku, Alat, Bahan, Produk",
+        "question": "Kalimat yang memiliki pola hubungan paling sejajar dengan kalimat: \"Pengrajin menggunakan pahat untuk mengukir kayu menjadi patung.\" adalah ....",
+        "options": [
+          "A. Petani menggunakan cangkul untuk bekerja di sawah setiap pagi",
+          "B. Dokter menggunakan stetoskop untuk memeriksa detak jantung pasien",
+          "C. Sopir menggunakan kemudi untuk mengarahkan bus menuju terminal",
+          "D. Koki menggunakan wajan untuk memasak beras menjadi nasi goreng",
+          "E. Siswa menggunakan penggaris untuk mengukur panjang garis di buku"
+        ],
+        "answer": "D",
+        "explanation": "Pola **`[Pelaku]` menggunakan `[Alat]` untuk mengolah `[Bahan]` menjadi `[Produk]`** hanya terpenuhi pada opsi D: **koki** memakai **wajan** mengolah **beras** menjadi **nasi goreng**. Pilihan lainnya tidak memiliki perubahan bahan menjadi produk baru."
       },
       {
-        "pattern": "Analogi Kalimat Sejajar (Operator Logika)",
+        "pattern": "Model C: Urutan Perancang Sebelum Pelaksana",
+        "question": "Kalimat yang memiliki kesetaraan pola hubungan paling tepat dengan kalimat: \"Sutradara menyusun naskah adegan menggunakan komputer sebelum aktor memerankan tokoh.\" adalah ....",
+        "options": [
+          "A. Komponis menulis partitur lagu menggunakan piano sebelum musisi memainkan melodi",
+          "B. Musisi memainkan melodi lagu menggunakan gitar setelah penonton memasuki gedung",
+          "C. Penjahit memotong pola kain menggunakan gunting setelah pembeli membayar pesanan",
+          "D. Pelukis mewarnai kanvas putih menggunakan kuas sambil mendengarkan musik klasik",
+          "E. Editor memeriksa naskah buku menggunakan aplikasi setelah penulis mencetak sampul"
+        ],
+        "answer": "A",
+        "explanation": "Pola **`[Perancang]` membuat `[Rancangan]` menggunakan `[Alat]` sebelum `[Pelaksana]` menjalankan `[Karya]`** terdapat persis pada opsi A: **komponis** menulis **partitur lagu** memakai **piano** **sebelum** **musisi** memainkan **melodi**."
+      }
+    ],
+    "10": [
+      {
+        "pattern": "Model B: Syarat Gabungan dengan Kata 'dan'",
+        "question": "Pernyataan yang memiliki pola penalaran paling sejajar dengan kalimat: \"Sistem jaringan akan lumpuh apabila server utama rusak dan listrik cadangan padam.\" adalah ....",
+        "options": [
+          "A. Panen padi akan berhasil apabila petani rajin memupuk atau hujan turun",
+          "B. Sistem keamanan tetap aktif apabila kata sandi diganti atau jaringan diputus",
+          "C. Pelayanan publik tetap lancar meskipun pegawai terbatas dan jaringan melambat",
+          "D. Anggaran proyek bertambah apabila harga bahan naik atau jadwal diperpanjang",
+          "E. Panen padi akan gagal apabila hama wereng menyerang dan saluran irigasi kering"
+        ],
+        "answer": "E",
+        "explanation": "Pola **`[Dampak Buruk]` apabila `[Syarat 1]` dan `[Syarat 2]`** mewajibkan dua pemicu terjadi bersama lewat kata **`dan`**. Opsi E memenuhi seluruh susunan dan kata penghubung tersebut, sedangkan A, B, dan D memakai kata **`atau`**."
+      },
+      {
+        "pattern": "Model E: Risiko dan Pembatal 'kecuali'",
+        "question": "Manakah kalimat yang paling sejajar secara logika dengan pernyataan: \"Bangunan gudang berisiko terbakar jika terjadi korsleting listrik, kecuali alat pemadam otomatis menyemprotkan air.\"",
+        "options": [
+          "A. Tanaman anggrek pasti layu jika cuaca terik sehingga petugas menyiram air",
+          "B. Bangunan gudang aman dari api jika petugas berjaga sehingga korsleting dicegah",
+          "C. Tanaman anggrek berisiko layu jika cuaca terik, kecuali penyiram otomatis aktif",
+          "D. Berkas arsip mudah rusak jika ruangan lembap karena alat pengatur suhu dimatikan",
+          "E. Perjalanan kereta tertunda jika rel tergenang banjir meskipun petugas memeriksa jalur"
+        ],
+        "answer": "C",
+        "explanation": "Susunan **`[Subjek]` berisiko `[Dampak Buruk]` jika `[Pemicu]`, kecuali `[Pencegahan Otomatis]`** menggunakan kata **`kecuali`** sebagai pembatal risiko. Hanya opsi C yang mempertahankan susunan dan kata pembatal risiko tersebut."
+      }
+    ],
+    "11": [
+      {
+        "pattern": "Model D: Perbandingan Berbalik Nilai (X, Y, Z)",
+        "question": "Kalimat yang memiliki pola hubungan logis sejajar dengan: \"Semakin besar hambatan listrik pada rangkaian, semakin kecil arus listrik yang mengalir untuk tegangan tetap.\" adalah ....",
+        "options": [
+          "A. Semakin rajin siswa berlatih soal, semakin tinggi nilai ujian pada mata pelajaran itu",
+          "B. Semakin berat beban muatan truk, semakin lambat laju kendaraan saat tenaga mesin tetap",
+          "C. Semakin luas lahan pertanian ditanami, semakin banyak hasil panen yang dikumpulkan petani",
+          "D. Semakin lama mesin kendaraan menyala, semakin banyak bahan bakar yang terpakai di jalan",
+          "E. Semakin besar daya lampu terpasang, semakin terang cahaya yang menerangi ruang tamu"
+        ],
+        "answer": "B",
+        "explanation": "Kalimat acuan berpola **perbandingan berbalik nilai** (`semakin besar X, semakin kecil Y saat Z tetap`). Pola satu naik diikuti satu turun saat kondisi ketiga tetap hanya ada pada opsi B (`semakin berat beban` diikuti `semakin lambat laju` saat `tenaga mesin tetap`)."
+      },
+      {
+        "pattern": "Membedakan Perbandingan Berbalik Nilai vs Searah",
+        "question": "Kalimat yang memiliki pola hubungan logis sejajar dengan: \"Semakin cepat laju kendaraan di jalan raya, semakin singkat waktu tempuh menuju tujuan untuk jarak tetap.\" adalah ....",
+        "options": [
+          "A. Semakin lama mesin pompa air menyala, semakin banyak air tertampung di tangki saat aliran lancar",
+          "B. Semakin banyak lampu yang dinyalakan, semakin besar tagihan listrik bulanan untuk tarif tetap",
+          "C. Semakin tinggi kecepatan kipas angin, semakin besar aliran udara di ruang tamu saat daya cukup",
+          "D. Semakin besar ukuran pipa air terpasang, semakin singkat waktu pengisian bak untuk volume tetap",
+          "E. Semakin sering siswa berlatih soal, semakin tinggi nilai ujian yang diperoleh saat tes akhir"
+        ],
+        "answer": "D",
+        "explanation": "Kalimat acuan membandingkan dua hal berlawanan arah: laju semakin **cepat** (`X` naik) membuat waktu tempuh semakin **singkat** (`Y` turun) untuk jarak **tetap** (`Z`). Pola ini hanya ada pada opsi D (`besar pipa` membuat `singkat waktu` untuk `volume tetap`)."
+      }
+    ],
+    "12": [
+      {
+        "pattern": "Tiga Penyaring: Tolak Jebakan Wadah",
+        "question": "ADEGAN : SANDIWARA = ... : ...",
+        "options": [
+          "A. PAKAIAN : LEMARI",
+          "B. BAIT : SYAIR",
+          "C. PANJANG : METER",
+          "D. UANG : DOMPET",
+          "E. BERAS : KARUNG"
+        ],
+        "answer": "B",
+        "explanation": "Dengan menyaring fungsi hubungan, **adegan** adalah bagian penyusun **sandiwara**, sejajar dengan **bait** sebagai bagian penyusun **syair**. Opsi A, D, dan E adalah jebakan wadah penyimpanan, sedangkan C adalah besaran dengan satuannya."
+      },
+      {
+        "pattern": "Penyaring Pencegahan vs Pemulihan",
+        "question": "HELM : CEDERA KEPALA = ... : ...",
+        "options": [
+          "A. PERBAN : LUKA TERBUKA",
+          "B. OBAT : DEMAM TINGGI",
+          "C. TONGKAT : PATAH TULANG",
+          "D. MASKER : PENULARAN VIRUS",
+          "E. INFUS : DEHIDRASI BERAT"
+        ],
+        "answer": "D",
+        "explanation": "Semua pilihan berkaitan dengan kesehatan, tetapi **helm** dipakai **sebelum** kecelakaan untuk mencegah **cedera kepala**. Dengan penyaring waktu kejadian, hanya **masker : penularan virus** yang bersifat pencegahan, sedangkan A, B, C, dan E dipakai sesudah sakit atau luka."
+      }
+    ],
+    "13": [
+      {
+        "pattern": "Eliminasi 15 Detik: Kata Penghubung Logika",
         "question": "Pernyataan yang paling sejajar secara logika dengan kalimat: \"Kendaraan dilarang melintas apabila jembatan diperbaiki dan rambu penutup dipasang.\" adalah ....",
         "options": [
           "A. Pengunjung dilarang masuk apabila museum dibersihkan dan pintu utama dikunci",
@@ -3652,7 +3700,20 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Mahasiswa diizinkan pulang apabila kuliah selesai atau dosen berhalangan hadir"
         ],
         "answer": "A",
-        "explanation": "Operator logika **[Subjek] dilarang [Predikat] apabila [Syarat 1] dan [Syarat 2]** terpenuhi secara tepat pada opsi **A**."
+        "explanation": "Dengan memindai kata penghubung `apabila ... dan ...` serta larangan (`dilarang`), opsi B, D, dan E langsung gugur karena memakai `atau`, sedangkan C gugur karena memakai `meskipun`. Hanya opsi A yang sejajar persis secara logika dan susunan kata."
+      },
+      {
+        "pattern": "Pembuktian Gabungan: Arah dan Pencegahan",
+        "question": "TANGGUL : BANJIR = ... : ...",
+        "options": [
+          "A. KEBAKARAN : PEMADAM",
+          "B. PERBAN : LUKA LAMA",
+          "C. OBAT : SAKIT KEPALA",
+          "D. PENANGKAL : PETIR",
+          "E. KOMPRES : DEMAM TINGGI"
+        ],
+        "answer": "D",
+        "explanation": "**Tanggul** (kiri) dipasang untuk mencegah atau menahan bahaya **banjir** (kanan) sebelum meluap, sejajar dengan **penangkal** (kiri) untuk mencegah bahaya sambaran **petir** (kanan). Opsi A terbalik serta terjadi saat kebakaran berlangsung, sedangkan B, C, dan E dipakai setelah sakit atau luka."
       }
     ]
   },
