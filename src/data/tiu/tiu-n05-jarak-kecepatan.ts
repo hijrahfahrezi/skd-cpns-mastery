@@ -1290,7 +1290,7 @@ export const tiuN05JarakKecepatan: StudyModule = {
       id: 'FC-TIU-N05-12',
       moduleId: 'TIU-N05',
       category: 'TIU',
-      front: 'Jika seseorang terlambat berangkat $\\Delta t$ menit, kecepatan barunya adalah $v_{\\text{baru}}$. Bagaimana hubungannya dengan $v_{\text{normal}}$?',
+      front: 'Jika seseorang terlambat berangkat $\\Delta t$ menit, kecepatan barunya adalah $v_{\\text{baru}}$. Bagaimana hubungannya dengan $v_{\\text{normal}}$?',
       back: 'Waktu normal: $T_{\\text{normal}} = \\frac{d}{v_{\\text{normal}}}$. Waktu tersisa: $T_{\\text{tersisa}} = T_{\\text{normal}} - \\frac{\\Delta t}{60}$. Kecepatan baru: $v_{\\text{baru}} = \\frac{d}{T_{\\text{tersisa}}}$.',
       memoryHook: 'Kurangi waktu normal dengan keterlambatan, lalu bagi jarak dengan sisa waktu.',
     },

@@ -5,11 +5,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Deklarasi Djuanda tanggal 13 Desember 1957 menegaskan bahwa laut di antara pulau-pulau Indonesia bukan pemisah, melainkan penghubung wilayah. Keputusan pemerintah saat itu bertujuan untuk ....",
         "options": [
-          "A. menutup seluruh perairan Indonesia dari pelayaran kapal dagang asing",
+          "A. memperluas batas zona ekonomi eksklusif sejauh tiga ratus mil laut",
           "B. menyatukan wilayah darat dan laut Indonesia menjadi satu kesatuan utuh",
-          "C. memperluas batas zona ekonomi eksklusif sejauh tiga ratus mil laut",
-          "D. menghapus kewenangan pengawasan bea cukai di pelabuhan perbatasan",
-          "E. membatalkan seluruh perjanjian dagang maritim dengan negara tetangga"
+          "C. membatalkan seluruh perjanjian dagang maritim dengan negara tetangga",
+          "D. menutup seluruh perairan Indonesia dari pelayaran kapal dagang asing",
+          "E. menghapus kewenangan pengawasan bea cukai di pelabuhan perbatasan"
         ],
         "answer": "B",
         "explanation": "**Deklarasi Djuanda 1957** mengubah aturan kolonial lama sehingga perairan di antara pulau-pulau Indonesia menjadi bagian sah dari wilayah NKRI, bukan laut bebas."
@@ -18,10 +18,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Perjuangan diplomasi Indonesia agar konsep negara kepulauan diakui secara resmi oleh dunia internasional akhirnya membuahkan hasil melalui ....",
         "options": [
           "A. penandatanganan Konvensi Hukum Laut PBB tahun 1982",
-          "B. pembentukan organisasi negara-negara Asia Tenggara tahun 1967",
-          "C. penyelenggaraan Konferensi Asia Afrika di Bandung tahun 1955",
-          "D. pengesahan Piagam Perserikatan Bangsa-Bangsa tahun 1945",
-          "E. kesepakatan batas wilayah laut bersama Australia tahun 1971"
+          "B. pengesahan Piagam Perserikatan Bangsa-Bangsa tahun 1945",
+          "C. kesepakatan batas wilayah laut bersama Australia tahun 1971",
+          "D. pembentukan organisasi negara-negara Asia Tenggara tahun 1967",
+          "E. penyelenggaraan Konferensi Asia Afrika di Bandung tahun 1955"
         ],
         "answer": "A",
         "explanation": "Konsep negara kepulauan Indonesia diakui secara internasional dalam **UNCLOS 1982** (Konvensi Hukum Laut PBB) dan kemudian diratifikasi melalui **UU No. 17 Tahun 1985**."
@@ -32,39 +32,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Ernest Renan",
         "question": "Masyarakat Indonesia berasal dari ratusan suku, bahasa, dan agama yang berbeda, tetapi tetap sepakat hidup dalam satu negara karena pengalaman sejarah perjuangan yang sama. Pandangan kebangsaan ini sejalan dengan pemikiran ....",
         "options": [
-          "A. Ernest Renan tentang kehendak bersama untuk bersatu",
-          "B. Otto Bauer tentang kesamaan watak akibat satu keturunan",
-          "C. Friedrich Ratzel tentang kebutuhan ruang hidup negara",
-          "D. Hans Kohn tentang ikatan darah dan tradisi leluhur",
-          "E. Rudolf Kjellen tentang negara sebagai makhluk hidup"
+          "A. Rudolf Kjellen tentang negara sebagai makhluk hidup",
+          "B. Friedrich Ratzel tentang kebutuhan ruang hidup negara",
+          "C. Otto Bauer tentang kesamaan watak akibat satu keturunan",
+          "D. Ernest Renan tentang kehendak bersama untuk bersatu",
+          "E. Hans Kohn tentang ikatan darah dan tradisi leluhur"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Menurut **Ernest Renan**, syarat utama terbentuknya bangsa bukanlah kesamaan suku atau bahasa, melainkan **kehendak untuk bersatu** karena rasa senasib sepenanggungan."
       },
       {
         "pattern": "Otto Bauer",
         "question": "Menurut Otto Bauer, kesatuan karakter atau watak yang dimiliki oleh suatu bangsa terbentuk dari ....",
         "options": [
-          "A. kesamaan warna kulit dan ciri fisik masyarakatnya",
-          "B. pengalaman nasib yang dijalani bersama dalam sejarah",
-          "C. luas wilayah geografis yang dikuasai oleh pemerintah",
-          "D. jumlah penduduk usia produktif yang tinggal di kota",
-          "E. tingkat kemajuan teknologi industri di dalam negeri"
+          "A. pengalaman nasib yang dijalani bersama dalam sejarah",
+          "B. tingkat kemajuan teknologi industri di dalam negeri",
+          "C. jumlah penduduk usia produktif yang tinggal di kota",
+          "D. kesamaan warna kulit dan ciri fisik masyarakatnya",
+          "E. luas wilayah geografis yang dikuasai oleh pemerintah"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "**Otto Bauer** menjelaskan bahwa bangsa adalah kelompok manusia yang memiliki **kesatuan karakter** yang tumbuh dari persamaan pengalaman nasib bersama."
       },
       {
         "pattern": "Benedict Anderson",
         "question": "Warga di Aceh dan warga di Papua mungkin tidak pernah saling bertemu secara langsung, tetapi keduanya merasa sebagai saudara sebangsa Indonesia. Kondisi ini sesuai dengan konsep bangsa menurut ....",
         "options": [
-          "A. Benedict Anderson tentang komunitas yang dibayangkan",
+          "A. Hans Kohn tentang nasionalisme berbasis kontrak sosial",
           "B. Ernest Renan tentang kesepakatan hukum harian",
-          "C. Hans Kohn tentang nasionalisme berbasis kontrak sosial",
-          "D. Otto Bauer tentang kesatuan tempat tinggal tetap",
-          "E. Karl Haushofer tentang pembagian wilayah kekuasaan"
+          "C. Karl Haushofer tentang pembagian wilayah kekuasaan",
+          "D. Benedict Anderson tentang komunitas yang dibayangkan",
+          "E. Otto Bauer tentang kesatuan tempat tinggal tetap"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Benedict Anderson** menyebut bangsa sebagai **komunitas terbayang** (*imagined communities*), karena setiap anggotanya merasakan persaudaraan meski tidak saling kenal secara langsung."
       },
       {
@@ -72,10 +72,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Perbedaan utama antara nasionalisme Barat dan nasionalisme Timur menurut pemikiran Hans Kohn terletak pada ....",
         "options": [
           "A. nasionalisme Barat bertumpu pada hukum, sedangkan Timur pada perlawanan",
-          "B. nasionalisme Barat menolak demokrasi, sedangkan Timur menolak budaya",
-          "C. nasionalisme Barat lahir dari penjajahan, sedangkan Timur dari perdagangan",
-          "D. nasionalisme Barat mengutamakan agama, sedangkan Timur mengutamakan ras",
-          "E. nasionalisme Barat bersifat tertutup, sedangkan Timur bersifat terbuka"
+          "B. nasionalisme Barat bersifat tertutup, sedangkan Timur bersifat terbuka",
+          "C. nasionalisme Barat mengutamakan agama, sedangkan Timur mengutamakan ras",
+          "D. nasionalisme Barat menolak demokrasi, sedangkan Timur menolak budaya",
+          "E. nasionalisme Barat lahir dari penjajahan, sedangkan Timur dari perdagangan"
         ],
         "answer": "A",
         "explanation": "Menurut **Hans Kohn**, nasionalisme Barat berdasar pada **hukum dan kewarganegaraan**, sedangkan nasionalisme Timur tumbuh dari **ikatan budaya dan perlawanan terhadap penjajahan**."
@@ -84,13 +84,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Patriotisme vs Chauvinisme",
         "question": "Seorang atlet nasional tetap menghormati lagu kebangsaan negara lawan setelah bertanding dan tidak merendahkan kemampuan peserta dari negara lain. Sikap atlet tersebut menunjukkan ....",
         "options": [
-          "A. patriotisme yang menghargai martabat bangsa lain",
-          "B. chauvinisme yang mengunggulkan negara sendiri",
-          "C. separatisme yang ingin memisahkan diri dari negara",
-          "D. etnosentrisme yang membanggakan suku asalnya",
-          "E. kosmopolitanisme yang melupakan identitas asal"
+          "A. kosmopolitanisme yang melupakan identitas asal",
+          "B. separatisme yang ingin memisahkan diri dari negara",
+          "C. patriotisme yang menghargai martabat bangsa lain",
+          "D. chauvinisme yang mengunggulkan negara sendiri",
+          "E. etnosentrisme yang membanggakan suku asalnya"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**Patriotisme** adalah cinta tanah air yang sehat dan tetap menghormati bangsa lain, sedangkan **chauvinisme** adalah rasa bangga berlebihan yang merendahkan bangsa lain."
       }
     ],
@@ -98,25 +98,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Pesatnya perkembangan teknologi kecerdasan buatan dan tingginya jumlah penduduk usia produktif menuntut Indonesia meningkatkan keterampilan tenaga kerja agar mampu bersaing. Dalam konsep Astagrata Lemhannas, kondisi ini termasuk kategori ....",
         "options": [
-          "A. tantangan karena menuntut kemampuan baru untuk maju",
+          "A. sabotase karena merusak fasilitas umum negara",
           "B. ancaman karena bertujuan mengganti dasar negara",
           "C. gangguan karena berasal dari serangan militer asing",
-          "D. hambatan karena dipicu oleh konflik antardaerah",
-          "E. sabotase karena merusak fasilitas umum negara"
+          "D. tantangan karena menuntut kemampuan baru untuk maju",
+          "E. hambatan karena dipicu oleh konflik antardaerah"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Tantangan** adalah keadaan baru yang menguji kemampuan bangsa untuk berkembang, seperti perubahan teknologi dan **bonus demografi**."
       },
       {
         "question": "Dalam konsep Ketahanan Nasional, unsur Pancagatra disebut bersifat dinamis atau mudah berubah dibandingkan Trigatra karena ....",
         "options": [
-          "A. berkaitan langsung dengan kehidupan sosial dan kebijakan manusia",
+          "A. ditentukan oleh luas wilayah laut dan jumlah pulau",
           "B. bergantung sepenuhnya pada kondisi cuaca dan iklim tropis",
-          "C. ditentukan oleh luas wilayah laut dan jumlah pulau",
-          "D. bersumber dari cadangan mineral yang tersimpan di bumi",
-          "E. dipengaruhi oleh letak garis lintang dan garis bujur"
+          "C. berkaitan langsung dengan kehidupan sosial dan kebijakan manusia",
+          "D. dipengaruhi oleh letak garis lintang dan garis bujur",
+          "E. bersumber dari cadangan mineral yang tersimpan di bumi"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**Pancagatra** (Ideologi, Politik, Ekonomi, Sosial Budaya, Pertahanan Keamanan) adalah unsur sosial buatan manusia sehingga mudah berubah, berbeda dengan **Trigatra** yang bersifat alamiah."
       }
     ],
@@ -126,10 +126,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Seluruh wilayah Indonesia dari Sabang sampai Merauke tunduk pada satu hukum dasar nasional yang sama, yaitu UUD 1945. Hal ini merupakan wujud Wawasan Nusantara sebagai satu kesatuan ....",
         "options": [
           "A. politik yang menyatukan hukum dan kedaulatan bangsa",
-          "B. ekonomi yang mengatur pemerataan harga kebutuhan pokok",
+          "B. geografis yang membagi wilayah menurut zona waktu",
           "C. sosial budaya yang melestarikan kesenian daerah setempat",
           "D. pertahanan yang mengerahkan seluruh warga saat darurat",
-          "E. geografis yang membagi wilayah menurut zona waktu"
+          "E. ekonomi yang mengatur pemerataan harga kebutuhan pokok"
         ],
         "answer": "A",
         "explanation": "Satu **kesatuan politik** berarti seluruh wilayah nusantara merupakan satu kesatuan hukum, ideologi Pancasila, dan kedaulatan nasional."
@@ -138,39 +138,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Satu Kesatuan Ekonomi",
         "question": "Pemerintah menerapkan kebijakan Bahan Bakar Minyak (BBM) Satu Harga agar masyarakat di pedalaman Papua dan Kalimantan menikmati harga yang sama dengan di Pulau Jawa. Kebijakan ini mewujudkan Wawasan Nusantara di bidang ....",
         "options": [
-          "A. ekonomi melalui pemerataan hasil pembangunan nasional",
-          "B. politik melalui penyeragaman struktur pemerintah desa",
-          "C. pertahanan melalui penambahan pos penjagaan perbatasan",
+          "A. politik melalui penyeragaman struktur pemerintah desa",
+          "B. pertahanan melalui penambahan pos penjagaan perbatasan",
+          "C. ekonomi melalui pemerataan hasil pembangunan nasional",
           "D. sosial budaya melalui pertukaran pelajar antarpulau",
           "E. hukum melalui penyederhanaan aturan perizinan usaha"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Pemerataan harga dan pembangunan antardaerah merupakan penerapan **satu kesatuan ekonomi** sesuai amanat **Pasal 33 UUD 1945**."
       },
       {
         "pattern": "Satu Kesatuan Sosial Budaya",
         "question": "Pemerintah daerah mewajibkan pelajaran bahasa daerah di sekolah sekaligus membiasakan penggunaan Bahasa Indonesia yang baik di ruang publik. Langkah ini mencerminkan Wawasan Nusantara sebagai satu kesatuan ....",
         "options": [
-          "A. sosial budaya yang merawat keragaman tanpa memecah persatuan",
+          "A. keamanan yang menertibkan penggunaan media sosial warga",
           "B. pertahanan yang menyiapkan warga menghadapi ancaman asing",
-          "C. ekonomi yang mendorong pertumbuhan industri kreatif lokal",
-          "D. politik yang membatasi masuknya budaya dari luar negeri",
-          "E. keamanan yang menertibkan penggunaan media sosial warga"
+          "C. politik yang membatasi masuknya budaya dari luar negeri",
+          "D. sosial budaya yang merawat keragaman tanpa memecah persatuan",
+          "E. ekonomi yang mendorong pertumbuhan industri kreatif lokal"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Melestarikan bahasa dan budaya daerah sambil menjunjung **Bahasa Indonesia** sebagai pemersatu adalah wujud **satu kesatuan sosial budaya**."
       },
       {
         "pattern": "Satu Kesatuan Pertahanan & Keamanan",
         "question": "Ketika terjadi gangguan keamanan di salah satu pulau terluar Indonesia, pasukan TNI dari berbagai daerah segera dikerahkan untuk membantu. Tindakan ini sesuai dengan prinsip Wawasan Nusantara di bidang ....",
         "options": [
-          "A. pertahanan dan keamanan karena ancaman daerah adalah ancaman bangsa",
-          "B. ekonomi karena pulau terluar memiliki cadangan sumber daya besar",
-          "C. sosial budaya karena warga perbatasan membutuhkan bantuan logistik",
-          "D. politik karena pemerintah daerah belum memiliki peraturan sendiri",
-          "E. hukum karena wilayah perbatasan diatur langsung oleh mahkamah"
+          "A. politik karena pemerintah daerah belum memiliki peraturan sendiri",
+          "B. hukum karena wilayah perbatasan diatur langsung oleh mahkamah",
+          "C. pertahanan dan keamanan karena ancaman daerah adalah ancaman bangsa",
+          "D. ekonomi karena pulau terluar memiliki cadangan sumber daya besar",
+          "E. sosial budaya karena warga perbatasan membutuhkan bantuan logistik"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Dalam **satu kesatuan pertahanan dan keamanan**, ancaman terhadap satu pulau atau daerah pada hakikatnya adalah ancaman terhadap seluruh bangsa Indonesia."
       }
     ],
@@ -179,65 +179,65 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Sumpah Pemuda (28 Oktober 1928)",
         "question": "Perubahan penting dalam perjuangan kemerdekaan setelah Kongres Pemuda II tanggal 28 Oktober 1928 adalah ....",
         "options": [
-          "A. meleburnya gerakan pemuda kedaerahan ke dalam persatuan nasional",
+          "A. dimulainya perundingan batas wilayah laut dengan pemerintah Belanda",
           "B. berdirinya badan penyelidik persiapan kemerdekaan bentukan Jepang",
-          "C. disahkannya undang-undang dasar sementara negara serikat",
-          "D. dimulainya perundingan batas wilayah laut dengan pemerintah Belanda",
-          "E. dibentuknya tentara keamanan rakyat di seluruh wilayah provinsi"
+          "C. dibentuknya tentara keamanan rakyat di seluruh wilayah provinsi",
+          "D. disahkannya undang-undang dasar sementara negara serikat",
+          "E. meleburnya gerakan pemuda kedaerahan ke dalam persatuan nasional"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "**Sumpah Pemuda 1928** menyatukan organisasi pemuda yang sebelumnya bersifat kedaerahan (*Jong Java*, *Jong Sumatranen Bond*, dll.) ke dalam satu kesadaran nasional Indonesia."
       },
       {
         "pattern": "UU No. 12 Tahun 2006 tentang Kewarganegaraan RI",
         "question": "Seorang anak hasil perkawinan campuran yang memiliki kewarganegaraan ganda terbatas wajib menyatakan memilih salah satu kewarganegaraannya paling lambat pada usia ....",
         "options": [
-          "A. dua puluh satu tahun atau tiga tahun setelah usia delapan belas tahun",
+          "A. tiga puluh tahun atau setelah bekerja tetap di dalam negeri",
           "B. tujuh belas tahun atau tepat saat memperoleh kartu tanda penduduk",
-          "C. dua puluh lima tahun atau setelah menyelesaikan pendidikan tinggi",
-          "D. tiga puluh tahun atau setelah bekerja tetap di dalam negeri",
-          "E. lima belas tahun atau dengan persetujuan tertulis dari pengadilan"
+          "C. dua puluh satu tahun atau tiga tahun setelah usia delapan belas tahun",
+          "D. lima belas tahun atau dengan persetujuan tertulis dari pengadilan",
+          "E. dua puluh lima tahun atau setelah menyelesaikan pendidikan tinggi"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Berdasarkan **Pasal 6 UU No. 12 Tahun 2006**, anak berkewarganegaraan ganda terbatas wajib memilih pada usia 18 tahun atau sudah kawin, dengan batas maksimal **usia 21 tahun**."
       },
       {
         "pattern": "UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan",
         "question": "Berdasarkan UU No. 5 Tahun 2017 tentang Pemajuan Kebudayaan, empat langkah strategis yang dilakukan pemerintah untuk memajukan kebudayaan nasional adalah ....",
         "options": [
-          "A. pelindungan, pengembangan, pemanfaatan, dan pembinaan",
-          "B. pencatatan, pelarangan, pemusnahan, dan penggantian",
-          "C. pengawasan, pembatasan, perizinan, dan penertiban",
-          "D. penelitian, pendanaan, pemasaran, dan ekspor barang",
-          "E. pendaftaran, sertifikasi, penarikan pajak, dan penyitaan"
+          "A. penelitian, pendanaan, pemasaran, dan ekspor barang",
+          "B. pendaftaran, sertifikasi, penarikan pajak, dan penyitaan",
+          "C. pencatatan, pelarangan, pemusnahan, dan penggantian",
+          "D. pengawasan, pembatasan, perizinan, dan penertiban",
+          "E. pelindungan, pengembangan, pemanfaatan, dan pembinaan"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "**UU No. 5 Tahun 2017** menetapkan empat langkah pemajuan kebudayaan, yaitu **Pelindungan, Pengembangan, Pemanfaatan, dan Pembinaan**."
       },
       {
         "pattern": "Wawasan Nusantara & Kedaulatan Wilayah (Pasal 25A UUD 1945 & UU No. 43/2008)",
         "question": "Batas wilayah laut Indonesia tempat negara memiliki hak berdaulat untuk mengelola dan memanfaatkan sumber daya ikan serta kekayaan alam di air diukur sejauh ....",
         "options": [
-          "A. dua ratus mil laut dari garis pangkal kepulauan sebagai Zona Ekonomi Eksklusif",
-          "B. dua belas mil laut dari garis pangkal sebagai batas laut teritorial penuh",
-          "C. dua puluh empat mil laut dari garis pantai sebagai zona tambahan bea cukai",
+          "A. dua belas mil laut dari garis pangkal sebagai batas laut teritorial penuh",
+          "B. tiga ratus lima puluh mil laut sebagai batas pengawasan imigrasi",
+          "C. dua ratus mil laut dari garis pangkal kepulauan sebagai Zona Ekonomi Eksklusif",
           "D. tiga mil laut dari setiap pulau sesuai aturan kolonial sebelum kemerdekaan",
-          "E. tiga ratus lima puluh mil laut sebagai batas pengawasan imigrasi"
+          "E. dua puluh empat mil laut dari garis pantai sebagai zona tambahan bea cukai"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**Zona Ekonomi Eksklusif (ZEE)** diukur hingga **200 mil laut** dari garis pangkal kepulauan, tempat Indonesia berhak memanfaatkan sumber daya alam di perairannya."
       },
       {
         "pattern": "UU No. 24 Tahun 2009 tentang Identitas & Simbol Pemersatu Bangsa",
         "question": "Sesuai ketentuan UU No. 24 Tahun 2009, penggunaan Bahasa Indonesia bersifat wajib dalam dokumen atau kegiatan berikut, kecuali ....",
         "options": [
-          "A. percakapan sehari-hari antarwarga di lingkungan keluarga daerah",
-          "B. naskah peraturan perundang-undangan dan dokumen resmi negara",
+          "A. nama bangunan atau gedung yang didirikan oleh warga Indonesia",
+          "B. percakapan sehari-hari antarwarga di lingkungan keluarga daerah",
           "C. perjanjian resmi yang melibatkan lembaga pemerintah Indonesia",
-          "D. rambu umum, penunjuk jalan, dan fasilitas publik di seluruh wilayah",
-          "E. nama bangunan atau gedung yang didirikan oleh warga Indonesia"
+          "D. naskah peraturan perundang-undangan dan dokumen resmi negara",
+          "E. rambu umum, penunjuk jalan, dan fasilitas publik di seluruh wilayah"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "**UU No. 24 Tahun 2009** mewajibkan Bahasa Indonesia dalam dokumen resmi negara, peraturan, perjanjian, dan fasilitas umum, sementara bahasa daerah tetap dihormati dalam pergaulan sehari-hari."
       }
     ],
@@ -259,65 +259,65 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 3 Tahun 2002",
         "question": "Dalam UU No. 3 Tahun 2002 tentang Pertahanan Negara, pihak yang ditetapkan sebagai Komponen Utama dalam menghadapi ancaman militer adalah ....",
         "options": [
-          "A. Tentara Nasional Indonesia yang terdiri dari tiga matra",
-          "B. Kepolisian Negara Republik Indonesia di seluruh daerah",
-          "C. Satuan Polisi Pamong Praja yang bertugas di pemerintah daerah",
+          "A. Badan Nasional Penanggulangan Bencana di tingkat pusat",
+          "B. Satuan Polisi Pamong Praja yang bertugas di pemerintah daerah",
+          "C. Kepolisian Negara Republik Indonesia di seluruh daerah",
           "D. Resimen Mahasiswa yang dibentuk di lingkungan perguruan tinggi",
-          "E. Badan Nasional Penanggulangan Bencana di tingkat pusat"
+          "E. Tentara Nasional Indonesia yang terdiri dari tiga matra"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "**UU No. 3 Tahun 2002** menetapkan **TNI** (AD, AL, AU) sebagai **Komponen Utama** pertahanan negara, sedangkan Polri bertugas menjaga keamanan dan ketertiban masyarakat."
       },
       {
         "pattern": "UU No. 23 Tahun 2019",
         "question": "Ketentuan keikutsertaan warga negara sipil dalam Komponen Cadangan (Komcad) menurut UU No. 23 Tahun 2019 adalah ....",
         "options": [
-          "A. bersifat sukarela bagi warga usia delapan belas sampai tiga puluh lima tahun",
-          "B. bersifat wajib militer bagi seluruh lulusan perguruan tinggi negeri",
-          "C. berlaku otomatis bagi setiap pegawai swasta yang bekerja di ibu kota",
-          "D. dilakukan tanpa seleksi kesehatan maupun pelatihan dasar kemiliteran",
+          "A. dilakukan tanpa seleksi kesehatan maupun pelatihan dasar kemiliteran",
+          "B. bersifat sukarela bagi warga usia delapan belas sampai tiga puluh lima tahun",
+          "C. bersifat wajib militer bagi seluruh lulusan perguruan tinggi negeri",
+          "D. berlaku otomatis bagi setiap pegawai swasta yang bekerja di ibu kota",
           "E. dapat dikerahkan langsung oleh kepala daerah tanpa persetujuan pusat"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Menurut **UU No. 23 Tahun 2019**, pendaftaran **Komcad bersifat sukarela** bagi warga berusia **18–35 tahun** yang lulus seleksi dan mengikuti pelatihan dasar militer selama 3 bulan."
       },
       {
         "pattern": "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001",
         "question": "Seorang pegawai negeri menerima bingkisan bernilai tinggi dari rekanan kerja tanpa kesepakatan sebelumnya. Agar tidak dipidana sebagai penerima suap, pegawai tersebut wajib melapor ke KPK paling lambat ....",
         "options": [
-          "A. tiga puluh hari kerja sejak tanggal penerimaan bingkisan",
-          "B. tujuh hari kalender sejak bingkisan dibuka di kantor",
+          "A. tujuh hari kalender sejak bingkisan dibuka di kantor",
+          "B. empat belas hari kerja setelah diperiksa oleh atasan",
           "C. enam puluh hari kerja setelah tahun anggaran berakhir",
-          "D. empat belas hari kerja setelah diperiksa oleh atasan",
+          "D. tiga puluh hari kerja sejak tanggal penerimaan bingkisan",
           "E. sembilan puluh hari kalender sejak laporan pajak diserahkan"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Berdasarkan **Pasal 12C UU Tipikor**, ancaman pidana gratifikasi gugur jika penerima melapor secara resmi ke KPK paling lambat **30 hari kerja** sejak diterima."
       },
       {
         "pattern": "UU No. 23 Tahun 2014",
         "question": "Menurut UU No. 23 Tahun 2014 tentang Pemerintahan Daerah, urusan berikut yang menjadi kewenangan mutlak pemerintah pusat (urusan absolut) adalah ....",
         "options": [
-          "A. politik luar negeri, pertahanan, keamanan, yustisi, moneter, dan agama",
-          "B. pendidikan dasar, kesehatan masyarakat, pekerjaan umum, dan perumahan",
+          "A. pendidikan dasar, kesehatan masyarakat, pekerjaan umum, dan perumahan",
+          "B. politik luar negeri, pertahanan, keamanan, yustisi, moneter, dan agama",
           "C. ketenteraman umum, perlindungan masyarakat, dan bantuan sosial daerah",
           "D. tenaga kerja, pemberdayaan perempuan, pangan, dan lingkungan hidup",
           "E. kelautan, pariwisata, pertanian, kehutanan, dan perdagangan lokal"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Enam **urusan absolut** pemerintah pusat (**PO-PER-KA-YUS-MON-A**) meliputi **Politik luar negeri, Pertahanan, Keamanan, Yustisi, Moneter/fiskal, dan Agama**. Pendidikan dan kesehatan masuk urusan konkuren."
       },
       {
         "pattern": "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022",
         "question": "Apabila isi sebuah Peraturan Daerah Provinsi bertentangan dengan Peraturan Presiden yang masih berlaku, aturan yang harus dimenangkan menurut hierarki perundang-undangan adalah ....",
         "options": [
-          "A. Peraturan Presiden karena kedudukannya lebih tinggi dari Peraturan Daerah",
-          "B. Peraturan Daerah karena disusun langsung bersama perwakilan rakyat daerah",
+          "A. Peraturan Daerah karena disusun langsung bersama perwakilan rakyat daerah",
+          "B. peraturan yang diusulkan lebih dulu oleh kementerian terkait",
           "C. kedua peraturan dibatalkan otomatis tanpa melalui pengujian hukum",
           "D. peraturan yang tanggal pengesahannya lebih baru di lembaran negara",
-          "E. peraturan yang diusulkan lebih dulu oleh kementerian terkait"
+          "E. Peraturan Presiden karena kedudukannya lebih tinggi dari Peraturan Daerah"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Dalam **Pasal 7 ayat (1) UU No. 12 Tahun 2011**, **Peraturan Presiden (Perpres)** berada satu tingkat di atas **Perda Provinsi**, sehingga peraturan yang lebih tinggi mengalahkan yang lebih rendah."
       }
     ]
@@ -327,25 +327,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Seorang pegawai menyelesaikan seluruh laporan keuangannya sendiri tanpa membebankan tugasnya kepada rekan kerja dan hidup wajar sesuai penghasilan resminya. Perilaku tersebut mencerminkan nilai integritas KPK kelompok ....",
         "options": [
-          "A. etos kerja melalui sikap mandiri dan sederhana",
-          "B. nilai inti melalui sikap jujur dan tepat waktu",
-          "C. nilai sikap melalui tindakan berani dan peduli",
-          "D. pelayanan publik melalui keramahan kepada warga",
+          "A. nilai sikap melalui tindakan berani dan peduli",
+          "B. etos kerja melalui sikap mandiri dan sederhana",
+          "C. pelayanan publik melalui keramahan kepada warga",
+          "D. nilai inti melalui sikap jujur dan tepat waktu",
           "E. kolaborasi melalui pembagian tugas antarbagian"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Klaster **Etos Kerja** dalam 9 Nilai KPK terdiri atas **Mandiri, Kerja Keras, dan Sederhana**."
       },
       {
         "question": "Ketika sistem antrean manual di kantor pelayanan mengalami gangguan, seorang ASN segera mengusulkan penggunaan formulir pendaftaran daring sederhana agar warga tidak menunggu lama. Sikap ini mencerminkan nilai dasar ASN BerAKHLAK yaitu ....",
         "options": [
-          "A. adaptif karena cepat menyesuaikan diri dan berinovasi menghadapi masalah",
-          "B. loyal karena menjaga kerahasiaan data internal instansi pemerintah",
-          "C. harmonis karena menghargai perbedaan latar belakang pengunjung",
+          "A. loyal karena menjaga kerahasiaan data internal instansi pemerintah",
+          "B. akuntabel karena mencatat seluruh penggunaan barang milik negara",
+          "C. adaptif karena cepat menyesuaikan diri dan berinovasi menghadapi masalah",
           "D. kompeten karena mengikuti pelatihan teknis di luar jam kerja",
-          "E. akuntabel karena mencatat seluruh penggunaan barang milik negara"
+          "E. harmonis karena menghargai perbedaan latar belakang pengunjung"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**Adaptif** berarti cepat menyesuaikan diri menghadapi perubahan dan terus berinovasi untuk menyelesaikan hambatan pelayanan."
       }
     ],
@@ -354,13 +354,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Dasar Hukum (UU 31/1999 jo UU 20/2001)",
         "question": "Dalam UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001, ketentuan mengenai tindak pidana gratifikasi dan tata cara pelaporannya diatur secara khusus pada ....",
         "options": [
-          "A. Pasal 12B dan Pasal 12C tentang penerimaan hadiah pegawai negeri",
-          "B. Pasal 2 dan Pasal 3 tentang perbuatan yang merugikan keuangan negara",
-          "C. Pasal 8 dan Pasal 9 tentang penggelapan uang dan pemalsuan buku",
-          "D. Pasal 12 huruf e tentang penyalahgunaan kekuasaan untuk memaksa",
-          "E. Pasal 12 huruf i tentang benturan kepentingan dalam pengadaan barang"
+          "A. Pasal 12 huruf i tentang benturan kepentingan dalam pengadaan barang",
+          "B. Pasal 12B dan Pasal 12C tentang penerimaan hadiah pegawai negeri",
+          "C. Pasal 2 dan Pasal 3 tentang perbuatan yang merugikan keuangan negara",
+          "D. Pasal 8 dan Pasal 9 tentang penggelapan uang dan pemalsuan buku",
+          "E. Pasal 12 huruf e tentang penyalahgunaan kekuasaan untuk memaksa"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Delik **gratifikasi** beserta kewajiban pelaporannya dalam 30 hari kerja diatur secara khusus dalam **Pasal 12B dan Pasal 12C** UU Tipikor."
       },
       {
@@ -370,8 +370,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "A. gratifikasi berasal dari inisiatif pemberi, sedangkan pemerasan dipaksa pejabat",
           "B. gratifikasi diminta secara tertulis, sedangkan pemerasan dilakukan secara lisan",
           "C. gratifikasi hanya berupa uang tunai, sedangkan pemerasan berupa fasilitas",
-          "D. gratifikasi terjadi sebelum urusan selesai, sedangkan pemerasan sesudahnya",
-          "E. gratifikasi dilakukan antarpejabat, sedangkan pemerasan melibatkan pihak swasta"
+          "D. gratifikasi dilakukan antarpejabat, sedangkan pemerasan melibatkan pihak swasta",
+          "E. gratifikasi terjadi sebelum urusan selesai, sedangkan pemerasan sesudahnya"
         ],
         "answer": "A",
         "explanation": "Pada **gratifikasi**, inisiatif pemberian murni datang dari pihak ketiga, sedangkan pada **pemerasan**, pejabatlah yang aktif memaksa atau mengancam agar diberi sesuatu."
@@ -380,39 +380,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Kesepakatan Awal (Meeting of Minds / Quid Pro Quo)",
         "question": "Seorang kontraktor menjanjikan komisi lima persen kepada pejabat dinas sebelum pengumuman pemenang lelang agar perusahaannya diloloskan. Perbuatan ini dikategorikan sebagai penyuapan karena ....",
         "options": [
-          "A. terdapat kesepakatan tukar-menukar kepentingan sejak awal sebelum keputusan",
-          "B. nilainya melebihi batas maksimal hadiah pernikahan yang diatur pemerintah",
-          "C. diberikan setelah seluruh proyek pembangunan selesai diaudit oleh negara",
-          "D. dilakukan tanpa sepengetahuan panitia pengadaan barang dan jasa instansi",
-          "E. diserahkan dalam bentuk transfer rekening bank bukan uang tunai langsung"
+          "A. diberikan setelah seluruh proyek pembangunan selesai diaudit oleh negara",
+          "B. dilakukan tanpa sepengetahuan panitia pengadaan barang dan jasa instansi",
+          "C. nilainya melebihi batas maksimal hadiah pernikahan yang diatur pemerintah",
+          "D. diserahkan dalam bentuk transfer rekening bank bukan uang tunai langsung",
+          "E. terdapat kesepakatan tukar-menukar kepentingan sejak awal sebelum keputusan"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Ciri utama **suap** adalah adanya **kesepakatan awal** (*quid pro quo*) antara pemberi dan penerima untuk memengaruhi kewajiban jabatan."
       },
       {
         "pattern": "Status Pidana bagi Pemberi",
         "question": "Dalam kasus pemerasan jabatan di mana seorang warga terpaksa menyerahkan sejumlah uang karena diancam berkas izinnya akan dipersulit oleh oknum pejabat, status hukum warga tersebut adalah ....",
         "options": [
-          "A. korban kejahatan pemerasan sehingga tidak dikenai sanksi pidana",
-          "B. pelaku suap aktif yang dijatuhi hukuman sama dengan oknum pejabat",
-          "C. turut serta melakukan tindak pidana korupsi karena menyerahkan uang",
-          "D. penerima gratifikasi ilegal yang wajib mengganti kerugian keuangan daerah",
+          "A. pelaku suap aktif yang dijatuhi hukuman sama dengan oknum pejabat",
+          "B. turut serta melakukan tindak pidana korupsi karena menyerahkan uang",
+          "C. penerima gratifikasi ilegal yang wajib mengganti kerugian keuangan daerah",
+          "D. korban kejahatan pemerasan sehingga tidak dikenai sanksi pidana",
           "E. saksi ahli yang dibebaskan dari kewajiban memberikan keterangan di sidang"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Pada delik **pemerasan** (Pasal 12 huruf e), pihak yang menyerahkan uang karena dipaksa atau diancam berstatus sebagai **korban** dan tidak dipidana."
       },
       {
         "pattern": "Peluang Pengguguran Pidana",
         "question": "Seorang pejabat tertangkap tangan menerima uang suap untuk meloloskan izin usaha, lalu keesokan harinya ia mengembalikan seluruh uang tersebut kepada pemberi. Dampak hukum pengembalian itu adalah ....",
         "options": [
-          "A. proses pidana tetap berjalan karena delik suap tidak bisa gugur",
-          "B. ancaman hukuman langsung dihapus selama belum melewati tiga puluh hari",
-          "C. perkara diubah menjadi pelanggaran disiplin ringan oleh inspektorat",
-          "D. pejabat dibebaskan dari tuntutan asalkan membuat surat pernyataan maaf",
-          "E. pidana hanya dijatuhkan kepada pihak swasta yang memberikan uang suap"
+          "A. perkara diubah menjadi pelanggaran disiplin ringan oleh inspektorat",
+          "B. proses pidana tetap berjalan karena delik suap tidak bisa gugur",
+          "C. ancaman hukuman langsung dihapus selama belum melewati tiga puluh hari",
+          "D. pidana hanya dijatuhkan kepada pihak swasta yang memberikan uang suap",
+          "E. pejabat dibebaskan dari tuntutan asalkan membuat surat pernyataan maaf"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Berbeda dengan gratifikasi yang dilaporkan dalam 30 hari kerja, **tindak pidana suap tidak dapat gugur** meskipun uang suap dikembalikan."
       }
     ],
@@ -420,25 +420,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Pada masa awal Orde Baru tahun 1967, pemerintah membentuk Tim Pemberantasan Korupsi (TPK) yang dipimpin oleh Jaksa Agung Sugih Arto. Namun, kinerja lembaga ini kurang efektif karena ....",
         "options": [
-          "A. tidak memiliki kewenangan penyidikan penuh dan terhambat pengaruh politik",
-          "B. dibubarkan oleh mahkamah konstitusi setelah baru bekerja satu bulan",
+          "A. dibubarkan oleh mahkamah konstitusi setelah baru bekerja satu bulan",
+          "B. belum adanya undang-undang pidana yang mengatur kejahatan korupsi",
           "C. hanya berwenang memeriksa pelanggaran administrasi di tingkat desa",
           "D. seluruh anggotanya berasal dari kalangan pengusaha swasta asing",
-          "E. belum adanya undang-undang pidana yang mengatur kejahatan korupsi"
+          "E. tidak memiliki kewenangan penyidikan penuh dan terhambat pengaruh politik"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Lembaga pemberantasan korupsi sebelum era reformasi seperti **TPK 1967** dan **Opstib** kurang efektif karena tidak independen dan terbatas kewenangan penyidikannya."
       },
       {
         "question": "Landasan hukum utama era Reformasi yang mengamanatkan penyelenggaraan negara yang bersih dan bebas dari korupsi, kolusi, dan nepotisme (KKN) adalah ....",
         "options": [
-          "A. Ketetapan MPR Nomor XI/MPR/1998 yang melahirkan UU Tipikor dan KPK",
-          "B. Ketetapan MPRS Nomor XXV/MPRS/1966 tentang larangan ajaran terlarang",
-          "C. Undang-Undang Nomor 5 Tahun 1974 tentang pokok pemerintahan di daerah",
-          "D. Peraturan Pemerintah Pengganti Undang-Undang Nomor 24 Tahun 1960",
-          "E. Keputusan Presiden Nomor 52 Tahun 1995 tentang reklamasi wilayah pantai"
+          "A. Keputusan Presiden Nomor 52 Tahun 1995 tentang reklamasi wilayah pantai",
+          "B. Ketetapan MPR Nomor XI/MPR/1998 yang melahirkan UU Tipikor dan KPK",
+          "C. Peraturan Pemerintah Pengganti Undang-Undang Nomor 24 Tahun 1960",
+          "D. Undang-Undang Nomor 5 Tahun 1974 tentang pokok pemerintahan di daerah",
+          "E. Ketetapan MPRS Nomor XXV/MPRS/1966 tentang larangan ajaran terlarang"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "**Tap MPR No. XI/MPR/1998** menjadi tonggak awal reformasi anti-korupsi yang kemudian melahirkan **UU No. 28/1999**, **UU No. 31/1999**, dan **UU No. 30/2002** tentang KPK."
       }
     ],
@@ -447,52 +447,52 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pengadaan Barang/Jasa (Pasal 12 huruf i UU Tipikor)",
         "question": "Seorang ketua panitia lelang mengetahui bahwa salah satu perusahaan peserta pengadaan komputer adalah milik sepupunya. Langkah pencegahan benturan kepentingan yang wajib ia lakukan adalah ....",
         "options": [
-          "A. melaporkan hubungan keluarga secara tertulis dan mundur dari kepanitiaan",
-          "B. tetap memimpin proses lelang selama perusahaan sepupunya tidak menang",
-          "C. meminta perusahaan sepupunya menurunkan harga penawaran di bawah pasar",
+          "A. menyerahkan keputusan penilaian hanya kepada anggota panitia lainnya",
+          "B. meminta perusahaan sepupunya menurunkan harga penawaran di bawah pasar",
+          "C. tetap memimpin proses lelang selama perusahaan sepupunya tidak menang",
           "D. merahasiakan hubungan keluarga tersebut agar proses lelang berjalan cepat",
-          "E. menyerahkan keputusan penilaian hanya kepada anggota panitia lainnya"
+          "E. melaporkan hubungan keluarga secara tertulis dan mundur dari kepanitiaan"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Untuk mencegah **benturan kepentingan** (Pasal 12 huruf i UU Tipikor), pejabat wajib **mendeklarasikannya secara tertulis dan mengundurkan diri** (*recusal*) dari panitia."
       },
       {
         "pattern": "Hadiah Pernikahan / Momen Personal Pejabat",
         "question": "Berdasarkan Peraturan KPK No. 2 Tahun 2019, batas nilai wajar pemberian hadiah pernikahan kepada penyelenggara negara yang tidak wajib dilaporkan sebagai gratifikasi adalah ....",
         "options": [
-          "A. paling banyak satu juta rupiah per pemberi dalam setiap acara",
-          "B. paling banyak sepuluh juta rupiah per pemberi selama satu tahun",
-          "C. paling banyak lima juta rupiah jika diberikan dalam bentuk barang",
-          "D. tidak ada batasan nominal selama diberikan di luar jam kantor",
-          "E. paling banyak lima ratus ribu rupiah khusus untuk kerabat dekat"
+          "A. paling banyak lima ratus ribu rupiah khusus untuk kerabat dekat",
+          "B. tidak ada batasan nominal selama diberikan di luar jam kantor",
+          "C. paling banyak sepuluh juta rupiah per pemberi selama satu tahun",
+          "D. paling banyak satu juta rupiah per pemberi dalam setiap acara",
+          "E. paling banyak lima juta rupiah jika diberikan dalam bentuk barang"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Menurut **Peraturan KPK No. 2 Tahun 2019**, hadiah acara personal seperti pernikahan di atas **Rp1.000.000** per pemberi wajib dilaporkan ke UPG atau KPK."
       },
       {
         "pattern": "Pemberian Terkait Kedinasan (Honor/Fasilitas Dobel)",
         "question": "Seorang ASN ditugaskan menjadi narasumber seminar dengan biaya tiket pesawat dan hotel yang sudah dibayar penuh oleh kantornya. Saat di lokasi, panitia swasta kembali memberikan amplop uang pengganti tiket pesawat. Sikap yang benar adalah ....",
         "options": [
-          "A. menolak uang pengganti tiket tersebut agar tidak terjadi pembiayaan ganda",
-          "B. menerima uang tersebut sebagai tambahan uang saku selama perjalanan dinas",
-          "C. menerima uang tersebut lalu membagikannya kepada seluruh staf di kantor",
+          "A. menerima uang tersebut lalu membagikannya kepada seluruh staf di kantor",
+          "B. menerima uang tersebut asalkan panitia tidak meminta kuitansi tanda terima",
+          "C. menerima uang tersebut sebagai tambahan uang saku selama perjalanan dinas",
           "D. menyimpan uang tersebut untuk mengganti biaya makan di luar jadwal acara",
-          "E. menerima uang tersebut asalkan panitia tidak meminta kuitansi tanda terima"
+          "E. menolak uang pengganti tiket tersebut agar tidak terjadi pembiayaan ganda"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "ASN dilarang menerima **pembiayaan ganda** (*double funding*) atas perjalanan dinas yang sudah ditanggung APBN/APBD."
       },
       {
         "pattern": "Pintu Putar (Revolving Door Post-Public Employment)",
         "question": "Tujuan utama penerapan masa jeda (*cooling-off period*) selama satu hingga dua tahun bagi mantan pejabat pengawas sebelum bekerja di perusahaan swasta yang pernah diawasinya adalah ....",
         "options": [
-          "A. mencegah kebocoran rahasia negara dan penyalahgunaan pengaruh jabatan lama",
+          "A. memudahkan instansi pemerintah menarik kembali pegawai yang sudah pensiun",
           "B. memberi waktu bagi mantan pejabat untuk menghabiskan dana pensiunnya",
-          "C. membatasi hak warga negara untuk memperoleh pekerjaan baru yang layak",
+          "C. mencegah kebocoran rahasia negara dan penyalahgunaan pengaruh jabatan lama",
           "D. mengurangi jumlah pelamar kerja pada perusahaan swasta berskala besar",
-          "E. memudahkan instansi pemerintah menarik kembali pegawai yang sudah pensiun"
+          "E. membatasi hak warga negara untuk memperoleh pekerjaan baru yang layak"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Masa jeda mencegah fenomena **pintu putar** (*revolving door*), yaitu pemanfaatan informasi rahasia atau jaringan regulasi untuk keuntungan perusahaan swasta."
       }
     ],
@@ -502,10 +502,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Dalam perkara penerimaan gratifikasi yang nilainya mencapai sepuluh juta rupiah atau lebih, ketentuan pembuktian di pengadilan menurut Pasal 12B UU Tipikor adalah ....",
         "options": [
           "A. terdakwa wajib membuktikan bahwa pemberian tersebut bukan merupakan suap",
-          "B. jaksa penuntut umum dilarang menghadirkan saksi dari pihak pemberi hadiah",
-          "C. hakim langsung membebaskan terdakwa jika uang sudah disita oleh penyidik",
+          "B. perkara diselesaikan di luar pengadilan melalui denda administrasi kantor",
+          "C. jaksa penuntut umum dilarang menghadirkan saksi dari pihak pemberi hadiah",
           "D. pembuktian cukup dilakukan melalui surat keterangan dari atasan langsung",
-          "E. perkara diselesaikan di luar pengadilan melalui denda administrasi kantor"
+          "E. hakim langsung membebaskan terdakwa jika uang sudah disita oleh penyidik"
         ],
         "answer": "A",
         "explanation": "Berdasarkan **Pasal 12B ayat (1) huruf a**, gratifikasi bernilai **Rp10.000.000 atau lebih** menggunakan sistem **pembuktian terbalik**, sehingga terdakwa harus membuktikan pemberian itu bukan suap."
@@ -514,52 +514,52 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "9 Nilai Integritas KPK (3 Klaster: JUMAT BERSEPEDA KK)",
         "question": "Seorang petugas loket pelayanan tetap melayani masyarakat sesuai nomor antrean meskipun ada kerabat dekatnya yang meminta didahulukan. Perilaku petugas ini menunjukkan nilai integritas KPK yaitu ....",
         "options": [
-          "A. adil karena memberikan hak pelayanan yang sama tanpa pilih kasih",
-          "B. sederhana karena tidak menuntut imbalan tambahan dari pengunjung",
-          "C. mandiri karena mampu menyelesaikan pekerjaan loket tanpa bantuan rekan",
-          "D. kerja keras karena tetap bertugas hingga seluruh antrean habis dilayani",
-          "E. peduli karena memahami kesibukan kerabat yang datang ke kantor"
+          "A. peduli karena memahami kesibukan kerabat yang datang ke kantor",
+          "B. adil karena memberikan hak pelayanan yang sama tanpa pilih kasih",
+          "C. sederhana karena tidak menuntut imbalan tambahan dari pengunjung",
+          "D. mandiri karena mampu menyelesaikan pekerjaan loket tanpa bantuan rekan",
+          "E. kerja keras karena tetap bertugas hingga seluruh antrean habis dilayani"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "**Adil** berarti tidak memihak dan memberikan hak pelayanan yang sama kepada setiap warga tanpa membedakan kerabat atau orang lain."
       },
       {
         "pattern": "Pembeda Tegas Delik: Suap vs Gratifikasi vs Pemerasan",
         "question": "Jika seorang pengusaha memberikan uang kepada pejabat dengan kesepakatan agar izin usahanya diterbitkan tanpa survei lapangan, sanksi pidana menurut UU Tipikor berlaku bagi ....",
         "options": [
-          "A. pengusaha sebagai pemberi suap dan pejabat sebagai penerima suap",
+          "A. tidak keduanya apabila izin usaha tersebut belum sempat digunakan",
           "B. pejabat saja karena pengusaha dianggap sebagai korban birokrasi",
           "C. pengusaha saja karena pejabat hanya menjalankan perintah atasan",
-          "D. tidak keduanya apabila izin usaha tersebut belum sempat digunakan",
-          "E. pejabat saja asalkan pengusaha bersedia menjadi saksi di pengadilan"
+          "D. pejabat saja asalkan pengusaha bersedia menjadi saksi di pengadilan",
+          "E. pengusaha sebagai pemberi suap dan pejabat sebagai penerima suap"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Karena terdapat kesepakatan transaksional di awal, perbuatan ini termasuk **suap**, sehingga **pemberi maupun penerima sama-sama dipidana**."
       },
       {
         "pattern": "UU No. 20 Tahun 2023 tentang Aparatur Sipil Negara (UU ASN)",
         "question": "Salah satu kewajiban utama setiap ASN yang ditegaskan dalam Pasal 24 UU No. 20 Tahun 2023 adalah ....",
         "options": [
-          "A. menjaga netralitas dan bersedia ditempatkan di seluruh wilayah NKRI",
-          "B. mendukung salah satu pasangan calon kepala daerah pada masa kampanye",
-          "C. memilih lokasi penempatan kerja sesuai domisili keluarga masing-masing",
-          "D. mempublikasikan seluruh dokumen rahasia instansi ke media sosial pribadi",
-          "E. menolak mutasi jabatan apabila tidak disertai kenaikan tunjangan daerah"
+          "A. memilih lokasi penempatan kerja sesuai domisili keluarga masing-masing",
+          "B. menolak mutasi jabatan apabila tidak disertai kenaikan tunjangan daerah",
+          "C. mempublikasikan seluruh dokumen rahasia instansi ke media sosial pribadi",
+          "D. menjaga netralitas dan bersedia ditempatkan di seluruh wilayah NKRI",
+          "E. mendukung salah satu pasangan calon kepala daerah pada masa kampanye"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Pasal 24 UU No. 20 Tahun 2023** mewajibkan seluruh ASN (PNS dan PPPK) setia pada Pancasila/UUD 1945, **menjaga netralitas**, menaati kode etik, dan **bersedia ditempatkan di seluruh wilayah NKRI**."
       },
       {
         "pattern": "UU No. 28 Tahun 1999 & PP No. 94 Tahun 2021 (Disiplin PNS)",
         "question": "Berdasarkan PP No. 94 Tahun 2021 tentang Disiplin PNS, seorang PNS yang tidak masuk kerja tanpa alasan yang sah selama sepuluh hari kerja berturut-turut dijatuhi hukuman disiplin berupa ....",
         "options": [
-          "A. pemberhentian dengan hormat tidak atas permintaan sendiri sebagai PNS",
-          "B. teguran lisan dari atasan langsung disertai pembinaan kinerja",
-          "C. pemotongan tunjangan kinerja sebesar dua puluh lima persen selama enam bulan",
-          "D. pernyataan tidak puas secara tertulis yang dicatat dalam berkas pegawai",
-          "E. penundaan kenaikan gaji berkala selama satu tahun anggaran berjalan"
+          "A. penundaan kenaikan gaji berkala selama satu tahun anggaran berjalan",
+          "B. pemberhentian dengan hormat tidak atas permintaan sendiri sebagai PNS",
+          "C. teguran lisan dari atasan langsung disertai pembinaan kinerja",
+          "D. pemotongan tunjangan kinerja sebesar dua puluh lima persen selama enam bulan",
+          "E. pernyataan tidak puas secara tertulis yang dicatat dalam berkas pegawai"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Menurut **PP No. 94 Tahun 2021**, tidak masuk kerja tanpa alasan sah selama **10 hari kerja berturut-turut** atau **28 hari kumulatif dalam 1 tahun** dikenai sanksi **pemberhentian dengan hormat tidak atas permintaan sendiri**."
       }
     ],
@@ -568,78 +568,78 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 24 Tahun 2009",
         "question": "Ukuran standar bendera negara Sang Merah Putih yang digunakan untuk pemasangan di dalam ruangan menurut UU No. 24 Tahun 2009 adalah ....",
         "options": [
-          "A. seratus sentimeter kali seratus lima puluh sentimeter dengan rasio dua banding tiga",
-          "B. dua ratus sentimeter kali tiga ratus sentimeter seperti di lapangan upacara",
-          "C. tiga puluh sentimeter kali empat puluh lima sentimeter seperti di mobil dinas",
-          "D. sepuluh sentimeter kali lima belas sentimeter seperti di meja kerja",
-          "E. seratus dua puluh sentimeter kali dua ratus sentimeter untuk gedung tinggi"
+          "A. dua ratus sentimeter kali tiga ratus sentimeter seperti di lapangan upacara",
+          "B. seratus dua puluh sentimeter kali dua ratus sentimeter untuk gedung tinggi",
+          "C. seratus sentimeter kali seratus lima puluh sentimeter dengan rasio dua banding tiga",
+          "D. tiga puluh sentimeter kali empat puluh lima sentimeter seperti di mobil dinas",
+          "E. sepuluh sentimeter kali lima belas sentimeter seperti di meja kerja"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**UU No. 24 Tahun 2009** menetapkan ukuran bendera ruangan sebesar **$100 \\times 150\\text{ cm}$** (tetap mengikuti rasio baku **$2:3$**)."
       },
       {
         "pattern": "UU No. 3 Tahun 2002",
         "question": "Berdasarkan UU No. 3 Tahun 2002, tiga komponen kekuatan dalam sistem pertahanan semesta Indonesia terdiri atas ....",
         "options": [
-          "A. Komponen Utama, Komponen Cadangan, dan Komponen Pendukung",
+          "A. Komponen Pusat, Komponen Provinsi, dan Komponen Pemerintah Desa",
           "B. Komponen Inti, Komponen Teritorial, dan Komponen Cadangan Sipil",
           "C. Komponen Militer, Komponen Kepolisian, dan Komponen Pengamanan Swasta",
-          "D. Komponen Pusat, Komponen Provinsi, dan Komponen Pemerintah Desa",
-          "E. Komponen Darat, Komponen Maritim, dan Komponen Pertahanan Udara"
+          "D. Komponen Darat, Komponen Maritim, dan Komponen Pertahanan Udara",
+          "E. Komponen Utama, Komponen Cadangan, dan Komponen Pendukung"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "**Pasal 7 UU No. 3 Tahun 2002** membagi kekuatan pertahanan negara menjadi **Komponen Utama** (TNI), **Komponen Cadangan**, dan **Komponen Pendukung**."
       },
       {
         "pattern": "UU No. 23 Tahun 2019",
         "question": "Lama masa pelatihan dasar kemiliteran wajib yang harus diikuti oleh calon anggota Komponen Cadangan setelah lulus seleksi menurut UU No. 23 Tahun 2019 adalah ....",
         "options": [
-          "A. tiga bulan penuh dengan status tetap mempertahankan pekerjaan sipilnya",
-          "B. dua tahun penuh sebagai prajurit aktif sebelum kembali ke masyarakat",
-          "C. dua minggu secara daring melalui modul pendidikan kewarganegaraan",
-          "D. satu tahun penuh dengan kewajiban melepas status sebagai ASN atau karyawan",
-          "E. enam bulan di wilayah perbatasan negara tanpa tunjangan kesehatan"
+          "A. dua tahun penuh sebagai prajurit aktif sebelum kembali ke masyarakat",
+          "B. enam bulan di wilayah perbatasan negara tanpa tunjangan kesehatan",
+          "C. satu tahun penuh dengan kewajiban melepas status sebagai ASN atau karyawan",
+          "D. tiga bulan penuh dengan status tetap mempertahankan pekerjaan sipilnya",
+          "E. dua minggu secara daring melalui modul pendidikan kewarganegaraan"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Berdasarkan **UU No. 23 Tahun 2019**, calon Komcad menjalani pelatihan dasar kemiliteran selama **3 bulan** dan setelah lulus kembali ke profesi sipilnya sampai ada mobilisasi darurat."
       },
       {
         "pattern": "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001",
         "question": "Sebanyak tiga puluh jenis tindak pidana korupsi dalam UU Tipikor dikelompokkan ke dalam tujuh kategori utama, salah satunya adalah ....",
         "options": [
-          "A. perbuatan curang dan benturan kepentingan dalam pengadaan barang",
-          "B. pelanggaran lalu lintas dan keterlambatan pembayaran pajak kendaraan",
-          "C. perselisihan hubungan kerja antara karyawan swasta dan perusahaan",
-          "D. kelalaian administrasi surat menyurat yang tidak merugikan negara",
+          "A. kelalaian administrasi surat menyurat yang tidak merugikan negara",
+          "B. perbuatan curang dan benturan kepentingan dalam pengadaan barang",
+          "C. pelanggaran lalu lintas dan keterlambatan pembayaran pajak kendaraan",
+          "D. perselisihan hubungan kerja antara karyawan swasta dan perusahaan",
           "E. perbedaan pendapat kebijakan antara kepala daerah dan dewan perwakilan"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Tujuh klaster korupsi dalam UU Tipikor meliputi kerugian keuangan negara, suap, penggelapan dalam jabatan, pemerasan, **perbuatan curang**, **benturan kepentingan dalam pengadaan**, dan gratifikasi."
       },
       {
         "pattern": "UU No. 23 Tahun 2014",
         "question": "Urusan pemerintahan di bidang pendidikan dan kesehatan menurut UU No. 23 Tahun 2014 termasuk ke dalam klasifikasi ....",
         "options": [
-          "A. urusan konkuren wajib yang berkaitan dengan pelayanan dasar masyarakat",
+          "A. urusan khusus yang diserahkan pengelolaannya kepada pihak swasta",
           "B. urusan absolut yang sepenuhnya dikelola oleh pemerintah pusat tanpa daerah",
-          "C. urusan pilihan yang hanya dijalankan oleh daerah berpenghasilan tinggi",
+          "C. urusan konkuren wajib yang berkaitan dengan pelayanan dasar masyarakat",
           "D. urusan pemerintahan umum yang menjadi kewenangan langsung mahkamah",
-          "E. urusan khusus yang diserahkan pengelolaannya kepada pihak swasta"
+          "E. urusan pilihan yang hanya dijalankan oleh daerah berpenghasilan tinggi"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Menurut **UU No. 23 Tahun 2014**, pendidikan dan kesehatan termasuk **urusan konkuren wajib pelayanan dasar** yang dibagi antara pemerintah pusat, provinsi, dan kabupaten/kota."
       },
       {
         "pattern": "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022",
         "question": "Dalam Pasal 2 UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan ditegaskan bahwa kedudukan Pancasila adalah sebagai ....",
         "options": [
-          "A. sumber dari segala sumber hukum negara di Indonesia",
-          "B. peraturan pelaksana di bawah Undang-Undang Dasar 1945",
-          "C. ketetapan tertinggi yang setara dengan Peraturan Pemerintah",
-          "D. pedoman teknis penyusunan peraturan daerah tingkat kabupaten",
-          "E. aturan sementara sebelum disahkannya undang-undang baru"
+          "A. ketetapan tertinggi yang setara dengan Peraturan Pemerintah",
+          "B. aturan sementara sebelum disahkannya undang-undang baru",
+          "C. pedoman teknis penyusunan peraturan daerah tingkat kabupaten",
+          "D. peraturan pelaksana di bawah Undang-Undang Dasar 1945",
+          "E. sumber dari segala sumber hukum negara di Indonesia"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "**Pasal 2 UU No. 12 Tahun 2011** menegaskan bahwa **Pancasila merupakan sumber segala sumber hukum negara**, sehingga seluruh peraturan di bawahnya tidak boleh bertentangan dengan Pancasila."
       }
     ]
@@ -649,25 +649,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Dalam keadaan darurat militer atau perang, pengerahan Komponen Cadangan untuk memperbesar kekuatan TNI hanya sah dilakukan apabila ....",
         "options": [
-          "A. ditetapkan oleh Presiden setelah memperoleh persetujuan dari DPR",
+          "A. diputuskan oleh Panglima TNI bersama kepala kepolisian daerah setempat",
           "B. diperintahkan langsung oleh Menteri Pertahanan tanpa sidang dewan",
-          "C. diusulkan oleh gubernur di wilayah perbatasan yang sedang berkonflik",
-          "D. diputuskan oleh Panglima TNI bersama kepala kepolisian daerah setempat",
+          "C. ditetapkan oleh Presiden setelah memperoleh persetujuan dari DPR",
+          "D. diusulkan oleh gubernur di wilayah perbatasan yang sedang berkonflik",
           "E. disepakati oleh pimpinan partai politik dalam rapat konsultasi nasional"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Menurut **UU No. 23 Tahun 2019**, mobilisasi Komcad ditetapkan oleh **Presiden dengan persetujuan DPR**."
       },
       {
         "question": "Berdasarkan Pasal 30 ayat (3) dan ayat (4) UUD 1945, pembagian tugas utama antara TNI dan Polri dalam menjaga negara adalah ....",
         "options": [
-          "A. TNI mempertahankan kedaulatan negara, sedangkan Polri menjaga kamtibmas",
-          "B. TNI menegakkan hukum pidana umum, sedangkan Polri menjaga perbatasan laut",
-          "C. TNI mengatur ketertiban lalu lintas, sedangkan Polri menghadapi agresi asing",
-          "D. TNI mengawasi lembaga peradilan, sedangkan Polri menyusun anggaran pertahanan",
+          "A. TNI menegakkan hukum pidana umum, sedangkan Polri menjaga perbatasan laut",
+          "B. TNI mengatur ketertiban lalu lintas, sedangkan Polri menghadapi agresi asing",
+          "C. TNI mengawasi lembaga peradilan, sedangkan Polri menyusun anggaran pertahanan",
+          "D. TNI mempertahankan kedaulatan negara, sedangkan Polri menjaga kamtibmas",
           "E. TNI mengelola administrasi penduduk, sedangkan Polri memimpin operasi perang"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Pasal 30 ayat (3) dan (4) UUD 1945** memisahkan tugas secara tegas: **TNI** untuk pertahanan dan kedaulatan negara, sedangkan **Polri** untuk keamanan, ketertiban masyarakat, dan penegakan hukum."
       }
     ],
@@ -678,9 +678,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. Pasal 27 ayat (3) UUD 1945 tentang hak dan kewajiban bela negara",
           "B. Pasal 30 ayat (3) UUD 1945 tentang tugas pokok tentara nasional",
-          "C. Pasal 28A UUD 1945 tentang hak setiap orang untuk mempertahankan hidup",
-          "D. Pasal 33 ayat (1) UUD 1945 tentang perekonomian berdasarkan kekeluargaan",
-          "E. Pasal 29 ayat (2) UUD 1945 tentang kebebasan menjalankan ibadah"
+          "C. Pasal 33 ayat (1) UUD 1945 tentang perekonomian berdasarkan kekeluargaan",
+          "D. Pasal 29 ayat (2) UUD 1945 tentang kebebasan menjalankan ibadah",
+          "E. Pasal 28A UUD 1945 tentang hak setiap orang untuk mempertahankan hidup"
         ],
         "answer": "A",
         "explanation": "**Pasal 27 ayat (3) UUD 1945** mencakup upaya bela negara yang luas bagi seluruh warga negara, termasuk pengabdian melalui profesi pendidikan."
@@ -689,13 +689,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pertahanan & Keamanan Negara (Pasal 30)",
         "question": "Dalam sistem pertahanan dan keamanan rakyat semesta (Sishankamrata) menurut Pasal 30 ayat (2) UUD 1945, kedudukan rakyat adalah sebagai ....",
         "options": [
-          "A. kekuatan pendukung yang memperkuat TNI dan Polri sebagai kekuatan utama",
-          "B. kekuatan utama yang menggantikan peran tentara di garis depan pertempuran",
+          "A. lembaga penegak hukum yang berhak menahan pelaku tindak kriminal",
+          "B. pasukan cadangan tetap yang menerima gaji bulanan dari anggaran negara",
           "C. pengawas tunggal yang berwenang mengatur mutasi perwira tinggi militer",
-          "D. pasukan cadangan tetap yang menerima gaji bulanan dari anggaran negara",
-          "E. lembaga penegak hukum yang berhak menahan pelaku tindak kriminal"
+          "D. kekuatan pendukung yang memperkuat TNI dan Polri sebagai kekuatan utama",
+          "E. kekuatan utama yang menggantikan peran tentara di garis depan pertempuran"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Pasal 30 ayat (2) UUD 1945** menetapkan **TNI dan Polri sebagai kekuatan utama**, sedangkan **rakyat sebagai kekuatan pendukung**."
       },
       {
@@ -704,9 +704,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. kekuatan militer profesional yang siap siaga setiap saat menjaga kedaulatan",
           "B. warga sipil sukarela yang hanya dilatih selama tiga bulan saat masa damai",
-          "C. organisasi pramuka dan relawan yang membantu logistik saat bencana alam",
+          "C. satuan pengamanan lingkungan yang dibentuk oleh pengurus rukun warga",
           "D. perusahaan swasta penyedia jasa keamanan di kawasan industri nasional",
-          "E. satuan pengamanan lingkungan yang dibentuk oleh pengurus rukun warga"
+          "E. organisasi pramuka dan relawan yang membantu logistik saat bencana alam"
         ],
         "answer": "A",
         "explanation": "**Komponen Utama** adalah **TNI** yang merupakan alat pertahanan negara profesional dan siap dikerahkan kapan saja."
@@ -715,26 +715,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Komponen Cadangan (Komcad)",
         "question": "Selain warga negara yang lulus seleksi, unsur lain yang dapat ditetapkan menjadi Komponen Cadangan menurut UU No. 23 Tahun 2019 adalah ....",
         "options": [
-          "A. sumber daya alam, sumber daya buatan, serta sarana dan prasarana nasional",
-          "B. seluruh anggota partai politik yang memiliki kursi di parlemen pusat",
-          "C. seluruh tenaga kerja asing yang bekerja pada proyek strategis nasional",
-          "D. bangunan kedutaan besar negara sahabat yang berada di ibu kota",
-          "E. seluruh mahasiswa baru yang sedang mengikuti masa orientasi kampus"
+          "A. seluruh anggota partai politik yang memiliki kursi di parlemen pusat",
+          "B. bangunan kedutaan besar negara sahabat yang berada di ibu kota",
+          "C. seluruh mahasiswa baru yang sedang mengikuti masa orientasi kampus",
+          "D. sumber daya alam, sumber daya buatan, serta sarana dan prasarana nasional",
+          "E. seluruh tenaga kerja asing yang bekerja pada proyek strategis nasional"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Menurut **UU No. 23 Tahun 2019**, Komcad terdiri atas **warga negara**, **sumber daya alam**, **sumber daya buatan**, serta **sarana dan prasarana nasional** yang disiapkan untuk memperkuat TNI."
       },
       {
         "pattern": "Komponen Pendukung (Komduk)",
         "question": "Satuan Polisi Pamong Praja (Satpol PP), Polisi Khusus Kehutanan, dan anggota Pramuka dalam struktur pertahanan negara UU No. 23 Tahun 2019 dikelompokkan ke dalam ....",
         "options": [
-          "A. Komponen Pendukung yang meningkatkan kekuatan pertahanan negara",
-          "B. Komponen Utama yang memimpin operasi militer perang di perbatasan",
-          "C. Komponen Cadangan yang wajib mengikuti latihan tempur setiap bulan",
-          "D. pasukan khusus kepolisian yang bertugas menangani kejahatan siber",
+          "A. Komponen Utama yang memimpin operasi militer perang di perbatasan",
+          "B. pasukan khusus kepolisian yang bertugas menangani kejahatan siber",
+          "C. Komponen Pendukung yang meningkatkan kekuatan pertahanan negara",
+          "D. Komponen Cadangan yang wajib mengikuti latihan tempur setiap bulan",
           "E. badan intelijen negara yang bertugas menyadap komunikasi asing"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Warga terlatih seperti **Polsus, Satpol PP, Menwa, dan Pramuka** termasuk dalam **Komponen Pendukung (Komduk)**."
       }
     ],
@@ -743,13 +743,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "1. Cinta Tanah Air",
         "question": "Seorang pelaku usaha kuliner lokal memilih menggunakan rempah dan bahan baku dari petani dalam negeri serta mempromosikan kekayaan kuliner Nusantara ke wisatawan mancanegara. Sikap ini mencerminkan nilai bela negara ....",
         "options": [
-          "A. cinta tanah air melalui kebanggaan terhadap produk dan aset bangsa",
-          "B. kemampuan awal bela negara melalui latihan kebugaran fisik rutin",
-          "C. sadar berbangsa melalui kepatuhan membayar pajak tepat pada waktunya",
-          "D. setia pada Pancasila melalui musyawarah mufakat di lingkungan kerja",
-          "E. rela berkorban melalui pemberian bantuan dana bagi korban bencana"
+          "A. kemampuan awal bela negara melalui latihan kebugaran fisik rutin",
+          "B. rela berkorban melalui pemberian bantuan dana bagi korban bencana",
+          "C. setia pada Pancasila melalui musyawarah mufakat di lingkungan kerja",
+          "D. cinta tanah air melalui kebanggaan terhadap produk dan aset bangsa",
+          "E. sadar berbangsa melalui kepatuhan membayar pajak tepat pada waktunya"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Bangga memakai **produk dalam negeri** dan menjaga nama baik bangsa merupakan indikator utama nilai **Cinta Tanah Air**."
       },
       {
@@ -757,10 +757,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Meskipun berbeda pilihan calon pemimpin dengan tetangganya, seorang warga tetap menggunakan hak pilihnya secara tertib di TPS dan menaati aturan lalu lintas saat berangkat. Perilaku ini menunjukkan nilai ....",
         "options": [
           "A. sadar berbangsa dan bernegara dengan menaati hukum serta ikut pemilu",
-          "B. kemampuan awal bela negara dengan menjaga kesehatan jasmani dan rohani",
-          "C. cinta tanah air dengan melestarikan lingkungan pekarangan rumah tinggal",
-          "D. rela berkorban dengan menyumbangkan seluruh penghasilan untuk negara",
-          "E. setia pada Pancasila dengan menghafal seluruh pembukaan undang-undang"
+          "B. setia pada Pancasila dengan menghafal seluruh pembukaan undang-undang",
+          "C. rela berkorban dengan menyumbangkan seluruh penghasilan untuk negara",
+          "D. cinta tanah air dengan melestarikan lingkungan pekarangan rumah tinggal",
+          "E. kemampuan awal bela negara dengan menjaga kesehatan jasmani dan rohani"
         ],
         "answer": "A",
         "explanation": "Ikut serta dalam **pemilihan umum** dan **menaati peraturan perundang-undangan** merupakan perwujudan nilai **Sadar Berbangsa dan Bernegara**."
@@ -769,26 +769,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "3. Setia pada Pancasila sebagai Ideologi Negara",
         "question": "Ketika terjadi perbedaan pendapat dalam rapat warga mengenai penggunaan dana desa, ketua rapat mengutamakan musyawarah mufakat agar persatuan warga tetap terjaga. Tindakan ini mengamalkan nilai bela negara ....",
         "options": [
-          "A. setia pada Pancasila sebagai ideologi pemersatu kehidupan bermasyarakat",
+          "A. rela berkorban melalui kesediaan bertugas di wilayah terluar negara",
           "B. kemampuan awal bela negara melalui penguasaan keterampilan bela diri",
-          "C. cinta tanah air melalui pemanfaatan lahan kosong untuk tanaman pangan",
-          "D. sadar bernegara melalui pendaftaran diri sebagai anggota komponen cadangan",
-          "E. rela berkorban melalui kesediaan bertugas di wilayah terluar negara"
+          "C. setia pada Pancasila sebagai ideologi pemersatu kehidupan bermasyarakat",
+          "D. cinta tanah air melalui pemanfaatan lahan kosong untuk tanaman pangan",
+          "E. sadar bernegara melalui pendaftaran diri sebagai anggota komponen cadangan"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Mengamalkan sila-sila Pancasila (seperti musyawarah mufakat) dan menjadikannya **pemersatu bangsa** adalah wujud nilai **Setia pada Pancasila sebagai Ideologi Negara**."
       },
       {
         "pattern": "4. Rela Berkorban untuk Bangsa & Negara",
         "question": "Seorang relawan medis merelakan waktu libur akhir pekannya tanpa bayaran untuk membantu pengobatan gratis bagi warga terdampak banjir di daerah terpencil. Sikap ini mencerminkan nilai bela negara ....",
         "options": [
-          "A. rela berkorban waktu, tenaga, dan pikiran demi membantu sesama warga",
-          "B. kemampuan awal bela negara melalui pemeriksaan kesehatan rutin pribadi",
+          "A. setia pada Pancasila melalui penyuluhan hukum di kantor pemerintah",
+          "B. cinta tanah air melalui penelitian tanaman obat tradisional Indonesia",
           "C. sadar berbangsa melalui keanggotaan resmi dalam organisasi profesi medis",
-          "D. cinta tanah air melalui penelitian tanaman obat tradisional Indonesia",
-          "E. setia pada Pancasila melalui penyuluhan hukum di kantor pemerintah"
+          "D. rela berkorban waktu, tenaga, dan pikiran demi membantu sesama warga",
+          "E. kemampuan awal bela negara melalui pemeriksaan kesehatan rutin pribadi"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Kesediaan mengorbankan **waktu, tenaga, dan pikiran** untuk membantu sesama dan kemajuan bangsa adalah ciri nilai **Rela Berkorban untuk Bangsa dan Negara**."
       },
       {
@@ -796,8 +796,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Seorang calon ASN rutin berolahraga lari setiap sore agar tubuhnya bugar serta melatih ketenangan emosi dalam menghadapi tekanan pekerjaan. Kebiasaan ini mencerminkan nilai dasar bela negara ....",
         "options": [
           "A. mempunyai kemampuan awal bela negara secara fisik maupun psikis",
-          "B. rela berkorban untuk negara dengan meninggalkan kepentingan keluarga",
-          "C. cinta tanah air dengan menggunakan perlengkapan olahraga buatan lokal",
+          "B. cinta tanah air dengan menggunakan perlengkapan olahraga buatan lokal",
+          "C. rela berkorban untuk negara dengan meninggalkan kepentingan keluarga",
           "D. sadar bernegara dengan mematuhi jadwal jam kerja kantor pemerintah",
           "E. setia pada Pancasila dengan mengikuti upacara peringatan hari besar"
         ],
@@ -810,13 +810,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Ciri Sishankamrata: Kerakyatan",
         "question": "Ciri kerakyatan dalam Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) mengandung makna bahwa ....",
         "options": [
-          "A. seluruh upaya pertahanan diabdikan oleh, bersama, dan untuk kepentingan rakyat",
-          "B. setiap warga sipil wajib memiliki senjata api untuk menjaga rumahnya sendiri",
-          "C. keputusan perang diambil melalui pemungutan suara langsung di setiap desa",
-          "D. anggaran pertahanan negara dikelola sepenuhnya oleh organisasi masyarakat",
-          "E. tentara nasional dibebaskan dari kewajiban mematuhi hukum sipil negara"
+          "A. anggaran pertahanan negara dikelola sepenuhnya oleh organisasi masyarakat",
+          "B. keputusan perang diambil melalui pemungutan suara langsung di setiap desa",
+          "C. seluruh upaya pertahanan diabdikan oleh, bersama, dan untuk kepentingan rakyat",
+          "D. tentara nasional dibebaskan dari kewajiban mematuhi hukum sipil negara",
+          "E. setiap warga sipil wajib memiliki senjata api untuk menjaga rumahnya sendiri"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Ciri **kerakyatan** berarti orientasi pertahanan dan keamanan negara diabdikan **oleh, bersama, dan untuk seluruh rakyat Indonesia**."
       },
       {
@@ -825,9 +825,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. kesemestaan karena mengerahkan seluruh sumber daya nasional secara terpadu",
           "B. kewilayahan karena membagi pasukan berdasarkan batas garis pantai pulau",
-          "C. kerakyatan karena mengutamakan keselamatan warga sipil di pengungsian",
+          "C. keterbukaan karena melaporkan posisi pasukan kepada publik secara bebas",
           "D. kemandirian karena menolak seluruh bantuan logistik dari negara sahabat",
-          "E. keterbukaan karena melaporkan posisi pasukan kepada publik secara bebas"
+          "E. kerakyatan karena mengutamakan keselamatan warga sipil di pengungsian"
         ],
         "answer": "A",
         "explanation": "Ciri **kesemestaan** berarti **seluruh sumber daya nasional** (manusia, alam, buatan, serta sarana prasarana) didayagunakan untuk pertahanan."
@@ -836,13 +836,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Ciri Sishankamrata: Kewilayahan",
         "question": "Penempatan komando daerah militer dan pangkalan TNI di berbagai pulau dari barat hingga timur Indonesia disesuaikan dengan kondisi geografis kepulauan. Kebijakan ini menerapkan ciri Sishankamrata yaitu ....",
         "options": [
-          "A. kewilayahan karena kekuatan pertahanan digelar merata di seluruh NKRI",
-          "B. kesemestaan karena melibatkan seluruh perusahaan swasta di daerah pesisir",
+          "A. efisiensi karena memusatkan seluruh alat tempur hanya di pulau terpadat",
+          "B. kewilayahan karena kekuatan pertahanan digelar merata di seluruh NKRI",
           "C. kerakyatan karena setiap daerah berhak membentuk tentara lokal sendiri",
-          "D. efisiensi karena memusatkan seluruh alat tempur hanya di pulau terpadat",
-          "E. otonomi karena gubernur memegang komando tertinggi atas pasukan daerah"
+          "D. otonomi karena gubernur memegang komando tertinggi atas pasukan daerah",
+          "E. kesemestaan karena melibatkan seluruh perusahaan swasta di daerah pesisir"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Ciri **kewilayahan** berarti gelar kekuatan pertahanan dilaksanakan secara merata di seluruh wilayah NKRI sesuai bentuk negara kepulauan."
       },
       {
@@ -850,10 +850,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Tindakan kapal perang asing yang memasuki wilayah laut Indonesia tanpa izin dan melakukan penghadangan terhadap jalur pelayaran nasional termasuk dalam spektrum ancaman ....",
         "options": [
           "A. militer karena menggunakan kekuatan bersenjata yang mengancam kedaulatan",
-          "B. non-militer karena tidak menimbulkan korban jiwa di wilayah daratan",
-          "C. budaya karena memengaruhi pola kehidupan nelayan di sekitar perbatasan",
+          "B. budaya karena memengaruhi pola kehidupan nelayan di sekitar perbatasan",
+          "C. ideologi karena menyebarkan paham asing kepada penduduk pulau terluar",
           "D. ekonomi karena menghambat pengiriman barang dagangan antarprovinsi",
-          "E. ideologi karena menyebarkan paham asing kepada penduduk pulau terluar"
+          "E. non-militer karena tidak menimbulkan korban jiwa di wilayah daratan"
         ],
         "answer": "A",
         "explanation": "Pelanggaran wilayah kedaulatan menggunakan kekuatan bersenjata (seperti invasi, blokade, atau agresi) termasuk **ancaman militer**."
@@ -862,26 +862,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Spektrum Ancaman: Non-Militer",
         "question": "Kelangkaan pasokan energi global yang memicu lonjakan harga kebutuhan pokok dan berpotensi melumpuhkan aktivitas ekonomi dalam negeri diklasifikasikan sebagai ancaman ....",
         "options": [
-          "A. non-militer di bidang ekonomi yang tidak menggunakan kekuatan bersenjata",
-          "B. militer karena berdampak langsung pada kesiapan bahan bakar kendaraan",
-          "C. hibrida karena melibatkan serangan fisik terhadap kilang minyak negara",
-          "D. teritorial karena mengubah batas wilayah daratan antardaerah penghasil",
-          "E. spionase karena membocorkan rahasia cadangan energi kepada pihak asing"
+          "A. spionase karena membocorkan rahasia cadangan energi kepada pihak asing",
+          "B. teritorial karena mengubah batas wilayah daratan antardaerah penghasil",
+          "C. non-militer di bidang ekonomi yang tidak menggunakan kekuatan bersenjata",
+          "D. hibrida karena melibatkan serangan fisik terhadap kilang minyak negara",
+          "E. militer karena berdampak langsung pada kesiapan bahan bakar kendaraan"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Krisis pangan, energi, wabah penyakit, dan serangan siber tanpa kontak senjata termasuk dalam **ancaman non-militer**."
       },
       {
         "pattern": "Spektrum Ancaman: Hibrida",
         "question": "Suatu kelompok melancarkan serangan peretasan sistem perbankan bersamaan dengan penyebaran berita bohong massal dan aksi sabotase bersenjata di perbatasan. Pola serangan terpadu ini disebut ancaman ....",
         "options": [
-          "A. hibrida karena menggabungkan serangan bersenjata, siber, dan informasi",
-          "B. konvensional karena hanya mengandalkan pertempuran terbuka antar-tentara",
-          "C. alamiah karena dipicu oleh perubahan iklim ekstrem di kawasan perbatasan",
-          "D. komunal karena muncul murni dari perselisihan antarwarga desa setempat",
-          "E. administratif karena disebabkan oleh kelalaian pengawasan sistem jaringan"
+          "A. komunal karena muncul murni dari perselisihan antarwarga desa setempat",
+          "B. administratif karena disebabkan oleh kelalaian pengawasan sistem jaringan",
+          "C. konvensional karena hanya mengandalkan pertempuran terbuka antar-tentara",
+          "D. hibrida karena menggabungkan serangan bersenjata, siber, dan informasi",
+          "E. alamiah karena dipicu oleh perubahan iklim ekstrem di kawasan perbatasan"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Ancaman hibrida** adalah kombinasi terkoordinasi antara kekuatan **militer/bersenjata** dengan instrumen **non-militer** seperti serangan siber dan perang informasi."
       }
     ],
@@ -890,26 +890,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pasal 27 Ayat (3) UUD NRI 1945",
         "question": "Ketentuan mengenai hak dan kewajiban setiap warga negara untuk ikut serta dalam upaya pembelaan negara dimasukkan ke dalam UUD 1945 pada saat ....",
         "options": [
-          "A. Amandemen Kedua tahun 2000 pada bab tentang warga negara dan penduduk",
+          "A. Amandemen Keempat tahun 2002 pada bab tentang perekonomian nasional",
           "B. Amandemen Pertama tahun 1999 pada bab tentang kekuasaan pemerintahan",
-          "C. Amandemen Ketiga tahun 2001 pada bab tentang pemilihan umum nasional",
-          "D. Amandemen Keempat tahun 2002 pada bab tentang perekonomian nasional",
-          "E. pengesahan naskah asli UUD 1945 oleh panitia persiapan kemerdekaan"
+          "C. Amandemen Kedua tahun 2000 pada bab tentang warga negara dan penduduk",
+          "D. pengesahan naskah asli UUD 1945 oleh panitia persiapan kemerdekaan",
+          "E. Amandemen Ketiga tahun 2001 pada bab tentang pemilihan umum nasional"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**Pasal 27 ayat (3)** ditambahkan pada **Amandemen Kedua UUD 1945 (tahun 2000)** dalam Bab X tentang Warga Negara dan Penduduk."
       },
       {
         "pattern": "Pasal 30 Ayat (1)–(5) UUD NRI 1945",
         "question": "Menurut Pasal 30 ayat (5) UUD 1945, ketentuan mengenai susunan, kedudukan, serta hubungan kewenangan antara TNI dan Polri diatur lebih lanjut melalui ....",
         "options": [
-          "A. undang-undang yang disahkan bersama oleh DPR dan Presiden",
+          "A. keputusan presiden yang ditetapkan setiap awal masa jabatan pemerintahan",
           "B. peraturan pemerintah pengganti undang-undang tanpa persetujuan dewan",
-          "C. keputusan presiden yang ditetapkan setiap awal masa jabatan pemerintahan",
-          "D. peraturan panglima tentara nasional bersama kepala kepolisian negara",
+          "C. peraturan panglima tentara nasional bersama kepala kepolisian negara",
+          "D. undang-undang yang disahkan bersama oleh DPR dan Presiden",
           "E. peraturan daerah provinsi yang disesuaikan dengan kondisi keamanan lokal"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Pasal 30 ayat (5) UUD 1945** mengamanatkan bahwa susunan, kedudukan, dan hubungan kewenangan TNI–Polri diatur dengan **undang-undang**."
       },
       {
@@ -919,8 +919,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "A. kementerian dan lembaga pemerintah di luar bidang pertahanan sesuai fungsinya",
           "B. pasukan tempur angkatan darat sebagai pemegang komando tunggal kesehatan",
           "C. anggota komponen cadangan yang baru lulus pelatihan dasar kemiliteran",
-          "D. komisi pemilihan umum daerah bersama badan pengawas pemilu setempat",
-          "E. organisasi masyarakat swasta tanpa keterlibatan instansi pemerintah pusat"
+          "D. organisasi masyarakat swasta tanpa keterlibatan instansi pemerintah pusat",
+          "E. komisi pemilihan umum daerah bersama badan pengawas pemilu setempat"
         ],
         "answer": "A",
         "explanation": "Menurut **UU No. 3 Tahun 2002**, menghadapi **ancaman non-militer**, **kementerian/lembaga pemerintah di luar bidang pertahanan** menjadi unsur utama dibantu unsur kekuatan bangsa lainnya."
@@ -929,26 +929,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara (PSDN)",
         "question": "Tiga pilar utama pengelolaan sumber daya nasional untuk pertahanan negara yang diatur dalam UU No. 23 Tahun 2019 adalah ....",
         "options": [
-          "A. pembinaan kesadaran bela negara, penataan komponen pendukung, dan komponen cadangan",
-          "B. pengadaan alat utama sistem senjata, pembangunan pangkalan, dan rekrutmen polisi",
-          "C. pengawasan batas laut, pemungutan pajak ekspor, dan pengelolaan dana desa",
-          "D. pembentukan pengadilan militer, lembaga pemasyarakatan, dan badan narkotika",
+          "A. pembentukan pengadilan militer, lembaga pemasyarakatan, dan badan narkotika",
+          "B. pengawasan batas laut, pemungutan pajak ekspor, dan pengelolaan dana desa",
+          "C. pengadaan alat utama sistem senjata, pembangunan pangkalan, dan rekrutmen polisi",
+          "D. pembinaan kesadaran bela negara, penataan komponen pendukung, dan komponen cadangan",
           "E. penyusunan kurikulum sekolah, sertifikasi guru, dan akreditasi rumah sakit"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**UU No. 23 Tahun 2019** mengatur tiga pilar utama: **Pembinaan Kesadaran Bela Negara (PKBN)**, **Penataan Komponen Pendukung (Komduk)**, dan **Pembentukan Komponen Cadangan (Komcad)**."
       },
       {
         "pattern": "5 Nilai Dasar Bela Negara (Pasal 7 Ayat 3 UU No. 23/2019)",
         "question": "Dalam pelatihan dasar CPNS, peserta dibekali lima nilai dasar bela negara yang ditetapkan dalam Pasal 7 ayat (3) UU No. 23 Tahun 2019 agar mampu ....",
         "options": [
-          "A. mengaktualisasikan sikap patriotik dalam tugas profesi dan layanan publik",
-          "B. menggantikan tugas prajurit TNI dalam menjaga wilayah perbatasan darat",
-          "C. menyusun peraturan daerah tanpa melalui persetujuan dewan perwakilan",
-          "D. menjalankan penyidikan tindak pidana korupsi di lingkungan instansinya",
-          "E. mengelola anggaran pertahanan negara secara mandiri di unit kerjanya"
+          "A. mengelola anggaran pertahanan negara secara mandiri di unit kerjanya",
+          "B. mengaktualisasikan sikap patriotik dalam tugas profesi dan layanan publik",
+          "C. menjalankan penyidikan tindak pidana korupsi di lingkungan instansinya",
+          "D. menggantikan tugas prajurit TNI dalam menjaga wilayah perbatasan darat",
+          "E. menyusun peraturan daerah tanpa melalui persetujuan dewan perwakilan"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Penanaman **5 Nilai Dasar Bela Negara** bertujuan agar ASN mengaktualisasikan nilai patriotisme melalui pelayanan publik yang jujur, taat hukum, dan profesional."
       }
     ],
@@ -957,13 +957,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 24 Tahun 2009",
         "question": "Jumlah bulu pada lambang negara Garuda Pancasila melambangkan tanggal kemerdekaan Indonesia, yaitu tujuh belas bulu pada masing-masing sayap dan delapan bulu pada ....",
         "options": [
-          "A. bagian ekor Garuda Pancasila yang melambangkan bulan kedelapan",
-          "B. bagian leher Garuda Pancasila yang berjumlah empat puluh lima helai",
-          "C. bagian pangkal ekor di bawah perisai yang berjumlah sembilan belas",
-          "D. bagian kepala Garuda yang menoleh lurus ke arah sebelah kanan",
+          "A. bagian pangkal ekor di bawah perisai yang berjumlah sembilan belas",
+          "B. bagian kepala Garuda yang menoleh lurus ke arah sebelah kanan",
+          "C. bagian leher Garuda Pancasila yang berjumlah empat puluh lima helai",
+          "D. bagian ekor Garuda Pancasila yang melambangkan bulan kedelapan",
           "E. bagian pita putih yang dicengkeram erat oleh kedua kaki Garuda"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Menurut **UU No. 24 Tahun 2009**, Garuda Pancasila memiliki **17 bulu sayap**, **8 bulu ekor**, **19 bulu pangkal ekor**, dan **45 bulu leher** (17-8-1945)."
       },
       {
@@ -971,10 +971,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Sifat penyelenggaraan pertahanan negara Indonesia menurut UU No. 3 Tahun 2002 adalah semesta, yang artinya dilaksanakan secara ....",
         "options": [
           "A. dini, terpadu, terarah, dan berlanjut dengan melibatkan seluruh warga negara",
-          "B. mendadak hanya ketika pasukan asing sudah mendarat di ibu kota negara",
-          "C. terpisah oleh masing-masing pemerintah daerah tanpa koordinasi pusat",
+          "B. terpisah oleh masing-masing pemerintah daerah tanpa koordinasi pusat",
+          "C. sementara hingga perjanjian perdamaian ditandatangani oleh pihak asing",
           "D. terbatas pada kalangan prajurit aktif tanpa melibatkan sumber daya sipil",
-          "E. sementara hingga perjanjian perdamaian ditandatangani oleh pihak asing"
+          "E. mendadak hanya ketika pasukan asing sudah mendarat di ibu kota negara"
         ],
         "answer": "A",
         "explanation": "**UU No. 3 Tahun 2002** menegaskan pertahanan semesta melibatkan seluruh warga negara, wilayah, dan sumber daya secara **dini, terpadu, terarah, dan berlanjut**."
@@ -983,26 +983,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 23 Tahun 2019",
         "question": "Setelah menyelesaikan masa pelatihan dasar militer dan kembali ke pekerjaannya sebagai pegawai swasta, anggota Komponen Cadangan berstatus ....",
         "options": [
-          "A. warga sipil tidak aktif kecuali sedang dalam masa mobilisasi darurat",
-          "B. prajurit TNI aktif yang wajib mengenakan seragam dinas setiap hari kerja",
-          "C. anggota kepolisian khusus yang berwenang melakukan penangkapan warga",
+          "A. tenaga honorer militer yang dilarang bekerja di perusahaan swasta",
+          "B. anggota kepolisian khusus yang berwenang melakukan penangkapan warga",
+          "C. prajurit TNI aktif yang wajib mengenakan seragam dinas setiap hari kerja",
           "D. pejabat struktural kementerian yang mendapat fasilitas rumah dinas negara",
-          "E. tenaga honorer militer yang dilarang bekerja di perusahaan swasta"
+          "E. warga sipil tidak aktif kecuali sedang dalam masa mobilisasi darurat"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Anggota **Komcad** hanya berstatus militer saat mengikuti pelatihan dan saat **dimobilisasi** dalam keadaan darurat; di luar itu mereka kembali menjadi warga sipil."
       },
       {
         "pattern": "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001",
         "question": "Tindakan seorang pejabat yang meminta atau memaksa warga membayar biaya tambahan di luar ketentuan resmi dengan ancaman tidak akan menandatangani surat izin termasuk kategori ....",
         "options": [
-          "A. pemerasan dalam jabatan yang diatur dalam Pasal 12 huruf e UU Tipikor",
-          "B. gratifikasi personal yang tidak perlu dilaporkan apabila nilainya kecil",
-          "C. benturan kepentingan dalam proses lelang pengadaan barang pemerintah",
-          "D. penggelapan dokumen arsip negara yang dilakukan oleh bendahara kantor",
-          "E. perbuatan curang kontraktor dalam mengurangi kualitas bangunan publik"
+          "A. perbuatan curang kontraktor dalam mengurangi kualitas bangunan publik",
+          "B. pemerasan dalam jabatan yang diatur dalam Pasal 12 huruf e UU Tipikor",
+          "C. gratifikasi personal yang tidak perlu dilaporkan apabila nilainya kecil",
+          "D. benturan kepentingan dalam proses lelang pengadaan barang pemerintah",
+          "E. penggelapan dokumen arsip negara yang dilakukan oleh bendahara kantor"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Pejabat yang memaksa seseorang membayar sesuatu dengan menyalahgunakan kekuasaannya dijerat delik **pemerasan** (**Pasal 12 huruf e** UU Tipikor)."
       },
       {
@@ -1010,10 +1010,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Urusan pemerintahan yang menjadi kewenangan Presiden sebagai kepala pemerintahan di daerah dan dilaksanakan oleh gubernur serta bupati/wali kota disebut ....",
         "options": [
           "A. urusan pemerintahan umum yang meliputi pembinaan ideologi dan kesatuan bangsa",
-          "B. urusan absolut yang hanya boleh ditangani oleh kementerian di ibu kota",
-          "C. urusan pilihan daerah yang disesuaikan dengan potensi unggulan wilayah",
+          "B. urusan pembantuan yang biayanya ditanggung penuh oleh pihak swasta",
+          "C. urusan absolut yang hanya boleh ditangani oleh kementerian di ibu kota",
           "D. urusan otonomi khusus yang berlaku seragam di seluruh kabupaten kota",
-          "E. urusan pembantuan yang biayanya ditanggung penuh oleh pihak swasta"
+          "E. urusan pilihan daerah yang disesuaikan dengan potensi unggulan wilayah"
         ],
         "answer": "A",
         "explanation": "**UU No. 23 Tahun 2014** membagi urusan pemerintahan menjadi **Absolut**, **Konkuren**, dan **Pemerintahan Umum** (kewenangan Presiden di daerah terkait pembinaan wawasan kebangsaan dan kerukunan)."
@@ -1022,13 +1022,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022",
         "question": "Dalam urutan hierarki peraturan perundang-undangan menurut Pasal 7 ayat (1) UU No. 12 Tahun 2011, peraturan yang berada tepat satu tingkat di bawah Undang-Undang/Perppu adalah ....",
         "options": [
-          "A. Peraturan Pemerintah yang ditetapkan Presiden untuk menjalankan undang-undang",
-          "B. Peraturan Presiden yang disusun untuk mengatur urusan pemerintahan tertentu",
+          "A. Peraturan Menteri yang diterbitkan untuk mengatur teknis kementerian",
+          "B. Peraturan Pemerintah yang ditetapkan Presiden untuk menjalankan undang-undang",
           "C. Ketetapan Majelis Permusyawaratan Rakyat yang masih berlaku secara sah",
-          "D. Peraturan Daerah Provinsi yang disahkan oleh gubernur bersama dewan",
-          "E. Peraturan Menteri yang diterbitkan untuk mengatur teknis kementerian"
+          "D. Peraturan Presiden yang disusun untuk mengatur urusan pemerintahan tertentu",
+          "E. Peraturan Daerah Provinsi yang disahkan oleh gubernur bersama dewan"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Urutan hierarki **Pasal 7 ayat (1) UU No. 12 Tahun 2011**: (1) UUD 1945, (2) Tap MPR, (3) UU/Perppu, **(4) Peraturan Pemerintah (PP)**, (5) Perpres, (6) Perda Provinsi, (7) Perda Kabupaten/Kota."
       }
     ]
@@ -1038,11 +1038,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Panitia Sembilan berhasil merumuskan naskah rancangan pembukaan hukum dasar yang dikenal sebagai Piagam Jakarta pada tanggal ....",
         "options": [
-          "A. 29 Mei 1945 saat pembukaan sidang pertama BPUPKI",
-          "B. 1 Juni 1945 setelah pidato rumusan dasar negara Soekarno",
+          "A. 1 Juni 1945 setelah pidato rumusan dasar negara Soekarno",
+          "B. 29 Mei 1945 saat pembukaan sidang pertama BPUPKI",
           "C. 22 Juni 1945 melalui kesepakatan sembilan tokoh bangsa",
-          "D. 17 Agustus 1945 bertepatan dengan pembacaan teks proklamasi",
-          "E. 18 Agustus 1945 dalam sidang pertama Panitia Persiapan Kemerdekaan"
+          "D. 18 Agustus 1945 dalam sidang pertama Panitia Persiapan Kemerdekaan",
+          "E. 17 Agustus 1945 bertepatan dengan pembacaan teks proklamasi"
         ],
         "answer": "C",
         "explanation": "**Piagam Jakarta** dirumuskan oleh **Panitia Sembilan** pada **22 Juni 1945** sebagai jembatan kompromi sebelum disahkan pada 18 Agustus 1945."
@@ -1050,13 +1050,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Tokoh yang menyampaikan lima asas dasar negara yaitu Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, dan Kesejahteraan Rakyat pada sidang BPUPKI 29 Mei 1945 adalah ....",
         "options": [
-          "A. Mohammad Yamin pada hari pertama sidang badan penyelidik",
+          "A. Ahmad Soebardjo ketika merumuskan naskah proklamasi kemerdekaan",
           "B. Soepomo pada hari ketiga sidang pembahasan dasar negara",
-          "C. Soekarno pada hari terakhir sidang pertama badan penyelidik",
-          "D. Mohammad Hatta saat menyusun rancangan mukadimah undang-undang",
-          "E. Ahmad Soebardjo ketika merumuskan naskah proklamasi kemerdekaan"
+          "C. Mohammad Hatta saat menyusun rancangan mukadimah undang-undang",
+          "D. Soekarno pada hari terakhir sidang pertama badan penyelidik",
+          "E. Mohammad Yamin pada hari pertama sidang badan penyelidik"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "**Mohammad Yamin** menyampaikan usulan lima asas dasar negara tersebut secara lisan pada **29 Mei 1945** dalam sidang pertama BPUPKI."
       }
     ],
@@ -1065,65 +1065,65 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "I",
         "question": "Dalam pidato Ir. Soekarno tanggal 1 Juni 1945, urutan pertama dasar negara yang diusulkan sebelum diubah menjadi Ketuhanan Yang Maha Esa adalah ....",
         "options": [
-          "A. Internasionalisme atau Perikemanusiaan bagi seluruh bangsa",
-          "B. Kebangsaan Indonesia yang meliputi seluruh wilayah nusantara",
-          "C. Mufakat atau Demokrasi melalui badan perwakilan rakyat",
-          "D. Kesejahteraan Sosial tanpa kemiskinan di dalam negara merdeka",
-          "E. Ketuhanan yang Berkebudayaan dan saling menghormati umat"
+          "A. Ketuhanan yang Berkebudayaan dan saling menghormati umat",
+          "B. Mufakat atau Demokrasi melalui badan perwakilan rakyat",
+          "C. Kebangsaan Indonesia yang meliputi seluruh wilayah nusantara",
+          "D. Internasionalisme atau Perikemanusiaan bagi seluruh bangsa",
+          "E. Kesejahteraan Sosial tanpa kemiskinan di dalam negara merdeka"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Pada rumusan **1 Juni 1945**, Ir. Soekarno menempatkan **Kebangsaan Indonesia** pada urutan pertama dan Ketuhanan pada urutan kelima."
       },
       {
         "pattern": "II",
         "question": "Rumusan sila kedua dalam pidato Soekarno tanggal 1 Juni 1945 berbunyi Internasionalisme atau Perikemanusiaan, yang kemudian diubah dalam Piagam Jakarta menjadi ....",
         "options": [
-          "A. Persatuan Indonesia dalam bingkai negara kesatuan",
-          "B. Kesejahteraan sosial bagi seluruh rakyat di daerah",
-          "C. Kemanusiaan yang adil dan beradab bagi semua manusia",
-          "D. Ketuhanan Yang Maha Esa menurut dasar kemanusiaan",
-          "E. Kerakyatan yang dipimpin oleh hikmat kebijaksanaan"
+          "A. Kesejahteraan sosial bagi seluruh rakyat di daerah",
+          "B. Ketuhanan Yang Maha Esa menurut dasar kemanusiaan",
+          "C. Kerakyatan yang dipimpin oleh hikmat kebijaksanaan",
+          "D. Kemanusiaan yang adil dan beradab bagi semua manusia",
+          "E. Persatuan Indonesia dalam bingkai negara kesatuan"
         ],
-        "answer": "C",
+        "answer": "D",
         "explanation": "Sejak **Piagam Jakarta (22 Juni 1945)** hingga **Pembukaan UUD 1945**, bunyi sila kedua tetap **Kemanusiaan yang adil dan beradab**."
       },
       {
         "pattern": "III",
         "question": "Pada rumusan 1 Juni 1945, sila ketiga berbunyi Mufakat atau Demokrasi, sedangkan pada Piagam Jakarta dan Pembukaan UUD 1945 sila ketiga ditetapkan berbunyi ....",
         "options": [
-          "A. Kebangsaan Indonesia yang bersatu dan berdaulat penuh",
-          "B. Keadilan sosial bagi seluruh rakyat di kepulauan",
-          "C. Kemanusiaan yang adil dan beradab di tengah dunia",
-          "D. Persatuan Indonesia sebagai pengikat seluruh wilayah",
-          "E. Ketuhanan yang Berkebudayaan bagi pemeluk agama"
+          "A. Ketuhanan yang Berkebudayaan bagi pemeluk agama",
+          "B. Kebangsaan Indonesia yang bersatu dan berdaulat penuh",
+          "C. Persatuan Indonesia sebagai pengikat seluruh wilayah",
+          "D. Kemanusiaan yang adil dan beradab di tengah dunia",
+          "E. Keadilan sosial bagi seluruh rakyat di kepulauan"
         ],
-        "answer": "D",
+        "answer": "C",
         "explanation": "Pada **Piagam Jakarta** dan **Pembukaan UUD 1945**, sila ketiga ditetapkan berbunyi **Persatuan Indonesia**."
       },
       {
         "pattern": "IV",
         "question": "Dalam rumusan 1 Juni 1945, Ir. Soekarno menempatkan Kesejahteraan Sosial pada urutan keempat, sedangkan pada Pembukaan UUD 1945 urutan keempat diisi oleh sila ....",
         "options": [
-          "A. Persatuan Indonesia yang berlandaskan musyawarah mufakat",
-          "B. Kemanusiaan yang adil dan beradab bagi warga negara",
-          "C. Keadilan sosial bagi seluruh rakyat di Indonesia",
-          "D. Ketuhanan Yang Maha Esa sebagai sumber nilai moral",
-          "E. Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+          "A. Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "B. Ketuhanan Yang Maha Esa sebagai sumber nilai moral",
+          "C. Persatuan Indonesia yang berlandaskan musyawarah mufakat",
+          "D. Keadilan sosial bagi seluruh rakyat di Indonesia",
+          "E. Kemanusiaan yang adil dan beradab bagi warga negara"
         ],
-        "answer": "E",
+        "answer": "A",
         "explanation": "Pada **Pembukaan UUD 1945**, sila keempat berbunyi **Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan**."
       },
       {
         "pattern": "V",
         "question": "Pada pidato 1 Juni 1945 sila kelima berbunyi Ketuhanan yang Berkebudayaan, lalu dalam Piagam Jakarta dan Pembukaan UUD 1945 sila kelima dirumuskan menjadi ....",
         "options": [
-          "A. Keadilan sosial bagi seluruh rakyat Indonesia",
+          "A. Kemanusiaan yang adil dan beradab tanpa penjajahan",
           "B. Kesejahteraan sosial bagi seluruh penduduk nusantara",
-          "C. Persatuan Indonesia atas dasar gotong royong bersama",
-          "D. Kemanusiaan yang adil dan beradab tanpa penjajahan",
-          "E. Ketuhanan Yang Maha Esa menurut kepercayaan masing-masing"
+          "C. Keadilan sosial bagi seluruh rakyat Indonesia",
+          "D. Ketuhanan Yang Maha Esa menurut kepercayaan masing-masing",
+          "E. Persatuan Indonesia atas dasar gotong royong bersama"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Sila kelima sejak **Piagam Jakarta** hingga **Pembukaan UUD 1945** berbunyi **Keadilan sosial bagi seluruh rakyat Indonesia**."
       }
     ],
@@ -1131,23 +1131,23 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Sebagai ideologi terbuka, Pancasila mampu menyesuaikan aturan pelaksanaannya dengan perkembangan zaman tanpa mengubah nilai dasarnya. Menurut Dr. Alfian, kemampuan ini disebut dimensi ....",
         "options": [
-          "A. realitas karena nilai Pancasila berasal dari budaya nyata bangsa",
-          "B. fleksibilitas karena mampu menerima pemikiran baru yang relevan",
-          "C. idealitas karena memberi harapan masa depan yang lebih maju",
+          "A. fleksibilitas karena mampu menerima pemikiran baru yang relevan",
+          "B. realitas karena nilai Pancasila berasal dari budaya nyata bangsa",
+          "C. instrumental karena langsung berbentuk pasal undang-undang teknis",
           "D. dogmatis karena melarang segala bentuk perubahan peraturan baru",
-          "E. instrumental karena langsung berbentuk pasal undang-undang teknis"
+          "E. idealitas karena memberi harapan masa depan yang lebih maju"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "**Dimensi fleksibilitas** adalah keluwesan ideologi terbuka untuk mengembangkan pemikiran baru yang sesuai zaman tanpa mengubah hakikat nilai dasarnya."
       },
       {
         "question": "Dalam kehidupan sehari-hari, seorang warga menggunakan nilai Pancasila sebagai pegangan sikap untuk membedakan perilaku yang baik dan buruk. Fungsi Pancasila tersebut adalah sebagai ....",
         "options": [
-          "A. sumber dari segala sumber hukum tertulis negara",
-          "B. perjanjian luhur saat sidang badan penyelidik kemerdekaan",
+          "A. peraturan teknis pelaksanaan pemilihan umum di daerah",
+          "B. sumber dari segala sumber hukum tertulis negara",
           "C. pandangan hidup bangsa dalam bersikap dan bermasyarakat",
-          "D. alat kekuasaan pemerintah untuk membatasi kebebasan warga",
-          "E. peraturan teknis pelaksanaan pemilihan umum di daerah"
+          "D. perjanjian luhur saat sidang badan penyelidik kemerdekaan",
+          "E. alat kekuasaan pemerintah untuk membatasi kebebasan warga"
         ],
         "answer": "C",
         "explanation": "Sebagai **pandangan hidup bangsa** (*Weltanschauung*), Pancasila menjadi pedoman sikap dan pegangan warga dalam menjalani kehidupan sehari-hari."
@@ -1158,26 +1158,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Sila 1: Ketuhanan Yang Maha Esa (7 Butir)",
         "question": "Seorang pimpinan kantor selalu memberi kesempatan kepada pegawainya untuk beribadah tepat waktu sesuai agama masing-masing dan tidak pernah memaksakan keyakinannya kepada bawahan. Sikap ini sesuai dengan pengamalan Pancasila ....",
         "options": [
-          "A. Sila kedua karena menghormati persamaan derajat antarpegawai",
-          "B. Sila ketiga karena menjaga kerukunan tim di lingkungan kerja",
-          "C. Sila keempat karena tidak memaksakan pendapat pribadi saat rapat",
-          "D. Sila pertama karena menghormati kebebasan beribadah dan tidak memaksa agama",
-          "E. Sila kelima karena menyeimbangkan hak dan kewajiban seluruh pegawai"
+          "A. Sila keempat karena tidak memaksakan pendapat pribadi saat rapat",
+          "B. Sila pertama karena menghormati kebebasan beribadah dan tidak memaksa agama",
+          "C. Sila kedua karena menghormati persamaan derajat antarpegawai",
+          "D. Sila kelima karena menyeimbangkan hak dan kewajiban seluruh pegawai",
+          "E. Sila ketiga karena menjaga kerukunan tim di lingkungan kerja"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "Menghormati kebebasan menjalankan ibadah dan **tidak memaksakan agama** kepada orang lain merupakan butir pengamalan **Sila ke-1**."
       },
       {
         "pattern": "Sila 2: Kemanusiaan yang Adil dan Beradab (10 Butir)",
         "question": "Ketika melihat seorang saksi di persidangan ditekan agar memberikan keterangan palsu, seorang pegawai berani tampil membela kebenaran sesuai fakta yang diketahuinya. Perilaku ini mengamalkan Pancasila ....",
         "options": [
-          "A. Sila pertama karena takut terhadap dosa di hadapan Tuhan",
-          "B. Sila ketiga karena menjaga nama baik instansi di depan umum",
-          "C. Sila keempat karena menaati keputusan bersama lembaga hukum",
-          "D. Sila kelima karena bekerja keras menyelesaikan tugas penyidikan",
-          "E. Sila kedua karena berani membela kebenaran dan keadilan"
+          "A. Sila ketiga karena menjaga nama baik instansi di depan umum",
+          "B. Sila pertama karena takut terhadap dosa di hadapan Tuhan",
+          "C. Sila kedua karena berani membela kebenaran dan keadilan",
+          "D. Sila keempat karena menaati keputusan bersama lembaga hukum",
+          "E. Sila kelima karena bekerja keras menyelesaikan tugas penyidikan"
         ],
-        "answer": "E",
+        "answer": "C",
         "explanation": "**Berani membela kebenaran dan keadilan** tercantum secara tegas dalam 10 butir pengamalan **Sila ke-2**."
       },
       {
@@ -1185,10 +1185,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Seorang pegawai lebih memilih membeli sepatu dan pakaian buatan pengrajin lokal Indonesia dibandingkan produk impor demi mendukung kemajuan ekonomi bangsa. Sikap tersebut mencerminkan pengamalan ....",
         "options": [
           "A. Sila ketiga melalui rasa cinta dan bangga bertanah air Indonesia",
-          "B. Sila kelima melalui pola hidup sederhana tanpa pemborosan harta",
-          "C. Sila kedua melalui kepedulian terhadap nasib pekerja pabrik lokal",
-          "D. Sila keempat melalui dukungan terhadap kebijakan perdagangan nasional",
-          "E. Sila pertama melalui rasa syukur atas kekayaan alam dalam negeri"
+          "B. Sila pertama melalui rasa syukur atas kekayaan alam dalam negeri",
+          "C. Sila kelima melalui pola hidup sederhana tanpa pemborosan harta",
+          "D. Sila kedua melalui kepedulian terhadap nasib pekerja pabrik lokal",
+          "E. Sila keempat melalui dukungan terhadap kebijakan perdagangan nasional"
         ],
         "answer": "A",
         "explanation": "Mengembangkan **rasa cinta tanah air** dan kebanggaan berkebangsaan Indonesia (seperti memakai produk dalam negeri) adalah butir **Sila ke-3**."
@@ -1197,26 +1197,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Sila 4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan (10 Butir)",
         "question": "Dalam rapat penyusunan jadwal piket kantor, seorang pegawai tidak memaksakan jadwal keinginannya dan menerima hasil kesepakatan bersama dengan penuh tanggung jawab. Sikap ini mengamalkan Pancasila ....",
         "options": [
-          "A. Sila kelima karena menghormati hak istirahat rekan kerja lainnya",
-          "B. Sila keempat karena mengutamakan musyawarah dan menerima hasilnya",
-          "C. Sila ketiga karena menempatkan kepentingan tim di atas pribadi",
-          "D. Sila kedua karena bertenggang rasa terhadap kesibukan anggota lain",
-          "E. Sila pertama karena menjaga kerukunan antarpegawai di kantor"
+          "A. Sila ketiga karena menempatkan kepentingan tim di atas pribadi",
+          "B. Sila pertama karena menjaga kerukunan antarpegawai di kantor",
+          "C. Sila keempat karena mengutamakan musyawarah dan menerima hasilnya",
+          "D. Sila kelima karena menghormati hak istirahat rekan kerja lainnya",
+          "E. Sila kedua karena bertenggang rasa terhadap kesibukan anggota lain"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Tidak memaksakan kehendak serta **menerima dan melaksanakan hasil keputusan musyawarah** dengan iktikad baik adalah butir **Sila ke-4**."
       },
       {
         "pattern": "Sila 5: Keadilan Sosial bagi Seluruh Rakyat Indonesia (11 Butir)",
         "question": "Sebuah yayasan memberikan pelatihan menjahit serta bantuan mesin jahit kepada warga kurang mampu agar mereka bisa bekerja dan mencukupi kebutuhan hidupnya sendiri. Kegiatan ini mengamalkan Pancasila ....",
         "options": [
-          "A. Sila kedua karena memberikan santunan langsung kepada korban bencana",
+          "A. Sila kelima karena memberi pertolongan agar orang lain dapat berdiri sendiri",
           "B. Sila ketiga karena mempererat persaudaraan warga di lingkungan desa",
-          "C. Sila kelima karena memberi pertolongan agar orang lain dapat berdiri sendiri",
+          "C. Sila pertama karena menjalankan perintah agama untuk berbuat baik",
           "D. Sila keempat karena melibatkan warga dalam pengambilan keputusan desa",
-          "E. Sila pertama karena menjalankan perintah agama untuk berbuat baik"
+          "E. Sila kedua karena memberikan santunan langsung kepada korban bencana"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "Memberi pertolongan kepada orang lain **agar dapat berdiri sendiri** (pemberdayaan) merupakan ciri khas butir **Sila ke-5**."
       }
     ],
@@ -1225,78 +1225,78 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Arsitektur Utuh Garuda Pancasila",
         "question": "Garis hitam tebal yang melintang tepat di bagian tengah perisai lambang negara Garuda Pancasila memiliki makna filosofis berupa ....",
         "options": [
-          "A. batas wilayah laut teritorial dengan negara tetangga",
-          "B. ketegasan hukum yang memisahkan hak dan kewajiban",
-          "C. perlawanan bangsa Indonesia terhadap penjajahan asing",
-          "D. garis khatulistiwa yang melintasi wilayah Indonesia",
-          "E. persatuan lima pulau besar dari barat sampai timur"
+          "A. perlawanan bangsa Indonesia terhadap penjajahan asing",
+          "B. garis khatulistiwa yang melintasi wilayah Indonesia",
+          "C. batas wilayah laut teritorial dengan negara tetangga",
+          "D. persatuan lima pulau besar dari barat sampai timur",
+          "E. ketegasan hukum yang memisahkan hak dan kewajiban"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "Garis hitam tebal yang melintang di tengah perisai melambangkan **garis khatulistiwa** yang melintasi wilayah Indonesia."
       },
       {
         "pattern": "Sila 1: Ketuhanan Yang Maha Esa",
         "question": "Pada perisai Garuda Pancasila, lambang bintang bersudut lima berwarna kuning emas diletakkan di atas latar belakang berwarna hitam yang melambangkan ....",
         "options": [
-          "A. kekuatan pertahanan rakyat dalam menghadapi ancaman luar",
-          "B. kesuburan tanah pertanian di seluruh kepulauan nusantara",
-          "C. keberanian bangsa Indonesia dalam merebut kemerdekaan",
+          "A. warna alam yang abadi dan berkah dari Tuhan Yang Maha Esa",
+          "B. keberanian bangsa Indonesia dalam merebut kemerdekaan",
+          "C. kesuburan tanah pertanian di seluruh kepulauan nusantara",
           "D. kesucian niat para pendiri bangsa saat merumuskan hukum",
-          "E. warna alam yang abadi dan berkah dari Tuhan Yang Maha Esa"
+          "E. kekuatan pertahanan rakyat dalam menghadapi ancaman luar"
         ],
-        "answer": "E",
+        "answer": "A",
         "explanation": "Latar **warna hitam** di belakang bintang tunggal melambangkan **warna alam yang abadi** dan berkah dari Tuhan Yang Maha Esa."
       },
       {
         "pattern": "Sila 2: Kemanusiaan yang Adil dan Beradab",
         "question": "Rantai emas pada perisai Garuda Pancasila tersusun dari mata rantai berbentuk persegi dan bulatan yang saling berkait, yang melambangkan ....",
         "options": [
-          "A. hubungan timbal balik antara laki-laki dan perempuan yang setara",
-          "B. kerja sama antara pemerintah pusat dan pemerintah daerah",
-          "C. persatuan antara pulau besar dan pulau kecil di Indonesia",
+          "A. kerja sama antara pemerintah pusat dan pemerintah daerah",
+          "B. persatuan antara pulau besar dan pulau kecil di Indonesia",
+          "C. hubungan timbal balik antara laki-laki dan perempuan yang setara",
           "D. keseimbangan antara pertumbuhan ekonomi dan kelestarian alam",
           "E. keterikatan antara aturan undang-undang dan adat istiadat"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Mata rantai **persegi** melambangkan **laki-laki** dan **bulatan** melambangkan **perempuan** yang saling terhubung dan setara."
       },
       {
         "pattern": "Sila 3: Persatuan Indonesia",
         "question": "Pohon beringin pada perisai sila ketiga memiliki akar gantung (sulur) yang menjuntai dari ranting-rantingnya, yang melambangkan ....",
         "options": [
-          "A. kekayaan hasil hutan yang menopang perekonomian negara",
-          "B. keberagaman suku, budaya, dan agama yang menyatu dalam NKRI",
+          "A. keberagaman suku, budaya, dan agama yang menyatu dalam NKRI",
+          "B. banyaknya peraturan daerah yang tunduk pada hukum pusat",
           "C. kekuatan pasukan pertahanan yang menjaga wilayah perbatasan",
-          "D. banyaknya peraturan daerah yang tunduk pada hukum pusat",
+          "D. kekayaan hasil hutan yang menopang perekonomian negara",
           "E. pertumbuhan penduduk muda yang menjadi modal pembangunan"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Sulur atau akar gantung pada **pohon beringin** melambangkan **keberagaman suku, agama, dan budaya** yang tetap menyatu dalam NKRI."
       },
       {
         "pattern": "Sila 4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
         "question": "Sila keempat Pancasila dilambangkan dengan kepala banteng pada bagian kiri atas perisai karena banteng memiliki sifat sosial yaitu ....",
         "options": [
-          "A. mampu bertahan hidup di wilayah pegunungan yang terpencil",
-          "B. memiliki tenaga besar untuk mengolah lahan pertanian warga",
-          "C. gemar berkumpul dan bergerak bersama dalam mengambil keputusan",
-          "D. selalu berpindah tempat mengikuti perubahan musim sepanjang tahun",
-          "E. berani menghadapi bahaya sendirian tanpa bantuan kelompoknya"
+          "A. memiliki tenaga besar untuk mengolah lahan pertanian warga",
+          "B. gemar berkumpul dan bergerak bersama dalam mengambil keputusan",
+          "C. mampu bertahan hidup di wilayah pegunungan yang terpencil",
+          "D. berani menghadapi bahaya sendirian tanpa bantuan kelompoknya",
+          "E. selalu berpindah tempat mengikuti perubahan musim sepanjang tahun"
         ],
-        "answer": "C",
+        "answer": "B",
         "explanation": "**Banteng** adalah hewan sosial yang **suka berkumpul**, melambangkan rakyat Indonesia yang bermusyawarah untuk mencapai mufakat."
       },
       {
         "pattern": "Sila 5: Keadilan Sosial bagi Seluruh Rakyat Indonesia",
         "question": "Lambang padi dan kapas pada perisai sila kelima Pancasila mencerminkan tujuan keadilan sosial bagi seluruh rakyat Indonesia dalam bentuk ....",
         "options": [
-          "A. kebebasan berpendapat dan berserikat di ruang publik",
-          "B. penguasaan teknologi industri dan pertahanan modern",
+          "A. terpenuhinya kebutuhan dasar pangan dan sandang secara merata",
+          "B. kerukunan antarumat beragama dalam menjalankan ibadah",
           "C. kesetaraan hak pilih dalam pemilihan umum nasional",
-          "D. terpenuhinya kebutuhan dasar pangan dan sandang secara merata",
-          "E. kerukunan antarumat beragama dalam menjalankan ibadah"
+          "D. kebebasan berpendapat dan berserikat di ruang publik",
+          "E. penguasaan teknologi industri dan pertahanan modern"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "**Padi** melambangkan **pangan** dan **kapas** melambangkan **sandang**, sebagai simbol terpenuhinya kebutuhan dasar seluruh rakyat secara merata."
       }
     ]
@@ -1318,13 +1318,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Rangkaian perubahan atau amandemen UUD 1945 oleh MPR pada era Reformasi dilaksanakan sebanyak empat kali berturut-turut pada rentang tahun ....",
         "options": [
-          "A. 1998 sampai dengan 2001 dalam sidang istimewa",
+          "A. 1997 sampai dengan 2000 pasca krisis ekonomi nasional",
           "B. 2000 sampai dengan 2003 dalam sidang tahunan",
-          "C. 1999 sampai dengan 2002 dalam empat tahap sidang",
-          "D. 1999 sampai dengan 2004 menjelang pemilu langsung",
-          "E. 1997 sampai dengan 2000 pasca krisis ekonomi nasional"
+          "C. 1998 sampai dengan 2001 dalam sidang istimewa",
+          "D. 1999 sampai dengan 2002 dalam empat tahap sidang",
+          "E. 1999 sampai dengan 2004 menjelang pemilu langsung"
         ],
-        "answer": "C",
+        "answer": "D",
         "explanation": "Amandemen UUD 1945 berlangsung empat kali pada tahun **1999 (I), 2000 (II), 2001 (III), dan 2002 (IV)**."
       }
     ],
@@ -1333,48 +1333,48 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Lembaga Tertinggi Negara",
         "question": "Perubahan kedudukan Majelis Permusyawaratan Rakyat (MPR) setelah amandemen UUD 1945 adalah ....",
         "options": [
-          "A. menjadi satu-satunya lembaga tertinggi pemegang kedaulatan penuh",
-          "B. berwenang memberhentikan menteri negara tanpa persetujuan presiden",
-          "C. bertugas menyusun rancangan anggaran pendapatan negara setiap tahun",
-          "D. berkedudukan setara dengan lembaga negara lain tanpa lembaga tertinggi",
-          "E. memiliki hak membatalkan putusan mahkamah konstitusi dan mahkamah agung"
+          "A. berkedudukan setara dengan lembaga negara lain tanpa lembaga tertinggi",
+          "B. memiliki hak membatalkan putusan mahkamah konstitusi dan mahkamah agung",
+          "C. menjadi satu-satunya lembaga tertinggi pemegang kedaulatan penuh",
+          "D. bertugas menyusun rancangan anggaran pendapatan negara setiap tahun",
+          "E. berwenang memberhentikan menteri negara tanpa persetujuan presiden"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "Pasca-amandemen, **tidak ada lagi lembaga tertinggi negara**; MPR berkedudukan setara (*horizontal checks and balances*) dengan lembaga negara lainnya."
       },
       {
         "pattern": "Pemilihan Presiden & Wapres",
         "question": "Perbedaan tata cara pengisian jabatan Presiden dan Wakil Presiden sebelum dan sesudah amandemen UUD 1945 adalah ....",
         "options": [
-          "A. sebelum amandemen dipilih DPR, sesudah amandemen dipilih MPR",
-          "B. sebelum amandemen dipilih rakyat, sesudah amandemen dipilih daerah",
+          "A. sebelum amandemen dipilih rakyat, sesudah amandemen dipilih daerah",
+          "B. sebelum amandemen dipilih DPR, sesudah amandemen dipilih MPR",
           "C. sebelum amandemen dibatasi dua periode, sesudah amandemen tidak dibatasi",
-          "D. sebelum amandemen dipilih secara terpisah, sesudah amandemen oleh mahkamah",
-          "E. sebelum amandemen dipilih MPR tanpa batas periode, sesudah amandemen dipilih rakyat"
+          "D. sebelum amandemen dipilih MPR tanpa batas periode, sesudah amandemen dipilih rakyat",
+          "E. sebelum amandemen dipilih secara terpisah, sesudah amandemen oleh mahkamah"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "Sebelum amandemen Presiden dipilih **MPR** tanpa batas periode tegas, sedangkan sesudah amandemen **dipilih langsung oleh rakyat** maksimal 2 periode."
       },
       {
         "pattern": "Kekuasaan Membentuk UU",
         "question": "Sebelum amandemen UUD 1945, kekuasaan membentuk undang-undang berada di tangan Presiden, namun setelah amandemen kekuasaan tersebut dialihkan kepada ....",
         "options": [
-          "A. Dewan Perwakilan Rakyat dengan persetujuan bersama Presiden",
+          "A. Badan Pemeriksa Keuangan bersama kementerian hukum dan perundang-undangan",
           "B. Majelis Permusyawaratan Rakyat melalui ketetapan sidang tahunan",
-          "C. Dewan Perwakilan Daerah khusus untuk seluruh undang-undang nasional",
+          "C. Dewan Perwakilan Rakyat dengan persetujuan bersama Presiden",
           "D. Mahkamah Konstitusi setelah melalui proses pengujian rancangan aturan",
-          "E. Badan Pemeriksa Keuangan bersama kementerian hukum dan perundang-undangan"
+          "E. Dewan Perwakilan Daerah khusus untuk seluruh undang-undang nasional"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Berdasarkan **Pasal 20 ayat (1) dan (2)** pasca-amandemen, **DPR** memegang kekuasaan membentuk UU yang dibahas bersama Presiden untuk mendapat persetujuan bersama."
       },
       {
         "pattern": "Kekuasaan Kehakiman",
         "question": "Setelah amandemen UUD 1945, pelaku kekuasaan kehakiman di Indonesia dijalankan oleh Mahkamah Agung dan badan peradilan di bawahnya bersama dengan ....",
         "options": [
-          "A. Komisi Yudisial sebagai pemutus perkara pidana tingkat banding",
+          "A. Kejaksaan Agung sebagai lembaga pengawas hakim di seluruh daerah",
           "B. Mahkamah Konstitusi yang berwenang menguji undang-undang terhadap UUD",
-          "C. Kejaksaan Agung sebagai lembaga pengawas hakim di seluruh daerah",
+          "C. Komisi Yudisial sebagai pemutus perkara pidana tingkat banding",
           "D. Dewan Pertimbangan Agung yang memberi nasihat hukum kepada presiden",
           "E. Kementerian Hukum sebagai pemutus sengketa hasil pemilihan umum"
         ],
@@ -1385,26 +1385,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Lembaga Penasihat Negara",
         "question": "Perubahan struktur lembaga penasihat negara pada Amandemen Keempat UUD 1945 (Pasal 16) dilakukan dengan cara ....",
         "options": [
-          "A. menggabungkan Dewan Pertimbangan Agung ke dalam struktur pimpinan MPR",
+          "A. menghapus Dewan Pertimbangan Agung dan menggantinya dengan dewan di bawah Presiden",
           "B. mengubah Dewan Pertimbangan Agung menjadi lembaga pengawas keuangan negara",
-          "C. menghapus Dewan Pertimbangan Agung dan menggantinya dengan dewan di bawah Presiden",
-          "D. menyerahkan fungsi nasihat pemerintahan kepada Dewan Perwakilan Daerah",
-          "E. memperluas wewenang Dewan Pertimbangan Agung untuk menguji peraturan pemerintah"
+          "C. menyerahkan fungsi nasihat pemerintahan kepada Dewan Perwakilan Daerah",
+          "D. memperluas wewenang Dewan Pertimbangan Agung untuk menguji peraturan pemerintah",
+          "E. menggabungkan Dewan Pertimbangan Agung ke dalam struktur pimpinan MPR"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "Amandemen IV menghapus **DPA** sebagai lembaga tinggi mandiri dan mengubah **Pasal 16** sehingga Presiden membentuk dewan pertimbangan (Wantimpres) di bawah Presiden."
       },
       {
         "pattern": "Sistematika Naskah UUD",
         "question": "Perubahan sistematika naskah resmi UUD 1945 setelah Amandemen Keempat dibandingkan naskah aslinya adalah ....",
         "options": [
-          "A. penambahan bagian Penjelasan Resmi agar pasal lebih mudah ditafsirkan",
-          "B. penghapusan Aturan Peralihan dan Aturan Tambahan dari naskah konstitusi",
-          "C. pengurangan jumlah pasal dari tujuh puluh tiga menjadi tiga puluh tujuh",
-          "D. peniadaan bagian Penjelasan sehingga naskah hanya terdiri atas Pembukaan dan Pasal-pasal",
-          "E. penggabungan naskah Pembukaan ke dalam bagian pertama batang tubuh"
+          "A. pengurangan jumlah pasal dari tujuh puluh tiga menjadi tiga puluh tujuh",
+          "B. peniadaan bagian Penjelasan sehingga naskah hanya terdiri atas Pembukaan dan Pasal-pasal",
+          "C. penghapusan Aturan Peralihan dan Aturan Tambahan dari naskah konstitusi",
+          "D. penggabungan naskah Pembukaan ke dalam bagian pertama batang tubuh",
+          "E. penambahan bagian Penjelasan Resmi agar pasal lebih mudah ditafsirkan"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "Pasca-Amandemen IV, bagian **Penjelasan resmi ditiadakan**, sehingga naskah UUD 1945 hanya terdiri atas **Pembukaan** dan **Pasal-pasal** (21 bab, 73 pasal, 170 ayat)."
       }
     ],
@@ -1412,25 +1412,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Alasan utama mengapa MPR sepakat tidak boleh mengubah Pembukaan UUD 1945 meskipun memiliki wewenang mengubah pasal-pasal UUD adalah karena ....",
         "options": [
-          "A. kalimat di dalam pembukaan sudah disesuaikan dengan peraturan daerah",
-          "B. pembukaan hanya berisi sejarah perjuangan tanpa kekuatan hukum mengikat",
+          "A. mengubah pembukaan berarti membubarkan negara kesatuan yang diproklamasikan",
+          "B. jumlah kata dalam pembukaan tidak boleh dikurangi oleh lembaga mana pun",
           "C. perubahan pembukaan memerlukan persetujuan dari negara anggota PBB",
-          "D. jumlah kata dalam pembukaan tidak boleh dikurangi oleh lembaga mana pun",
-          "E. mengubah pembukaan berarti membubarkan negara kesatuan yang diproklamasikan"
+          "D. pembukaan hanya berisi sejarah perjuangan tanpa kekuatan hukum mengikat",
+          "E. kalimat di dalam pembukaan sudah disesuaikan dengan peraturan daerah"
         ],
-        "answer": "E",
+        "answer": "A",
         "explanation": "**Pembukaan UUD 1945** adalah *Staatsfundamentalnorm* yang memuat dasar berdirinya NKRI, sehingga mengubahnya sama dengan membubarkan negara."
       },
       {
         "question": "Dalam Pembukaan UUD 1945, Pokok Pikiran Kedua menyatakan bahwa negara hendak mewujudkan keadilan sosial bagi seluruh rakyat Indonesia, yang merupakan penjabaran dari Pancasila ....",
         "options": [
-          "A. Sila kelima tentang keadilan sosial bagi seluruh rakyat",
-          "B. Sila ketiga tentang persatuan seluruh bangsa Indonesia",
-          "C. Sila keempat tentang kerakyatan yang dipimpin hikmat kebijaksanaan",
-          "D. Sila pertama tentang ketuhanan yang maha esa",
-          "E. Sila kedua tentang kemanusiaan yang adil dan beradab"
+          "A. Sila pertama tentang ketuhanan yang maha esa",
+          "B. Sila kedua tentang kemanusiaan yang adil dan beradab",
+          "C. Sila ketiga tentang persatuan seluruh bangsa Indonesia",
+          "D. Sila keempat tentang kerakyatan yang dipimpin hikmat kebijaksanaan",
+          "E. Sila kelima tentang keadilan sosial bagi seluruh rakyat"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "**Pokok Pikiran II** (keadilan sosial) merupakan pancaran langsung dari **Sila ke-5** Pancasila."
       }
     ],
@@ -1439,78 +1439,78 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "MPR (Majelis Permusyawaratan Rakyat)",
         "question": "Setelah amandemen UUD 1945, wewenang yang tidak lagi dimiliki oleh Majelis Permusyawaratan Rakyat (MPR) adalah ....",
         "options": [
-          "A. mengubah dan menetapkan pasal-pasal Undang-Undang Dasar",
-          "B. menetapkan Garis-Garis Besar Haluan Negara dan memilih Presiden",
+          "A. menetapkan Garis-Garis Besar Haluan Negara dan memilih Presiden",
+          "B. memilih pengganti jika Presiden dan Wakil Presiden mangkat bersamaan",
           "C. melantik pasangan Presiden dan Wakil Presiden hasil pemilu",
           "D. memberhentikan Presiden dalam masa jabatannya menurut UUD",
-          "E. memilih pengganti jika Presiden dan Wakil Presiden mangkat bersamaan"
+          "E. mengubah dan menetapkan pasal-pasal Undang-Undang Dasar"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Pasca-amandemen, **MPR tidak lagi menetapkan GBHN** dan tidak lagi memilih Presiden dalam kondisi normal karena Presiden dipilih langsung oleh rakyat."
       },
       {
         "pattern": "Presiden & Wakil Presiden",
         "question": "Dalam menjalankan kewenangan mengangkat duta dan menerima penempatan duta negara lain menurut Pasal 13 UUD 1945, Presiden wajib memperhatikan pertimbangan dari ....",
         "options": [
-          "A. Mahkamah Agung sebagai lembaga tertinggi peradilan",
-          "B. Majelis Permusyawaratan Rakyat dalam sidang tahunan",
-          "C. Dewan Perwakilan Rakyat sebagai lembaga perwakilan",
-          "D. Dewan Perwakilan Daerah dari seluruh provinsi",
-          "E. Mahkamah Konstitusi sebelum surat tugas diterbitkan"
+          "A. Dewan Perwakilan Daerah dari seluruh provinsi",
+          "B. Dewan Perwakilan Rakyat sebagai lembaga perwakilan",
+          "C. Mahkamah Agung sebagai lembaga tertinggi peradilan",
+          "D. Mahkamah Konstitusi sebelum surat tugas diterbitkan",
+          "E. Majelis Permusyawaratan Rakyat dalam sidang tahunan"
         ],
-        "answer": "C",
+        "answer": "B",
         "explanation": "Berdasarkan **Pasal 13 UUD 1945**, Presiden mengangkat duta dan menerima penempatan duta negara lain dengan **memperhatikan pertimbangan DPR**."
       },
       {
         "pattern": "DPR (Dewan Perwakilan Rakyat)",
         "question": "Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu undang-undang atau kebijakan pemerintah yang diduga bertentangan dengan peraturan disebut ....",
         "options": [
-          "A. hak interpelasi untuk meminta keterangan kebijakan pemerintah",
+          "A. hak angket untuk menyelidiki dugaan pelanggaran kebijakan",
           "B. hak imunitas untuk kebal dari tuntutan hukum saat rapat",
-          "C. hak anggaran untuk menyusun rincian belanja kementerian",
-          "D. hak angket untuk menyelidiki dugaan pelanggaran kebijakan",
-          "E. hak inisiatif untuk mengajukan rancangan undang-undang baru"
+          "C. hak inisiatif untuk mengajukan rancangan undang-undang baru",
+          "D. hak anggaran untuk menyusun rincian belanja kementerian",
+          "E. hak interpelasi untuk meminta keterangan kebijakan pemerintah"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "**Hak angket** adalah hak DPR untuk melakukan **penyelidikan** terhadap pelaksanaan UU/kebijakan pemerintah yang diduga bertentangan dengan peraturan perundang-undangan."
       },
       {
         "pattern": "DPD (Dewan Perwakilan Daerah)",
         "question": "Batas kewenangan Dewan Perwakilan Daerah (DPD) dalam proses pembentukan undang-undang terkait otonomi daerah menurut Pasal 22D UUD 1945 adalah ....",
         "options": [
-          "A. berhak mengesahkan undang-undang secara sepihak tanpa presiden",
-          "B. memiliki hak veto untuk membatalkan undang-undang yang disetujui DPR",
-          "C. berwenang menetapkan peraturan pemerintah pengganti undang-undang",
-          "D. dapat membubarkan dewan perwakilan rakyat daerah di tingkat provinsi",
-          "E. dapat mengajukan dan ikut membahas RUU tetapi tidak memberi persetujuan akhir"
+          "A. dapat membubarkan dewan perwakilan rakyat daerah di tingkat provinsi",
+          "B. berwenang menetapkan peraturan pemerintah pengganti undang-undang",
+          "C. dapat mengajukan dan ikut membahas RUU tetapi tidak memberi persetujuan akhir",
+          "D. memiliki hak veto untuk membatalkan undang-undang yang disetujui DPR",
+          "E. berhak mengesahkan undang-undang secara sepihak tanpa presiden"
         ],
-        "answer": "E",
+        "answer": "C",
         "explanation": "**DPD** berhak mengajukan dan ikut membahas RUU tertentu (otda, pusat-daerah, SDA), tetapi **tidak memiliki hak persetujuan akhir** pengesahan UU."
       },
       {
         "pattern": "BPK (Badan Pemeriksa Keuangan)",
         "question": "Keanggotaan Badan Pemeriksa Keuangan (BPK) menurut Pasal 23F UUD 1945 ditetapkan melalui mekanisme ....",
         "options": [
-          "A. dipilih oleh DPR dengan memperhatikan pertimbangan DPD lalu diresmikan Presiden",
-          "B. diangkat langsung oleh Presiden atas usulan dari Menteri Keuangan",
-          "C. dipilih langsung oleh rakyat bersamaan dengan pelaksanaan pemilu legislatif",
-          "D. diusulkan oleh Komisi Yudisial untuk disetujui oleh Mahkamah Agung",
-          "E. ditetapkan oleh MPR berdasarkan usulan seluruh gubernur di Indonesia"
+          "A. ditetapkan oleh MPR berdasarkan usulan seluruh gubernur di Indonesia",
+          "B. dipilih oleh DPR dengan memperhatikan pertimbangan DPD lalu diresmikan Presiden",
+          "C. diusulkan oleh Komisi Yudisial untuk disetujui oleh Mahkamah Agung",
+          "D. diangkat langsung oleh Presiden atas usulan dari Menteri Keuangan",
+          "E. dipilih langsung oleh rakyat bersamaan dengan pelaksanaan pemilu legislatif"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Menurut **Pasal 23F ayat (1)**, anggota BPK **dipilih oleh DPR dengan memperhatikan pertimbangan DPD** dan diresmikan oleh Presiden."
       },
       {
         "pattern": "MA (Mahkamah Agung)",
         "question": "Apabila sebuah Peraturan Pemerintah dinilai bertentangan dengan Undang-Undang yang ada di atasnya, lembaga yang berwenang menguji dan membatalkannya adalah ....",
         "options": [
-          "A. Mahkamah Konstitusi melalui putusan pengujian konstitusi",
-          "B. Mahkamah Agung melalui kewenangan uji materiil di bawah UU",
+          "A. Majelis Permusyawaratan Rakyat dalam sidang paripurna khusus",
+          "B. Dewan Perwakilan Rakyat melalui penggunaan hak menyatakan pendapat",
           "C. Komisi Yudisial melalui sidang kode etik perilaku hakim",
-          "D. Dewan Perwakilan Rakyat melalui penggunaan hak menyatakan pendapat",
-          "E. Majelis Permusyawaratan Rakyat dalam sidang paripurna khusus"
+          "D. Mahkamah Agung melalui kewenangan uji materiil di bawah UU",
+          "E. Mahkamah Konstitusi melalui putusan pengujian konstitusi"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "**Mahkamah Agung (MA)** berwenang menguji peraturan perundang-undangan **di bawah undang-undang terhadap undang-undang** (Pasal 24A ayat 1)."
       },
       {
@@ -1518,25 +1518,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Sembilan orang hakim konstitusi pada Mahkamah Konstitusi menurut Pasal 24C ayat (3) UUD 1945 diajukan secara berimbang oleh ....",
         "options": [
           "A. empat oleh Presiden, tiga oleh DPR, dan dua oleh Komisi Yudisial",
-          "B. tiga oleh MPR, tiga oleh DPR, dan tiga oleh Dewan Perwakilan Daerah",
-          "C. tiga oleh Mahkamah Agung, tiga oleh DPR, dan tiga oleh Presiden",
-          "D. lima oleh Mahkamah Agung, dua oleh Presiden, dan dua oleh BPK",
+          "B. tiga oleh Mahkamah Agung, tiga oleh DPR, dan tiga oleh Presiden",
+          "C. lima oleh Mahkamah Agung, dua oleh Presiden, dan dua oleh BPK",
+          "D. tiga oleh MPR, tiga oleh DPR, dan tiga oleh Dewan Perwakilan Daerah",
           "E. tiga oleh Komisi Yudisial, tiga oleh Mahkamah Agung, dan tiga oleh MPR"
         ],
-        "answer": "C",
+        "answer": "B",
         "explanation": "Sembilan hakim konstitusi diajukan masing-masing **3 orang oleh MA, 3 orang oleh DPR, dan 3 orang oleh Presiden**, lalu ditetapkan Presiden."
       },
       {
         "pattern": "KY (Komisi Yudisial)",
         "question": "Tugas utama Komisi Yudisial yang diatur dalam Pasal 24B ayat (1) UUD 1945 adalah ....",
         "options": [
-          "A. memutus permohonan kasasi dan peninjauan kembali perkara pidana",
-          "B. menguji kesesuaian undang-undang terhadap Undang-Undang Dasar",
-          "C. menyelesaikan sengketa hasil pemilihan kepala daerah secara final",
-          "D. mengusulkan pengangkatan hakim agung dan menjaga kehormatan hakim",
-          "E. memeriksa pengelolaan anggaran seluruh pengadilan negeri di daerah"
+          "A. mengusulkan pengangkatan hakim agung dan menjaga kehormatan hakim",
+          "B. memeriksa pengelolaan anggaran seluruh pengadilan negeri di daerah",
+          "C. memutus permohonan kasasi dan peninjauan kembali perkara pidana",
+          "D. menyelesaikan sengketa hasil pemilihan kepala daerah secara final",
+          "E. menguji kesesuaian undang-undang terhadap Undang-Undang Dasar"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "**Komisi Yudisial (KY)** berwenang **mengusulkan pengangkatan hakim agung** kepada DPR serta **menjaga dan menegakkan kehormatan, keluhuran martabat, dan perilaku hakim**."
       }
     ],
@@ -1545,9 +1545,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Non-Derogable Rights (Pasal 28I ayat 1)",
         "question": "Seseorang tidak boleh dituntut menggunakan undang-undang baru atas perbuatan yang dilakukan sebelum undang-undang tersebut disahkan. Prinsip HAM dalam Pasal 28I ayat (1) UUD 1945 ini disebut ....",
         "options": [
-          "A. asas praduga tak bersalah sebelum ada putusan pengadilan",
-          "B. asas persamaan kedudukan warga negara di hadapan hukum",
-          "C. asas keterbukaan informasi publik bagi seluruh masyarakat",
+          "A. asas keterbukaan informasi publik bagi seluruh masyarakat",
+          "B. asas praduga tak bersalah sebelum ada putusan pengadilan",
+          "C. asas persamaan kedudukan warga negara di hadapan hukum",
           "D. asas kebebasan berkumpul dan mengeluarkan pendapat lisan",
           "E. asas non-retroaktif atau larangan hukum berlaku surut"
         ],
@@ -1559,10 +1559,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Berdasarkan Pasal 28J ayat (2) UUD 1945, pembatasan terhadap pelaksanaan hak asasi manusia warga negara hanya sah apabila ditetapkan melalui ....",
         "options": [
           "A. undang-undang demi menghormati hak orang lain dan ketertiban umum",
-          "B. peraturan kepala daerah agar sesuai dengan kondisi wilayah setempat",
-          "C. instruksi menteri untuk mempercepat penertiban ruang publik kota",
-          "D. keputusan rapat pimpinan instansi pemerintah tanpa persetujuan dewan",
-          "E. surat edaran kepolisian yang berlaku sementara saat hari libur"
+          "B. surat edaran kepolisian yang berlaku sementara saat hari libur",
+          "C. peraturan kepala daerah agar sesuai dengan kondisi wilayah setempat",
+          "D. instruksi menteri untuk mempercepat penertiban ruang publik kota",
+          "E. keputusan rapat pimpinan instansi pemerintah tanpa persetujuan dewan"
         ],
         "answer": "A",
         "explanation": "**Pasal 28J ayat (2)** menegaskan bahwa pembatasan hak asasi manusia hanya dapat ditetapkan dengan **undang-undang**."
@@ -1573,49 +1573,49 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pasal 1 (Ayat 1–3)",
         "question": "Penegasan bahwa Negara Indonesia adalah negara hukum (*rechtstaat*) secara resmi dimasukkan ke dalam Pasal 1 ayat (3) UUD 1945 pada saat ....",
         "options": [
-          "A. Amandemen Pertama tahun 1999 bersama pembatasan masa jabatan presiden",
-          "B. Amandemen Ketiga tahun 2001 bersama perubahan aturan kedaulatan rakyat",
-          "C. Amandemen Kedua tahun 2000 bersama penambahan pasal hak asasi manusia",
-          "D. Amandemen Keempat tahun 2002 bersama penghapusan dewan pertimbangan",
-          "E. pengesahan naskah asli UUD 1945 oleh panitia persiapan kemerdekaan"
+          "A. pengesahan naskah asli UUD 1945 oleh panitia persiapan kemerdekaan",
+          "B. Amandemen Keempat tahun 2002 bersama penghapusan dewan pertimbangan",
+          "C. Amandemen Ketiga tahun 2001 bersama perubahan aturan kedaulatan rakyat",
+          "D. Amandemen Kedua tahun 2000 bersama penambahan pasal hak asasi manusia",
+          "E. Amandemen Pertama tahun 1999 bersama pembatasan masa jabatan presiden"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "**Pasal 1 ayat (3)** (*Negara Indonesia adalah negara hukum*) ditambahkan pada **Amandemen Ketiga UUD 1945 (2001)**."
       },
       {
         "pattern": "Pasal 2–3",
         "question": "Frekuensi minimal persidangan Majelis Permusyawaratan Rakyat (MPR) di ibu kota negara menurut Pasal 2 ayat (2) UUD 1945 adalah ....",
         "options": [
-          "A. sedikitnya satu kali setiap tahun bersama pembukaan masa sidang DPR",
-          "B. sedikitnya dua kali dalam lima tahun pada awal dan akhir jabatan presiden",
-          "C. sedikitnya satu kali dalam lima tahun di ibu kota negara",
-          "D. hanya dilaksanakan apabila ada usulan pemberhentian presiden dari DPR",
-          "E. setiap enam bulan sekali untuk mengevaluasi kinerja kementerian negara"
+          "A. sedikitnya dua kali dalam lima tahun pada awal dan akhir jabatan presiden",
+          "B. hanya dilaksanakan apabila ada usulan pemberhentian presiden dari DPR",
+          "C. sedikitnya satu kali setiap tahun bersama pembukaan masa sidang DPR",
+          "D. setiap enam bulan sekali untuk mengevaluasi kinerja kementerian negara",
+          "E. sedikitnya satu kali dalam lima tahun di ibu kota negara"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "**Pasal 2 ayat (2) UUD 1945** menyatakan MPR bersidang **sedikitnya sekali dalam lima tahun** di ibu kota negara."
       },
       {
         "pattern": "Pasal 4–5",
         "question": "Untuk menjalankan undang-undang sebagaimana mestinya, Presiden berwenang menetapkan peraturan pelaksana yang diatur dalam Pasal 5 ayat (2) UUD 1945 berupa ....",
         "options": [
-          "A. Peraturan Presiden yang berlaku khusus untuk lembaga kementerian",
-          "B. Ketetapan Majelis Permusyawaratan Rakyat tentang haluan negara",
-          "C. Peraturan Daerah Provinsi yang disusun bersama gubernur setempat",
-          "D. Peraturan Pemerintah yang dibentuk untuk melaksanakan undang-undang",
-          "E. Peraturan Pemerintah Pengganti Undang-Undang dalam keadaan damai"
+          "A. Peraturan Pemerintah Pengganti Undang-Undang dalam keadaan damai",
+          "B. Peraturan Pemerintah yang dibentuk untuk melaksanakan undang-undang",
+          "C. Peraturan Presiden yang berlaku khusus untuk lembaga kementerian",
+          "D. Peraturan Daerah Provinsi yang disusun bersama gubernur setempat",
+          "E. Ketetapan Majelis Permusyawaratan Rakyat tentang haluan negara"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "**Pasal 5 ayat (2) UUD 1945** menetapkan bahwa Presiden menetapkan **Peraturan Pemerintah (PP)** untuk menjalankan undang-undang sebagaimana mestinya."
       },
       {
         "pattern": "Pasal 6 & 6A",
         "question": "Syarat agar pasangan calon Presiden dan Wakil Presiden langsung dinyatakan menang pada putaran pertama menurut Pasal 6A ayat (3) UUD 1945 adalah memperoleh suara ....",
         "options": [
-          "A. lebih dari enam puluh persen suara nasional di seluruh pulau besar",
-          "B. minimal lima puluh persen suara di ibu kota dan separuh jumlah provinsi",
-          "C. terbanyak secara nasional tanpa syarat sebaran kemenangan di provinsi",
-          "D. minimal tiga puluh persen di setiap provinsi yang ada di Indonesia",
+          "A. minimal tiga puluh persen di setiap provinsi yang ada di Indonesia",
+          "B. terbanyak secara nasional tanpa syarat sebaran kemenangan di provinsi",
+          "C. minimal lima puluh persen suara di ibu kota dan separuh jumlah provinsi",
+          "D. lebih dari enam puluh persen suara nasional di seluruh pulau besar",
           "E. lebih dari lima puluh persen total suara dengan minimal dua puluh persen di lebih dari separuh provinsi"
         ],
         "answer": "E",
@@ -1625,13 +1625,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pasal 7 & 7A–7C",
         "question": "Batas waktu maksimal bagi Mahkamah Konstitusi untuk memeriksa, mengadili, dan memutus pendapat DPR terkait dugaan pelanggaran hukum Presiden menurut Pasal 7B ayat (4) adalah ....",
         "options": [
-          "A. sembilan puluh hari setelah permintaan DPR diterima oleh Mahkamah Konstitusi",
-          "B. tiga puluh hari sejak sidang paripurna DPR menyetujui usulan pemakzulan",
-          "C. enam puluh hari sejak berkas bukti pelanggaran diserahkan oleh kejaksaan",
-          "D. empat belas hari kerja tanpa melalui pemeriksaan saksi di persidangan",
-          "E. seratus dua puluh hari sejak dibentuknya panitia khusus hak angket"
+          "A. empat belas hari kerja tanpa melalui pemeriksaan saksi di persidangan",
+          "B. sembilan puluh hari setelah permintaan DPR diterima oleh Mahkamah Konstitusi",
+          "C. tiga puluh hari sejak sidang paripurna DPR menyetujui usulan pemakzulan",
+          "D. seratus dua puluh hari sejak dibentuknya panitia khusus hak angket",
+          "E. enam puluh hari sejak berkas bukti pelanggaran diserahkan oleh kejaksaan"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Menurut **Pasal 7B ayat (4)**, MK wajib memutus pendapat DPR paling lama **90 hari** setelah permintaan DPR diterima MK (lalu MPR bersidang maksimal 30 hari)."
       },
       {
@@ -1639,64 +1639,64 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Apabila Wakil Presiden mengalami kekosongan jabatan di tengah masa jabatan, Presiden mengusulkan dua calon Wakil Presiden untuk dipilih oleh MPR dalam waktu paling lambat ....",
         "options": [
           "A. tiga puluh hari sejak jabatan wakil presiden dinyatakan kosong",
-          "B. enam puluh hari setelah usulan dua nama calon diterima oleh MPR",
-          "C. sembilan puluh hari melalui penyelenggaraan pemilihan umum ulang",
+          "B. sembilan puluh hari melalui penyelenggaraan pemilihan umum ulang",
+          "C. enam puluh hari setelah usulan dua nama calon diterima oleh MPR",
           "D. empat belas hari berdasarkan keputusan rapat kabinet bersama DPR",
           "E. tujuh hari kerja setelah disetujui oleh ketua mahkamah konstitusi"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Menurut **Pasal 8 ayat (2) UUD 1945**, selambat-lambatnya dalam waktu **60 hari**, MPR menyelenggarakan sidang untuk memilih Wakil Presiden dari dua calon yang diusulkan Presiden."
       },
       {
         "pattern": "Pasal 10–12",
         "question": "Pasal-pasal dalam kelompok Pasal 10 sampai Pasal 12 UUD 1945 yang tetap dipertahankan keasliannya tanpa pernah diamandemen adalah ....",
         "options": [
-          "A. Pasal 11 tentang perjanjian internasional dan pernyataan perang",
-          "B. Pasal 10 dan Pasal 11 tentang kekuasaan tertinggi angkatan perang",
-          "C. Pasal 10 tentang panglima tertinggi TNI dan Pasal 12 tentang keadaan bahaya",
-          "D. Pasal 11 dan Pasal 12 tentang persetujuan dewan dalam keadaan darurat",
+          "A. Pasal 11 dan Pasal 12 tentang persetujuan dewan dalam keadaan darurat",
+          "B. Pasal 11 tentang perjanjian internasional dan pernyataan perang",
+          "C. Pasal 10 dan Pasal 11 tentang kekuasaan tertinggi angkatan perang",
+          "D. Pasal 10 tentang panglima tertinggi TNI dan Pasal 12 tentang keadaan bahaya",
           "E. seluruh pasal dari Pasal 10 sampai Pasal 12 tidak pernah diamandemen"
         ],
-        "answer": "C",
+        "answer": "D",
         "explanation": "**Pasal 10** dan **Pasal 12** tidak pernah diamandemen, sedangkan **Pasal 11** mengalami perubahan pada Amandemen III dan IV."
       },
       {
         "pattern": "Pasal 13–15",
         "question": "Pasangan hak prerogatif Presiden dalam Pasal 14 UUD 1945 yang pelaksanaannya wajib memperhatikan pertimbangan Mahkamah Agung adalah pemberian ....",
         "options": [
-          "A. amnesti dan abolisi kepada kelompok pelaku tindak pidana politik",
+          "A. grasi dan rehabilitasi setelah mendapat pertimbangan Mahkamah Agung",
           "B. grasi dan amnesti setelah terpidana menjalani separuh masa hukuman",
-          "C. abolisi dan rehabilitasi sebelum proses penyidikan perkara dimulai",
-          "D. grasi dan rehabilitasi setelah mendapat pertimbangan Mahkamah Agung",
-          "E. gelar dan tanda jasa kehormatan kepada tokoh pejuang kemerdekaan"
+          "C. gelar dan tanda jasa kehormatan kepada tokoh pejuang kemerdekaan",
+          "D. amnesti dan abolisi kepada kelompok pelaku tindak pidana politik",
+          "E. abolisi dan rehabilitasi sebelum proses penyidikan perkara dimulai"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "Ingat rumus **MA-GR** dan **DPR-AA**: Presiden memberi **grasi dan rehabilitasi** dengan pertimbangan **MA** (Pasal 14 ayat 1), serta **amnesti dan abolisi** dengan pertimbangan **DPR** (Pasal 14 ayat 2)."
       },
       {
         "pattern": "Pasal 16–17",
         "question": "Ketentuan mengenai pembentukan, pengubahan, dan pembubaran kementerian negara menurut Pasal 17 ayat (4) UUD 1945 diatur melalui ....",
         "options": [
-          "A. keputusan presiden yang ditetapkan pada awal pembentukan kabinet",
-          "B. peraturan pemerintah yang disusun oleh sekretariat kabinet",
-          "C. ketetapan majelis permusyawaratan rakyat setiap lima tahun sekali",
-          "D. peraturan menteri pendayagunaan aparatur negara dan reformasi birokrasi",
-          "E. undang-undang yang dibentuk bersama oleh DPR dan Presiden"
+          "A. peraturan pemerintah yang disusun oleh sekretariat kabinet",
+          "B. peraturan menteri pendayagunaan aparatur negara dan reformasi birokrasi",
+          "C. keputusan presiden yang ditetapkan pada awal pembentukan kabinet",
+          "D. undang-undang yang dibentuk bersama oleh DPR dan Presiden",
+          "E. ketetapan majelis permusyawaratan rakyat setiap lima tahun sekali"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "**Pasal 17 ayat (4) UUD 1945** menetapkan bahwa pembentukan, pengubahan, dan pembubaran kementerian negara diatur dalam **undang-undang** (UU No. 39 Tahun 2008)."
       },
       {
         "pattern": "Pasal 18, 18A, 18B",
         "question": "Pengakuan negara terhadap kesatuan-kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya menurut Pasal 18B ayat (2) UUD 1945 berlaku sepanjang ....",
         "options": [
-          "A. masih hidup dan sesuai dengan perkembangan masyarakat serta prinsip NKRI",
+          "A. tidak menggunakan anggaran pendapatan dan belanja daerah setiap tahun",
           "B. memiliki wilayah hutan lindung yang terpisah dari kabupaten setempat",
-          "C. disetujui oleh seluruh organisasi masyarakat di tingkat provinsi",
-          "D. tidak menggunakan anggaran pendapatan dan belanja daerah setiap tahun",
-          "E. telah didaftarkan secara resmi ke mahkamah internasional sebelum merdeka"
+          "C. masih hidup dan sesuai dengan perkembangan masyarakat serta prinsip NKRI",
+          "D. telah didaftarkan secara resmi ke mahkamah internasional sebelum merdeka",
+          "E. disetujui oleh seluruh organisasi masyarakat di tingkat provinsi"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**Pasal 18B ayat (2)** mengakui masyarakat hukum adat beserta hak tradisionalnya sepanjang **masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip NKRI**."
       },
       {
@@ -1704,38 +1704,38 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Apabila sebuah Rancangan Undang-Undang (RUU) telah disetujui bersama oleh DPR dan Presiden tetapi tidak disahkan oleh Presiden dalam waktu 30 hari, status RUU tersebut menurut Pasal 20 ayat (5) adalah ....",
         "options": [
           "A. batal secara hukum dan harus dibahas ulang pada masa sidang berikutnya",
-          "B. sah menjadi undang-undang dan wajib segera diundangkan",
-          "C. dikembalikan kepada Dewan Perwakilan Daerah untuk dimintakan persetujuan",
-          "D. berubah status menjadi peraturan pemerintah pengganti undang-undang",
-          "E. ditunda pemberlakuannya hingga masa jabatan presiden berikutnya"
+          "B. berubah status menjadi peraturan pemerintah pengganti undang-undang",
+          "C. ditunda pemberlakuannya hingga masa jabatan presiden berikutnya",
+          "D. sah menjadi undang-undang dan wajib segera diundangkan",
+          "E. dikembalikan kepada Dewan Perwakilan Daerah untuk dimintakan persetujuan"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "**Pasal 20 ayat (5) UUD 1945** menegaskan bahwa RUU yang sudah disetujui bersama namun tidak disahkan Presiden dalam **30 hari** otomatis **sah menjadi undang-undang** dan wajib diundangkan."
       },
       {
         "pattern": "Pasal 22C–22D",
         "question": "Jumlah seluruh anggota Dewan Perwakilan Daerah (DPD) menurut Pasal 22C ayat (2) UUD 1945 tidak boleh melebihi ....",
         "options": [
-          "A. setengah dari jumlah seluruh anggota Dewan Perwakilan Rakyat",
+          "A. seperlima dari jumlah seluruh pemilih tetap pada pemilu nasional",
           "B. seperempat dari jumlah anggota Majelis Permusyawaratan Rakyat",
-          "C. sepertiga dari jumlah seluruh anggota Dewan Perwakilan Rakyat",
-          "D. dua pertiga dari jumlah anggota dewan perwakilan rakyat daerah",
-          "E. seperlima dari jumlah seluruh pemilih tetap pada pemilu nasional"
+          "C. dua pertiga dari jumlah anggota dewan perwakilan rakyat daerah",
+          "D. setengah dari jumlah seluruh anggota Dewan Perwakilan Rakyat",
+          "E. sepertiga dari jumlah seluruh anggota Dewan Perwakilan Rakyat"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "**Pasal 22C ayat (2)** menetapkan anggota DPD dipilih dari setiap provinsi dengan jumlah yang sama dan totalnya **tidak lebih dari sepertiga ($1/3$) jumlah anggota DPR**."
       },
       {
         "pattern": "Pasal 22E",
         "question": "Sifat komisi pemilihan umum yang menyelenggarakan pemilu setiap lima tahun sekali menurut Pasal 22E ayat (5) UUD 1945 adalah ....",
         "options": [
-          "A. sementara, daerah, dan berada di bawah koordinasi kementerian dalam negeri",
-          "B. otonom, terbatas, dan bertanggung jawab langsung kepada pimpinan partai",
+          "A. perwakilan, berjenjang, dan diawasi langsung oleh mahkamah agung",
+          "B. nasional, tetap, dan mandiri dalam melaksanakan seluruh tahapan pemilu",
           "C. terpusat, ad hoc, dan dibentuk khusus menjelang hari pemungutan suara",
-          "D. nasional, tetap, dan mandiri dalam melaksanakan seluruh tahapan pemilu",
-          "E. perwakilan, berjenjang, dan diawasi langsung oleh mahkamah agung"
+          "D. otonom, terbatas, dan bertanggung jawab langsung kepada pimpinan partai",
+          "E. sementara, daerah, dan berada di bawah koordinasi kementerian dalam negeri"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "**Pasal 22E ayat (5) UUD 1945** menyebutkan bahwa pemilihan umum diselenggarakan oleh suatu komisi pemilihan umum yang bersifat **nasional, tetap, dan mandiri**."
       },
       {
@@ -1743,9 +1743,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Jika Dewan Perwakilan Rakyat tidak menyetujui Rancangan Anggaran Pendapatan dan Belanja Negara (RAPBN) yang diusulkan Presiden, langkah yang ditempuh pemerintah menurut Pasal 23 ayat (3) adalah ....",
         "options": [
           "A. memberlakukan anggaran darurat melalui penetapan peraturan presiden",
-          "B. menunda seluruh pembayaran gaji pegawai negeri hingga tahun berikutnya",
+          "B. mengajukan permohonan sengketa anggaran kepada mahkamah konstitusi",
           "C. membubarkan dewan perwakilan rakyat dan mempercepat jadwal pemilu",
-          "D. mengajukan permohonan sengketa anggaran kepada mahkamah konstitusi",
+          "D. menunda seluruh pembayaran gaji pegawai negeri hingga tahun berikutnya",
           "E. menjalankan Anggaran Pendapatan dan Belanja Negara tahun yang lalu"
         ],
         "answer": "E",
@@ -1755,13 +1755,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pasal 24 & 24A–24C",
         "question": "Sifat putusan Mahkamah Konstitusi dalam memutus sengketa kewenangan lembaga negara maupun pengujian undang-undang terhadap UUD menurut Pasal 24C ayat (1) adalah ....",
         "options": [
-          "A. final sehingga langsung memperoleh kekuatan hukum tetap sejak diucapkan",
-          "B. sementara dan masih dapat diajukan upaya banding ke mahkamah agung",
-          "C. rekomendasi hukum yang memerlukan persetujuan presiden sebelum berlaku",
-          "D. dapat dibatalkan melalui ketetapan majelis permusyawaratan rakyat",
-          "E. mengikat khusus bagi pihak pemohon tanpa berlaku bagi warga lainnya"
+          "A. sementara dan masih dapat diajukan upaya banding ke mahkamah agung",
+          "B. rekomendasi hukum yang memerlukan persetujuan presiden sebelum berlaku",
+          "C. mengikat khusus bagi pihak pemohon tanpa berlaku bagi warga lainnya",
+          "D. final sehingga langsung memperoleh kekuatan hukum tetap sejak diucapkan",
+          "E. dapat dibatalkan melalui ketetapan majelis permusyawaratan rakyat"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Pasal 24C ayat (1)** menegaskan bahwa putusan Mahkamah Konstitusi bersifat **final** (pertama dan terakhir) serta langsung mengikat."
       },
       {
@@ -1769,64 +1769,64 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Ketentuan yang menegaskan bahwa Negara Kesatuan Republik Indonesia adalah sebuah negara kepulauan yang berciri Nusantara tercantum dalam ....",
         "options": [
           "A. Pasal 25 UUD 1945 tentang syarat pengangkatan dan pemberhentian hakim",
-          "B. Pasal 25A UUD 1945 hasil Amandemen Kedua tentang wilayah negara",
+          "B. Pasal 33 ayat (3) UUD 1945 tentang penguasaan bumi dan air oleh negara",
           "C. Pasal 26 ayat (1) UUD 1945 tentang status warga negara Indonesia asli",
           "D. Pasal 18 ayat (1) UUD 1945 tentang pembagian wilayah provinsi dan kota",
-          "E. Pasal 33 ayat (3) UUD 1945 tentang penguasaan bumi dan air oleh negara"
+          "E. Pasal 25A UUD 1945 hasil Amandemen Kedua tentang wilayah negara"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "**Pasal 25A UUD 1945** menegaskan bahwa NKRI adalah sebuah **negara kepulauan yang berciri Nusantara** dengan batas dan hak yang ditetapkan undang-undang."
       },
       {
         "pattern": "Pasal 26–27",
         "question": "Hak setiap warga negara untuk memperoleh pekerjaan dan penghidupan yang layak bagi kemanusiaan dijamin secara langsung dalam UUD 1945 pada ....",
         "options": [
-          "A. Pasal 27 ayat (1) tentang kesamaan kedudukan di dalam hukum",
-          "B. Pasal 27 ayat (3) tentang kewajiban ikut serta dalam pembelaan negara",
-          "C. Pasal 27 ayat (2) tentang hak atas pekerjaan dan penghidupan layak",
-          "D. Pasal 26 ayat (2) tentang ketentuan penduduk yang bertempat tinggal",
-          "E. Pasal 28D ayat (2) tentang hak memperoleh imbalan kerja yang adil"
+          "A. Pasal 26 ayat (2) tentang ketentuan penduduk yang bertempat tinggal",
+          "B. Pasal 28D ayat (2) tentang hak memperoleh imbalan kerja yang adil",
+          "C. Pasal 27 ayat (3) tentang kewajiban ikut serta dalam pembelaan negara",
+          "D. Pasal 27 ayat (2) tentang hak atas pekerjaan dan penghidupan layak",
+          "E. Pasal 27 ayat (1) tentang kesamaan kedudukan di dalam hukum"
         ],
-        "answer": "C",
+        "answer": "D",
         "explanation": "**Pasal 27 ayat (2) UUD 1945** berbunyi: *Tiap-tiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan*."
       },
       {
         "pattern": "Pasal 28 & 28A–28J",
         "question": "Jaminan hak setiap orang untuk berkomunikasi, memperoleh informasi, serta mencari, memiliki, dan menyampaikan informasi diatur dalam UUD 1945 pada ....",
         "options": [
-          "A. Pasal 28A tentang hak mempertahankan hidup dan kehidupannya",
-          "B. Pasal 28B tentang hak membentuk keluarga dan melanjutkan keturunan",
+          "A. Pasal 28F tentang hak berkomunikasi dan memperoleh informasi publik",
+          "B. Pasal 28H tentang hak hidup sejahtera lahir dan batin serta kesehatan",
           "C. Pasal 28C tentang hak mengembangkan diri melalui pemenuhan kebutuhan",
-          "D. Pasal 28F tentang hak berkomunikasi dan memperoleh informasi publik",
-          "E. Pasal 28H tentang hak hidup sejahtera lahir dan batin serta kesehatan"
+          "D. Pasal 28A tentang hak mempertahankan hidup dan kehidupannya",
+          "E. Pasal 28B tentang hak membentuk keluarga dan melanjutkan keturunan"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "**Pasal 28F UUD 1945** mengatur hak setiap orang untuk berkomunikasi dan memperoleh informasi untuk mengembangkan pribadi dan lingkungan sosialnya."
       },
       {
         "pattern": "Pasal 29",
         "question": "Pasal 29 UUD 1945 merupakan salah satu pasal yang tidak pernah diubah dalam empat kali amandemen, yang pada ayat (2) berisi jaminan negara atas ....",
         "options": [
-          "A. kewajiban pemerintah membiayai seluruh perjalanan ibadah ke luar negeri",
+          "A. penyeragaman tata cara perayaan hari besar keagamaan di tingkat daerah",
           "B. larangan pendirian tempat ibadah baru di lingkungan permukiman warga",
-          "C. penyeragaman tata cara perayaan hari besar keagamaan di tingkat daerah",
-          "D. kewenangan pemerintah menentukan keyakinan pribadi setiap penduduk",
-          "E. kemerdekaan tiap penduduk memeluk agama dan beribadat menurut agamanya"
+          "C. kewajiban pemerintah membiayai seluruh perjalanan ibadah ke luar negeri",
+          "D. kemerdekaan tiap penduduk memeluk agama dan beribadat menurut agamanya",
+          "E. kewenangan pemerintah menentukan keyakinan pribadi setiap penduduk"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "**Pasal 29 ayat (2)** menjamin kemerdekaan tiap-tiap penduduk untuk **memeluk agamanya masing-masing dan beribadat** menurut agama dan kepercayaannya itu."
       },
       {
         "pattern": "Pasal 30",
         "question": "Menurut Pasal 30 ayat (4) UUD 1945, tugas utama Kepolisian Negara Republik Indonesia sebagai alat negara adalah ....",
         "options": [
-          "A. menjaga keamanan dan ketertiban masyarakat serta menegakkan hukum",
-          "B. mempertahankan dan memelihara keutuhan wilayah dari agresi militer",
-          "C. mengerahkan komponen cadangan pada saat negara dalam keadaan perang",
-          "D. mengawasi pelaksanaan perjanjian pertahanan dengan negara tetangga",
-          "E. memimpin operasi militer gabungan di wilayah perairan perbatasan"
+          "A. mengerahkan komponen cadangan pada saat negara dalam keadaan perang",
+          "B. mengawasi pelaksanaan perjanjian pertahanan dengan negara tetangga",
+          "C. memimpin operasi militer gabungan di wilayah perairan perbatasan",
+          "D. mempertahankan dan memelihara keutuhan wilayah dari agresi militer",
+          "E. menjaga keamanan dan ketertiban masyarakat serta menegakkan hukum"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "**Pasal 30 ayat (4)** menetapkan Polri bertugas menjaga **keamanan dan ketertiban masyarakat**, melindungi, mengayomi, melayani masyarakat, serta **menegakkan hukum**."
       },
       {
@@ -1834,51 +1834,51 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Besaran minimal anggaran pendidikan yang wajib diprioritaskan negara dalam APBN maupun APBD menurut Pasal 31 ayat (4) UUD 1945 adalah ....",
         "options": [
           "A. sepuluh persen dari total belanja rutin pegawai pemerintah pusat",
-          "B. dua puluh persen dari anggaran pendapatan dan belanja negara serta daerah",
-          "C. dua puluh lima persen dari penerimaan pajak penghasilan nasional",
-          "D. lima belas persen dari dana alokasi umum yang ditransfer ke daerah",
-          "E. tiga puluh persen dari sisa lebih perhitungan anggaran tahun berjalan"
+          "B. dua puluh lima persen dari penerimaan pajak penghasilan nasional",
+          "C. dua puluh persen dari anggaran pendapatan dan belanja negara serta daerah",
+          "D. tiga puluh persen dari sisa lebih perhitungan anggaran tahun berjalan",
+          "E. lima belas persen dari dana alokasi umum yang ditransfer ke daerah"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "**Pasal 31 ayat (4) UUD 1945** mewajibkan negara memprioritaskan anggaran pendidikan **sekurang-kurangnya 20%** dari APBN dan APBD."
       },
       {
         "pattern": "Pasal 33–34",
         "question": "Tanggung jawab negara terhadap fakir miskin dan anak-anak yang terlantar ditegaskan dalam Pasal 34 ayat (1) UUD 1945 dengan rumusan bahwa mereka ....",
         "options": [
-          "A. diserahkan sepenuhnya kepada lembaga amal swasta di tiap daerah",
-          "B. diwajibkan mengikuti program transmigrasi ke pulau yang masih kosong",
-          "C. dipelihara oleh negara melalui sistem jaminan dan perlindungan sosial",
-          "D. dibebaskan dari kewajiban menaati peraturan ketertiban umum kota",
-          "E. dikumpulkan di balai latihan kerja tanpa memperoleh jaminan kesehatan"
+          "A. dipelihara oleh negara melalui sistem jaminan dan perlindungan sosial",
+          "B. dikumpulkan di balai latihan kerja tanpa memperoleh jaminan kesehatan",
+          "C. diwajibkan mengikuti program transmigrasi ke pulau yang masih kosong",
+          "D. diserahkan sepenuhnya kepada lembaga amal swasta di tiap daerah",
+          "E. dibebaskan dari kewajiban menaati peraturan ketertiban umum kota"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "**Pasal 34 ayat (1) UUD 1945** menegaskan bahwa **fakir miskin dan anak-anak yang terlantar dipelihara oleh negara**."
       },
       {
         "pattern": "Pasal 35–36C",
         "question": "Ketentuan mengenai Lambang Negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika ditambahkan ke dalam UUD 1945 pada Amandemen Kedua melalui ....",
         "options": [
-          "A. Pasal 35 tentang bentuk dan warna bendera negara Sang Merah Putih",
-          "B. Pasal 36 tentang kedudukan Bahasa Indonesia sebagai bahasa negara",
-          "C. Pasal 36B tentang lagu kebangsaan Indonesia Raya ciptaan W.R. Supratman",
-          "D. Pasal 36A tentang lambang negara Garuda Pancasila dan semboyannya",
-          "E. Pasal 36C tentang aturan lanjutan mengenai penggunaan simbol negara"
+          "A. Pasal 36B tentang lagu kebangsaan Indonesia Raya ciptaan W.R. Supratman",
+          "B. Pasal 35 tentang bentuk dan warna bendera negara Sang Merah Putih",
+          "C. Pasal 36A tentang lambang negara Garuda Pancasila dan semboyannya",
+          "D. Pasal 36C tentang aturan lanjutan mengenai penggunaan simbol negara",
+          "E. Pasal 36 tentang kedudukan Bahasa Indonesia sebagai bahasa negara"
         ],
-        "answer": "D",
+        "answer": "C",
         "explanation": "**Pasal 36A UUD 1945** berbunyi: *Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika*."
       },
       {
         "pattern": "Pasal 37 + Aturan Peralihan & Tambahan",
         "question": "Syarat sah pengambilan putusan MPR untuk mengubah pasal-pasal Undang-Undang Dasar menurut Pasal 37 ayat (4) UUD 1945 adalah disetujui oleh ....",
         "options": [
-          "A. minimal dua pertiga dari jumlah anggota MPR yang hadir di sidang",
-          "B. minimal sepertiga dari seluruh anggota dewan perwakilan rakyat",
-          "C. seluruh pimpinan fraksi partai politik yang memiliki kursi di MPR",
-          "D. minimal tiga perempat dari jumlah anggota dewan perwakilan daerah",
-          "E. sekurang-kurangnya lima puluh persen ditambah satu dari seluruh anggota MPR"
+          "A. sekurang-kurangnya lima puluh persen ditambah satu dari seluruh anggota MPR",
+          "B. seluruh pimpinan fraksi partai politik yang memiliki kursi di MPR",
+          "C. minimal sepertiga dari seluruh anggota dewan perwakilan rakyat",
+          "D. minimal dua pertiga dari jumlah anggota MPR yang hadir di sidang",
+          "E. minimal tiga perempat dari jumlah anggota dewan perwakilan daerah"
         ],
-        "answer": "E",
+        "answer": "A",
         "explanation": "Menurut **Pasal 37 UUD 1945**, usul diajukan min. $1/3$ anggota MPR, sidang dihadiri min. $2/3$ anggota MPR, dan putusan disetujui min. **$50\\% + 1$ dari seluruh anggota MPR**."
       }
     ],
@@ -1887,39 +1887,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Amandemen I (19 Oktober 1999)",
         "question": "Fokus utama perubahan konstitusi pada Amandemen Pertama UUD 1945 tanggal 19 Oktober 1999 adalah ....",
         "options": [
-          "A. membatasi kekuasaan Presiden dan memperkuat fungsi legislasi DPR",
-          "B. membentuk Mahkamah Konstitusi dan Dewan Perwakilan Daerah baru",
-          "C. menghapus Dewan Pertimbangan Agung dan menetapkan anggaran pendidikan",
+          "A. menghapus Dewan Pertimbangan Agung dan menetapkan anggaran pendidikan",
+          "B. membatasi kekuasaan Presiden dan memperkuat fungsi legislasi DPR",
+          "C. membentuk Mahkamah Konstitusi dan Dewan Perwakilan Daerah baru",
           "D. memasukkan daftar lengkap hak asasi manusia ke dalam batang tubuh",
           "E. memisahkan fungsi pertahanan TNI dengan fungsi keamanan Polri"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "**Amandemen I (1999)** berfokus mengakhiri kekuasaan Presiden yang terlalu dominan (*executive heavy*) dengan membatasi masa jabatan Presiden maks. 2 periode dan mengalihkan kuasa membuat UU ke **DPR**."
       },
       {
         "pattern": "Amandemen II (18 Agustus 2000)",
         "question": "Berikut ini merupakan terobosan ketatanegaraan yang disahkan pada Amandemen Kedua UUD 1945 tanggal 18 Agustus 2000, kecuali ....",
         "options": [
-          "A. penguatan otonomi daerah dan pengakuan masyarakat hukum adat",
-          "B. penetapan pemilihan Presiden dan Wakil Presiden secara langsung oleh rakyat",
-          "C. pencantuman katalog lengkap hak asasi manusia pada Pasal 28A–28J",
-          "D. pemisahan peran pertahanan TNI dan keamanan masyarakat Polri",
-          "E. penegasan NKRI sebagai negara kepulauan berciri Nusantara di Pasal 25A"
+          "A. pemisahan peran pertahanan TNI dan keamanan masyarakat Polri",
+          "B. penguatan otonomi daerah dan pengakuan masyarakat hukum adat",
+          "C. penetapan pemilihan Presiden dan Wakil Presiden secara langsung oleh rakyat",
+          "D. penegasan NKRI sebagai negara kepulauan berciri Nusantara di Pasal 25A",
+          "E. pencantuman katalog lengkap hak asasi manusia pada Pasal 28A–28J"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Pemilihan Presiden dan Wakil Presiden secara langsung oleh rakyat (**Pasal 6A**) disahkan pada **Amandemen Ketiga (2001)**, bukan Amandemen Kedua."
       },
       {
         "pattern": "Amandemen III (9 November 2001)",
         "question": "Lembaga-lembaga negara baru yang lahir dari pengesahan Amandemen Ketiga UUD 1945 pada 9 November 2001 adalah ....",
         "options": [
-          "A. Dewan Pertimbangan Presiden, Komisi Pemberantasan Korupsi, dan Ombudsman",
-          "B. Mahkamah Agung, Badan Pemeriksa Keuangan, dan Dewan Perwakilan Rakyat",
-          "C. Dewan Perwakilan Daerah, Mahkamah Konstitusi, dan Komisi Yudisial",
-          "D. Komisi Pemilihan Umum, Bank Indonesia, dan Komisi Nasional HAM",
+          "A. Komisi Pemilihan Umum, Bank Indonesia, dan Komisi Nasional HAM",
+          "B. Dewan Perwakilan Daerah, Mahkamah Konstitusi, dan Komisi Yudisial",
+          "C. Mahkamah Agung, Badan Pemeriksa Keuangan, dan Dewan Perwakilan Rakyat",
+          "D. Dewan Pertimbangan Presiden, Komisi Pemberantasan Korupsi, dan Ombudsman",
           "E. Majelis Permusyawaratan Rakyat, Dewan Pertimbangan Agung, dan Kejaksaan"
         ],
-        "answer": "C",
+        "answer": "B",
         "explanation": "**Amandemen III (2001)** melahirkan tiga lembaga baru dalam UUD 1945, yaitu **DPD, Mahkamah Konstitusi (MK), dan Komisi Yudisial (KY)**."
       },
       {
@@ -1927,12 +1927,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Salah satu ketentuan penting yang disahkan pada Amandemen Keempat UUD 1945 tanggal 10 Agustus 2002 adalah ....",
         "options": [
           "A. pembentukan Dewan Perwakilan Daerah untuk mewakili setiap provinsi",
-          "B. pengaturan syarat pengajuan usul pemakzulan Presiden oleh DPR",
-          "C. penambahan bab khusus mengenai wilayah negara kepulauan Nusantara",
-          "D. kewajiban anggaran pendidikan minimal dua puluh persen dan penghapusan DPA",
-          "E. pembatasan masa jabatan Presiden maksimal untuk dua kali masa jabatan"
+          "B. penambahan bab khusus mengenai wilayah negara kepulauan Nusantara",
+          "C. pengaturan syarat pengajuan usul pemakzulan Presiden oleh DPR",
+          "D. pembatasan masa jabatan Presiden maksimal untuk dua kali masa jabatan",
+          "E. kewajiban anggaran pendidikan minimal dua puluh persen dan penghapusan DPA"
         ],
-        "answer": "D",
+        "answer": "E",
         "explanation": "**Amandemen IV (2002)** menghapus **DPA**, mewajibkan anggaran pendidikan **minimal 20%**, mengatur pilpres putaran kedua, serta menghapus bagian Penjelasan UUD."
       }
     ],
@@ -1942,49 +1942,49 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Perbedaan kedudukan antara Pancasila dan UUD NRI Tahun 1945 menurut Pasal 2 dan Pasal 3 UU No. 12 Tahun 2011 adalah ....",
         "options": [
           "A. Pancasila adalah hukum dasar tertulis, sedangkan UUD adalah sumber hukum",
-          "B. keduanya memiliki kedudukan sejajar dalam daftar urutan peraturan daerah",
-          "C. Pancasila dapat diubah oleh DPR, sedangkan UUD hanya diubah oleh Presiden",
-          "D. UUD berlaku untuk warga sipil, sedangkan Pancasila berlaku untuk aparatur",
-          "E. Pancasila adalah sumber segala sumber hukum, sedangkan UUD adalah hukum dasar"
+          "B. Pancasila dapat diubah oleh DPR, sedangkan UUD hanya diubah oleh Presiden",
+          "C. keduanya memiliki kedudukan sejajar dalam daftar urutan peraturan daerah",
+          "D. Pancasila adalah sumber segala sumber hukum, sedangkan UUD adalah hukum dasar",
+          "E. UUD berlaku untuk warga sipil, sedangkan Pancasila berlaku untuk aparatur"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "**Pasal 2** menetapkan **Pancasila sebagai sumber segala sumber hukum negara**, sedangkan **Pasal 3** menetapkan **UUD 1945 sebagai hukum dasar** dalam peraturan perundang-undangan."
       },
       {
         "pattern": "1. UUD NRI Tahun 1945 (Urutan ke-1)",
         "question": "Dalam hierarki peraturan perundang-undangan Indonesia, UUD NRI Tahun 1945 menempati urutan pertama yang berfungsi sebagai ....",
         "options": [
-          "A. tolok ukur pengujian undang-undang oleh Mahkamah Konstitusi",
+          "A. aturan khusus yang hanya berlaku bagi lembaga tinggi di ibu kota",
           "B. peraturan pelaksana teknis yang diterbitkan oleh pemerintah pusat",
-          "C. pedoman sementara sebelum disahkannya peraturan daerah provinsi",
-          "D. aturan khusus yang hanya berlaku bagi lembaga tinggi di ibu kota",
-          "E. keputusan administratif presiden dalam keadaan darurat keuangan"
+          "C. tolok ukur pengujian undang-undang oleh Mahkamah Konstitusi",
+          "D. keputusan administratif presiden dalam keadaan darurat keuangan",
+          "E. pedoman sementara sebelum disahkannya peraturan daerah provinsi"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Sebagai hukum dasar tertinggi (urutan ke-1), **UUD 1945** menjadi batu uji konstitusionalitas undang-undang di **Mahkamah Konstitusi**."
       },
       {
         "pattern": "2. Ketetapan MPR (Urutan ke-2)",
         "question": "Kedudukan Ketetapan MPR dalam hierarki peraturan perundang-undangan menurut Pasal 7 ayat (1) UU No. 12 Tahun 2011 berada di ....",
         "options": [
-          "A. bawah Undang-Undang dan sejajar dengan Peraturan Pemerintah",
-          "B. bawah UUD NRI Tahun 1945 dan tepat di atas Undang-Undang/Perppu",
-          "C. bawah Peraturan Presiden dan di atas Peraturan Daerah Provinsi",
-          "D. urutan paling atas menggantikan kedudukan Undang-Undang Dasar",
-          "E. luar urutan hierarki karena seluruh ketetapan lama sudah dicabut"
+          "A. luar urutan hierarki karena seluruh ketetapan lama sudah dicabut",
+          "B. bawah Undang-Undang dan sejajar dengan Peraturan Pemerintah",
+          "C. urutan paling atas menggantikan kedudukan Undang-Undang Dasar",
+          "D. bawah UUD NRI Tahun 1945 dan tepat di atas Undang-Undang/Perppu",
+          "E. bawah Peraturan Presiden dan di atas Peraturan Daerah Provinsi"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "**Ketetapan MPR** dimasukkan kembali pada **urutan ke-2** dalam UU No. 12 Tahun 2011, tepat di bawah UUD 1945 dan di atas UU/Perppu."
       },
       {
         "pattern": "3. Undang-Undang / Perppu (Urutan ke-3)",
         "question": "Peraturan Pemerintah Pengganti Undang-Undang (Perppu) memiliki kedudukan yang setara dengan Undang-Undang, namun wajib diajukan kepada DPR pada masa sidang berikutnya untuk ....",
         "options": [
-          "A. diuji kesesuaiannya terhadap peraturan daerah oleh Mahkamah Agung",
-          "B. diubah menjadi peraturan presiden apabila keadaan darurat sudah reda",
+          "A. diserahkan pelaksanaannya kepada kepala daerah di seluruh provinsi",
+          "B. disahkan menjadi ketetapan majelis permusyawaratan rakyat",
           "C. mendapat persetujuan menjadi undang-undang atau harus dicabut",
-          "D. disahkan menjadi ketetapan majelis permusyawaratan rakyat",
-          "E. diserahkan pelaksanaannya kepada kepala daerah di seluruh provinsi"
+          "D. diubah menjadi peraturan presiden apabila keadaan darurat sudah reda",
+          "E. diuji kesesuaiannya terhadap peraturan daerah oleh Mahkamah Agung"
         ],
         "answer": "C",
         "explanation": "Berdasarkan **Pasal 22 UUD 1945**, Perppu setara UU dan wajib diajukan ke DPR pada persidangan berikut untuk **disetujui menjadi UU atau dicabut**."
@@ -1994,8 +1994,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Sifat pembentukan Peraturan Pemerintah (PP) yang menempati urutan keempat dalam hierarki peraturan perundang-undangan adalah ....",
         "options": [
           "A. dapat menambah ketentuan pidana baru di luar perintah undang-undang",
-          "B. dibentuk oleh dewan perwakilan rakyat tanpa persetujuan presiden",
-          "C. berlaku menggantikan undang-undang apabila terjadi krisis ekonomi",
+          "B. berlaku menggantikan undang-undang apabila terjadi krisis ekonomi",
+          "C. dibentuk oleh dewan perwakilan rakyat tanpa persetujuan presiden",
           "D. bersifat delegatif untuk menjalankan perintah undang-undang induknya",
           "E. memiliki kedudukan lebih rendah dibandingkan peraturan daerah provinsi"
         ],
@@ -2007,51 +2007,51 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Dalam urutan hierarki Pasal 7 ayat (1) UU No. 12 Tahun 2011, posisi Peraturan Presiden (Perpres) dibandingkan dengan Peraturan Daerah Provinsi adalah ....",
         "options": [
           "A. berada satu tingkat di bawah Peraturan Daerah Provinsi",
-          "B. berkedudukan sejajar dan saling melengkapi di tingkat daerah",
-          "C. hanya berlaku di ibu kota negara sehingga tidak mengikat provinsi",
+          "B. hanya berlaku di ibu kota negara sehingga tidak mengikat provinsi",
+          "C. berada satu tingkat lebih tinggi di atas Peraturan Daerah Provinsi",
           "D. dapat dibatalkan oleh gubernur apabila bertentangan dengan adat",
-          "E. berada satu tingkat lebih tinggi di atas Peraturan Daerah Provinsi"
+          "E. berkedudukan sejajar dan saling melengkapi di tingkat daerah"
         ],
-        "answer": "E",
+        "answer": "C",
         "explanation": "**Perpres** menempati **urutan ke-5**, berada satu tingkat **di atas Perda Provinsi** (urutan ke-6) dan Perda Kabupaten/Kota (urutan ke-7)."
       },
       {
         "pattern": "6. Perda Provinsi (Urutan ke-6) & 7. Perda Kab/Kota (Urutan ke-7)",
         "question": "Peraturan Daerah Kabupaten/Kota menempati urutan ketujuh dalam hierarki perundang-undangan dan dibentuk oleh ....",
         "options": [
-          "A. DPRD Kabupaten/Kota dengan persetujuan bersama Bupati atau Wali Kota",
+          "A. Menteri Dalam Negeri berdasarkan usulan dari camat dan kepala desa",
           "B. Bupati atau Wali Kota secara sepihak tanpa melibatkan anggota dewan",
           "C. Gubernur bersama DPRD Provinsi untuk seluruh wilayah kabupaten",
-          "D. Menteri Dalam Negeri berdasarkan usulan dari camat dan kepala desa",
+          "D. DPRD Kabupaten/Kota dengan persetujuan bersama Bupati atau Wali Kota",
           "E. DPRD Provinsi bersama seluruh bupati dalam rapat koordinasi daerah"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "**Perda Kabupaten/Kota** (urutan ke-7) dibentuk oleh **DPRD Kabupaten/Kota dengan persetujuan bersama Bupati/Wali Kota**."
       },
       {
         "pattern": "Peraturan Lain yang Diakui (Pasal 8) & Pembaruan UU No. 13/2022",
         "question": "Salah satu pembaruan penting dalam UU No. 13 Tahun 2022 sebagai perubahan kedua atas UU No. 12 Tahun 2011 adalah ....",
         "options": [
-          "A. menghapus keberadaan Peraturan Menteri dari sistem hukum nasional",
-          "B. melegalkan penggunaan metode Omnibus dan partisipasi publik bermakna",
-          "C. memindahkan urutan Peraturan Daerah ke atas Peraturan Pemerintah",
+          "A. mencabut kewenangan Mahkamah Agung dalam menguji peraturan menteri",
+          "B. memindahkan urutan Peraturan Daerah ke atas Peraturan Pemerintah",
+          "C. menghapus keberadaan Peraturan Menteri dari sistem hukum nasional",
           "D. melarang penggunaan tanda tangan elektronik dalam pengesahan aturan",
-          "E. mencabut kewenangan Mahkamah Agung dalam menguji peraturan menteri"
+          "E. melegalkan penggunaan metode Omnibus dan partisipasi publik bermakna"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "**UU No. 13 Tahun 2022** melegalkan metode **Omnibus** dalam penyusunan regulasi, proses elektronik, serta memperkuat **partisipasi masyarakat yang bermakna** (*meaningful participation*)."
       },
       {
         "pattern": "Asas-Asas Penyelesaian Konflik Norma",
         "question": "Apabila terdapat dua undang-undang yang sederajat mengatur hal yang sama, di mana satu bersifat umum dan satu lagi bersifat khusus untuk bidang tertentu, asas hukum yang berlaku adalah ....",
         "options": [
-          "A. Lex Superior Derogat Legi Inferiori yang memenangkan aturan lebih tinggi",
+          "A. Lex Specialis Derogat Legi Generali yang memenangkan aturan khusus",
           "B. Lex Posterior Derogat Legi Priori yang memenangkan aturan lebih lama",
-          "C. Lex Specialis Derogat Legi Generali yang memenangkan aturan khusus",
-          "D. asas praduga sah hingga peraturan lama dicabut oleh pengadilan",
-          "E. asas desentralisasi yang menyerahkan pilihan aturan kepada daerah"
+          "C. asas praduga sah hingga peraturan lama dicabut oleh pengadilan",
+          "D. asas desentralisasi yang menyerahkan pilihan aturan kepada daerah",
+          "E. Lex Superior Derogat Legi Inferiori yang memenangkan aturan lebih tinggi"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "**Lex Specialis Derogat Legi Generali** berarti aturan hukum yang **bersifat khusus mengesampingkan aturan yang bersifat umum** pada tingkatan yang sederajat."
       }
     ]
@@ -2062,24 +2062,24 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Undang-undang pertama yang mengesahkan prinsip negara kepulauan dari Deklarasi Djuanda 1957 ke dalam hukum nasional Indonesia adalah ....",
         "options": [
           "A. UU No. 17 Tahun 1985 tentang ratifikasi konvensi hukum laut PBB",
-          "B. UU No. 43 Tahun 2008 tentang pengelolaan wilayah perbatasan negara",
-          "C. UU No. 23 Tahun 2014 tentang pembagian urusan pemerintahan daerah",
-          "D. UU No. 4/Prp/1960 tentang perairan Indonesia selebar dua belas mil",
-          "E. UU No. 24 Tahun 2009 tentang bendera, bahasa, dan lambang negara"
+          "B. UU No. 24 Tahun 2009 tentang bendera, bahasa, dan lambang negara",
+          "C. UU No. 4/Prp/1960 tentang perairan Indonesia selebar dua belas mil",
+          "D. UU No. 43 Tahun 2008 tentang pengelolaan wilayah perbatasan negara",
+          "E. UU No. 23 Tahun 2014 tentang pembagian urusan pemerintahan daerah"
         ],
-        "answer": "D",
+        "answer": "C",
         "explanation": "Deklarasi Djuanda 13 Desember 1957 dikukuhkan pertama kali menjadi undang-undang melalui **UU No. 4/Prp/1960** tentang Perairan Indonesia."
       },
       {
         "question": "Dalam sejarah perjuangan penyatuan wilayah daratan NKRI setelah kemerdekaan, wilayah Irian Barat resmi kembali ke pangkuan Indonesia melalui pelaksanaan Penentuan Pendapat Rakyat (Pepera) pada tahun ....",
         "options": [
-          "A. 1950 bersamaan dengan pembubaran negara serikat menjadi kesatuan",
-          "B. 1957 bertepatan dengan diumumkannya deklarasi wilayah perairan",
-          "C. 1962 saat penandatanganan persetujuan peralihan kekuasaan di New York",
-          "D. 1976 ketika integrasi wilayah bekas koloni Portugis disahkan",
-          "E. 1969 yang hasilnya kemudian dikukuhkan oleh Majelis Umum PBB"
+          "A. 1957 bertepatan dengan diumumkannya deklarasi wilayah perairan",
+          "B. 1950 bersamaan dengan pembubaran negara serikat menjadi kesatuan",
+          "C. 1976 ketika integrasi wilayah bekas koloni Portugis disahkan",
+          "D. 1969 yang hasilnya kemudian dikukuhkan oleh Majelis Umum PBB",
+          "E. 1962 saat penandatanganan persetujuan peralihan kekuasaan di New York"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "Melalui Persetujuan New York 1962 dan **Pepera tahun 1969**, wilayah Irian Barat (Papua) resmi dikukuhkan PBB sebagai bagian sah dari NKRI."
       }
     ],
@@ -2088,26 +2088,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Perairan Pedalaman & Kepulauan (Internal & Archipelagic Waters)",
         "question": "Status kedaulatan Indonesia atas perairan yang berada di sisi dalam garis pangkal lurus kepulauan menurut UNCLOS 1982 adalah ....",
         "options": [
-          "A. kedaulatan mutlak dan penuh meliputi air, ruang udara, dan dasar laut",
-          "B. hak berdaulat terbatas hanya untuk penangkapan ikan oleh nelayan lokal",
-          "C. yurisdiksi pengawasan khusus di bidang kepabeanan dan keimigrasian saja",
-          "D. perairan bebas internasional yang boleh dilalui kapal perang tanpa aturan",
-          "E. zona penyangga bersama dengan negara tetangga yang berbatasan langsung"
+          "A. perairan bebas internasional yang boleh dilalui kapal perang tanpa aturan",
+          "B. zona penyangga bersama dengan negara tetangga yang berbatasan langsung",
+          "C. hak berdaulat terbatas hanya untuk penangkapan ikan oleh nelayan lokal",
+          "D. yurisdiksi pengawasan khusus di bidang kepabeanan dan keimigrasian saja",
+          "E. kedaulatan mutlak dan penuh meliputi air, ruang udara, dan dasar laut"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Pada **Perairan Pedalaman dan Kepulauan**, negara pantai memiliki **kedaulatan penuh** (*sovereignty*) atas kolom air, ruang udara, dasar laut, dan tanah di bawahnya."
       },
       {
         "pattern": "Laut Teritorial (Territorial Sea)",
         "question": "Batas lebar Laut Teritorial Indonesia diukur dari garis pangkal kepulauan menurut ketentuan UNCLOS 1982 adalah sejauh ....",
         "options": [
-          "A. tiga mil laut mengikuti batas perairan kolonial sebelum merdeka",
-          "B. dua belas mil laut dengan kedaulatan penuh dan hak lintas damai asing",
-          "C. dua puluh empat mil laut sebagai wilayah pengawasan bea cukai",
+          "A. dua belas mil laut dengan kedaulatan penuh dan hak lintas damai asing",
+          "B. dua puluh empat mil laut sebagai wilayah pengawasan bea cukai",
+          "C. tiga mil laut mengikuti batas perairan kolonial sebelum merdeka",
           "D. dua ratus mil laut untuk pemanfaatan kekayaan sumber daya perikanan",
           "E. tiga ratus lima puluh mil laut mencakup seluruh dasar laut landas benua"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "**Laut Teritorial** diukur hingga **12 mil laut** dari garis pangkal, di mana Indonesia berdaulat penuh namun kapal asing memiliki hak **lintas damai** (*innocent passage*)."
       },
       {
@@ -2115,25 +2115,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Pada wilayah Zona Tambahan yang membentang hingga 24 mil laut dari garis pangkal, kewenangan hukum yang dimiliki negara pantai meliputi pengawasan di bidang ....",
         "options": [
           "A. pertahanan udara, latihan tempur militer, dan penutupan jalur kapal",
-          "B. eksplorasi tambang minyak bumi dan pemasangan pipa bawah laut",
-          "C. bea cukai, fiskal, imigrasi, dan sanitasi untuk mencegah pelanggaran",
-          "D. penetapan pajak penghasilan bagi seluruh awak kapal dagang asing",
+          "B. penetapan pajak penghasilan bagi seluruh awak kapal dagang asing",
+          "C. eksplorasi tambang minyak bumi dan pemasangan pipa bawah laut",
+          "D. bea cukai, fiskal, imigrasi, dan sanitasi untuk mencegah pelanggaran",
           "E. larangan mutlak bagi pesawat sipil asing melintas di ruang udaranya"
         ],
-        "answer": "C",
+        "answer": "D",
         "explanation": "Di **Zona Tambahan** (hingga **24 mil laut**), negara pantai memiliki yurisdiksi pengawasan khusus untuk **4 bidang: Bea Cukai, Fiskal, Imigrasi, dan Sanitasi**."
       },
       {
         "pattern": "Zona Ekonomi Eksklusif (ZEE)",
         "question": "Kewajiban negara pantai terhadap negara lain di wilayah Zona Ekonomi Eksklusif (ZEE) sejauh 200 mil laut menurut UNCLOS 1982 adalah tetap menghormati ....",
         "options": [
-          "A. hak kapal nelayan asing menangkap ikan tanpa izin di zona tersebut",
-          "B. kewenangan negara asing membangun pulau buatan untuk pangkalan militer",
+          "A. kebebasan pelayaran, penerbangan, dan pemasangan kabel bawah laut",
+          "B. hak patroli bersenjata negara asing mengawal kapal dagang di zona itu",
           "C. hak perusahaan asing mengebor minyak lepas pantai tanpa kontrak kerja",
-          "D. kebebasan pelayaran, penerbangan, dan pemasangan kabel bawah laut",
-          "E. hak patroli bersenjata negara asing mengawal kapal dagang di zona itu"
+          "D. kewenangan negara asing membangun pulau buatan untuk pangkalan militer",
+          "E. hak kapal nelayan asing menangkap ikan tanpa izin di zona tersebut"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "Di **ZEE** (hingga **200 mil laut**), Indonesia memiliki **hak berdaulat** atas sumber daya alamnya, tetapi negara lain tetap bebas berlayar, terbang, dan memasang kabel/pipa bawah laut."
       },
       {
@@ -2141,9 +2141,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Perbedaan utama objek hak berdaulat Indonesia pada Landas Kontinen dibandingkan dengan Zona Ekonomi Eksklusif (ZEE) adalah ....",
         "options": [
           "A. Landas Kontinen hanya mengatur ruang udara di atas laut lepas",
-          "B. Landas Kontinen mencakup hak penangkapan ikan di permukaan laut",
-          "C. Landas Kontinen membatasi pelayaran kapal niaga negara sahabat",
-          "D. Landas Kontinen berlaku paling jauh hanya dua puluh empat mil laut",
+          "B. Landas Kontinen membatasi pelayaran kapal niaga negara sahabat",
+          "C. Landas Kontinen berlaku paling jauh hanya dua puluh empat mil laut",
+          "D. Landas Kontinen mencakup hak penangkapan ikan di permukaan laut",
           "E. Landas Kontinen berfokus pada dasar laut dan tanah di bawahnya hingga 350 mil"
         ],
         "answer": "E",
@@ -2154,25 +2154,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Dalam sistem pemerintahan presidensial Indonesia, kedudukan menteri-menteri negara menurut Pasal 17 UUD 1945 adalah ....",
         "options": [
-          "A. diangkat, diberhentikan, dan bertanggung jawab langsung kepada Presiden",
-          "B. dipilih oleh partai pemenang pemilu dan bertanggung jawab kepada DPR",
-          "C. diusulkan oleh Dewan Perwakilan Daerah dan dilantik oleh Ketua MPR",
-          "D. tidak dapat diberhentikan oleh Presiden sebelum masa jabatan lima tahun",
+          "A. tidak dapat diberhentikan oleh Presiden sebelum masa jabatan lima tahun",
+          "B. diangkat, diberhentikan, dan bertanggung jawab langsung kepada Presiden",
+          "C. dipilih oleh partai pemenang pemilu dan bertanggung jawab kepada DPR",
+          "D. diusulkan oleh Dewan Perwakilan Daerah dan dilantik oleh Ketua MPR",
           "E. memegang kekuasaan membentuk undang-undang bersama Mahkamah Agung"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Ciri sistem presidensial Indonesia (**Pasal 17 UUD 1945**) adalah menteri diangkat, diberhentikan, dan **bertanggung jawab langsung kepada Presiden**."
       },
       {
         "question": "Pemerintah pusat menugaskan pemerintah desa untuk melaksanakan program pendataan keluarga miskin lengkap dengan dana dan perlengkapannya. Asas pemerintahan daerah yang diterapkan adalah ....",
         "options": [
-          "A. desentralisasi karena desa berhak menentukan tarif pajak sendiri",
-          "B. tugas pembantuan karena ada penugasan dari pusat disertai pembiayaan",
-          "C. dekonsentrasi karena dilimpahkan melalui gubernur sebagai wakil pusat",
-          "D. otonomi khusus karena desa memiliki sejarah keistimewaan tertentu",
-          "E. sentralisasi karena seluruh petugas pendata didatangkan dari ibu kota"
+          "A. otonomi khusus karena desa memiliki sejarah keistimewaan tertentu",
+          "B. dekonsentrasi karena dilimpahkan melalui gubernur sebagai wakil pusat",
+          "C. sentralisasi karena seluruh petugas pendata didatangkan dari ibu kota",
+          "D. tugas pembantuan karena ada penugasan dari pusat disertai pembiayaan",
+          "E. desentralisasi karena desa berhak menentukan tarif pajak sendiri"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "**Tugas pembantuan** (*medebewind*) adalah penugasan dari pemerintah pusat atau provinsi kepada daerah lebih rendah atau desa **disertai pembiayaan, sarana, dan SDM**."
       }
     ],
@@ -2181,13 +2181,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Makna Bhinneka Tunggal Ika",
         "question": "Semboyan Bhinneka Tunggal Ika diambil dari kitab Kakawin Sutasoma karangan Mpu Tantular pada masa Kerajaan Majapahit, yang pada awalnya ditulis untuk mengajarkan toleransi antara ....",
         "options": [
-          "A. kerajaan-kerajaan maritim di Sumatra dan kerajaan agraris di Jawa",
-          "B. golongan bangsawan istana dan masyarakat petani di wilayah pedesaan",
-          "C. pemeluk agama Buddha dan pemeluk agama Hindu Siwa agar hidup rukun",
-          "D. pedagang lokal nusantara dan pedagang asing yang singgah di pelabuhan",
-          "E. prajurit darat kerajaan dan pasukan laut yang menjaga selat perdagangan"
+          "A. pemeluk agama Buddha dan pemeluk agama Hindu Siwa agar hidup rukun",
+          "B. prajurit darat kerajaan dan pasukan laut yang menjaga selat perdagangan",
+          "C. pedagang lokal nusantara dan pedagang asing yang singgah di pelabuhan",
+          "D. golongan bangsawan istana dan masyarakat petani di wilayah pedesaan",
+          "E. kerajaan-kerajaan maritim di Sumatra dan kerajaan agraris di Jawa"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "Dalam **Kakawin Sutasoma** karya Mpu Tantular, *Bhinneka Tunggal Ika* awalnya merujuk pada kerukunan antara umat **Buddha** dan **Hindu Siwa** (*Jinatwa kalawan Siwatatwa tunggal*)."
       },
       {
@@ -2195,38 +2195,38 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Sikap seseorang yang menilai kebiasaan dan budaya suku lain menggunakan ukuran budayanya sendiri serta menganggap budayanya paling tinggi disebut ....",
         "options": [
           "A. pluralisme yang mengakui keberadaan berbagai kelompok masyarakat",
-          "B. akulturasi yang memadukan dua unsur kebudayaan tanpa menghilangkan ciri asli",
+          "B. etnosentrisme yang merendahkan budaya lain berdasarkan standar budayanya",
           "C. asimilasi yang meleburkan dua budaya menjadi satu kebudayaan baru",
-          "D. etnosentrisme yang merendahkan budaya lain berdasarkan standar budayanya",
-          "E. integrasi sosial yang menyatukan perbedaan dalam kesepakatan bersama"
+          "D. integrasi sosial yang menyatukan perbedaan dalam kesepakatan bersama",
+          "E. akulturasi yang memadukan dua unsur kebudayaan tanpa menghilangkan ciri asli"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "**Etnosentrisme** adalah sikap menilai kebudayaan lain memakai standar budaya sendiri dan menganggap budayanya paling unggul."
       },
       {
         "pattern": "Stereotip & Prasangka Sosial",
         "question": "Memberikan cap atau pelabelan sifat negatif secara pukul rata kepada seluruh anggota suatu kelompok suku tertentu tanpa bukti objektif disebut ....",
         "options": [
-          "A. konsensus sosial yang lahir dari musyawarah antarwarga",
+          "A. mobilitas sosial yang mengubah kedudukan warga di masyarakat",
           "B. kearifan lokal yang diwariskan oleh para tetua adat daerah",
-          "C. moderasi beragama yang menjaga keseimbangan hidup bersama",
-          "D. mobilitas sosial yang mengubah kedudukan warga di masyarakat",
-          "E. stereotip yang memicu prasangka dan keretakan antarwarga"
+          "C. stereotip yang memicu prasangka dan keretakan antarwarga",
+          "D. konsensus sosial yang lahir dari musyawarah antarwarga",
+          "E. moderasi beragama yang menjaga keseimbangan hidup bersama"
         ],
-        "answer": "E",
+        "answer": "C",
         "explanation": "**Stereotip** adalah pelabelan sifat tertentu secara serampangan terhadap suatu kelompok, yang dapat memicu **prasangka** (*prejudice*) dan konflik sosial."
       },
       {
         "pattern": "Kearifan Lokal Pengikat Bhinneka",
         "question": "Tradisi kearifan lokal masyarakat Dayak di Kalimantan Tengah yang mengajarkan hidup rukun berdampingan dalam satu bangunan besar meskipun berbeda agama dan latar belakang adalah ....",
         "options": [
-          "A. Rumah Betang sebagai simbol kebersamaan dan musyawarah warga",
-          "B. Pela Gandong sebagai ikatan sumpah persaudaraan antarnegeri di Maluku",
+          "A. Mapalus sebagai tradisi tolong-menolong masyarakat di Minahasa",
+          "B. Rumah Betang sebagai simbol kebersamaan dan musyawarah warga",
           "C. Dalihan Na Tolu sebagai sistem kekerabatan adat masyarakat Batak",
-          "D. Subak sebagai sistem pengairan sawah berbasis gotong royong di Bali",
-          "E. Mapalus sebagai tradisi tolong-menolong masyarakat di Minahasa"
+          "D. Pela Gandong sebagai ikatan sumpah persaudaraan antarnegeri di Maluku",
+          "E. Subak sebagai sistem pengairan sawah berbasis gotong royong di Bali"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "**Rumah Betang** adalah kearifan lokal masyarakat **Dayak (Kalimantan Tengah)** yang melambangkan kerukunan dan toleransi dalam keberagaman."
       }
     ],
@@ -2235,104 +2235,104 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pasal 18 UUD 1945 (Desentralisasi & Pemda)",
         "question": "Prinsip penyelenggaraan otonomi daerah yang diatur dalam Pasal 18 ayat (5) UUD 1945 adalah pemerintah daerah menjalankan ....",
         "options": [
-          "A. otonomi terbatas yang seluruh peraturannya disusun oleh pemerintah pusat",
-          "B. otonomi seluas-luasnya kecuali urusan yang oleh UU menjadi urusan pusat",
-          "C. otonomi mutlak termasuk wewenang mencetak mata uang daerah sendiri",
-          "D. otonomi sementara yang hanya berlaku pada masa transisi pemilu",
-          "E. otonomi khusus bagi seluruh kabupaten tanpa perbedaan kewenangan"
+          "A. otonomi sementara yang hanya berlaku pada masa transisi pemilu",
+          "B. otonomi terbatas yang seluruh peraturannya disusun oleh pemerintah pusat",
+          "C. otonomi seluas-luasnya kecuali urusan yang oleh UU menjadi urusan pusat",
+          "D. otonomi khusus bagi seluruh kabupaten tanpa perbedaan kewenangan",
+          "E. otonomi mutlak termasuk wewenang mencetak mata uang daerah sendiri"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "**Pasal 18 ayat (5)** menetapkan pemerintah daerah menjalankan **otonomi seluas-luasnya**, kecuali urusan pemerintahan yang oleh UU ditentukan sebagai urusan Pemerintah Pusat."
       },
       {
         "pattern": "Pasal 18A & 18B UUD 1945 (Hubungan Pusat–Daerah & Pengakuan Khusus)",
         "question": "Berdasarkan Pasal 18A ayat (2) UUD 1945, hubungan keuangan, pelayanan umum, serta pemanfaatan sumber daya alam antara pemerintah pusat dan daerah diatur dan dilaksanakan secara ....",
         "options": [
-          "A. seragam tanpa memperhatikan luas wilayah maupun jumlah penduduk",
-          "B. tertutup melalui perjanjian rahasia antara menteri dan kepala daerah",
-          "C. adil dan selaras berdasarkan undang-undang yang berlaku nasional",
-          "D. terpisah sepenuhnya tanpa dana perimbangan dari anggaran negara",
-          "E. sementara mengikuti keputusan asosiasi pemerintah kabupaten seluruh Indonesia"
+          "A. sementara mengikuti keputusan asosiasi pemerintah kabupaten seluruh Indonesia",
+          "B. adil dan selaras berdasarkan undang-undang yang berlaku nasional",
+          "C. tertutup melalui perjanjian rahasia antara menteri dan kepala daerah",
+          "D. seragam tanpa memperhatikan luas wilayah maupun jumlah penduduk",
+          "E. terpisah sepenuhnya tanpa dana perimbangan dari anggaran negara"
         ],
-        "answer": "C",
+        "answer": "B",
         "explanation": "**Pasal 18A ayat (2)** mengamanatkan hubungan keuangan, pelayanan umum, dan pemanfaatan SDA pusat–daerah diatur dan dilaksanakan secara **adil dan selaras berdasarkan UU**."
       },
       {
         "pattern": "3 Asas Penyelenggaraan Daerah (UU No. 23/2014)",
         "question": "Penyerahan urusan pemerintahan oleh pemerintah pusat kepada daerah otonom berdasarkan asas otonomi menurut UU No. 23 Tahun 2014 disebut ....",
         "options": [
-          "A. dekonsentrasi kepada gubernur selaku wakil pemerintah pusat",
-          "B. tugas pembantuan kepada desa untuk kegiatan tertentu",
-          "C. sentralisasi penuh pada kementerian teknis di ibu kota",
-          "D. desentralisasi yang melahirkan daerah otonom mengatur urusannya",
-          "E. privatisasi layanan publik kepada badan usaha milik swasta"
+          "A. tugas pembantuan kepada desa untuk kegiatan tertentu",
+          "B. privatisasi layanan publik kepada badan usaha milik swasta",
+          "C. dekonsentrasi kepada gubernur selaku wakil pemerintah pusat",
+          "D. sentralisasi penuh pada kementerian teknis di ibu kota",
+          "E. desentralisasi yang melahirkan daerah otonom mengatur urusannya"
         ],
-        "answer": "D",
+        "answer": "E",
         "explanation": "**Desentralisasi** adalah penyerahan urusan pemerintahan oleh Pemerintah Pusat kepada **daerah otonom** berdasarkan asas otonomi."
       },
       {
         "pattern": "Klasifikasi Urusan Pemerintahan (Pasal 9–15 UU No. 23/2014)",
         "question": "Urusan pemerintahan di bidang pariwisata, pertanian, dan kelautan menurut klasifikasi dalam UU No. 23 Tahun 2014 termasuk ke dalam jenis ....",
         "options": [
-          "A. urusan absolut yang sepenuhnya dikelola oleh pemerintah pusat",
+          "A. urusan konkuren pilihan yang disesuaikan dengan potensi unggulan daerah",
           "B. urusan pemerintahan umum yang menjadi kewenangan langsung presiden",
           "C. urusan konkuren wajib yang berkaitan langsung dengan pelayanan dasar",
           "D. urusan khusus yang hanya boleh dijalankan oleh daerah istimewa",
-          "E. urusan konkuren pilihan yang disesuaikan dengan potensi unggulan daerah"
+          "E. urusan absolut yang sepenuhnya dikelola oleh pemerintah pusat"
         ],
-        "answer": "E",
+        "answer": "A",
         "explanation": "Kelautan, pariwisata, pertanian, dan kehutanan masuk **urusan konkuren pilihan** yang dikembangkan sesuai potensi tiap daerah."
       },
       {
         "pattern": "Daerah Khusus & Istimewa: Aceh (UU No. 11/2006)",
         "question": "Kewenangan khusus yang dimiliki Provinsi Aceh berdasarkan UU No. 11 Tahun 2006 tentang Pemerintahan Aceh adalah ....",
         "options": [
-          "A. menerapkan Syariat Islam dan membentuk partai politik lokal di Aceh",
-          "B. menjalin perjanjian pertahanan militer langsung dengan negara asing",
+          "A. menjalin perjanjian pertahanan militer langsung dengan negara asing",
+          "B. menentukan kebijakan politik luar negeri tanpa persetujuan presiden",
           "C. menerbitkan mata uang lokal sendiri untuk transaksi perdagangan daerah",
-          "D. menghapus kewenangan pengadilan negeri pada perkara pidana umum",
-          "E. menentukan kebijakan politik luar negeri tanpa persetujuan presiden"
+          "D. menerapkan Syariat Islam dan membentuk partai politik lokal di Aceh",
+          "E. menghapus kewenangan pengadilan negeri pada perkara pidana umum"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Berdasarkan **UU No. 11 Tahun 2006**, Aceh memiliki otonomi khusus untuk menerapkan **Syariat Islam** (Qanun & Mahkamah Syar'iyah), membentuk **partai politik lokal**, dan memiliki Wali Nanggroe."
       },
       {
         "pattern": "Daerah Istimewa: D.I. Yogyakarta (UU No. 13/2012)",
         "question": "Bentuk keistimewaan tata cara pengisian jabatan Kepala Daerah dan Wakil Kepala Daerah di Daerah Istimewa Yogyakarta menurut UU No. 13 Tahun 2012 adalah ....",
         "options": [
-          "A. dipilih oleh anggota dewan perwakilan rakyat daerah secara tertutup",
-          "B. ditetapkan langsung dari Sultan Hamengku Buwono dan Adipati Paku Alam yang bertakhta",
-          "C. ditunjuk langsung oleh Presiden setiap lima tahun tanpa pertimbangan rakyat",
+          "A. dijabat secara bergantian setiap tahun oleh para bupati di wilayah Yogyakarta",
+          "B. ditunjuk langsung oleh Presiden setiap lima tahun tanpa pertimbangan rakyat",
+          "C. ditetapkan langsung dari Sultan Hamengku Buwono dan Adipati Paku Alam yang bertakhta",
           "D. dipilih melalui pemilihan kepala daerah langsung dua putaran seperti provinsi lain",
-          "E. dijabat secara bergantian setiap tahun oleh para bupati di wilayah Yogyakarta"
+          "E. dipilih oleh anggota dewan perwakilan rakyat daerah secara tertutup"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "**UU No. 13 Tahun 2012** menetapkan Gubernur DIY dijabat melalui **penetapan** oleh **Sultan Hamengku Buwono** yang bertakhta dan Wakil Gubernur oleh **Adipati Paku Alam** yang bertakhta."
       },
       {
         "pattern": "Daerah Khusus: DKI Jakarta / DKJ (UU No. 29/2007 jo. UU No. 2/2024)",
         "question": "Kekhususan struktur pemerintahan daerah di wilayah Jakarta dibandingkan provinsi biasa di Indonesia adalah ....",
         "options": [
-          "A. gubernur diangkat langsung oleh presiden tanpa melalui pemilihan umum",
+          "A. wali kota dipilih langsung oleh warga tanpa bertanggung jawab kepada gubernur",
           "B. setiap kecamatan memiliki dewan perwakilan rakyat daerah tersendiri",
-          "C. otonomi berada di tingkat provinsi sehingga kota dan kabupaten bersifat administratif",
-          "D. wali kota dipilih langsung oleh warga tanpa bertanggung jawab kepada gubernur",
-          "E. pemerintah provinsi tidak wajib menyampaikan laporan keuangan kepada BPK"
+          "C. pemerintah provinsi tidak wajib menyampaikan laporan keuangan kepada BPK",
+          "D. otonomi berada di tingkat provinsi sehingga kota dan kabupaten bersifat administratif",
+          "E. gubernur diangkat langsung oleh presiden tanpa melalui pemilihan umum"
         ],
-        "answer": "C",
+        "answer": "D",
         "explanation": "Otonomi daerah di Jakarta berada **pada tingkat Provinsi**, sehingga wali kota/bupati bersifat administratif (diangkat Gubernur) dan tidak ada DPRD Kabupaten/Kota."
       },
       {
         "pattern": "Daerah Otsus Papua & DOB (UU No. 21/2001 jo. UU No. 2/2021) serta IKN (UU No. 3/2022 jo. UU No. 21/2023)",
         "question": "Lembaga representasi kultural Orang Asli Papua (OAP) yang memiliki wewenang khusus dalam perlindungan hak-hak adat di Tanah Papua menurut UU Otonomi Khusus Papua adalah ....",
         "options": [
-          "A. Dewan Perwakilan Daerah perwakilan wilayah timur Indonesia",
-          "B. Otorita Khusus Pembangunan Wilayah Adat Papua Terpadu",
+          "A. Lembaga Wali Nanggroe yang mengatur hukum adat di seluruh provinsi",
+          "B. Majelis Rakyat Papua sebagai perwakilan kultural masyarakat adat",
           "C. Komisi Pengawas Dana Otonomi Khusus tingkat kabupaten",
-          "D. Majelis Rakyat Papua sebagai perwakilan kultural masyarakat adat",
-          "E. Lembaga Wali Nanggroe yang mengatur hukum adat di seluruh provinsi"
+          "D. Otorita Khusus Pembangunan Wilayah Adat Papua Terpadu",
+          "E. Dewan Perwakilan Daerah perwakilan wilayah timur Indonesia"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "**Majelis Rakyat Papua (MRP)** adalah lembaga representasi kultural Orang Asli Papua yang berfungsi melindungi hak-hak masyarakat adat Papua."
       }
     ],
@@ -2341,13 +2341,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Arsitektur Sishankamrata (Pasal 30 UUD 1945, UU 3/2002, UU 23/2019)",
         "question": "Dalam struktur Sishankamrata, pihak yang ditetapkan sebagai Komponen Utama dalam menjaga keamanan dan ketertiban masyarakat serta menegakkan hukum adalah ....",
         "options": [
-          "A. Tentara Nasional Indonesia Angkatan Darat di wilayah teritorial",
+          "A. Satuan Polisi Pamong Praja di bawah komando kepala daerah",
           "B. anggota Komponen Cadangan yang telah lulus pelatihan dasar militer",
-          "C. Satuan Polisi Pamong Praja di bawah komando kepala daerah",
-          "D. masyarakat sipil terlatih yang tergabung dalam organisasi pemuda",
-          "E. Kepolisian Negara Republik Indonesia di seluruh wilayah NKRI"
+          "C. Tentara Nasional Indonesia Angkatan Darat di wilayah teritorial",
+          "D. Kepolisian Negara Republik Indonesia di seluruh wilayah NKRI",
+          "E. masyarakat sipil terlatih yang tergabung dalam organisasi pemuda"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "Dalam **Pasal 30 UUD 1945**, **TNI** berperan utama dalam pertahanan negara, sedangkan **Polri** berperan utama menjaga kamtibmas dan menegakkan hukum."
       },
       {
@@ -2357,8 +2357,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "A. ideologi yang mengancam dasar filsafat dan pemersatu bangsa",
           "B. ekonomi yang menghambat pertumbuhan investasi di dalam negeri",
           "C. sosial budaya yang mengikis pelestarian kesenian daerah",
-          "D. pertahanan militer yang menyerang pos penjagaan perbatasan",
-          "E. teknologi informasi yang merusak perangkat keras pusat data"
+          "D. teknologi informasi yang merusak perangkat keras pusat data",
+          "E. pertahanan militer yang menyerang pos penjagaan perbatasan"
         ],
         "answer": "A",
         "explanation": "Gerakan atau paham ekstrem yang berupaya mengganti **Pancasila** sebagai dasar negara merupakan bentuk nyata **ancaman di bidang ideologi**."
@@ -2367,26 +2367,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Ancaman Bidang Politik",
         "question": "Praktik politik uang saat pemilihan umum serta campur tangan negara asing yang menekan kebijakan dalam negeri Indonesia merupakan contoh ancaman pada dimensi ....",
         "options": [
-          "A. sosial budaya karena mengubah pola pergaulan generasi muda",
-          "B. politik karena merusak kedaulatan dan proses demokrasi negara",
-          "C. ekonomi karena menyebabkan kenaikan harga kebutuhan pokok",
-          "D. geografis karena menggeser patok batas wilayah daratan",
-          "E. teknologi karena melumpuhkan jaringan telekomunikasi nasional"
+          "A. ekonomi karena menyebabkan kenaikan harga kebutuhan pokok",
+          "B. teknologi karena melumpuhkan jaringan telekomunikasi nasional",
+          "C. geografis karena menggeser patok batas wilayah daratan",
+          "D. politik karena merusak kedaulatan dan proses demokrasi negara",
+          "E. sosial budaya karena mengubah pola pergaulan generasi muda"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "Tekanan diplomatik/intervensi asing serta praktik politik uang dan separatisme politik termasuk **ancaman di bidang politik**."
       },
       {
         "pattern": "Ancaman Bidang Ekonomi",
         "question": "Strategi utama pemerintah Indonesia untuk mengatasi ancaman ketergantungan impor bahan baku dan meningkatkan nilai tambah sumber daya alam di dalam negeri adalah ....",
         "options": [
-          "A. membuka impor barang konsumsi seluas-luasnya tanpa bea masuk",
-          "B. menghentikan seluruh kegiatan ekspor produk pertanian ke luar negeri",
-          "C. melakukan hilirisasi industri nasional dan melindungi produk UMKM",
-          "D. menyerahkan pengelolaan seluruh sumber daya alam kepada asing",
-          "E. menghapus anggaran subsidi untuk sektor pangan dan energi rakyat"
+          "A. menghapus anggaran subsidi untuk sektor pangan dan energi rakyat",
+          "B. menyerahkan pengelolaan seluruh sumber daya alam kepada asing",
+          "C. membuka impor barang konsumsi seluas-luasnya tanpa bea masuk",
+          "D. menghentikan seluruh kegiatan ekspor produk pertanian ke luar negeri",
+          "E. melakukan hilirisasi industri nasional dan melindungi produk UMKM"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "**Hilirisasi industri**, kemandirian pangan/energi, serta perlindungan **UMKM dan produk dalam negeri (P3DN)** adalah strategi menghadapi **ancaman ekonomi**."
       },
       {
@@ -2394,8 +2394,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Gaya hidup konsumtif berlebihan, sikap individualistis yang mengikis gotong royong, serta lunturnya minat generasi muda terhadap bahasa daerah merupakan ancaman di bidang ....",
         "options": [
           "A. pertahanan militer karena melemahkan kesiapan pasukan cadangan",
-          "B. politik luar negeri karena mengurangi pengaruh diplomasi negara",
-          "C. hukum acara karena memperlambat penyelesaian perkara perdata",
+          "B. hukum acara karena memperlambat penyelesaian perkara perdata",
+          "C. politik luar negeri karena mengurangi pengaruh diplomasi negara",
           "D. sosial budaya karena menggerus jati diri dan kepribadian bangsa",
           "E. moneter karena menurunkan nilai tukar mata uang di pasar global"
         ],
@@ -2406,10 +2406,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Ancaman Bidang Pertahanan & Keamanan (Hankam) & Siber",
         "question": "Langkah pencegahan utama yang ditempuh pemerintah untuk menghadapi ancaman peretasan infrastruktur kritis dan pencurian data kependudukan warga negara adalah ....",
         "options": [
-          "A. mematikan seluruh layanan internet publik di wilayah perbatasan",
-          "B. melarang instansi pemerintah menggunakan sistem layanan digital",
-          "C. memindahkan seluruh server data negara ke perusahaan swasta asing",
-          "D. menghapus aturan perlindungan data pribadi agar mudah diakses",
+          "A. melarang instansi pemerintah menggunakan sistem layanan digital",
+          "B. menghapus aturan perlindungan data pribadi agar mudah diakses",
+          "C. mematikan seluruh layanan internet publik di wilayah perbatasan",
+          "D. memindahkan seluruh server data negara ke perusahaan swasta asing",
           "E. menegakkan UU Pelindungan Data Pribadi dan memperkuat keamanan siber"
         ],
         "answer": "E",
@@ -2421,26 +2421,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 24 Tahun 2009",
         "question": "Sikap yang wajib dilakukan oleh setiap orang yang hadir pada saat lagu kebangsaan Indonesia Raya diperdengarkan atau dinyanyikan dalam acara resmi menurut UU No. 24 Tahun 2009 adalah ....",
         "options": [
-          "A. berdiri tegak dengan sikap hormat sempurna hingga lagu selesai",
-          "B. duduk tenang sambil tetap melanjutkan pencatatan jalannya rapat",
-          "C. mengangkat tangan kanan ke arah bendera meskipun di luar ruangan",
-          "D. berjalan perlahan menuju tempat duduk yang telah disediakan panitia",
-          "E. menyanyikan bait pertama saja lalu langsung memberikan tepuk tangan"
+          "A. duduk tenang sambil tetap melanjutkan pencatatan jalannya rapat",
+          "B. berdiri tegak dengan sikap hormat sempurna hingga lagu selesai",
+          "C. menyanyikan bait pertama saja lalu langsung memberikan tepuk tangan",
+          "D. mengangkat tangan kanan ke arah bendera meskipun di luar ruangan",
+          "E. berjalan perlahan menuju tempat duduk yang telah disediakan panitia"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Berdasarkan **UU No. 24 Tahun 2009**, setiap orang yang hadir saat lagu kebangsaan berkumandang wajib **berdiri tegak dengan sikap hormat**."
       },
       {
         "pattern": "UU No. 3 Tahun 2002",
         "question": "Menurut UU No. 3 Tahun 2002 tentang Pertahanan Negara, perbedaan tugas utama antara TNI dan Polri dalam menjaga keselamatan bangsa adalah ....",
         "options": [
-          "A. TNI menangani kejahatan jalanan, sedangkan Polri menjaga batas laut",
-          "B. TNI menghadapi ancaman pertahanan militer, sedangkan Polri menjaga kamtibmas",
-          "C. TNI menyidik tindak pidana korupsi, sedangkan Polri memimpin operasi perang",
-          "D. TNI mengatur lalu lintas kota, sedangkan Polri mengawal wilayah udara",
-          "E. TNI menjaga ketertiban unjuk rasa, sedangkan Polri mengurus imigrasi"
+          "A. TNI mengatur lalu lintas kota, sedangkan Polri mengawal wilayah udara",
+          "B. TNI menjaga ketertiban unjuk rasa, sedangkan Polri mengurus imigrasi",
+          "C. TNI menghadapi ancaman pertahanan militer, sedangkan Polri menjaga kamtibmas",
+          "D. TNI menyidik tindak pidana korupsi, sedangkan Polri memimpin operasi perang",
+          "E. TNI menangani kejahatan jalanan, sedangkan Polri menjaga batas laut"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "**UU No. 3 Tahun 2002** membedakan peran **TNI** sebagai alat **pertahanan negara** dan **Polri** sebagai penjaga **keamanan dan ketertiban masyarakat**."
       },
       {
@@ -2449,50 +2449,50 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. pembukaan usaha perdagangan bebas di kawasan perbatasan darat",
           "B. keanggotaan wajib dalam organisasi partai politik tingkat daerah",
-          "C. pendidikan kewarganegaraan dan pengabdian sesuai dengan profesi",
-          "D. pembentukan satuan pengamanan bersenjata di lingkungan perumahan",
+          "C. pembentukan satuan pengamanan bersenjata di lingkungan perumahan",
+          "D. pendidikan kewarganegaraan dan pengabdian sesuai dengan profesi",
           "E. pengelolaan anggaran dana desa secara mandiri oleh karang taruna"
         ],
-        "answer": "C",
+        "answer": "D",
         "explanation": "**UU No. 23 Tahun 2019** menetapkan keikutsertaan bela negara melalui **pendidikan kewarganegaraan**, pelatihan dasar kemiliteran wajib, pengabdian prajurit TNI, dan **pengabdian sesuai profesi**."
       },
       {
         "pattern": "UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001",
         "question": "Penerimaan gratifikasi oleh pegawai negeri atau penyelenggara negara dianggap sebagai suap apabila berhubungan dengan jabatannya dan ....",
         "options": [
-          "A. nilainya kurang dari lima ratus ribu rupiah dalam bentuk makanan",
-          "B. diberikan oleh anggota keluarga inti pada saat acara keagamaan",
-          "C. telah dilaporkan kepada Komisi Pemberantasan Korupsi dalam seminggu",
-          "D. berlawanan dengan kewajiban atau tugasnya serta tidak dilaporkan ke KPK",
+          "A. telah dilaporkan kepada Komisi Pemberantasan Korupsi dalam seminggu",
+          "B. nilainya kurang dari lima ratus ribu rupiah dalam bentuk makanan",
+          "C. berlawanan dengan kewajiban atau tugasnya serta tidak dilaporkan ke KPK",
+          "D. diberikan oleh anggota keluarga inti pada saat acara keagamaan",
           "E. diserahkan di hadapan panitia pengawas internal instansi pemerintah"
         ],
-        "answer": "D",
+        "answer": "C",
         "explanation": "Menurut **Pasal 12B UU Tipikor**, gratifikasi dianggap suap bila berhubungan dengan jabatan dan **berlawanan dengan kewajiban/tugasnya**, kecuali dilaporkan ke KPK paling lambat 30 hari kerja."
       },
       {
         "pattern": "UU No. 23 Tahun 2014",
         "question": "Berdasarkan UU No. 23 Tahun 2014, urusan pemerintahan yang sepenuhnya menjadi kewenangan mutlak pemerintah pusat dan tidak diserahkan ke daerah adalah ....",
         "options": [
-          "A. pengelolaan sekolah menengah, rumah sakit daerah, dan jalan provinsi",
-          "B. penataan ruang wilayah kabupaten, perumahan rakyat, dan sosial",
+          "A. penataan ruang wilayah kabupaten, perumahan rakyat, dan sosial",
+          "B. pengembangan pariwisata lokal, pertanian rakyat, dan kelautan",
           "C. pengawasan tenaga kerja, ketahanan pangan, dan lingkungan hidup",
-          "D. pengembangan pariwisata lokal, pertanian rakyat, dan kelautan",
-          "E. politik luar negeri, pertahanan, keamanan, yustisi, moneter, dan agama"
+          "D. politik luar negeri, pertahanan, keamanan, yustisi, moneter, dan agama",
+          "E. pengelolaan sekolah menengah, rumah sakit daerah, dan jalan provinsi"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "Enam **urusan absolut** pemerintah pusat (**PO-PER-KA-YUS-MON-A**) adalah **Politik luar negeri, Pertahanan, Keamanan, Yustisi, Moneter/fiskal, dan Agama**."
       },
       {
         "pattern": "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022",
         "question": "Dalam hierarki peraturan perundang-undangan menurut Pasal 7 ayat (1) UU No. 12 Tahun 2011, posisi Peraturan Presiden (Perpres) dibandingkan Peraturan Daerah Provinsi adalah ....",
         "options": [
-          "A. lebih tinggi satu tingkat di atas Peraturan Daerah Provinsi",
-          "B. lebih rendah satu tingkat di bawah Peraturan Daerah Provinsi",
-          "C. berkedudukan sejajar sehingga berlaku aturan yang lebih baru",
+          "A. berada di bawah Peraturan Daerah Kabupaten dan Kota",
+          "B. berkedudukan sejajar sehingga berlaku aturan yang lebih baru",
+          "C. lebih rendah satu tingkat di bawah Peraturan Daerah Provinsi",
           "D. hanya berlaku apabila disetujui oleh dewan perwakilan daerah",
-          "E. berada di bawah Peraturan Daerah Kabupaten dan Kota"
+          "E. lebih tinggi satu tingkat di atas Peraturan Daerah Provinsi"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Urutan hierarki **Pasal 7 ayat (1)**: UUD 1945 $\\to$ Tap MPR $\\to$ UU/Perppu $\\to$ PP $\\to$ **Perpres (ke-5)** $\\to$ **Perda Provinsi (ke-6)** $\\to$ Perda Kab/Kota (ke-7)."
       }
     ]
@@ -2502,25 +2502,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Peristiwa bersejarah yang mengukuhkan Bahasa Indonesia sebagai bahasa persatuan pada tanggal 28 Oktober 1928 adalah ....",
         "options": [
-          "A. Kongres Bahasa Indonesia pertama yang diselenggarakan di Surakarta",
-          "B. Kongres Pemuda kedua yang melahirkan ikrar Sumpah Pemuda",
+          "A. Kongres Pemuda kedua yang melahirkan ikrar Sumpah Pemuda",
+          "B. Pengesahan Undang-Undang Dasar Negara Republik Indonesia 1945",
           "C. Sidang pertama badan penyelidik usaha persiapan kemerdekaan",
           "D. Peresmian pemberlakuan Ejaan Republik oleh Menteri Pendidikan",
-          "E. Pengesahan Undang-Undang Dasar Negara Republik Indonesia 1945"
+          "E. Kongres Bahasa Indonesia pertama yang diselenggarakan di Surakarta"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Ikrar **Sumpah Pemuda** pada **Kongres Pemuda II tanggal 28 Oktober 1928** secara resmi menetapkan **Bahasa Indonesia** sebagai bahasa persatuan."
       },
       {
         "question": "Pedoman ejaan resmi Bahasa Indonesia yang diberlakukan oleh Badan Pengembangan dan Pembinaan Bahasa sejak tahun 2022 untuk menggantikan PUEBI adalah ....",
         "options": [
           "A. Ejaan van Ophuijsen yang disusun pada masa pemerintahan kolonial",
-          "B. Ejaan Suwandi atau Ejaan Republik yang terbit setelah kemerdekaan",
-          "C. Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima (EYD V)",
+          "B. Ejaan Pembaharuan yang diusulkan dalam kongres bahasa di Medan",
+          "C. Ejaan Suwandi atau Ejaan Republik yang terbit setelah kemerdekaan",
           "D. Ejaan Melindo yang dirancang bersama negara serumpun di kawasan",
-          "E. Ejaan Pembaharuan yang diusulkan dalam kongres bahasa di Medan"
+          "E. Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima (EYD V)"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "Sejak tahun **2022**, pemerintah resmi memberlakukan **Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima (EYD V)** menggantikan PUEBI."
       }
     ],
@@ -2529,78 +2529,78 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Monoftong Baru",
         "question": "Dalam pedoman EYD Edisi V, monoftong baru \"eu\" melambangkan bunyi vokal tunggal yang banyak ditemukan pada kosakata serapan bahasa daerah seperti ....",
         "options": [
-          "A. pulau, pantai, kerbau, dan harimau dari bahasa Melayu",
+          "A. geulis, eurih, sadeu, dan seuleukeut dari Sunda dan Aceh",
           "B. amboi, sepoi, koboi, dan boikot dari serapan umum",
-          "C. survei, esai, gulai, dan ramai dalam ragam baku",
-          "D. geulis, eurih, sadeu, dan seuleukeut dari Sunda dan Aceh",
-          "E. autopsi, fauna, saudara, dan aula dalam istilah ilmiah"
+          "C. autopsi, fauna, saudara, dan aula dalam istilah ilmiah",
+          "D. survei, esai, gulai, dan ramai dalam ragam baku",
+          "E. pulau, pantai, kerbau, dan harimau dari bahasa Melayu"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "Monoftong **eu** dalam **EYD V** melambangkan vokal madya tertutup takbundar yang terdapat pada kata serapan daerah seperti **geulis, eurih, sadeu, dan seuleukeut**."
       },
       {
         "pattern": "Bentuk Terikat \"maha-\" dengan Kata Dasar",
         "question": "Menurut kaidah EYD Edisi V, penulisan bentuk terikat \"maha\" yang diikuti kata dasar sifat Tuhan berikut ini yang benar adalah ....",
         "options": [
-          "A. Maha Kuasa dan Maha Esa karena keduanya harus dipisah",
-          "B. Mahakuasa dan Mahaesa karena semuanya ditulis serangkai",
+          "A. Mahakuasa dan Mahaesa karena semuanya ditulis serangkai",
+          "B. Mahakuasa dan Maha Esa karena kata Esa ditulis terpisah",
           "C. Mahapengasih dan Mahakuasa karena diikuti kata dasar",
-          "D. Mahapengampun dan Maha Esa karena diawali huruf kapital",
-          "E. Mahakuasa dan Maha Esa karena kata Esa ditulis terpisah"
+          "D. Maha Kuasa dan Maha Esa karena keduanya harus dipisah",
+          "E. Mahapengampun dan Maha Esa karena diawali huruf kapital"
         ],
-        "answer": "E",
+        "answer": "B",
         "explanation": "Menurut **EYD V**, bentuk **maha** yang diikuti kata dasar sifat Tuhan ditulis serangkai (**Mahakuasa**, **Mahabijaksana**), kecuali kata **Esa** yang ditulis terpisah (**Maha Esa**)."
       },
       {
         "pattern": "Bentuk Terikat Berimbuhan (Maha + Kata Berimbuhan)",
         "question": "Penulisan gabungan bentuk terikat \"maha\" dengan kata berimbuhan yang mengacu pada sifat Tuhan sesuai pedoman EYD Edisi V adalah ....",
         "options": [
-          "A. Tuhan Yang Maha Pengampun dan Maha Penyayang",
-          "B. Tuhan Yang Mahapengampun dan Mahapenyayang",
+          "A. Tuhan Yang Mahapengasih dan Maha penyayang",
+          "B. Tuhan Yang Maha-Pengampun dan Maha-Penyayang",
           "C. Tuhan Yang Maha pengampun dan Maha penyayang",
-          "D. Tuhan Yang Mahapengasih dan Maha penyayang",
-          "E. Tuhan Yang Maha-Pengampun dan Maha-Penyayang"
+          "D. Tuhan Yang Mahapengampun dan Mahapenyayang",
+          "E. Tuhan Yang Maha Pengampun dan Maha Penyayang"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Apabila **maha** diikuti kata berimbuhan yang mengacu pada sifat Tuhan, penulisannya **dipisah** dan huruf awal kata turunan ditulis kapital (**Maha Pengampun**, **Maha Penyayang**)."
       },
       {
         "pattern": "Penulisan Bentuk Terikat Umum (antar-, pasca-, sub-, non-, pro-)",
         "question": "Penerapan kaidah penulisan bentuk terikat umum yang seluruhnya tepat menurut EYD Edisi V terdapat pada deretan kata ....",
         "options": [
-          "A. antar kota, pasca panen, dan non ASN",
-          "B. antarkota, pascapanen, dan non-ASN",
-          "C. antar-kota, pasca-panen, dan nonASN",
-          "D. antarkota, pasca panen, dan non-Asn",
-          "E. antar kota, pascapanen, dan non ASN"
+          "A. antar-kota, pasca-panen, dan nonASN",
+          "B. antarkota, pasca panen, dan non-Asn",
+          "C. antarkota, pascapanen, dan non-ASN",
+          "D. antar kota, pascapanen, dan non ASN",
+          "E. antar kota, pasca panen, dan non ASN"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Bentuk terikat ditulis serangkai dengan kata dasar (**antarkota**, **pascapanen**), dan memakai tanda hubung jika diikuti singkatan berhuruf kapital (**non-ASN**)."
       },
       {
         "pattern": "Huruf Kapital pada Nama Bangsa/Bahasa sebagai Bentuk Turunan",
         "question": "Penulisan kata turunan yang berasal dari nama bangsa atau bahasa berikut ini yang sesuai dengan aturan huruf kapital EYD Edisi V adalah ....",
         "options": [
-          "A. Gaya bicaranya terdengar sangat ke-Inggris-inggrisan",
-          "B. Tim penerjemah sedang meng-Indonesiakan istilah asing",
-          "C. Gaya bicaranya terdengar sangat keinggris-inggrisan",
-          "D. Istilah hukum tersebut perlu di-Belandakan terlebih dahulu",
-          "E. Naskah pidato itu sudah di-Arabkan oleh panitia acara"
+          "A. Naskah pidato itu sudah di-Arabkan oleh panitia acara",
+          "B. Istilah hukum tersebut perlu di-Belandakan terlebih dahulu",
+          "C. Gaya bicaranya terdengar sangat ke-Inggris-inggrisan",
+          "D. Tim penerjemah sedang meng-Indonesiakan istilah asing",
+          "E. Gaya bicaranya terdengar sangat keinggris-inggrisan"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "Menurut **EYD V**, huruf kapital **tidak dipakai** pada nama bangsa, suku, atau bahasa yang menjadi bentuk dasar kata turunan (**keinggris-inggrisan**, **mengindonesiakan**)."
       },
       {
         "pattern": "Tanda Titik Dua (:) pada Rincian",
         "question": "Penggunaan tanda titik dua (:) pada kalimat perincian berikut ini yang tepat sesuai kaidah EYD Edisi V adalah ....",
         "options": [
-          "A. Barang yang wajib dibawa peserta meliputi: kartu ujian dan pensil",
-          "B. Perlengkapan rapat yang perlu disiapkan adalah: proyektor dan layar",
-          "C. Syarat pendaftaran pelamar antara lain: ijazah dan surat lamaran",
-          "D. Panitia membutuhkan perlengkapan rapat: proyektor, layar, dan mikrofon",
-          "E. Dokumen yang harus diunggah terdiri atas: pasfoto dan kartu identitas"
+          "A. Panitia membutuhkan perlengkapan rapat: proyektor, layar, dan mikrofon",
+          "B. Syarat pendaftaran pelamar antara lain: ijazah dan surat lamaran",
+          "C. Dokumen yang harus diunggah terdiri atas: pasfoto dan kartu identitas",
+          "D. Barang yang wajib dibawa peserta meliputi: kartu ujian dan pensil",
+          "E. Perlengkapan rapat yang perlu disiapkan adalah: proyektor dan layar"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "Tanda **titik dua (:)** dipakai pada akhir pernyataan lengkap yang diikuti perincian, dan **tidak dipakai** jika perincian menjadi pelengkap setelah kata *meliputi*, *adalah*, atau *terdiri atas*."
       }
     ],
@@ -2608,10 +2608,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Perhatikan kalimat berikut: \"Para hadirin sekalian dimohon berdiri ketika lagu kebangsaan dinyanyikan.\" Kesalahan kalimat tersebut dari segi keefektifan adalah ....",
         "options": [
-          "A. pemakaian kata kerja pasif yang tidak memiliki pelaku jelas",
-          "B. ketiadaan predikat utama sehingga gagasan menjadi terputus",
-          "C. penggunaan istilah asing yang belum diserap ke bahasa baku",
-          "D. penempatan keterangan waktu yang berada di akhir kalimat",
+          "A. penggunaan istilah asing yang belum diserap ke bahasa baku",
+          "B. pemakaian kata kerja pasif yang tidak memiliki pelaku jelas",
+          "C. penempatan keterangan waktu yang berada di akhir kalimat",
+          "D. ketiadaan predikat utama sehingga gagasan menjadi terputus",
           "E. pemborosan kata karena memakai bentuk jamak secara ganda"
         ],
         "answer": "E",
@@ -2621,10 +2621,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Sebuah paragraf diawali dengan rincian fakta penyebab banjir di perkotaan, lalu ditutup dengan kalimat \"Oleh karena itu, perbaikan saluran drainase menjadi prioritas utama pemerintah daerah.\" Berdasarkan letak kalimat utamanya, paragraf tersebut berjenis ....",
         "options": [
           "A. induktif karena kalimat utamanya berada di akhir paragraf",
-          "B. deduktif karena gagasan utamanya terletak di awal paragraf",
-          "C. ineratif karena pokok pikirannya tersisip di tengah bacaan",
-          "D. deskriptif karena hanya menggambarkan suasana lingkungan kota",
-          "E. campuran karena kalimat utamanya diulang pada awal dan akhir"
+          "B. deskriptif karena hanya menggambarkan suasana lingkungan kota",
+          "C. deduktif karena gagasan utamanya terletak di awal paragraf",
+          "D. campuran karena kalimat utamanya diulang pada awal dan akhir",
+          "E. ineratif karena pokok pikirannya tersisip di tengah bacaan"
         ],
         "answer": "A",
         "explanation": "Paragraf yang menyajikan bukti khusus lebih dulu lalu menarik simpulan di akhir (ditandai konjungsi **oleh karena itu**) disebut paragraf **induktif**."
@@ -2636,20 +2636,20 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Penulisan alamat tujuan surat dinas yang benar sesuai kaidah tata naskah dinas dan EYD Edisi V adalah ....",
         "options": [
           "A. Kepada Yth. Bapak Kepala Badan Kepegawaian Negara di Jakarta",
-          "B. Yth. Kepala Badan Kepegawaian Negara di Jakarta",
-          "C. Yth. Ibu Kepala Badan Kepegawaian Negara di Tempat",
-          "D. Kepada Yth. Kepala Badan Kepegawaian Negara di Tempat",
-          "E. Yth. Kepala Badan Kepegawaian Negara, di Jakarta."
+          "B. Kepada Yth. Kepala Badan Kepegawaian Negara di Tempat",
+          "C. Yth. Kepala Badan Kepegawaian Negara, di Jakarta.",
+          "D. Yth. Ibu Kepala Badan Kepegawaian Negara di Tempat",
+          "E. Yth. Kepala Badan Kepegawaian Negara di Jakarta"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Dalam surat dinas, kata **Kepada** dihapus karena sudah ada **Yth.**, sapaan **Bapak/Ibu** tidak dipakai sebelum nama jabatan, dan frasa **di Tempat** dihindari."
       },
       {
         "pattern": "Penulisan Tanggal Surat Dinas",
         "question": "Pada surat dinas yang sudah memiliki kepala surat (kop instansi) memuat nama kota, penulisan tanggal surat yang baku adalah ....",
         "options": [
-          "A. Bandar Lampung, 10 November 2026.",
-          "B. 10 November 2026.",
+          "A. 10 November 2026.",
+          "B. Bandar Lampung, 10 November 2026.",
           "C. 10 November 2026",
           "D. Bandar Lampung, 10-11-2026",
           "E. 10 Nopember 2026"
@@ -2662,51 +2662,51 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Penulisan kepala bagian identitas surat dinas di bawah kepala surat yang sesuai aturan tata naskah dinas adalah ....",
         "options": [
           "A. No. : 015/BKD/2026 dan Lamp. : 1 berkas",
-          "B. Nomor : 015/BKD/2026 dan Hal : Undangan",
-          "C. Nomor: 015/BKD/2026 dan Perihal: Undangan",
-          "D. Nomor: 015/BKD/2026 dan Lampiran: Satu berkas",
-          "E. No: 015/BKD/2026 dan Lampiran: 1 (satu) berkas"
+          "B. Nomor: 015/BKD/2026 dan Lampiran: Satu berkas",
+          "C. No: 015/BKD/2026 dan Lampiran: 1 (satu) berkas",
+          "D. Nomor: 015/BKD/2026 dan Perihal: Undangan",
+          "E. Nomor : 015/BKD/2026 dan Hal : Undangan"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "Kata **Nomor**, **Lampiran**, dan **Hal** tidak disingkat, tanda titik dua diketik rapat tanpa spasi sebelum titik dua, serta jumlah satuan huruf ditulis dengan huruf (**Satu berkas**)."
       },
       {
         "pattern": "Diksi Serapan: Huruf -isasi vs -isasi palsu",
         "question": "Penggunaan kata serapan berakhiran -isasi yang seluruhnya baku dalam kalimat laporan resmi berikut adalah ....",
         "options": [
-          "A. Instansi melakukan standarisasi layanan dan legalisir berkas",
-          "B. Pemerintah mendorong moderenisasi sistem dan kristalisir nilai",
-          "C. Lembaga tersebut menerapkan standarisasi dan legalisasi arsip",
-          "D. Kantor wilayah melakukan legalisir dokumen dan modernisasi alat",
-          "E. Instansi menerapkan standardisasi layanan dan legalisasi dokumen"
+          "A. Pemerintah mendorong moderenisasi sistem dan kristalisir nilai",
+          "B. Lembaga tersebut menerapkan standarisasi dan legalisasi arsip",
+          "C. Kantor wilayah melakukan legalisir dokumen dan modernisasi alat",
+          "D. Instansi menerapkan standardisasi layanan dan legalisasi dokumen",
+          "E. Instansi melakukan standarisasi layanan dan legalisir berkas"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "Bentuk baku dalam KBBI adalah **standardisasi** (bukan *standarisasi*), **legalisasi** (bukan *legalisir*), **modernisasi**, dan **kristalisasi**."
       },
       {
         "pattern": "Diksi Serapan: Vokal i/e dan u/o",
         "question": "Deretan kata serapan berikut yang seluruh penulisannya baku sesuai pedoman KBBI dan EYD Edisi V adalah ....",
         "options": [
-          "A. antre, apotek, atlet, hierarki, dan konkret",
-          "B. antri, apotik, atlit, hirarki, dan kongkret",
-          "C. antre, apotik, atlet, hierarki, dan kongkret",
-          "D. antri, apotek, atlit, hirarki, dan konkret",
-          "E. antre, apotek, atlit, hierarki, dan kongkret"
+          "A. antre, apotik, atlet, hierarki, dan kongkret",
+          "B. antre, apotek, atlet, hierarki, dan konkret",
+          "C. antri, apotik, atlit, hirarki, dan kongkret",
+          "D. antre, apotek, atlit, hierarki, dan kongkret",
+          "E. antri, apotek, atlit, hirarki, dan konkret"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Bentuk baku sesuai KBBI adalah **antre** (bukan *antri*), **apotek** (bukan *apotik*), **atlet** (bukan *atlit*), **hierarki** (bukan *hirarki*), dan **konkret** (bukan *kongkret*)."
       },
       {
         "pattern": "Diksi Hukum/Administrasi Publik",
         "question": "Dalam penyusunan naskah peraturan dan dokumen hukum resmi, pilihan istilah yang seluruhnya baku adalah ....",
         "options": [
-          "A. azas, otentik, hakekat, dan subyek hukum",
-          "B. asas, autentik, hakikat, dan subjek hukum",
-          "C. asas, otentik, hakikat, dan obyek hukum",
+          "A. asas, autentik, hakikat, dan subjek hukum",
+          "B. asas, otentik, hakikat, dan obyek hukum",
+          "C. azas, otentik, hakekat, dan subyek hukum",
           "D. azas, autentik, hakekat, dan subjek hukum",
           "E. asas, autentik, hakekat, dan subyek hukum"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Istilah baku dalam perundang-undangan dan KBBI adalah **asas** (bukan *azas*), **autentik** (bukan *otentik*), **hakikat** (bukan *hakekat*), dan **subjek/objek**."
       }
     ],
@@ -2715,39 +2715,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Bendera Negara: Sang Merah Putih (Pasal 35 UUD 1945 & Pasal 4–24 UU 24/2009)",
         "question": "Tata cara yang benar saat menurunkan Bendera Negara yang dikibarkan setengah tiang pada hari berkabung nasional menurut UU No. 24 Tahun 2009 adalah ....",
         "options": [
-          "A. langsung diturunkan perlahan dari posisi tengah menuju dasar tiang",
-          "B. diturunkan separuh lalu dihentikan sejenak sebelum sampai ke bawah",
-          "C. dinaikkan hingga puncak tiang terlebih dahulu baru diturunkan penuh",
+          "A. dibiarkan terpasang hingga keesokan pagi saat matahari mulai terbit",
+          "B. dinaikkan hingga puncak tiang terlebih dahulu baru diturunkan penuh",
+          "C. langsung diturunkan perlahan dari posisi tengah menuju dasar tiang",
           "D. dilepas langsung dari tali pengerek tanpa dinaikkan ke ujung tiang",
-          "E. dibiarkan terpasang hingga keesokan pagi saat matahari mulai terbit"
+          "E. diturunkan separuh lalu dihentikan sejenak sebelum sampai ke bawah"
         ],
-        "answer": "C",
+        "answer": "B",
         "explanation": "Menurut **UU No. 24 Tahun 2009**, bendera setengah tiang saat akan diturunkan wajib **dinaikkan hingga puncak tiang terlebih dahulu**, baru kemudian diturunkan."
       },
       {
         "pattern": "Bahasa Negara: Bahasa Indonesia (Pasal 36 UUD 1945 & Pasal 25–45 UU 24/2009 + Perpres 63/2019)",
         "question": "Berdasarkan UU No. 24 Tahun 2009, penulisan nama bangunan, gedung, jalan, dan merek dagang milik warga negara atau badan hukum Indonesia wajib menggunakan ....",
         "options": [
-          "A. bahasa Inggris agar mudah dikenal oleh wisatawan mancanegara",
+          "A. Bahasa Indonesia sebagai bagian dari identitas dan bahasa negara",
           "B. bahasa daerah setempat sebagai bentuk pelestarian budaya lokal",
-          "C. bahasa asing yang disertai terjemahan kecil di bagian bawahnya",
-          "D. Bahasa Indonesia sebagai bagian dari identitas dan bahasa negara",
-          "E. bahasa campuran sesuai selera pemilik usaha atau pengelola gedung"
+          "C. bahasa campuran sesuai selera pemilik usaha atau pengelola gedung",
+          "D. bahasa asing yang disertai terjemahan kecil di bagian bawahnya",
+          "E. bahasa Inggris agar mudah dikenal oleh wisatawan mancanegara"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "**Pasal 36 UU No. 24 Tahun 2009** mewajibkan penggunaan **Bahasa Indonesia** pada nama geografi, bangunan/gedung, jalan, lembaga, usaha, dan merek dagang milik WNI/badan hukum Indonesia."
       },
       {
         "pattern": "Lambang Negara: Garuda Pancasila (Pasal 36A UUD 1945 & Pasal 46–57 UU 24/2009)",
         "question": "Jika Lambang Negara Garuda Pancasila dipasang di ruang rapat resmi bersama dengan gambar Presiden dan Wakil Presiden, aturan penempatannya menurut UU No. 24 Tahun 2009 adalah ....",
         "options": [
-          "A. dipasang sejajar di sebelah kiri gambar Wakil Presiden",
-          "B. diletakkan lebih rendah tepat di bawah gambar Presiden",
-          "C. ditempatkan di dinding belakang berseberangan dengan gambar Presiden",
-          "D. dipasang sejajar di sebelah kanan gambar Presiden dan Wakil Presiden",
-          "E. dipasang lebih tinggi di antara gambar Presiden dan Wakil Presiden"
+          "A. dipasang sejajar di sebelah kanan gambar Presiden dan Wakil Presiden",
+          "B. dipasang sejajar di sebelah kiri gambar Wakil Presiden",
+          "C. diletakkan lebih rendah tepat di bawah gambar Presiden",
+          "D. dipasang lebih tinggi di antara gambar Presiden dan Wakil Presiden",
+          "E. ditempatkan di dinding belakang berseberangan dengan gambar Presiden"
         ],
-        "answer": "E",
+        "answer": "D",
         "explanation": "Menurut **Pasal 55 UU No. 24 Tahun 2009**, jika Lambang Negara ditempatkan bersama gambar Presiden dan Wakil Presiden, pemasangannya wajib **lebih tinggi di antara keduanya**."
       },
       {
@@ -2755,10 +2755,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Tindakan yang secara tegas dilarang oleh Pasal 64 UU No. 24 Tahun 2009 terkait penggunaan Lagu Kebangsaan Indonesia Raya adalah ....",
         "options": [
           "A. memperdengarkan lagu kebangsaan untuk kepentingan iklan komersial",
-          "B. menyanyikan tiga stanza lengkap pada upacara peringatan hari besar",
+          "B. menyanyikan lagu kebangsaan pada pembukaan ajang olahraga internasional",
           "C. memperdengarkan lagu kebangsaan saat pembukaan sidang paripurna DPR",
           "D. mengiringi lagu kebangsaan dengan orkestra dalam acara kenegaraan",
-          "E. menyanyikan lagu kebangsaan pada pembukaan ajang olahraga internasional"
+          "E. menyanyikan tiga stanza lengkap pada upacara peringatan hari besar"
         ],
         "answer": "A",
         "explanation": "**Pasal 64 UU No. 24 Tahun 2009** melarang mengubah nada/irama/kata lagu kebangsaan dengan maksud menghina serta menggunakannya untuk **iklan komersial**."
@@ -2769,13 +2769,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Alternasi Vokal (i/e dan u/o)",
         "question": "Kalimat berikut yang menggunakan kata baku sesuai aturan alternasi vokal dalam KBBI adalah ....",
         "options": [
-          "A. Setiap kebijakan baru pasti memiliki resiko yang harus dihitung",
-          "B. Peneliti menyusun hipotesis awal sebelum menguji data lapangan",
-          "C. Petugas medis memberikan nasehat kesehatan kepada para pasien",
-          "D. Sistem pengawasan baru itu berjalan secara efektif dan teoritis",
-          "E. Pejalan kaki wajib menggunakan trotoir yang tersedia di tepi jalan"
+          "A. Pejalan kaki wajib menggunakan trotoir yang tersedia di tepi jalan",
+          "B. Setiap kebijakan baru pasti memiliki resiko yang harus dihitung",
+          "C. Peneliti menyusun hipotesis awal sebelum menguji data lapangan",
+          "D. Petugas medis memberikan nasehat kesehatan kepada para pasien",
+          "E. Sistem pengawasan baru itu berjalan secara efektif dan teoritis"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Kata **hipotesis** adalah bentuk baku (bukan *hipotesa*), sedangkan pada opsi lain terdapat kata tidak baku: *resiko* (risiko), *nasehat* (nasihat), *teoritis* (teoretis), dan *trotoir* (trotoar)."
       },
       {
@@ -2783,61 +2783,61 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Perubahan kata sifat berakhiran -if menjadi kata benda berakhiran -ivitas yang tepat dalam Bahasa Indonesia terdapat pada kata ....",
         "options": [
           "A. aktifitas dan efektifitas kerja pegawai negeri",
-          "B. produktifitas dan kreatifitas generasi muda",
-          "C. aktivitas dan efektivitas pelaksanaan program kerja",
+          "B. selektifitas dan aktifitas pengawasan anggaran negara",
+          "C. produktifitas dan kreatifitas generasi muda",
           "D. obyektifitas dan subjektifitas dalam penilaian ujian",
-          "E. selektifitas dan aktifitas pengawasan anggaran negara"
+          "E. aktivitas dan efektivitas pelaksanaan program kerja"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "Kata sifat berakhiran **-if** (*aktif, efektif, produktif*) ketika mendapat akhiran **-itas** berubah menjadi **-ivitas** (**aktivitas**, **efektivitas**, **produktivitas**)."
       },
       {
         "pattern": "Peluluhan Awalan meN- (K-T-S-P)",
         "question": "Penerapan kaidah peluluhan awalan meN- pada kata dasar berawalan huruf k, t, s, dan p yang seluruhnya benar adalah ....",
         "options": [
-          "A. mempengaruhi, mensukseskan, dan mengritik kebijakan",
-          "B. mempesona, mengkonsumsi, dan mempraktekkan aturan",
-          "C. mempopulerkan, mengkonfirmasi, dan menyetabilkan harga",
-          "D. memengaruhi, menyukseskan, dan mempraktikkan prosedur",
-          "E. mempengaruhi, menyukseskan, dan mempraktekkan prosedur"
+          "A. mempopulerkan, mengkonfirmasi, dan menyetabilkan harga",
+          "B. memengaruhi, menyukseskan, dan mempraktikkan prosedur",
+          "C. mempengaruhi, menyukseskan, dan mempraktekkan prosedur",
+          "D. mempengaruhi, mensukseskan, dan mengritik kebijakan",
+          "E. mempesona, mengkonsumsi, dan mempraktekkan aturan"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "Fonem **p** dan **s** yang diikuti vokal luluh (**memengaruhi**, **menyukseskan**), sedangkan gugus konsonan **pr** tidak luluh (**mempraktikkan**)."
       },
       {
         "pattern": "Penulisan Kata Ubah & Kesamping",
         "question": "Bentuk kata berimbuhan yang baku dari kata dasar \"ubah\" dan gabungan \"ke samping\" dalam kalimat resmi adalah ....",
         "options": [
-          "A. merubah jadwal rapat dan menyampingkan kepentingan pribadi",
-          "B. merobah peraturan lama dan mengenyampingkan aturan baru",
+          "A. mengubah jadwal rapat dan mengesampingkan kepentingan pribadi",
+          "B. merubah jadwal rapat dan menyampingkan kepentingan pribadi",
           "C. mengubah jadwal rapat dan menyampingkan kepentingan pribadi",
           "D. merubah peraturan lama dan mengesampingkan kepentingan pribadi",
-          "E. mengubah jadwal rapat dan mengesampingkan kepentingan pribadi"
+          "E. merobah peraturan lama dan mengenyampingkan aturan baru"
         ],
-        "answer": "E",
+        "answer": "A",
         "explanation": "Kata dasarnya adalah **ubah** sehingga menjadi **mengubah** (bukan *merubah*), dan gabungan **ke samping** menjadi **mengesampingkan**."
       },
       {
         "pattern": "Pelafalan & Huruf H / Gugus Kata Serapan",
         "question": "Kalimat yang seluruh katanya ditulis secara baku tanpa penambahan huruf h yang keliru adalah ....",
         "options": [
-          "A. Pimpinan mengimbau pegawai agar tidak sekadar menggugurkan kewajiban",
+          "A. Silahkan peserta memasuki ruangan untuk sekedar mengisi daftar hadir",
           "B. Pimpinan menghimbau pegawai agar tidak sekedar menggugurkan kewajiban",
-          "C. Petugas menghisap debu di ruangan sambil melunasi hutang koperasi",
-          "D. Silahkan peserta memasuki ruangan untuk sekedar mengisi daftar hadir",
-          "E. Angin berhembus kencang saat petugas mengimbau warga segera masuk"
+          "C. Angin berhembus kencang saat petugas mengimbau warga segera masuk",
+          "D. Petugas menghisap debu di ruangan sambil melunasi hutang koperasi",
+          "E. Pimpinan mengimbau pegawai agar tidak sekadar menggugurkan kewajiban"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Bentuk baku dalam KBBI adalah **imbau** (tanpa *h*), **sekadar** (bukan *sekedar*), **isap** (tanpa *h*), **utang** (tanpa *h*), dan **silakan** (bukan *silahkan*)."
       },
       {
         "pattern": "Gabungan Kata, Kata Depan & Partikel (pun / per)",
         "question": "Penulisan gabungan kata dan partikel \"pun\" yang seluruhnya sesuai dengan kaidah EYD Edisi V adalah ....",
         "options": [
-          "A. Dokumen itu sudah ditanda tangani meskipun belum dibaca siapapun",
+          "A. Dokumen itu sudah di tandatangani meski pun belum dibaca siapapun",
           "B. Dokumen itu sudah ditandatangani meskipun belum dibaca siapa pun",
-          "C. Dokumen itu sudah di tandatangani meski pun belum dibaca siapapun",
-          "D. Dokumen itu sudah ditandatangani walaupun belum dibaca apapun",
+          "C. Dokumen itu sudah ditandatangani walaupun belum dibaca apapun",
+          "D. Dokumen itu sudah ditanda tangani meskipun belum dibaca siapapun",
           "E. Dokumen itu sudah bertandatangan sekalipun belum dibaca siapa pun"
         ],
         "answer": "B",
@@ -2847,13 +2847,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pasangan Homofon & Beda Makna Sering Tertukar",
         "question": "Penggunaan kata \"acuh\" dan \"sanksi\" yang tepat sesuai makna leksikal dalam Kamus Besar Bahasa Indonesia adalah ....",
         "options": [
-          "A. Warga tampak acuh terhadap imbauan sehingga tidak mau hadir rapat",
-          "B. Atasan merasa sanksi terhadap kejujuran laporan keuangan tersebut",
-          "C. Pegawai yang melanggar disiplin akan dikenai sanksi administratif",
-          "D. Ia bersikap sangat acuh dengan membiarkan sampah menumpuk di jalan",
+          "A. Pegawai yang melanggar disiplin akan dikenai sanksi administratif",
+          "B. Ia bersikap sangat acuh dengan membiarkan sampah menumpuk di jalan",
+          "C. Warga tampak acuh terhadap imbauan sehingga tidak mau hadir rapat",
+          "D. Atasan merasa sanksi terhadap kejujuran laporan keuangan tersebut",
           "E. Panitia menjatuhkan sangsi tegas kepada peserta yang terbukti curang"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "Dalam KBBI, **sanksi** berarti hukuman/tanggungan (sedangkan *sangsi* berarti ragu), dan **acuh** berarti peduli/mengindahkan (bukan cuek)."
       }
     ],
@@ -2862,39 +2862,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 24 Tahun 2009",
         "question": "Perbandingan ukuran resmi lebar dan panjang Bendera Negara Sang Merah Putih yang ditetapkan dalam UU No. 24 Tahun 2009 adalah ....",
         "options": [
-          "A. satu berbanding dua di seluruh lokasi pengibaran",
-          "B. tiga berbanding empat untuk ukuran lapangan dan ruangan",
-          "C. tiga berbanding lima khusus untuk kendaraan pejabat negara",
-          "D. dua berbanding tiga dengan bagian atas berwarna merah",
-          "E. empat berbanding lima agar terlihat simetris dari kejauhan"
+          "A. empat berbanding lima agar terlihat simetris dari kejauhan",
+          "B. tiga berbanding lima khusus untuk kendaraan pejabat negara",
+          "C. tiga berbanding empat untuk ukuran lapangan dan ruangan",
+          "D. satu berbanding dua di seluruh lokasi pengibaran",
+          "E. dua berbanding tiga dengan bagian atas berwarna merah"
         ],
-        "answer": "D",
+        "answer": "E",
         "explanation": "**Pasal 4 ayat (1) UU No. 24 Tahun 2009** menetapkan Bendera Negara berbentuk empat persegi panjang dengan ukuran lebar **2/3 (dua pertiga)** dari panjang (**rasio 2:3**)."
       },
       {
         "pattern": "UU No. 3 Tahun 2002",
         "question": "Dalam UU No. 3 Tahun 2002 tentang Pertahanan Negara, Tentara Nasional Indonesia ditetapkan sebagai Komponen Utama yang bertugas menghadapi ....",
         "options": [
-          "A. pelanggaran ketertiban umum dan tindak kriminalitas di perkotaan",
-          "B. sengketa perdata antarwarga dan pengawasan administrasi kependudukan",
-          "C. pelanggaran lalu lintas jalan raya dan pengamanan acara olahraga",
+          "A. sengketa perdata antarwarga dan pengawasan administrasi kependudukan",
+          "B. pelanggaran ketertiban umum dan tindak kriminalitas di perkotaan",
+          "C. ancaman militer dan ancaman bersenjata terhadap keutuhan wilayah",
           "D. pemeriksaan laporan keuangan kementerian dan lembaga negara",
-          "E. ancaman militer dan ancaman bersenjata terhadap keutuhan wilayah"
+          "E. pelanggaran lalu lintas jalan raya dan pengamanan acara olahraga"
         ],
-        "answer": "E",
+        "answer": "C",
         "explanation": "**UU No. 3 Tahun 2002** menegaskan **TNI** berperan sebagai alat pertahanan negara untuk menghadapi **ancaman militer dan ancaman bersenjata**."
       },
       {
         "pattern": "UU No. 23 Tahun 2019",
         "question": "Sifat keikutsertaan warga negara dalam pembentukan Komponen Cadangan (Komcad) menurut UU No. 23 Tahun 2019 adalah ....",
         "options": [
-          "A. sukarela bagi warga negara yang memenuhi syarat usia dan seleksi",
-          "B. wajib militer bagi seluruh penduduk pria yang telah lulus sekolah",
-          "C. penunjukan langsung oleh kepala daerah tanpa melalui tes kesehatan",
-          "D. otomatis berlaku bagi seluruh pegawai swasta di ibu kota negara",
-          "E. kewajiban mutlak bagi setiap mahasiswa pada semester pertama"
+          "A. wajib militer bagi seluruh penduduk pria yang telah lulus sekolah",
+          "B. sukarela bagi warga negara yang memenuhi syarat usia dan seleksi",
+          "C. otomatis berlaku bagi seluruh pegawai swasta di ibu kota negara",
+          "D. kewajiban mutlak bagi setiap mahasiswa pada semester pertama",
+          "E. penunjukan langsung oleh kepala daerah tanpa melalui tes kesehatan"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Menurut **UU No. 23 Tahun 2019**, keikutsertaan warga negara dalam **Komponen Cadangan (Komcad)** bersifat **sukarela** (usia 18–35 tahun)."
       },
       {
@@ -2902,38 +2902,38 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Batas waktu maksimal bagi pegawai negeri untuk melaporkan penerimaan gratifikasi kepada KPK agar terbebas dari ancaman pidana suap adalah ....",
         "options": [
           "A. tujuh hari kalender sejak barang diterima di kantor",
-          "B. tiga puluh hari kerja terhitung sejak gratifikasi diterima",
-          "C. empat belas hari kerja setelah mendapat teguran atasan",
-          "D. enam puluh hari kalender pada akhir tahun anggaran",
-          "E. sembilan puluh hari kerja sebelum audit keuangan dimulai"
+          "B. enam puluh hari kalender pada akhir tahun anggaran",
+          "C. tiga puluh hari kerja terhitung sejak gratifikasi diterima",
+          "D. sembilan puluh hari kerja sebelum audit keuangan dimulai",
+          "E. empat belas hari kerja setelah mendapat teguran atasan"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Berdasarkan **Pasal 12B UU Tipikor**, gratifikasi tidak dianggap suap apabila penerima melaporkannya kepada KPK paling lambat **30 hari kerja** sejak diterima."
       },
       {
         "pattern": "UU No. 23 Tahun 2014",
         "question": "Urusan pemerintahan di bidang pendidikan dan kesehatan menurut pembagian kewenangan dalam UU No. 23 Tahun 2014 termasuk kategori ....",
         "options": [
-          "A. urusan absolut yang sepenuhnya dikelola oleh pemerintah pusat",
+          "A. urusan khusus yang tidak boleh diatur melalui peraturan daerah",
           "B. urusan pilihan yang hanya dijalankan daerah berpendapatan tinggi",
-          "C. urusan konkuren wajib yang berkaitan dengan pelayanan dasar",
-          "D. urusan pemerintahan umum yang menjadi wewenang langsung presiden",
-          "E. urusan khusus yang tidak boleh diatur melalui peraturan daerah"
+          "C. urusan pemerintahan umum yang menjadi wewenang langsung presiden",
+          "D. urusan absolut yang sepenuhnya dikelola oleh pemerintah pusat",
+          "E. urusan konkuren wajib yang berkaitan dengan pelayanan dasar"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "Dalam **UU No. 23 Tahun 2014**, pendidikan dan kesehatan termasuk **urusan konkuren wajib yang berkaitan dengan pelayanan dasar**."
       },
       {
         "pattern": "UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022",
         "question": "Apabila terjadi pertentangan isi antara Peraturan Presiden (Perpres) dan Peraturan Daerah Provinsi, penyelesaian hukum yang berlaku menurut asas hierarki adalah ....",
         "options": [
-          "A. Peraturan Daerah Provinsi berlaku karena lebih memahami kondisi lokal",
-          "B. kedua peraturan dibatalkan secara otomatis oleh Mahkamah Konstitusi",
-          "C. peraturan yang diterbitkan paling akhir yang dinyatakan tetap berlaku",
-          "D. Peraturan Presiden mengesampingkan Peraturan Daerah karena lebih tinggi",
-          "E. Gubernur berwenang mencabut Peraturan Presiden di wilayah provinsinya"
+          "A. kedua peraturan dibatalkan secara otomatis oleh Mahkamah Konstitusi",
+          "B. Gubernur berwenang mencabut Peraturan Presiden di wilayah provinsinya",
+          "C. Peraturan Presiden mengesampingkan Peraturan Daerah karena lebih tinggi",
+          "D. peraturan yang diterbitkan paling akhir yang dinyatakan tetap berlaku",
+          "E. Peraturan Daerah Provinsi berlaku karena lebih memahami kondisi lokal"
         ],
-        "answer": "D",
+        "answer": "C",
         "explanation": "Dalam hierarki **Pasal 7 ayat (1) UU No. 12 Tahun 2011**, **Perpres (urutan ke-5)** lebih tinggi dari **Perda Provinsi (urutan ke-6)** sehingga berlaku asas *Lex Superior Derogat Legi Inferiori*."
       }
     ]
@@ -2943,23 +2943,23 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Partai politik pertama di Hindia Belanda yang didirikan oleh Tiga Serangkai pada tahun 1912 dan secara terbuka menuntut kemerdekaan Indonesia adalah ....",
         "options": [
-          "A. Budi Utomo yang didirikan oleh pelajar sekolah kedokteran",
+          "A. Indische Partij yang menanamkan nasionalisme inklusif",
           "B. Sarekat Islam yang berawal dari perkumpulan pedagang batik",
-          "C. Indische Partij yang menanamkan nasionalisme inklusif",
-          "D. Perhimpunan Indonesia yang bergerak di negeri Belanda",
-          "E. Partai Nasional Indonesia yang didirikan oleh Ir. Soekarno"
+          "C. Partai Nasional Indonesia yang didirikan oleh Ir. Soekarno",
+          "D. Budi Utomo yang didirikan oleh pelajar sekolah kedokteran",
+          "E. Perhimpunan Indonesia yang bergerak di negeri Belanda"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "**Indische Partij** (1912) yang didirikan **Tiga Serangkai** merupakan organisasi pergerakan pertama yang secara tegas dan terbuka menuntut kemerdekaan Hindia Belanda."
       },
       {
         "question": "Kongres Pemuda II tanggal 27–28 Oktober 1928 di Batavia dipimpin oleh seorang ketua panitia yang berasal dari organisasi Perhimpunan Pelajar-Pelajar Indonesia, yaitu ....",
         "options": [
-          "A. Mohammad Yamin sebagai perumus teks ikrar pemuda",
-          "B. Wage Rudolf Supratman sebagai pencipta lagu kebangsaan",
-          "C. Amir Sjarifuddin sebagai wakil ketua panitia kongres",
+          "A. Wage Rudolf Supratman sebagai pencipta lagu kebangsaan",
+          "B. Mohammad Yamin sebagai perumus teks ikrar pemuda",
+          "C. Sarmidi Mangoensarkoro sebagai pembicara bidang pendidikan",
           "D. Soegondo Djojopoespito sebagai ketua sidang kongres",
-          "E. Sarmidi Mangoensarkoro sebagai pembicara bidang pendidikan"
+          "E. Amir Sjarifuddin sebagai wakil ketua panitia kongres"
         ],
         "answer": "D",
         "explanation": "Ketua **Kongres Pemuda II (1928)** adalah **Soegondo Djojopoespito** dari PPPI, dengan wakil ketua Djoko Marsaid dan sekretaris Mohammad Yamin."
@@ -2970,65 +2970,65 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Sifat Perjuangan",
         "question": "Perbedaan sifat perjuangan bangsa Indonesia sebelum tahun 1908 dibandingkan sesudah tahun 1908 terletak pada ....",
         "options": [
-          "A. sebelum 1908 bersifat nasional, sesudah 1908 bersifat kedaerahan",
+          "A. sebelum 1908 memakai diplomasi modern, sesudah 1908 memakai senjata",
           "B. sebelum 1908 dipimpin kaum terpelajar, sesudah 1908 dipimpin raja",
-          "C. sebelum 1908 memakai diplomasi modern, sesudah 1908 memakai senjata",
-          "D. sebelum 1908 bersatu lintas pulau, sesudah 1908 terpecah antarwilayah",
-          "E. sebelum 1908 bersifat lokal kedaerahan, sesudah 1908 bersifat nasional"
+          "C. sebelum 1908 bersifat lokal kedaerahan, sesudah 1908 bersifat nasional",
+          "D. sebelum 1908 bersifat nasional, sesudah 1908 bersifat kedaerahan",
+          "E. sebelum 1908 bersatu lintas pulau, sesudah 1908 terpecah antarwilayah"
         ],
-        "answer": "E",
+        "answer": "C",
         "explanation": "Perjuangan **pra-1908** masih bersifat **lokal/kedaerahan**, sedangkan **pasca-1908** berubah menjadi **nasional** mencakup seluruh wilayah Indonesia."
       },
       {
         "pattern": "Bentuk Kepemimpinan",
         "question": "Corak kepemimpinan dalam gerakan perjuangan bangsa Indonesia setelah lahirnya Budi Utomo pada tahun 1908 mengalami perubahan menjadi ....",
         "options": [
-          "A. kepemimpinan organisatoris kolektif oleh kaum cendekiawan terpelajar",
+          "A. kepemimpinan tertutup yang hanya melibatkan kalangan bangsawan istana",
           "B. kepemimpinan turun-temurun yang bertumpu pada kharisma raja lokal",
           "C. kepemimpinan tunggal panglima perang yang bergantung pada satu tokoh",
-          "D. kepemimpinan tertutup yang hanya melibatkan kalangan bangsawan istana",
-          "E. kepemimpinan sementara yang bubar saat pemimpin tertangkap kolonial"
+          "D. kepemimpinan sementara yang bubar saat pemimpin tertangkap kolonial",
+          "E. kepemimpinan organisatoris kolektif oleh kaum cendekiawan terpelajar"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Pasca-1908, kepemimpinan bergeser dari tokoh feodal/karismatik menjadi **organisatoris kolektif** yang digerakkan oleh **kaum cendekiawan/terpelajar**."
       },
       {
         "pattern": "Metode & Strategi",
         "question": "Strategi utama yang digunakan oleh organisasi pergerakan nasional setelah tahun 1908 dalam melawan penjajahan Belanda adalah ....",
         "options": [
-          "A. serangan gerilya terpisah di setiap daerah tanpa koordinasi",
-          "B. jalur organisasi modern, pendidikan, pers, dan diplomasi",
-          "C. boikot perdagangan lokal tanpa membentuk perkumpulan resmi",
-          "D. perang terbuka mengandalkan senjata tradisional di pedalaman",
-          "E. perlawanan fisik semata dengan menolak seluruh bentuk perundingan"
+          "A. boikot perdagangan lokal tanpa membentuk perkumpulan resmi",
+          "B. serangan gerilya terpisah di setiap daerah tanpa koordinasi",
+          "C. jalur organisasi modern, pendidikan, pers, dan diplomasi",
+          "D. perlawanan fisik semata dengan menolak seluruh bentuk perundingan",
+          "E. perang terbuka mengandalkan senjata tradisional di pedalaman"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Perjuangan **pasca-1908** mengutamakan **organisasi modern, pendidikan, persuratkabaran, dan diplomasi/parlemen** sehingga tidak mudah mati meski pemimpinnya ditangkap."
       },
       {
         "pattern": "Tujuan Perjuangan",
         "question": "Tujuan utama perjuangan pergerakan nasional Indonesia setelah tahun 1908 berbeda dari perlawanan masa sebelumnya karena diarahkan untuk ....",
         "options": [
-          "A. mempertahankan hak istimewa kerajaan di masing-masing daerah",
-          "B. mengusir pedagang asing dari pelabuhan dagang setempat saja",
-          "C. mewujudkan kemerdekaan bangsa Indonesia yang berdaulat penuh",
-          "D. menurunkan tarif pajak tanah di wilayah perkebunan tertentu",
-          "E. mengembalikan kekuasaan bangsawan lokal di tingkat kabupaten"
+          "A. mewujudkan kemerdekaan bangsa Indonesia yang berdaulat penuh",
+          "B. mempertahankan hak istimewa kerajaan di masing-masing daerah",
+          "C. mengusir pedagang asing dari pelabuhan dagang setempat saja",
+          "D. mengembalikan kekuasaan bangsawan lokal di tingkat kabupaten",
+          "E. menurunkan tarif pajak tanah di wilayah perkebunan tertentu"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "Tujuan perjuangan **pasca-1908** adalah mencapai **kemerdekaan bangsa Indonesia secara menyeluruh**, bukan sekadar mengusir penjajah dari satu daerah."
       },
       {
         "pattern": "Kerentanan terhadap Devide et Impera",
         "question": "Faktor yang membuat perjuangan pasca-1908 lebih tahan terhadap politik adu domba (*devide et impera*) kolonial Belanda dibandingkan perjuangan pra-1908 adalah ....",
         "options": [
-          "A. bantuan persenjataan modern dari negara-negara Eropa lainnya",
-          "B. dukungan penuh dari gubernur jenderal dalam setiap rapat organisasi",
-          "C. pembatasan anggota organisasi hanya berasal dari satu suku bangsa",
-          "D. tumbuhnya kesadaran persatuan identitas nasional lintas suku dan agama",
-          "E. pemusatan seluruh kegiatan pergerakan di wilayah pedesaan terpencil"
+          "A. pemusatan seluruh kegiatan pergerakan di wilayah pedesaan terpencil",
+          "B. pembatasan anggota organisasi hanya berasal dari satu suku bangsa",
+          "C. tumbuhnya kesadaran persatuan identitas nasional lintas suku dan agama",
+          "D. dukungan penuh dari gubernur jenderal dalam setiap rapat organisasi",
+          "E. bantuan persenjataan modern dari negara-negara Eropa lainnya"
         ],
-        "answer": "D",
+        "answer": "C",
         "explanation": "Kesadaran **persatuan identitas nasional** lintas suku, etnis, dan agama membuat pergerakan pasca-1908 tidak mudah diadu domba oleh politik *devide et impera*."
       }
     ],
@@ -3036,25 +3036,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) yang dibentuk pada 1 Maret 1945 diketuai oleh tokoh nasional bernama ....",
         "options": [
-          "A. Ir. Soekarno yang juga memimpin panitia persiapan kemerdekaan",
-          "B. Drs. Mohammad Hatta yang merumuskan naskah teks proklamasi",
-          "C. Mr. Ahmad Soebardjo yang menjemput tokoh dari Rengasdengklok",
-          "D. Sutan Sjahrir yang mendesak proklamasi segera dilaksanakan",
-          "E. dr. Radjiman Wedyodiningrat yang membuka sidang dasar negara"
+          "A. Sutan Sjahrir yang mendesak proklamasi segera dilaksanakan",
+          "B. dr. Radjiman Wedyodiningrat yang membuka sidang dasar negara",
+          "C. Ir. Soekarno yang juga memimpin panitia persiapan kemerdekaan",
+          "D. Drs. Mohammad Hatta yang merumuskan naskah teks proklamasi",
+          "E. Mr. Ahmad Soebardjo yang menjemput tokoh dari Rengasdengklok"
         ],
-        "answer": "E",
+        "answer": "B",
         "explanation": "**BPUPKI** (*Dokuritsu Junbi Cosakai*) diketuai oleh **dr. Radjiman Wedyodiningrat**, sedangkan PPKI diketuai oleh Ir. Soekarno."
       },
       {
         "question": "Naskah teks Proklamasi Kemerdekaan Indonesia yang dibacakan pada 17 Agustus 1945 diketik secara resmi oleh ....",
         "options": [
-          "A. Sayuti Melik dengan beberapa penyempurnaan ejaan kata",
-          "B. Sukarni yang mengusulkan penandatanganan atas nama bangsa",
-          "C. Latief Hendraningrat yang mengibarkan bendera merah putih",
-          "D. B.M. Diah yang menyimpan naskah asli tulisan tangan Soekarno",
-          "E. Wikana yang menyampaikan desakan golongan muda di Jakarta"
+          "A. Wikana yang menyampaikan desakan golongan muda di Jakarta",
+          "B. B.M. Diah yang menyimpan naskah asli tulisan tangan Soekarno",
+          "C. Sayuti Melik dengan beberapa penyempurnaan ejaan kata",
+          "D. Latief Hendraningrat yang mengibarkan bendera merah putih",
+          "E. Sukarni yang mengusulkan penandatanganan atas nama bangsa"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**Sayuti Melik** mengetik naskah Proklamasi Kemerdekaan dengan tiga perubahan redaksional dari konsep tulisan tangan Ir. Soekarno."
       }
     ],
@@ -3063,13 +3063,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Perjanjian Linggarjati",
         "question": "Delegasi Republik Indonesia yang memimpin perundingan pada Perjanjian Linggarjati tahun 1946 adalah ....",
         "options": [
-          "A. Amir Sjarifuddin di atas kapal perang Amerika Serikat",
-          "B. Sutan Sjahrir yang didampingi oleh Mohammad Roem",
-          "C. Mohammad Hatta pada konferensi di Den Haag Belanda",
-          "D. Mohammad Roem saat perundingan di Hotel Des Indes",
-          "E. Agus Salim ketika mencari dukungan di negara Timur Tengah"
+          "A. Sutan Sjahrir yang didampingi oleh Mohammad Roem",
+          "B. Agus Salim ketika mencari dukungan di negara Timur Tengah",
+          "C. Amir Sjarifuddin di atas kapal perang Amerika Serikat",
+          "D. Mohammad Hatta pada konferensi di Den Haag Belanda",
+          "E. Mohammad Roem saat perundingan di Hotel Des Indes"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Delegasi Indonesia pada **Perjanjian Linggarjati** dipimpin oleh Perdana Menteri **Sutan Sjahrir**, sedangkan Belanda dipimpin Wim Schermerhorn."
       },
       {
@@ -3078,11 +3078,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. seluruh pasukan Belanda ditarik keluar dari wilayah Jawa dan Sumatra",
           "B. wilayah kedaulatan Indonesia bertambah luas hingga mencakup Kalimantan",
-          "C. pasukan TNI harus ditarik mundur dari kantong gerilya menuju Yogyakarta",
-          "D. pembentukan angkatan perang bersama antara Indonesia dan Belanda",
-          "E. pengembalian ibu kota pemerintahan Indonesia dari Bukittinggi ke Jakarta"
+          "C. pembentukan angkatan perang bersama antara Indonesia dan Belanda",
+          "D. pengembalian ibu kota pemerintahan Indonesia dari Bukittinggi ke Jakarta",
+          "E. pasukan TNI harus ditarik mundur dari kantong gerilya menuju Yogyakarta"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "**Perjanjian Renville** memaksa pasukan TNI melakukan **hijrah** meninggalkan wilayah kantong gerilya di Jawa Barat dan Jawa Timur menuju wilayah RI di Yogyakarta."
       },
       {
@@ -3090,12 +3090,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Salah satu kesepakatan penting dalam Perjanjian Roem-Roijen pada 7 Mei 1949 adalah ....",
         "options": [
           "A. penyerahan kedaulatan penuh kepada Republik Indonesia Serikat di Belanda",
-          "B. pengakuan kekuasaan de facto Indonesia atas Jawa, Madura, dan Sumatra",
-          "C. penetapan garis demarkasi baru di sepanjang wilayah Jawa Tengah",
-          "D. pengembalian Pemerintah Republik Indonesia ke ibu kota Yogyakarta",
-          "E. penyelesaian status wilayah Irian Barat melalui referendum rakyat"
+          "B. pengembalian Pemerintah Republik Indonesia ke ibu kota Yogyakarta",
+          "C. penyelesaian status wilayah Irian Barat melalui referendum rakyat",
+          "D. penetapan garis demarkasi baru di sepanjang wilayah Jawa Tengah",
+          "E. pengakuan kekuasaan de facto Indonesia atas Jawa, Madura, dan Sumatra"
         ],
-        "answer": "D",
+        "answer": "B",
         "explanation": "**Perjanjian Roem-Roijen** menyepakati penghentian tembak-menembak, pembebasan tahanan politik, dan **pengembalian Pemerintah RI ke Yogyakarta** (6 Juli 1949)."
       },
       {
@@ -3104,8 +3104,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. status kepulauan Riau dan Bangka Belitung di Sumatra",
           "B. batas perairan laut teritorial di sekitar Selat Sunda",
-          "C. status daerah istimewa kesultanan di wilayah Yogyakarta",
-          "D. pembagian wilayah administratif di pulau Kalimantan bagian barat",
+          "C. pembagian wilayah administratif di pulau Kalimantan bagian barat",
+          "D. status daerah istimewa kesultanan di wilayah Yogyakarta",
           "E. kedudukan wilayah Irian Barat antara Indonesia dan Belanda"
         ],
         "answer": "E",
@@ -3116,25 +3116,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Salah satu penyimpangan konstitusional terhadap UUD 1945 yang terjadi pada masa Demokrasi Terpimpin (1959–1965) adalah ....",
         "options": [
-          "A. pengangkatan Presiden seumur hidup melalui Ketetapan MPRS",
+          "A. penerapan sistem banyak partai dengan kabinet parlementer",
           "B. pelaksanaan pemilihan umum presiden secara langsung oleh rakyat",
           "C. pembatasan masa jabatan presiden maksimal dua kali lima tahun",
-          "D. pembentukan Mahkamah Konstitusi sebagai penguji undang-undang",
-          "E. penerapan sistem banyak partai dengan kabinet parlementer"
+          "D. pengangkatan Presiden seumur hidup melalui Ketetapan MPRS",
+          "E. pembentukan Mahkamah Konstitusi sebagai penguji undang-undang"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Pada era **Demokrasi Terpimpin**, MPRS mengeluarkan **Tap MPRS No. III/MPRS/1963** yang mengangkat Ir. Soekarno sebagai **Presiden Seumur Hidup**, bertentangan dengan Pasal 7 UUD 1945."
       },
       {
         "question": "Lembaga negara sementara yang dibentuk di Bukittinggi oleh Sjafruddin Prawiranegara untuk menyelamatkan eksistensi pemerintahan RI saat Yogyakarta diduduki Belanda pada 19 Desember 1948 adalah ....",
         "options": [
-          "A. Komite Nasional Indonesia Pusat (KNIP)",
-          "B. Pemerintah Darurat Republik Indonesia (PDRI)",
-          "C. Dewan Pertimbangan Agung Sementara (DPAS)",
-          "D. Badan Keamanan Rakyat (BKR) Sumatra Tengah",
-          "E. Majelis Permusyawaratan Rakyat Sementara (MPRS)"
+          "A. Majelis Permusyawaratan Rakyat Sementara (MPRS)",
+          "B. Badan Keamanan Rakyat (BKR) Sumatra Tengah",
+          "C. Komite Nasional Indonesia Pusat (KNIP)",
+          "D. Dewan Pertimbangan Agung Sementara (DPAS)",
+          "E. Pemerintah Darurat Republik Indonesia (PDRI)"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Saat Soekarno-Hatta ditawan pada **Agresi Militer Belanda II (19 Desember 1948)**, **Sjafruddin Prawiranegara** membentuk **PDRI** di Bukittinggi untuk menjaga keberlangsungan negara."
       }
     ],
@@ -3143,91 +3143,91 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "1901",
         "question": "Tiga program utama dalam kebijakan Politik Etis (Trias Van Deventer) yang mulai diterapkan pemerintah kolonial Belanda pada tahun 1901 adalah ....",
         "options": [
-          "A. sentralisasi, industrialisasi, dan liberalisasi perdagangan",
-          "B. pajak tanah, kerja rodi, dan penyerahan wajib hasil bumi",
-          "C. irigasi, edukasi, dan emigrasi bagi penduduk bumiputera",
+          "A. irigasi, edukasi, dan emigrasi bagi penduduk bumiputera",
+          "B. sentralisasi, industrialisasi, dan liberalisasi perdagangan",
+          "C. pajak tanah, kerja rodi, dan penyerahan wajib hasil bumi",
           "D. otonomi daerah, kebebasan pers, dan pemilihan parlemen",
           "E. militerisasi, monopoli rempah, dan pelayaran hongi"
         ],
-        "answer": "C",
+        "answer": "A",
         "explanation": "**Trias Van Deventer** dalam Politik Etis (1901) terdiri atas **irigasi** (pengairan), **edukasi** (pendidikan), dan **emigrasi** (perpindahan penduduk)."
       },
       {
         "pattern": "20 Mei 1908",
         "question": "Tokoh penggagas utama yang berkeliling Pulau Jawa mengumpulkan dana pendidikan sebelum berdirinya organisasi Budi Utomo pada 20 Mei 1908 adalah ....",
         "options": [
-          "A. H.O.S. Tjokroaminoto sebagai pemimpin organisasi dagang",
-          "B. Douwes Dekker sebagai pendiri partai politik pertama",
-          "C. Ki Hajar Dewantara sebagai pendiri lembaga pendidikan",
-          "D. dr. Wahidin Sudirohusodo sebagai penggagas dana pelajar",
-          "E. Dr. Cipto Mangunkusumo sebagai tokoh penggerak perlawanan"
+          "A. Douwes Dekker sebagai pendiri partai politik pertama",
+          "B. Ki Hajar Dewantara sebagai pendiri lembaga pendidikan",
+          "C. H.O.S. Tjokroaminoto sebagai pemimpin organisasi dagang",
+          "D. Dr. Cipto Mangunkusumo sebagai tokoh penggerak perlawanan",
+          "E. dr. Wahidin Sudirohusodo sebagai penggagas dana pelajar"
         ],
-        "answer": "D",
+        "answer": "E",
         "explanation": "**dr. Wahidin Sudirohusodo** menggagas pembentukan dana belajar (*studiefonds*) yang kemudian mendorong Dr. Soetomo dan mahasiswa STOVIA mendirikan **Budi Utomo** pada **20 Mei 1908**."
       },
       {
         "pattern": "1911 / 1912",
         "question": "Organisasi Sarekat Dagang Islam yang didirikan oleh Haji Samanhudi di Solo pada tahun 1911 pada awalnya bertujuan utama untuk ....",
         "options": [
-          "A. membentuk pasukan bersenjata untuk merebut kantor pemerintah",
+          "A. mendirikan sekolah kedokteran khusus bagi pelajar pribumi",
           "B. mengirimkan wakil rakyat duduk di parlemen negeri Belanda",
-          "C. mendirikan sekolah kedokteran khusus bagi pelajar pribumi",
+          "C. melindungi pedagang batik pribumi dari persaingan monopoli",
           "D. menerbitkan surat kabar berbahasa Belanda di kota Batavia",
-          "E. melindungi pedagang batik pribumi dari persaingan monopoli"
+          "E. membentuk pasukan bersenjata untuk merebut kantor pemerintah"
         ],
-        "answer": "E",
+        "answer": "C",
         "explanation": "**Sarekat Dagang Islam** (1911) didirikan **H. Samanhudi** untuk menghimpun dan melindungi pedagang batik pribumi sebelum diubah H.O.S. Tjokroaminoto menjadi **Sarekat Islam** (1912)."
       },
       {
         "pattern": "1922 / 1925",
         "question": "Asas perjuangan utama yang ditegaskan oleh Perhimpunan Indonesia di Belanda dalam Manifesto Politik 1925 adalah ....",
         "options": [
-          "A. kemandirian bangsa dan sikap non-kooperasi terhadap penjajah",
-          "B. kerja sama erat dengan pemerintah kolonial di dewan rakyat",
+          "A. pelestarian budaya daerah tanpa keterlibatan aktivitas politik",
+          "B. kemandirian bangsa dan sikap non-kooperasi terhadap penjajah",
           "C. pembentukan negara federasi di bawah mahkota kerajaan Belanda",
-          "D. pelestarian budaya daerah tanpa keterlibatan aktivitas politik",
+          "D. kerja sama erat dengan pemerintah kolonial di dewan rakyat",
           "E. pengiriman tenaga kerja terdidik untuk perkebunan pemerintah"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "**Manifesto Politik 1925** dari **Perhimpunan Indonesia** menekankan persatuan nasional, kesetaraan, dan perjuangan **non-kooperasi** (tidak bekerja sama dengan penjajah) demi kemerdekaan."
       },
       {
         "pattern": "28 Oktober 1928",
         "question": "Dampak organisatoris langsung setelah diucapkannya ikrar Sumpah Pemuda pada tanggal 28 Oktober 1928 adalah ....",
         "options": [
-          "A. dibubarkannya seluruh partai politik oleh pemerintah kolonial",
-          "B. meleburnya organisasi pemuda kedaerahan ke dalam Indonesia Muda",
-          "C. terbentuknya badan penyelidik persiapan kemerdekaan Indonesia",
-          "D. diakuinya kedaulatan Indonesia oleh pemerintah kerajaan Belanda",
-          "E. dipindahkannya pusat pemerintahan kolonial dari Batavia ke Bandung"
+          "A. dipindahkannya pusat pemerintahan kolonial dari Batavia ke Bandung",
+          "B. dibubarkannya seluruh partai politik oleh pemerintah kolonial",
+          "C. diakuinya kedaulatan Indonesia oleh pemerintah kerajaan Belanda",
+          "D. terbentuknya badan penyelidik persiapan kemerdekaan Indonesia",
+          "E. meleburnya organisasi pemuda kedaerahan ke dalam Indonesia Muda"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Setelah **Sumpah Pemuda (28 Oktober 1928)**, organisasi pemuda kedaerahan seperti *Jong Java* dan *Jong Sumatranen Bond* melebur menjadi wadah tunggal **Indonesia Muda**."
       },
       {
         "pattern": "1 Maret – 7 Agustus 1945",
         "question": "Pembubaran BPUPKI dan pembentukan Panitia Persiapan Kemerdekaan Indonesia (PPKI) secara resmi dilakukan pada tanggal ....",
         "options": [
-          "A. 1 Juni 1945 setelah pidato perumusan dasar negara",
-          "B. 22 Juni 1945 setelah disepakatinya Piagam Jakarta",
-          "C. 7 Agustus 1945 menjelang kekalahan Jepang dalam perang",
-          "D. 14 Agustus 1945 saat Jepang menyerah kepada Sekutu",
-          "E. 18 Agustus 1945 setelah pembacaan teks proklamasi"
+          "A. 18 Agustus 1945 setelah pembacaan teks proklamasi",
+          "B. 7 Agustus 1945 menjelang kekalahan Jepang dalam perang",
+          "C. 14 Agustus 1945 saat Jepang menyerah kepada Sekutu",
+          "D. 1 Juni 1945 setelah pidato perumusan dasar negara",
+          "E. 22 Juni 1945 setelah disepakatinya Piagam Jakarta"
         ],
-        "answer": "C",
+        "answer": "B",
         "explanation": "Pada **7 Agustus 1945**, BPUPKI dibubarkan karena tugasnya selesai dan dibentuk **PPKI** (*Dokuritsu Junbi Inkai*) yang diketuai oleh Ir. Soekarno."
       },
       {
         "pattern": "16–18 Agustus 1945",
         "question": "Alat kelengkapan negara yang dibentuk pada Sidang PPKI tanggal 18 Agustus 1945 untuk membantu tugas Presiden sebelum terbentuknya MPR dan DPR adalah ....",
         "options": [
-          "A. Dewan Pertimbangan Agung dan Mahkamah Agung",
-          "B. Badan Keamanan Rakyat dan Tentara Nasional Indonesia",
+          "A. Komite Nasional Indonesia Pusat sebagai badan pembantu",
+          "B. Dewan Pertimbangan Agung dan Mahkamah Agung",
           "C. Dewan Konstituante dan Majelis Permusyawaratan Rakyat",
-          "D. Komite Nasional Indonesia Pusat sebagai badan pembantu",
-          "E. Kabinet Presidensial beserta dua belas kementerian negara"
+          "D. Kabinet Presidensial beserta dua belas kementerian negara",
+          "E. Badan Keamanan Rakyat dan Tentara Nasional Indonesia"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "Pada **18 Agustus 1945**, PPKI menetapkan UUD 1945, memilih Soekarno-Hatta sebagai Presiden dan Wapres, serta membentuk **Komite Nasional Indonesia Pusat (KNIP)**."
       },
       {
@@ -3235,25 +3235,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Penandatanganan resmi naskah Perjanjian Linggarjati oleh delegasi Indonesia dan Belanda dilaksanakan pada tanggal ....",
         "options": [
           "A. 17 Agustus 1945 di gedung perwakilan rakyat Jakarta",
-          "B. 17 Januari 1948 di atas geladak kapal perang Amerika",
+          "B. 25 Maret 1947 setelah melalui pembahasan sejak November 1946",
           "C. 7 Mei 1949 di ruang sidang Hotel Des Indes Jakarta",
-          "D. 27 Desember 1949 di istana kerajaan kota Amsterdam",
-          "E. 25 Maret 1947 setelah melalui pembahasan sejak November 1946"
+          "D. 17 Januari 1948 di atas geladak kapal perang Amerika",
+          "E. 27 Desember 1949 di istana kerajaan kota Amsterdam"
         ],
-        "answer": "E",
+        "answer": "B",
         "explanation": "Perundingan Linggarjati berlangsung 11–15 November 1946 dan baru **ditandatangani secara resmi pada 25 Maret 1947** di Istana Rijswijk (Istana Merdeka)."
       },
       {
         "pattern": "17 Januari 1948",
         "question": "Dampak politik langsung di dalam negeri Indonesia setelah ditandatanganinya Perjanjian Renville pada 17 Januari 1948 adalah ....",
         "options": [
-          "A. jatuhnya Kabinet Amir Sjarifuddin akibat mosi tidak percaya",
+          "A. dibubarkannya Dewan Konstituante melalui dekrit presiden",
           "B. terbentuknya Republik Indonesia Serikat di seluruh nusantara",
-          "C. kembalinya ibu kota negara dari Yogyakarta ke kota Jakarta",
-          "D. dibubarkannya Dewan Konstituante melalui dekrit presiden",
-          "E. terselenggaranya pemilihan umum pertama untuk memilih DPR"
+          "C. jatuhnya Kabinet Amir Sjarifuddin akibat mosi tidak percaya",
+          "D. terselenggaranya pemilihan umum pertama untuk memilih DPR",
+          "E. kembalinya ibu kota negara dari Yogyakarta ke kota Jakarta"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Hasil **Perjanjian Renville (17 Januari 1948)** yang sangat merugikan wilayah RI memicu mosi tidak percaya dari PNI dan Masyumi sehingga **Kabinet Amir Sjarifuddin jatuh**."
       },
       {
@@ -3261,12 +3261,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Pengembalian mandat pemerintahan dari Ketua PDRI Sjafruddin Prawiranegara kepada Presiden Soekarno di Yogyakarta terjadi sebagai tindak lanjut dari ....",
         "options": [
           "A. Perjanjian Linggarjati tahun 1947 tentang wilayah de facto",
-          "B. Perjanjian Roem-Royen pada tanggal 7 Mei 1949",
-          "C. Perjanjian Renville tahun 1948 tentang gencatan senjata",
-          "D. Konferensi Inter-Indonesia di kota Yogyakarta dan Jakarta",
-          "E. Dekrit Presiden tanggal 5 Juli 1959 tentang kembali ke UUD 1945"
+          "B. Konferensi Inter-Indonesia di kota Yogyakarta dan Jakarta",
+          "C. Dekrit Presiden tanggal 5 Juli 1959 tentang kembali ke UUD 1945",
+          "D. Perjanjian Renville tahun 1948 tentang gencatan senjata",
+          "E. Perjanjian Roem-Royen pada tanggal 7 Mei 1949"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Berkat **Perjanjian Roem-Royen (7 Mei 1949)**, Soekarno-Hatta kembali ke Yogyakarta pada 6 Juli 1949 dan **Sjafruddin Prawiranegara** mengembalikan mandat PDRI pada **13 Juli 1949**."
       },
       {
@@ -3274,51 +3274,51 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Bentuk negara serikat (RIS) hasil Konferensi Meja Bundar resmi dibubarkan dan Indonesia kembali menjadi Negara Kesatuan Republik Indonesia pada tanggal ....",
         "options": [
           "A. 27 Desember 1949 bertepatan dengan pengakuan kedaulatan",
-          "B. 5 Juli 1959 melalui dekrit pemberlakuan kembali UUD 1945",
-          "C. 17 Agustus 1950 dengan memberlakukan UUDS tahun 1950",
-          "D. 13 Desember 1957 saat diumumkannya Deklarasi Djuanda",
+          "B. 17 Agustus 1950 dengan memberlakukan UUDS tahun 1950",
+          "C. 13 Desember 1957 saat diumumkannya Deklarasi Djuanda",
+          "D. 5 Juli 1959 melalui dekrit pemberlakuan kembali UUD 1945",
           "E. 11 Maret 1966 setelah diterbitkannya surat perintah pemulihan"
         ],
-        "answer": "C",
+        "answer": "B",
         "explanation": "Setelah negara-negara bagian RIS meleburkan diri, **RIS resmi bubar dan kembali ke NKRI pada tanggal 17 Agustus 1950** dengan konstitusi UUDS 1950."
       },
       {
         "pattern": "13 Desember 1957",
         "question": "Prinsip utama yang dicetuskan oleh Perdana Menteri Djuanda Kartawidjaja pada tanggal 13 Desember 1957 adalah bahwa laut di antara pulau-pulau Indonesia merupakan ....",
         "options": [
-          "A. perairan bebas internasional yang dapat dilalui kapal asing bebas",
+          "A. bagian utuh wilayah perairan pedalaman yang menyatukan pulau",
           "B. zona penyangga bersama antara Indonesia dan negara tetangga",
           "C. wilayah teritorial selebar tiga mil dari garis pantai pulau",
-          "D. bagian utuh wilayah perairan pedalaman yang menyatukan pulau",
-          "E. kawasan perikanan terbuka bagi seluruh negara anggota PBB"
+          "D. kawasan perikanan terbuka bagi seluruh negara anggota PBB",
+          "E. perairan bebas internasional yang dapat dilalui kapal asing bebas"
         ],
-        "answer": "D",
+        "answer": "A",
         "explanation": "**Deklarasi Djuanda (13 Desember 1957)** menegaskan bahwa laut di antara dan di dalam kepulauan Indonesia merupakan **satu kesatuan wilayah** (asas Negara Kepulauan)."
       },
       {
         "pattern": "5 Juli 1959",
         "question": "Salah satu isi pokok Dekrit Presiden 5 Juli 1959 selain memberlakukan kembali UUD 1945 adalah ....",
         "options": [
-          "A. mengangkat pimpinan militer sebagai kepala pemerintahan daerah",
-          "B. menggabungkan seluruh partai politik menjadi tiga peserta pemilu",
-          "C. menetapkan anggaran pendidikan minimal dua puluh persen APBN",
-          "D. menghapus kedudukan Dewan Pertimbangan Agung dari konstitusi",
-          "E. membubarkan Dewan Konstituante yang gagal menyusun UUD baru"
+          "A. menetapkan anggaran pendidikan minimal dua puluh persen APBN",
+          "B. membubarkan Dewan Konstituante yang gagal menyusun UUD baru",
+          "C. menggabungkan seluruh partai politik menjadi tiga peserta pemilu",
+          "D. mengangkat pimpinan militer sebagai kepala pemerintahan daerah",
+          "E. menghapus kedudukan Dewan Pertimbangan Agung dari konstitusi"
         ],
-        "answer": "E",
+        "answer": "B",
         "explanation": "Isi **Dekrit Presiden 5 Juli 1959**: (1) **membubarkan Konstituante**, (2) memberlakukan kembali UUD 1945 dan mencabut UUDS 1950, serta (3) membentuk MPRS dan DPAS."
       },
       {
         "pattern": "1961–1966 & 1998",
         "question": "Peristiwa pengunduran diri Presiden Soeharto yang menandai berakhirnya pemerintahan Orde Baru dan dimulainya era Reformasi terjadi pada tanggal ....",
         "options": [
-          "A. 21 Mei 1998 di Istana Merdeka yang dilanjutkan B.J. Habibie",
+          "A. 19 Oktober 1999 pada pengesahan amandemen pertama UUD 1945",
           "B. 12 Mei 1998 bertepatan dengan peristiwa demonstrasi mahasiswa",
-          "C. 11 Maret 1966 saat penyerahan surat perintah pemulihan keamanan",
-          "D. 19 Oktober 1999 pada pengesahan amandemen pertama UUD 1945",
-          "E. 10 November 1998 dalam sidang istimewa majelis permusyawaratan"
+          "C. 10 November 1998 dalam sidang istimewa majelis permusyawaratan",
+          "D. 21 Mei 1998 di Istana Merdeka yang dilanjutkan B.J. Habibie",
+          "E. 11 Maret 1966 saat penyerahan surat perintah pemulihan keamanan"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Presiden Soeharto mengundurkan diri pada **21 Mei 1998** di Istana Merdeka dan digantikan oleh Wakil Presiden **B.J. Habibie**."
       }
     ]
@@ -4996,7 +4996,7 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $96$"
         ],
         "answer": "D",
-        "explanation": "Setiap angka selalu sedikit lebih besar dari dua kali lipat angka sebelumnya. Uji pola **$\times 2 + 1$**: $2 \\times 2 + 1 = 5$, $5 \\times 2 + 1 = 11$, $11 \\times 2 + 1 = 23$, dan $23 \\times 2 + 1 = 47$. Maka suku berikutnya adalah $47 \\times 2 + 1 = 94 + 1 = 95$."
+        "explanation": "Setiap angka selalu sedikit lebih besar dari dua kali lipat angka sebelumnya. Uji pola **$\\times 2 + 1$**: $2 \\times 2 + 1 = 5$, $5 \\times 2 + 1 = 11$, $11 \\times 2 + 1 = 23$, dan $23 \\times 2 + 1 = 47$. Maka suku berikutnya adalah $47 \\times 2 + 1 = 94 + 1 = 95$."
       },
       {
         "pattern": "Operasi Campuran Bergantian",
@@ -8197,23 +8197,23 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Seorang warga penyandang tunanetra datang seorang diri ke kantor dinas sosial untuk mengurus kartu bantuan kesehatan, tetapi meja pendamping khusus sedang kosong karena petugasnya izin sakit. Sikap Anda adalah ....",
         "options": [
-          "A. Memintanya menunggu di kursi antrean hingga petugas pendamping khusus kembali masuk kerja besok",
-          "B. Mengarahkannya ke loket informasi agar dibantu membaca papan petunjuk pengisian formulir layanan",
-          "C. Segera menghampirinya dengan ramah, membacakan isi formulir, dan memandunya hingga berkas selesai",
-          "D. Menyarankannya pulang terlebih dahulu untuk mengajak anggota keluarga yang dapat membantunya menulis",
-          "E. Mencatat namanya di buku tamu lalu memintanya mengantre bersama pemohon reguler seperti biasa"
+          "A. Segera menghampirinya dengan ramah, membacakan isi formulir, dan memandunya hingga berkas selesai",
+          "B. Memintanya menunggu di kursi antrean hingga petugas pendamping khusus kembali masuk kerja besok",
+          "C. Mengarahkannya ke loket informasi agar dibantu membaca papan petunjuk pengisian formulir layanan",
+          "D. Mencatat namanya di buku tamu lalu memintanya mengantre bersama pemohon reguler seperti biasa",
+          "E. Menyarankannya pulang terlebih dahulu untuk mengajak anggota keluarga yang dapat membantunya menulis"
         ],
-        "answer": "C",
-        "explanation": "Prinsip utama pelayanan publik adalah **cepat tanggap, memberi solusi nyata, dan memprioritaskan kelompok rentan**. Opsi **C** mendapat **skor 5** karena Anda langsung mengambil inisiatif membantu pemohon tunanetra hingga proses administrasinya tuntas sesuai prosedur, sedangkan opsi lain bersifat pasif atau menunda layanan."
+        "answer": "A",
+        "explanation": "Prinsip utama pelayanan publik adalah **cepat tanggap, memberi solusi nyata, dan memprioritaskan kelompok rentan**. Opsi **A** mendapat **skor 5** karena Anda langsung mengambil inisiatif membantu pemohon tunanetra hingga proses administrasinya tuntas sesuai prosedur, sedangkan opsi lain bersifat pasif atau menunda layanan."
       },
       {
         "question": "Seorang pemohon menanyakan pengajuan surat rekomendasi yang memerlukan verifikasi lapangan terlebih dahulu, namun ia meminta surat diterbitkan hari itu juga tanpa survei karena tiket perjalanannya sudah dipesan. Sikap Anda adalah ....",
         "options": [
-          "A. Menerbitkan surat rekomendasi tersebut hari itu juga karena kasihan melihat tiketnya sudah terbeli",
-          "B. Menolak penerbitan instan dengan ketus dan menyalahkannya karena memesan tiket sebelum izin terbit",
-          "C. Menjelaskan aturan survei lapangan secara singkat lalu memintanya mengurus jadwal sendiri ke petugas teknis",
+          "A. Menyimpan berkasnya di laci meja dan memintanya datang kembali minggu depan tanpa kepastian jadwal",
+          "B. Menjelaskan aturan survei lapangan secara singkat lalu memintanya mengurus jadwal sendiri ke petugas teknis",
+          "C. Menerbitkan surat rekomendasi tersebut hari itu juga karena kasihan melihat tiketnya sudah terbeli",
           "D. Menolak penerbitan instan dengan sopan sesuai prosedur lalu membantu menjadwalkan survei secepat mungkin",
-          "E. Menyimpan berkasnya di laci meja dan memintanya datang kembali minggu depan tanpa kepastian jadwal"
+          "E. Menolak penerbitan instan dengan ketus dan menyalahkannya karena memesan tiket sebelum izin terbit"
         ],
         "answer": "D",
         "explanation": "Dalam TKP, sikap ramah **tidak boleh melanggar SOP** hanya karena rasa kasihan. Opsi **D** memperoleh **skor 5** karena menolak penerbitan instan secara santun demi kepatuhan aturan sekaligus memberikan solusi tercepat yang tetap sah menurut prosedur."
@@ -8224,53 +8224,53 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Loket penuh saat jam istirahat tiba",
         "question": "Menjelang waktu istirahat siang pukul 12.00 WIB, ruang tunggu pencetakan kartu identitas masih dipenuhi belasan pemohon yang baru saja selesai melakukan perekaman data biometrik. Tindakan Anda adalah ....",
         "options": [
-          "A. Menutup loket tepat pukul 12.00 WIB dan memasang papan pengumuman jam buka kembali setelah istirahat",
-          "B. Meminta seluruh pemohon menunggu dengan sabar di ruang tunggu hingga waktu istirahat siang selesai",
-          "C. Mengatur jadwal istirahat bergiliran bersama rekan loket agar pencetakan kartu tetap berjalan lancar",
-          "D. Mempercepat pencetakan beberapa berkas kenalan terlebih dahulu sebelum meninggalkan meja pelayanan",
-          "E. Mengalihkan seluruh pemohon yang tersisa agar datang kembali pada jadwal pelayanan pagi keesokan hari"
+          "A. Mempercepat pencetakan beberapa berkas kenalan terlebih dahulu sebelum meninggalkan meja pelayanan",
+          "B. Mengatur jadwal istirahat bergiliran bersama rekan loket agar pencetakan kartu tetap berjalan lancar",
+          "C. Mengalihkan seluruh pemohon yang tersisa agar datang kembali pada jadwal pelayanan pagi keesokan hari",
+          "D. Meminta seluruh pemohon menunggu dengan sabar di ruang tunggu hingga waktu istirahat siang selesai",
+          "E. Menutup loket tepat pukul 12.00 WIB dan memasang papan pengumuman jam buka kembali setelah istirahat"
         ],
-        "answer": "C",
-        "explanation": "Saat antrean masih penuh menjelang jam istirahat, pilihan **skor 5** adalah **mengatur istirahat bergiliran dengan rekan** (**C**) sehingga pelayanan publik tidak terputus, sementara opsi **B** merupakan pengecoh **skor 4** karena bersikap ramah tetapi tetap membuat warga menunggu lama."
+        "answer": "B",
+        "explanation": "Saat antrean masih penuh menjelang jam istirahat, pilihan **skor 5** adalah **mengatur istirahat bergiliran dengan rekan** (**C**) sehingga pelayanan publik tidak terputus, sementara opsi **D** merupakan pengecoh **skor 4** karena bersikap ramah tetapi tetap membuat warga menunggu lama."
       },
       {
         "pattern": "Warga marah karena berkas tidak lengkap",
         "question": "Seorang warga meninggikan suara di meja pengaduan karena permohonan pencairan bantuannya dikembalikan akibat tidak melampirkan surat keterangan domisili terbaru dari kelurahan. Sikap Anda adalah ....",
         "options": [
-          "A. Menjelaskan dengan nada tinggi bahwa kelengkapan berkas sepenuhnya menjadi tanggung jawab pemohon",
-          "B. Tetap tersenyum sabar lalu memintanya pulang melengkapi berkas sebelum kembali lagi keesokan hari",
-          "C. Mendengarkan keluhannya dengan empati, merinci berkas yang kurang, dan memandu cara pengurusan tercepat",
-          "D. Memintanya menenangkan diri di kursi tunggu sambil membaca daftar persyaratan pada papan pengumuman",
-          "E. Meloloskan berkasnya tanpa surat domisili agar ia segera berhenti marah dan tidak mengganggu warga lain"
+          "A. Meloloskan berkasnya tanpa surat domisili agar ia segera berhenti marah dan tidak mengganggu warga lain",
+          "B. Memintanya menenangkan diri di kursi tunggu sambil membaca daftar persyaratan pada papan pengumuman",
+          "C. Menjelaskan dengan nada tinggi bahwa kelengkapan berkas sepenuhnya menjadi tanggung jawab pemohon",
+          "D. Mendengarkan keluhannya dengan empati, merinci berkas yang kurang, dan memandu cara pengurusan tercepat",
+          "E. Tetap tersenyum sabar lalu memintanya pulang melengkapi berkas sebelum kembali lagi keesokan hari"
         ],
-        "answer": "C",
-        "explanation": "Menghadapi warga yang marah karena berkas kurang membutuhkan empati dan pendampingan solusi. Opsi **C** meraih **skor 5** karena menenangkan pemohon, merinci kekurangan, dan memberi panduan tercepat, sedangkan opsi **B** hanya meraih **skor 4** karena kurang memberikan panduan lanjutan."
+        "answer": "D",
+        "explanation": "Menghadapi warga yang marah karena berkas kurang membutuhkan empati dan pendampingan solusi. Opsi **D** meraih **skor 5** karena menenangkan pemohon, merinci kekurangan, dan memberi panduan tercepat, sedangkan opsi **E** hanya meraih **skor 4** karena kurang memberikan panduan lanjutan."
       },
       {
         "pattern": "Kerabat/atasan meminta jalur cepat tanpa antre",
         "question": "Sepupu Anda yang sedang mengurus perpanjangan izin operasional kendaraan menghubungi Anda di ruang arsip agar berkasnya langsung dicetak tanpa mengambil nomor antrean reguler. Sikap Anda adalah ....",
         "options": [
-          "A. Membantu mencetakkan izinnya diam-diam saat jam istirahat agar tidak terlihat oleh pemohon lain",
-          "B. Menolak permintaannya secara singkat lewat pesan singkat tanpa memberikan penjelasan lebih lanjut",
-          "C. Menolak dengan santun sambil menjelaskan asas keadilan bagi semua warga lalu memandunya mengambil antrean",
-          "D. Memintanya menunggu di ruang tunggu pegawai sambil mencari celah waktu untuk menyelipkan berkasnya",
-          "E. Mengarahkannya menemui petugas loket lain agar bukan Anda yang melanggar aturan antrean kantor"
+          "A. Menolak dengan santun sambil menjelaskan asas keadilan bagi semua warga lalu memandunya mengambil antrean",
+          "B. Mengarahkannya menemui petugas loket lain agar bukan Anda yang melanggar aturan antrean kantor",
+          "C. Menolak permintaannya secara singkat lewat pesan singkat tanpa memberikan penjelasan lebih lanjut",
+          "D. Membantu mencetakkan izinnya diam-diam saat jam istirahat agar tidak terlihat oleh pemohon lain",
+          "E. Memintanya menunggu di ruang tunggu pegawai sambil mencari celah waktu untuk menyelipkan berkasnya"
         ],
-        "answer": "C",
-        "explanation": "Opsi **C** meraih **skor 5** karena menolak jalur cepat secara santun, menjelaskan **asas keadilan pelayanan publik**, serta mengarahkannya mengikuti antrean resmi. Opsi **B** merupakan pengecoh **skor 4** karena menolak secara tegas tetapi tanpa penjelasan edukatif."
+        "answer": "A",
+        "explanation": "Opsi **A** meraih **skor 5** karena menolak jalur cepat secara santun, menjelaskan **asas keadilan pelayanan publik**, serta mengarahkannya mengikuti antrean resmi. Opsi **C** merupakan pengecoh **skor 4** karena menolak secara tegas tetapi tanpa penjelasan edukatif."
       },
       {
         "pattern": "Sistem/jaringan pelayanan tiba-tiba gangguan",
         "question": "Server pusat aplikasi pendaftaran daring mengalami pemadaman mendadak saat puluhan pemohon tengah melakukan verifikasi nomor registrasi di loket pelayanan terpadu. Langkah terbaik Anda adalah ....",
         "options": [
-          "A. Melaporkan gangguan kepada tim teknis dan meminta masyarakat menunggu dengan tenang hingga sistem pulih",
+          "A. Meminta pemohon pulang terlebih dahulu karena aplikasi pusat tidak dapat diakses dari komputer loket",
           "B. Menutup loket sementara waktu sambil menyarankan warga mendaftar ulang melalui ponsel masing-masing",
-          "C. Mengumumkan kendala secara terbuka, mencatat data pemohon secara manual, dan berkoordinasi dengan tim IT",
-          "D. Meminta pemohon pulang terlebih dahulu karena aplikasi pusat tidak dapat diakses dari komputer loket",
-          "E. Menunggu arahan tertulis dari pimpinan unit sebelum mengambil langkah penanganan di ruang tunggu"
+          "C. Menunggu arahan tertulis dari pimpinan unit sebelum mengambil langkah penanganan di ruang tunggu",
+          "D. Mengumumkan kendala secara terbuka, mencatat data pemohon secara manual, dan berkoordinasi dengan tim IT",
+          "E. Melaporkan gangguan kepada tim teknis dan meminta masyarakat menunggu dengan tenang hingga sistem pulih"
         ],
-        "answer": "C",
-        "explanation": "Saat jaringan terganggu, petugas responsif menjaga antrean tetap berjalan dengan pencatatan manual sambil berkoordinasi dengan tim IT (**C**, **skor 5**). Opsi **A** adalah pengecoh **skor 4** karena sudah melapor ke IT tetapi membiarkan warga menunggu pasif."
+        "answer": "D",
+        "explanation": "Saat jaringan terganggu, petugas responsif menjaga antrean tetap berjalan dengan pencatatan manual sambil berkoordinasi dengan tim IT (**C**, **skor 5**). Opsi **E** adalah pengecoh **skor 4** karena sudah melapor ke IT tetapi membiarkan warga menunggu pasif."
       }
     ],
     "2": [
@@ -8278,53 +8278,53 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Skor 5",
         "question": "Seorang ibu yang membawa balita berkebutuhan khusus tampak kewalahan berdiri di antrean panjang pendaftaran layanan kesehatan karena seluruh kursi ruang tunggu terisi penuh. Tindakan Anda adalah ....",
         "options": [
-          "A. Mengarahkan ibu dan balitanya ke jalur layanan prioritas serta membantu memeriksa berkasnya dengan ramah",
-          "B. Memintanya menunggu di dekat pintu masuk hingga ada pemohon lain yang selesai dan mengosongkan kursi",
-          "C. Menjelaskan alur pendaftaran sesuai urutan nomor antrean agar tidak menimbulkan protes dari warga lain",
-          "D. Menyarankannya bertanya kepada petugas keamanan mengenai ketersediaan kursi tambahan di ruang sebelah",
-          "E. Memintanya datang kembali pada siang hari saat kondisi antrean pendaftaran sudah mulai lebih lengang"
+          "A. Menjelaskan alur pendaftaran sesuai urutan nomor antrean agar tidak menimbulkan protes dari warga lain",
+          "B. Menyarankannya bertanya kepada petugas keamanan mengenai ketersediaan kursi tambahan di ruang sebelah",
+          "C. Memintanya menunggu di dekat pintu masuk hingga ada pemohon lain yang selesai dan mengosongkan kursi",
+          "D. Memintanya datang kembali pada siang hari saat kondisi antrean pendaftaran sudah mulai lebih lengang",
+          "E. Mengarahkan ibu dan balitanya ke jalur layanan prioritas serta membantu memeriksa berkasnya dengan ramah"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Indikator **skor 5** adalah tindakan responsif, empatik, tetap patuh pada SOP, dan **memprioritaskan kelompok rentan secara adil** (**A**). Opsi lain bersifat normatif pasif atau justru menunda hak layanan kelompok rentan."
       },
       {
         "pattern": "Skor 4",
         "question": "Seorang warga datang menanyakan syarat pengajuan perubahan data akta kelahiran yang rusak akibat banjir, namun ia belum membawa surat keterangan kehilangan dari kepolisian. Sikap Anda adalah ....",
         "options": [
-          "A. Memintanya membaca sendiri daftar persyaratan pengurusan akta rusak pada papan informasi di lobi",
-          "B. Menjelaskan syarat resmi dengan ramah dan mencatat daftar dokumen yang perlu ia lengkapi sebelum kembali",
-          "C. Menenangkan kekhawatirannya, merinci syarat resmi, dan memberi surat pengantar prosedur ke kelurahan",
-          "D. Menyarankannya bertanya langsung kepada petugas bagian arsip kependudukan di lantai dua gedung",
-          "E. Melayaninya dengan tergesa-gesa sambil memintanya segera pulang karena antrean di belakang masih panjang"
+          "A. Menjelaskan syarat resmi dengan ramah dan mencatat daftar dokumen yang perlu ia lengkapi sebelum kembali",
+          "B. Memintanya membaca sendiri daftar persyaratan pengurusan akta rusak pada papan informasi di lobi",
+          "C. Melayaninya dengan tergesa-gesa sambil memintanya segera pulang karena antrean di belakang masih panjang",
+          "D. Menenangkan kekhawatirannya, merinci syarat resmi, dan memberi surat pengantar prosedur ke kelurahan",
+          "E. Menyarankannya bertanya langsung kepada petugas bagian arsip kependudukan di lantai dua gedung"
         ],
-        "answer": "C",
-        "explanation": "Dalam soal ini, opsi **B** menggambarkan ciri **skor 4** (ramah dan menjelaskan syarat sesuai aturan, tetapi belum memberi pendampingan lanjutan), sedangkan opsi **C** meraih **skor 5** karena melangkah lebih jauh memberi pendampingan solusi agar warga mudah melengkapinya."
+        "answer": "D",
+        "explanation": "Dalam soal ini, opsi **A** menggambarkan ciri **skor 4** (ramah dan menjelaskan syarat sesuai aturan, tetapi belum memberi pendampingan lanjutan), sedangkan opsi **D** meraih **skor 5** karena melangkah lebih jauh memberi pendampingan solusi agar warga mudah melengkapinya."
       },
       {
         "pattern": "Skor 3",
         "question": "Seorang pemohon datang ke loket pendaftaran menanyakan prosedur pengajuan keberatan nilai pajak daerah yang sebenarnya menjadi kewenangan bidang penetapan di gedung sebelah. Tindakan Anda adalah ....",
         "options": [
           "A. Menyarankan pemohon bertanya langsung ke bagian informasi umum tanpa memastikan petugasnya ada",
-          "B. Memintanya pulang dan mencari informasi persyaratan keberatan pajak melalui situs web resmi pemerintah",
-          "C. Menyampaikan bahwa urusan tersebut bukan tugas loket Anda lalu melanjutkan memanggil antrean berikutnya",
-          "D. Menjelaskan alur dasar pengajuan keberatan serta mengantarnya hingga bertemu petugas bidang penetapan",
-          "E. Menjelaskan lokasi gedung bidang penetapan secara ramah dan memintanya mengambil antrean di sana"
+          "B. Menjelaskan lokasi gedung bidang penetapan secara ramah dan memintanya mengambil antrean di sana",
+          "C. Memintanya pulang dan mencari informasi persyaratan keberatan pajak melalui situs web resmi pemerintah",
+          "D. Menyampaikan bahwa urusan tersebut bukan tugas loket Anda lalu melanjutkan memanggil antrean berikutnya",
+          "E. Menjelaskan alur dasar pengajuan keberatan serta mengantarnya hingga bertemu petugas bidang penetapan"
         ],
-        "answer": "D",
-        "explanation": "Opsi **A** merupakan ciri khas sikap birokratis **skor 3** (melempar pemohon ke bagian lain tanpa pendampingan jelas). Sebaliknya, opsi **D** memperoleh **skor 5** karena memastikan pemohon mendapatkan penjelasan awal sekaligus pendampingan hingga ke unit yang tepat."
+        "answer": "E",
+        "explanation": "Opsi **A** merupakan ciri khas sikap birokratis **skor 3** (melempar pemohon ke bagian lain tanpa pendampingan jelas). Sebaliknya, opsi **E** memperoleh **skor 5** karena memastikan pemohon mendapatkan penjelasan awal sekaligus pendampingan hingga ke unit yang tepat."
       },
       {
         "pattern": "Skor 2",
         "question": "Menjelang pergantian sif sore, seorang warga datang membawa map berisi tumpukan fotokopi dokumen yang belum diurutkan sehingga membutuhkan waktu pemeriksaan lebih lama. Sikap Anda adalah ....",
         "options": [
-          "A. Memintanya merapikan sendiri berkasnya di meja tunggu dan kembali lagi pada jadwal layanan esok pagi",
-          "B. Melayaninya dengan nada ketus sambil mengeluhkan kebiasaan warga yang datang menjelang pergantian sif",
-          "C. Menerima map tersebut lalu menyisihkannya di laci tanpa memeriksa agar Anda bisa segera pulang",
-          "D. Menjelaskan urutan dokumen yang diperlukan dan memintanya menyusun ulang sebelum dipanggil kembali",
-          "E. Membantu merapikan urutan dokumennya dengan sabar lalu memproses pengajuannya hingga selesai tepat waktu"
+          "A. Menerima map tersebut lalu menyisihkannya di laci tanpa memeriksa agar Anda bisa segera pulang",
+          "B. Menjelaskan urutan dokumen yang diperlukan dan memintanya menyusun ulang sebelum dipanggil kembali",
+          "C. Melayaninya dengan nada ketus sambil mengeluhkan kebiasaan warga yang datang menjelang pergantian sif",
+          "D. Membantu merapikan urutan dokumennya dengan sabar lalu memproses pengajuannya hingga selesai tepat waktu",
+          "E. Memintanya merapikan sendiri berkasnya di meja tunggu dan kembali lagi pada jadwal layanan esok pagi"
         ],
-        "answer": "E",
-        "explanation": "Opsi **A** dan **B** mencerminkan ciri **skor 2** (kurang sabar dan menunda layanan karena pergantian sif), sedangkan opsi **E** memperoleh **skor 5** karena tetap melayani secara sabar, membantu merapikan urutan berkas, dan menuntaskan prosesnya."
+        "answer": "D",
+        "explanation": "Opsi **E** dan **B** mencerminkan ciri **skor 2** (kurang sabar dan menunda layanan karena pergantian sif), sedangkan opsi **D** memperoleh **skor 5** karena tetap melayani secara sabar, membantu merapikan urutan berkas, dan menuntaskan prosesnya."
       },
       {
         "pattern": "Skor 1",
@@ -8332,11 +8332,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. Menerima uang tersebut sebagai tanda terima kasih lalu mendahulukan berkasnya agar cepat selesai",
           "B. Mengembalikan uang tersebut dengan wajah kesal tanpa memeriksa kelengkapan berkas izin usahanya",
-          "C. Menolak uang tersebut secara santun, menjelaskan larangan gratifikasi, dan memproses berkas sesuai urutan",
-          "D. Memintanya menyimpan kembali uang tersebut lalu menyarankan agar ia menghubungi atasan langsung Anda",
-          "E. Menolak pemberian uang secara singkat dan memintanya menunggu panggilan antrean di ruang tunggu"
+          "C. Memintanya menyimpan kembali uang tersebut lalu menyarankan agar ia menghubungi atasan langsung Anda",
+          "D. Menolak pemberian uang secara singkat dan memintanya menunggu panggilan antrean di ruang tunggu",
+          "E. Menolak uang tersebut secara santun, menjelaskan larangan gratifikasi, dan memproses berkas sesuai urutan"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "Opsi **A** adalah ciri fatal **skor 1** (melanggar SOP dan menerima imbalan percepatan). Pilihan **skor 5** adalah **C** karena menolak gratifikasi secara santun, mengedukasi aturan integritas, dan tetap memproses berkas secara adil sesuai antrean."
       }
     ],
@@ -8346,48 +8346,48 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Dalam pembagian jadwal piket loket informasi publik, beberapa rekan PNS mengusulkan agar seluruh jadwal jaga akhir pekan dibebankan hanya kepada pegawai PPPK yang baru bergabung. Sikap Anda adalah ....",
         "options": [
           "A. Menyetujui usulan tersebut agar pegawai senior yang berstatus PNS dapat beristirahat di akhir pekan",
-          "B. Mengusulkan pembagian jadwal piket secara bergiliran dan adil bagi seluruh pegawai PNS maupun PPPK",
+          "B. Membagi jadwal akhir pekan lebih banyak kepada pegawai PPPK sebagai bentuk masa orientasi kerja",
           "C. Menyerahkan sepenuhnya keputusan jadwal piket kepada kepala subbagian tanpa menyampaikan pendapat",
-          "D. Membagi jadwal akhir pekan lebih banyak kepada pegawai PPPK sebagai bentuk masa orientasi kerja",
+          "D. Mengusulkan pembagian jadwal piket secara bergiliran dan adil bagi seluruh pegawai PNS maupun PPPK",
           "E. Mengusulkan agar loket informasi ditutup saja pada akhir pekan supaya tidak memicu perdebatan pegawai"
         ],
-        "answer": "B",
-        "explanation": "Sesuai **UU No. 20 Tahun 2023 (UU ASN)**, pegawai ASN terdiri dari **PNS dan PPPK** dengan hak serta kewajiban setara berbasis **Sistem Merit**. Pilihan **B** meraih **skor 5** karena menjunjung keadilan dan profesionalitas tanpa diskriminasi status kepegawaian."
+        "answer": "D",
+        "explanation": "Sesuai **UU No. 20 Tahun 2023 (UU ASN)**, pegawai ASN terdiri dari **PNS dan PPPK** dengan hak serta kewajiban setara berbasis **Sistem Merit**. Pilihan **D** meraih **skor 5** karena menjunjung keadilan dan profesionalitas tanpa diskriminasi status kepegawaian."
       },
       {
         "pattern": "Core Values ASN **BerAKHLAK**",
         "question": "Instansi Anda meluncurkan sistem pemantauan aduan digital yang mewajibkan setiap unit menindaklanjuti keluhan warga maksimal dalam dua hari kerja dengan bukti penyelesaian transparan. Tindakan Anda adalah ....",
         "options": [
-          "A. Mempelajari alur sistem baru, berkoordinasi dengan tim teknis, dan menuntaskan setiap aduan tepat waktu",
-          "B. Menggunakan sistem baru hanya untuk aduan yang mudah diselesaikan agar target waktu unit tercapai",
-          "C. Menunggu rekan kerja lain mencoba sistem tersebut terlebih dahulu untuk melihat kendala teknisnya",
-          "D. Mengusulkan perpanjangan batas waktu penyelesaian aduan karena beban kerja tim saat ini sudah tinggi",
-          "E. Mengoperasikan sistem baru sesuai kebiasaan lama tanpa perlu menyesuaikan alur pelaporan digital"
+          "A. Mengoperasikan sistem baru sesuai kebiasaan lama tanpa perlu menyesuaikan alur pelaporan digital",
+          "B. Menunggu rekan kerja lain mencoba sistem tersebut terlebih dahulu untuk melihat kendala teknisnya",
+          "C. Mengusulkan perpanjangan batas waktu penyelesaian aduan karena beban kerja tim saat ini sudah tinggi",
+          "D. Menggunakan sistem baru hanya untuk aduan yang mudah diselesaikan agar target waktu unit tercapai",
+          "E. Mempelajari alur sistem baru, berkoordinasi dengan tim teknis, dan menuntaskan setiap aduan tepat waktu"
         ],
-        "answer": "A",
-        "explanation": "Opsi **A** mencerminkan penerapan nilai dasar **BerAKHLAK** (**Berorientasi Pelayanan, Akuntabel, Kompeten, Adaptif, dan Kolaboratif**) dengan mempelajari inovasi digital, bersinergi dengan tim, dan menuntaskan layanan warga secara transparan (**skor 5**)."
+        "answer": "E",
+        "explanation": "Opsi **E** mencerminkan penerapan nilai dasar **BerAKHLAK** (**Berorientasi Pelayanan, Akuntabel, Kompeten, Adaptif, dan Kolaboratif**) dengan mempelajari inovasi digital, bersinergi dengan tim, dan menuntaskan layanan warga secara transparan (**skor 5**)."
       },
       {
         "pattern": "UU No. 25 Tahun 2009 (Pelayanan Publik)",
         "question": "Kantor pelayanan Anda baru saja memperbarui Standar Pelayanan dan Maklumat Pelayanan terkait batas waktu penerbitan surat rekomendasi, tetapi masih banyak pemohon yang bingung menanyakan estimasi waktu penyelesaian. Sikap Anda adalah ....",
         "options": [
-          "A. Meminta pemohon mencari sendiri informasi maklumat pelayanan yang sudah diunggah di situs web dinas",
-          "B. Menjawab pertanyaan pemohon hanya jika mereka menanyakan langsung saat menyerahkan berkas di loket",
-          "C. Memasang ringkasan maklumat serta alur waktu layanan di area utama dan menjelaskannya secara terbuka",
-          "D. Menyarankan pemohon menelepon kantor setiap hari untuk memastikan apakah suratnya sudah selesai dicetak",
-          "E. Mengusulkan penghapusan batas waktu pasti pada maklumat agar petugas tidak terbebani keluhan warga"
+          "A. Memasang ringkasan maklumat serta alur waktu layanan di area utama dan menjelaskannya secara terbuka",
+          "B. Mengusulkan penghapusan batas waktu pasti pada maklumat agar petugas tidak terbebani keluhan warga",
+          "C. Menjawab pertanyaan pemohon hanya jika mereka menanyakan langsung saat menyerahkan berkas di loket",
+          "D. Meminta pemohon mencari sendiri informasi maklumat pelayanan yang sudah diunggah di situs web dinas",
+          "E. Menyarankan pemohon menelepon kantor setiap hari untuk memastikan apakah suratnya sudah selesai dicetak"
         ],
-        "answer": "C",
-        "explanation": "Sesuai **UU No. 25 Tahun 2009**, penyelenggara wajib menjunjung asas **keterbukaan, kepastian hukum, dan ketepatan waktu** melalui Standar dan Maklumat Pelayanan. Opsi **C** memperoleh **skor 5** karena memublikasikan informasi secara terbuka dan aktif menjelaskannya kepada warga."
+        "answer": "A",
+        "explanation": "Sesuai **UU No. 25 Tahun 2009**, penyelenggara wajib menjunjung asas **keterbukaan, kepastian hukum, dan ketepatan waktu** melalui Standar dan Maklumat Pelayanan. Opsi **A** memperoleh **skor 5** karena memublikasikan informasi secara terbuka dan aktif menjelaskannya kepada warga."
       },
       {
         "pattern": "UU No. 27 Tahun 2022 (Pelindungan Data Pribadi / PDP)",
         "question": "Seorang petugas survei dari lembaga swasta meminta salinan daftar nomor telepon dan alamat rumah warga penerima bantuan sosial di unit Anda untuk keperluan riset pasar. Sikap Anda adalah ....",
         "options": [
-          "A. Memberikan salinan daftar nama dan alamat saja tanpa nomor telepon agar riset mereka tetap terbantu",
+          "A. Mengirimkan data warga tersebut setelah meminta petugas survei menandatangani surat pernyataan pribadi",
           "B. Menolak permintaan tersebut secara sopan karena data pribadi warga dilindungi dan tidak boleh dibagikan",
-          "C. Mengirimkan data warga tersebut setelah meminta petugas survei menandatangani surat pernyataan pribadi",
-          "D. Mengarahkan petugas survei meminta data langsung kepada ketua RT setempat agar tidak melewati kantor",
+          "C. Mengarahkan petugas survei meminta data langsung kepada ketua RT setempat agar tidak melewati kantor",
+          "D. Memberikan salinan daftar nama dan alamat saja tanpa nomor telepon agar riset mereka tetap terbantu",
           "E. Meminta izin secara lisan kepada beberapa warga di ruang tunggu sebelum menyerahkan seluruh daftar data"
         ],
         "answer": "B",
@@ -8398,25 +8398,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Rekan satu ruangan Anda menelepon pada pagi hari dan meminta bantuan Anda untuk memindai kartu kehadirannya pada mesin absensi karena ia terjebak kemacetan di jalan tol. Sikap Anda adalah ....",
         "options": [
           "A. Membantu memindai kartunya kali ini saja karena ia memang sedang dalam perjalanan menuju kantor",
-          "B. Menolak titip absen secara tegas namun sopan serta menyarankannya melapor keterlambatan ke atasan",
-          "C. Membiarkan pesan teleponnya tanpa balasan agar Anda tidak perlu berdebat dengannya di pagi hari",
-          "D. Menyampaikan keluhannya kepada petugas kepegawaian agar mesin absensi ditunda penutupannya sebentar",
+          "B. Menyampaikan keluhannya kepada petugas kepegawaian agar mesin absensi ditunda penutupannya sebentar",
+          "C. Menolak titip absen secara tegas namun sopan serta menyarankannya melapor keterlambatan ke atasan",
+          "D. Membiarkan pesan teleponnya tanpa balasan agar Anda tidak perlu berdebat dengannya di pagi hari",
           "E. Meminta rekan lain di meja sebelah untuk membantu memindai kartu kehadiran pegawai tersebut"
         ],
-        "answer": "B",
-        "explanation": "Dalam **PP No. 94 Tahun 2021 tentang Disiplin PNS**, kejujuran jam kerja dan integritas kehadiran merupakan kewajiban mutlak ASN. Opsi **B** meraih **skor 5** karena menolak kecurangan titip absen dengan sopan dan mengarahkan prosedur pelaporan resmi kepada atasan."
+        "answer": "C",
+        "explanation": "Dalam **PP No. 94 Tahun 2021 tentang Disiplin PNS**, kejujuran jam kerja dan integritas kehadiran merupakan kewajiban mutlak ASN. Opsi **C** meraih **skor 5** karena menolak kecurangan titip absen dengan sopan dan mengarahkan prosedur pelaporan resmi kepada atasan."
       },
       {
         "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
         "question": "Anda mendapati seorang rekan pegawai mengunggah konten di media sosial terbuka yang mempertentangkan dasar negara Pancasila serta mengajak memboikot program pelayanan pemerintah. Sikap Anda adalah ....",
         "options": [
-          "A. Membiarkan unggahan tersebut karena setiap pegawai memiliki kebebasan berpendapat di akun pribadinya",
-          "B. Menegurnya secara terbuka di kolom komentar dengan kalimat keras agar ia segera menghapus unggahan",
-          "C. Mengajaknya berdialog secara persuasif untuk meluruskan kekeliruan serta melaporkannya lewat jalur resmi",
+          "A. Menyebarkan tangkapan layar unggahannya ke grup percakapan umum warga untuk memberi sanksi sosial",
+          "B. Membiarkan unggahan tersebut karena setiap pegawai memiliki kebebasan berpendapat di akun pribadinya",
+          "C. Menegurnya secara terbuka di kolom komentar dengan kalimat keras agar ia segera menghapus unggahan",
           "D. Segera memblokir akun media sosial rekan tersebut agar Anda tidak terlibat dalam masalah di kemudian hari",
-          "E. Menyebarkan tangkapan layar unggahannya ke grup percakapan umum warga untuk memberi sanksi sosial"
+          "E. Mengajaknya berdialog secara persuasif untuk meluruskan kekeliruan serta melaporkannya lewat jalur resmi"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "Sesuai **SKB 11 Kementerian/Lembaga**, penanganan paham anti-Pancasila di lingkungan ASN dilakukan melalui **dialog/edukasi persuasif** serta **pelaporan berjenjang lewat mekanisme resmi** (**C**, **skor 5**), bukan main hakim sendiri di ruang publik atau diam saja."
       }
     ],
@@ -8425,27 +8425,27 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "1. Pelayanan Publik (`TKP-01`)",
         "question": "Seorang warga datang mengadukan bahwa status pengajuan bantuan usahanya di situs web dinas tidak berubah selama tiga minggu, padahal seluruh berkas sudah diunggah. Sikap Anda adalah ....",
         "options": [
-          "A. Meminta maaf atas keterlambatan sistem lalu menyarankannya mengecek ulang situs web minggu depan",
+          "A. Memintanya mengunggah ulang seluruh berkas dari awal tanpa memeriksa penyebab kemacetan di sistem",
           "B. Memeriksa riwayat verifikasi berkasnya di sistem saat itu juga, mencari kendalanya, dan menuntaskannya",
-          "C. Mengarahkannya ke bagian pengaduan daring agar keluhannya dicatat dalam buku laporan harian",
+          "C. Meminta maaf atas keterlambatan sistem lalu menyarankannya mengecek ulang situs web minggu depan",
           "D. Menjelaskan bahwa proses verifikasi bantuan memang membutuhkan waktu lama karena jumlah pendaftar banyak",
-          "E. Memintanya mengunggah ulang seluruh berkas dari awal tanpa memeriksa penyebab kemacetan di sistem"
+          "E. Mengarahkannya ke bagian pengaduan daring agar keluhannya dicatat dalam buku laporan harian"
         ],
         "answer": "B",
-        "explanation": "Pola **skor 5** pada aspek Pelayanan Publik adalah **langsung membantu dan memberi solusi konkret hingga tuntas** (**B**), sedangkan opsi **A** adalah jebakan **skor 4** karena bersikap ramah tetapi tidak memeriksa dan menuntaskan masalah pemohon."
+        "explanation": "Pola **skor 5** pada aspek Pelayanan Publik adalah **langsung membantu dan memberi solusi konkret hingga tuntas** (**B**), sedangkan opsi **C** adalah jebakan **skor 4** karena bersikap ramah tetapi tidak memeriksa dan menuntaskan masalah pemohon."
       },
       {
         "pattern": "2. Jejaring Kerja (`TKP-02`)",
         "question": "Penyusunan laporan evaluasi pelayanan publik terhambat karena bagian keuangan dan bagian program menggunakan format rekapitulasi anggaran yang berbeda. Tindakan Anda adalah ....",
         "options": [
-          "A. Mengerjakan ulang sendiri seluruh data dari kedua bagian agar laporan dapat segera diserahkan ke pimpinan",
-          "B. Menginisiasi pertemuan singkat kedua bagian untuk menyepakati satu format baku agar data segera selaras",
+          "A. Menginisiasi pertemuan singkat kedua bagian untuk menyepakati satu format baku agar data segera selaras",
+          "B. Menggunakan format dari salah satu bagian saja tanpa mengonfirmasi kesesuaian angka dengan bagian lainnya",
           "C. Menunggu masing-masing kepala bagian menyelesaikan perbedaan format tersebut sebelum menyusun laporan",
           "D. Melaporkan keterlambatan penyusunan laporan kepada pimpinan dengan menyertakan kesalahan format kedua bagian",
-          "E. Menggunakan format dari salah satu bagian saja tanpa mengonfirmasi kesesuaian angka dengan bagian lainnya"
+          "E. Mengerjakan ulang sendiri seluruh data dari kedua bagian agar laporan dapat segera diserahkan ke pimpinan"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada Jejaring Kerja adalah **membuka komunikasi aktif lintas unit dan menyelaraskan peran secara konstruktif** (**B**). Opsi **A** merupakan jebakan **skor 4** karena bekerja sendirian tanpa membangun koordinasi antarunit."
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Jejaring Kerja adalah **membuka komunikasi aktif lintas unit dan menyelaraskan peran secara konstruktif** (**B**). Opsi **E** merupakan jebakan **skor 4** karena bekerja sendirian tanpa membangun koordinasi antarunit."
       },
       {
         "pattern": "3. Sosial Budaya (`TKP-03`)",
@@ -8464,40 +8464,40 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
         "question": "Unit pelayanan Anda mulai menerapkan tanda tangan elektronik untuk seluruh surat keluar, namun dua pegawai senior terlihat kesulitan melakukan proses otentikasi pada aplikasi. Sikap Anda adalah ....",
         "options": [
-          "A. Menyarankan kedua pegawai senior tersebut membaca buku panduan aplikasi yang telah dibagikan tim IT",
-          "B. Meluangkan waktu mendampingi kedua pegawai tersebut mempraktikkan otentikasi hingga mahir mandiri",
-          "C. Mengambil alih proses penandatanganan surat mereka setiap hari agar pengiriman surat tidak terlambat",
-          "D. Meminta tim IT datang setiap kali kedua pegawai senior tersebut hendak menandatangani surat keluar",
+          "A. Mengambil alih proses penandatanganan surat mereka setiap hari agar pengiriman surat tidak terlambat",
+          "B. Menyarankan kedua pegawai senior tersebut membaca buku panduan aplikasi yang telah dibagikan tim IT",
+          "C. Meminta tim IT datang setiap kali kedua pegawai senior tersebut hendak menandatangani surat keluar",
+          "D. Meluangkan waktu mendampingi kedua pegawai tersebut mempraktikkan otentikasi hingga mahir mandiri",
           "E. Mengusulkan pengecualian tanda tangan basah khusus bagi pegawai senior agar pekerjaan tetap berjalan"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **mengadopsi sistem digital sekaligus membimbing rekan yang kesulitan hingga mampu** (**B**), sedangkan opsi **A** dan **D** merupakan jebakan **skor 4** yang kurang memberikan pendampingan langsung."
+        "answer": "D",
+        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **mengadopsi sistem digital sekaligus membimbing rekan yang kesulitan hingga mampu** (**B**), sedangkan opsi **B** dan **D** merupakan jebakan **skor 4** yang kurang memberikan pendampingan langsung."
       },
       {
         "pattern": "5. Profesionalisme (`TKP-05`)",
         "question": "Saat Anda tengah menyelesaikan rekapitulasi laporan bulanan yang harus diserahkan siang ini, seorang rekan meminta bantuan Anda merapikan tata letak spanduk acara minggu depan. Sikap Anda adalah ....",
         "options": [
-          "A. Menghentikan sementara penyusunan laporan bulanan untuk segera membantu merapikan desain spanduk rekan",
+          "A. Menolak membantu merapikan spanduk rekan meskipun pekerjaan laporan bulanan Anda sudah selesai lebih awal",
           "B. Menyelesaikan rekapitulasi laporan bulanan terlebih dahulu hingga tuntas lalu membantu merapikan spanduk",
           "C. Mengeluhkan padatnya tenggat pekerjaan Anda terlebih dahulu baru kemudian mulai menyusun laporan",
-          "D. Menolak membantu merapikan spanduk rekan meskipun pekerjaan laporan bulanan Anda sudah selesai lebih awal",
+          "D. Menghentikan sementara penyusunan laporan bulanan untuk segera membantu merapikan desain spanduk rekan",
           "E. Mengerjakan desain spanduk dan laporan bulanan secara bersamaan sehingga kedua hasilnya kurang teliti"
         ],
         "answer": "B",
-        "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama dan menyusun skala prioritas kerja** (**B**). Opsi **A** adalah jebakan **skor 4** karena mendahulukan hal sekunder yang belum mendesak di atas tugas utama yang bertenggat hari ini."
+        "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama dan menyusun skala prioritas kerja** (**B**). Opsi **D** adalah jebakan **skor 4** karena mendahulukan hal sekunder yang belum mendesak di atas tugas utama yang bertenggat hari ini."
       },
       {
         "pattern": "6. Anti Radikalisme (`TKP-06`)",
         "question": "Di grup percakapan warga binaan kelurahan beredar pesan berantai provokatif yang menyebut petugas layanan publik akan menolak warga dari kelompok tertentu. Sikap Anda adalah ....",
         "options": [
-          "A. Langsung keluar dari grup percakapan warga tersebut agar tidak terlibat dalam perdebatan yang memanas",
-          "B. Menghapus pesan berantai tersebut dari ponsel pribadi tanpa memberikan tanggapan apa pun di grup",
+          "A. Membalas pesan tersebut dengan menyalahkan pengirim pesan karena telah menyebarkan berita bohong",
+          "B. Langsung keluar dari grup percakapan warga tersebut agar tidak terlibat dalam perdebatan yang memanas",
           "C. Mengklarifikasi informasi dengan bukti aturan layanan yang setara bagi semua warga dan melapor ke pimpinan",
-          "D. Membalas pesan tersebut dengan menyalahkan pengirim pesan karena telah menyebarkan berita bohong",
+          "D. Menghapus pesan berantai tersebut dari ponsel pribadi tanpa memberikan tanggapan apa pun di grup",
           "E. Menunggu klarifikasi resmi dari dinas komunikasi daerah sebelum menyampaikan penjelasan kepada warga"
         ],
         "answer": "C",
-        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **proaktif memverifikasi fakta, memberi pemahaman moderat berbasis keadilan, dan melaporkan indikasi provokasi ke pimpinan** (**C**). Opsi **A** merupakan jebakan **skor 4** karena menghindar tanpa meluruskan hoaks."
+        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **proaktif memverifikasi fakta, memberi pemahaman moderat berbasis keadilan, dan melaporkan indikasi provokasi ke pimpinan** (**C**). Opsi **B** merupakan jebakan **skor 4** karena menghindar tanpa meluruskan hoaks."
       }
     ]
   },
@@ -8506,26 +8506,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Bagian pengadaan barang dan bagian perencanaan program di instansi Anda saling menunggu draf spesifikasi teknis sehingga jadwal pelelangan kegiatan triwulan kedua terancam mundur. Sikap Anda sebagai koordinator kegiatan adalah ....",
         "options": [
-          "A. Mengirimkan surat pengingat resmi kepada kedua bagian agar segera menyelesaikan tugas masing-masing",
-          "B. Mengajak perwakilan kedua bagian berdiskusi bersama untuk menyelaraskan draf spesifikasi teknis secepatnya",
-          "C. Menyusun sendiri seluruh draf spesifikasi teknis agar jadwal pelelangan tidak mengalami keterlambatan",
-          "D. Melaporkan keterlambatan koordinasi kedua bagian kepada pimpinan agar segera diberikan teguran",
-          "E. Menunggu salah satu bagian menyerahkan draf terlebih dahulu baru menjadwalkan rapat pembahasan"
+          "A. Melaporkan keterlambatan koordinasi kedua bagian kepada pimpinan agar segera diberikan teguran",
+          "B. Menyusun sendiri seluruh draf spesifikasi teknis agar jadwal pelelangan tidak mengalami keterlambatan",
+          "C. Menunggu salah satu bagian menyerahkan draf terlebih dahulu baru menjadwalkan rapat pembahasan",
+          "D. Mengajak perwakilan kedua bagian berdiskusi bersama untuk menyelaraskan draf spesifikasi teknis secepatnya",
+          "E. Mengirimkan surat pengingat resmi kepada kedua bagian agar segera menyelesaikan tugas masing-masing"
         ],
-        "answer": "B",
-        "explanation": "Aspek **Jejaring Kerja** dan nilai **Kolaboratif BerAKHLAK** menekankan kemampuan **menahan ego sektoral dan membuka komunikasi aktif lintas bagian**. Opsi **B** meraih **skor 5** karena mempertemukan kedua pihak untuk menyelaraskan draf bersama hingga masalah tuntas."
+        "answer": "D",
+        "explanation": "Aspek **Jejaring Kerja** dan nilai **Kolaboratif BerAKHLAK** menekankan kemampuan **menahan ego sektoral dan membuka komunikasi aktif lintas bagian**. Opsi **D** meraih **skor 5** karena mempertemukan kedua pihak untuk menyelaraskan draf bersama hingga masalah tuntas."
       },
       {
         "question": "Anda menemukan celah kesalahan perhitungan pada tabel proyeksi kebutuhan logistik yang disusun oleh rekan kerja Anda sebelum dokumen tersebut dikirim ke bagian keuangan. Tindakan Anda adalah ....",
         "options": [
-          "A. Menyampaikan kesalahan perhitungan tersebut secara terbuka di grup percakapan tim agar segera diketahui",
-          "B. Membiarkan tabel tersebut dikirim apa adanya karena penyusunan angka merupakan tanggung jawab rekan",
-          "C. Menghubungi rekan tersebut secara pribadi dengan sopan dan bersama-sama memperbaiki angkanya sebelum dikirim",
-          "D. Mengubah langsung angka pada file rekan tersebut tanpa memberitahukannya agar proses pengajuan cepat",
-          "E. Melaporkan ketidaktelitian rekan kerja tersebut kepada kepala subbagian sebelum dokumen diperiksa"
+          "A. Membiarkan tabel tersebut dikirim apa adanya karena penyusunan angka merupakan tanggung jawab rekan",
+          "B. Mengubah langsung angka pada file rekan tersebut tanpa memberitahukannya agar proses pengajuan cepat",
+          "C. Melaporkan ketidaktelitian rekan kerja tersebut kepada kepala subbagian sebelum dokumen diperiksa",
+          "D. Menyampaikan kesalahan perhitungan tersebut secara terbuka di grup percakapan tim agar segera diketahui",
+          "E. Menghubungi rekan tersebut secara pribadi dengan sopan dan bersama-sama memperbaiki angkanya sebelum dikirim"
         ],
-        "answer": "C",
-        "explanation": "Dalam bekerja sama, koreksi harus disampaikan dengan **cara bicara yang tegas, sopan, dan menjaga kehormatan rekan**. Opsi **C** memperoleh **skor 5** karena membahas temuan data secara personal dan memperbaikinya bersama sebelum dokumen diteruskan."
+        "answer": "E",
+        "explanation": "Dalam bekerja sama, koreksi harus disampaikan dengan **cara bicara yang tegas, sopan, dan menjaga kehormatan rekan**. Opsi **E** memperoleh **skor 5** karena membahas temuan data secara personal dan memperbaikinya bersama sebelum dokumen diteruskan."
       }
     ],
     "1": [
@@ -8533,40 +8533,40 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Usulan Anda ditolak mayoritas tim dalam rapat",
         "question": "Dalam rapat penyusunan konsep pameran inovasi pelayanan, gagasan tata ruang interaktif yang Anda ajukan kalah suara dibandingkan konsep stan konvensional yang dipilih mayoritas peserta rapat. Sikap Anda adalah ....",
         "options": [
-          "A. Menerima hasil keputusan rapat dengan tenang dan menjalankan bagian tugas sesuai arahan ketua tim",
-          "B. Menerima keputusan mufakat dengan lapang dada dan menawarkan bantuan teknis agar stan konvensional optimal",
-          "C. Tetap mengusulkan agar sebagian area pameran menggunakan konsep interaktif milik Anda sebagai pembanding",
+          "A. Mengingatkan tim bahwa konsep konvensional berisiko kurang menarik perhatian pengunjung pameran",
+          "B. Menerima hasil keputusan rapat dengan tenang dan menjalankan bagian tugas sesuai arahan ketua tim",
+          "C. Menerima keputusan mufakat dengan lapang dada dan menawarkan bantuan teknis agar stan konvensional optimal",
           "D. Mengurangi keterlibatan dalam persiapan pameran karena gagasan utama Anda tidak digunakan oleh tim",
-          "E. Mengingatkan tim bahwa konsep konvensional berisiko kurang menarik perhatian pengunjung pameran"
+          "E. Tetap mengusulkan agar sebagian area pameran menggunakan konsep interaktif milik Anda sebagai pembanding"
         ],
-        "answer": "B",
-        "explanation": "Ketika usulan ditolak mayoritas tim, opsi **B** meraih **skor 5** karena tidak hanya menerima mufakat dengan lapang dada, tetapi juga **aktif menawarkan bantuan teknis** menyukseskan pilihan tim. Opsi **A** adalah pengecoh **skor 4** yang bersifat kooperatif pasif."
+        "answer": "C",
+        "explanation": "Ketika usulan ditolak mayoritas tim, opsi **C** meraih **skor 5** karena tidak hanya menerima mufakat dengan lapang dada, tetapi juga **aktif menawarkan bantuan teknis** menyukseskan pilihan tim. Opsi **B** adalah pengecoh **skor 4** yang bersifat kooperatif pasif."
       },
       {
         "pattern": "Rekan kerja lambat/pasif mengerjakan bagian proyek tim",
         "question": "Satu minggu berjalan dalam penyusunan modul pelatihan pegawai, salah satu rekan anggota tim belum menunjukkan perkembangan berarti pada bab yang menjadi tanggung jawabnya. Tindakan Anda adalah ....",
         "options": [
           "A. Mengingatkan rekan tersebut secara sopan mengenai batas waktu penyelesaian modul pelatihan tim",
-          "B. Mengajaknya berdiskusi secara personal untuk memahami kendalanya dan menyusun langkah pendampingan",
-          "C. Mengambil alih penulisan bab tersebut secara diam-diam agar modul pelatihan selesai tepat waktu",
-          "D. Meminta ketua tim mengganti anggota tersebut dengan pegawai lain yang bekerja lebih cepat",
-          "E. Membiarkan bagiannya kosong sementara waktu hingga ia menyadari keterlambatannya sendiri"
+          "B. Membiarkan bagiannya kosong sementara waktu hingga ia menyadari keterlambatannya sendiri",
+          "C. Meminta ketua tim mengganti anggota tersebut dengan pegawai lain yang bekerja lebih cepat",
+          "D. Mengambil alih penulisan bab tersebut secara diam-diam agar modul pelatihan selesai tepat waktu",
+          "E. Mengajaknya berdiskusi secara personal untuk memahami kendalanya dan menyusun langkah pendampingan"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** memperoleh **skor 5** karena menggali akar kendala rekan secara personal dan mencari solusi kolaboratif agar target tim tetap tercapai, sedangkan opsi **A** merupakan pengecoh **skor 4** yang hanya sebatas mengingatkan tenggat waktu."
+        "answer": "E",
+        "explanation": "Opsi **E** memperoleh **skor 5** karena menggali akar kendala rekan secara personal dan mencari solusi kolaboratif agar target tim tetap tercapai, sedangkan opsi **A** merupakan pengecoh **skor 4** yang hanya sebatas mengingatkan tenggat waktu."
       },
       {
         "pattern": "Diminta membantu tugas mendesak unit kerja lain",
         "question": "Koordinator humas meminta bantuan Anda menyunting naskah siaran pers peluncuran aplikasi publik dalam dua jam ke depan, sementara Anda sedang menyusun bahan paparan pimpinan untuk esok pagi. Sikap Anda adalah ....",
         "options": [
           "A. Bersedia membantu menyunting siaran pers setelah seluruh bahan paparan pimpinan selesai dikerjakan",
-          "B. Berkoordinasi dengan atasan langsung untuk mengatur prioritas waktu agar dapat membantu tanpa menunda tugas utama",
-          "C. Menolak permintaan koordinator humas karena penyuntingan siaran pers bukan tugas pokok unit Anda",
-          "D. Langsung meninggalkan penyusunan bahan paparan pimpinan demi membantu menyelesaikan siaran pers humas",
-          "E. Menyarankan koordinator humas mencari pegawai lain yang sedang tidak memiliki jadwal pekerjaan"
+          "B. Menolak permintaan koordinator humas karena penyuntingan siaran pers bukan tugas pokok unit Anda",
+          "C. Menyarankan koordinator humas mencari pegawai lain yang sedang tidak memiliki jadwal pekerjaan",
+          "D. Berkoordinasi dengan atasan langsung untuk mengatur prioritas waktu agar dapat membantu tanpa menunda tugas utama",
+          "E. Langsung meninggalkan penyusunan bahan paparan pimpinan demi membantu menyelesaikan siaran pers humas"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** mendapat **skor 5** karena **mengatur prioritas secara proporsional bersama atasan langsung** sehingga sinergi lintas unit berjalan tanpa mengorbankan tugas utama. Opsi **A** adalah pengecoh **skor 4** karena berisiko membuat bantuan terlambat dari tenggat dua jam."
+        "answer": "D",
+        "explanation": "Opsi **D** mendapat **skor 5** karena **mengatur prioritas secara proporsional bersama atasan langsung** sehingga sinergi lintas unit berjalan tanpa mengorbankan tugas utama. Opsi **A** adalah pengecoh **skor 4** karena berisiko membuat bantuan terlambat dari tenggat dua jam."
       },
       {
         "pattern": "Kritik keras terhadap hasil kerja Anda di forum rapat",
@@ -8575,8 +8575,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "A. Menerima kritik tersebut dengan sabar dan diam saja agar jalannya rapat evaluasi tetap kondusif",
           "B. Mendengarkan dengan tenang, berterima kasih atas masukan, dan segera menyederhanakan struktur ringkasan",
           "C. Menjelaskan bahwa seluruh bagian dalam ringkasan tersebut sudah sesuai format standar tahun lalu",
-          "D. Meminta kepala bidang tersebut menyusun sendiri contoh ringkasan yang dianggap lebih mudah dipahami",
-          "E. Merasa tersinggung karena penyusunan ringkasan kebijakan tersebut sudah dikerjakan selama seminggu"
+          "D. Merasa tersinggung karena penyusunan ringkasan kebijakan tersebut sudah dikerjakan selama seminggu",
+          "E. Meminta kepala bidang tersebut menyusun sendiri contoh ringkasan yang dianggap lebih mudah dipahami"
         ],
         "answer": "B",
         "explanation": "Opsi **B** meraih **skor 5** karena menunjukkan sikap terbuka terhadap kritik, menghargai pemberi masukan, dan **langsung menindaklanjuti perbaikan hasil kerja**. Opsi **A** adalah pengecoh **skor 4** karena bersikap sabar tetapi pasif tanpa tindak lanjut konkret."
@@ -8585,14 +8585,14 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Konflik personal antaranggota yang menghambat kerja tim",
         "question": "Dua anggota panitia pelaksana bimbingan teknis berselisih paham akibat pembagian tugas lapangan sehingga keduanya enggan berkoordinasi menyusun jadwal narasumber. Sikap Anda adalah ....",
         "options": [
-          "A. Menasihati keduanya secara terpisah agar mengesampingkan perasaan pribadi selama jam kerja kantor",
-          "B. Menjadi penengah netral, mengajak keduanya berdialog fokus pada target acara, dan menyepakati alur kerja",
-          "C. Menyusun sendiri jadwal narasumber tanpa melibatkan kedua anggota panitia yang sedang berselisih",
-          "D. Memindahkan salah satu anggota panitia ke bagian konsumsi agar tidak perlu berinteraksi lagi",
-          "E. Membiarkan keduanya menyelesaikan perselisihan sendiri hingga suasana kerja kembali membaik"
+          "A. Memindahkan salah satu anggota panitia ke bagian konsumsi agar tidak perlu berinteraksi lagi",
+          "B. Membiarkan keduanya menyelesaikan perselisihan sendiri hingga suasana kerja kembali membaik",
+          "C. Menasihati keduanya secara terpisah agar mengesampingkan perasaan pribadi selama jam kerja kantor",
+          "D. Menyusun sendiri jadwal narasumber tanpa melibatkan kedua anggota panitia yang sedang berselisih",
+          "E. Menjadi penengah netral, mengajak keduanya berdialog fokus pada target acara, dan menyepakati alur kerja"
         ],
-        "answer": "B",
-        "explanation": "Dalam menangani konflik yang menghambat kerja tim, opsi **B** mendapat **skor 5** karena memfasilitasi dialog netral yang berfokus pada tujuan bersama organisasi, sedangkan opsi **A** adalah pengecoh **skor 4** karena hanya menasihati secara terpisah."
+        "answer": "E",
+        "explanation": "Dalam menangani konflik yang menghambat kerja tim, opsi **E** mendapat **skor 5** karena memfasilitasi dialog netral yang berfokus pada tujuan bersama organisasi, sedangkan opsi **C** adalah pengecoh **skor 4** karena hanya menasihati secara terpisah."
       }
     ],
     "2": [
@@ -8600,37 +8600,37 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Berbagi Informasi & Data",
         "question": "Bidang Anda baru saja merampungkan pemetaan data wilayah rawan bencana yang sangat dibutuhkan oleh bidang rehabilitasi sosial untuk menyusun rencana penyaluran logistik. Tindakan Anda adalah ....",
         "options": [
-          "A. Menunggu surat permohonan data resmi dari bidang rehabilitasi sosial sebelum menyerahkan hasil pemetaan",
-          "B. Segera membagikan data pemetaan valid tersebut disertai catatan penjelasan agar rencana logistik cepat selaras",
-          "C. Mengirimkan sebagian ringkasan data saja karena data mentah pemetaan dikhawatirkan memicu pertanyaan",
-          "D. Menyimpan hasil pemetaan di arsip internal hingga seluruh program bidang Anda selesai dilaksanakan",
-          "E. Meminta bidang rehabilitasi sosial melakukan survei lapangan ulang agar memiliki data pembanding sendiri"
+          "A. Meminta bidang rehabilitasi sosial melakukan survei lapangan ulang agar memiliki data pembanding sendiri",
+          "B. Menunggu surat permohonan data resmi dari bidang rehabilitasi sosial sebelum menyerahkan hasil pemetaan",
+          "C. Segera membagikan data pemetaan valid tersebut disertai catatan penjelasan agar rencana logistik cepat selaras",
+          "D. Mengirimkan sebagian ringkasan data saja karena data mentah pemetaan dikhawatirkan memicu pertanyaan",
+          "E. Menyimpan hasil pemetaan di arsip internal hingga seluruh program bidang Anda selesai dilaksanakan"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Dimensi **Berbagi Informasi & Data** pada **skor 5** ditunjukkan oleh sikap **proaktif membagikan data valid lintas unit disertai konteks** (**B**) agar pengambilan keputusan bersama berlangsung cepat dan akurat."
       },
       {
         "pattern": "Relasi dengan Mitra Eksternal",
         "question": "Perwakilan asosiasi pelaku usaha mikro menyampaikan keluhan teknis terkait kendala pengunggahan dokumen izin pada portal kemitraan yang dikelola unit kerja Anda. Sikap Anda adalah ....",
         "options": [
-          "A. Menjawab bahwa portal kemitraan sudah beroperasi sesuai ketentuan perjanjian kerja sama yang berlaku",
-          "B. Menampung keluhan dengan terbuka, mencarikan solusi bersama tim teknis, dan mengabari perkembangannya",
-          "C. Meminta asosiasi pelaku usaha mengirimkan seluruh berkas secara manual melalui pos hingga portal normal",
-          "D. Menyalahkan format file yang diunggah oleh pelaku usaha sebagai penyebab utama kegagalan sistem",
-          "E. Mengarahkan perwakilan asosiasi menghubungi pusat bantuan kementerian di luar unit kerja Anda"
+          "A. Meminta asosiasi pelaku usaha mengirimkan seluruh berkas secara manual melalui pos hingga portal normal",
+          "B. Mengarahkan perwakilan asosiasi menghubungi pusat bantuan kementerian di luar unit kerja Anda",
+          "C. Menyalahkan format file yang diunggah oleh pelaku usaha sebagai penyebab utama kegagalan sistem",
+          "D. Menjawab bahwa portal kemitraan sudah beroperasi sesuai ketentuan perjanjian kerja sama yang berlaku",
+          "E. Menampung keluhan dengan terbuka, mencarikan solusi bersama tim teknis, dan mengabari perkembangannya"
         ],
-        "answer": "B",
-        "explanation": "Dalam dimensi **Relasi dengan Mitra Eksternal**, opsi **B** memperoleh **skor 5** karena menjaga komunikasi transparan, membangun kepercayaan jangka panjang, dan menghadirkan solusi kolaboratif atas hambatan teknis mitra."
+        "answer": "E",
+        "explanation": "Dalam dimensi **Relasi dengan Mitra Eksternal**, opsi **E** memperoleh **skor 5** karena menjaga komunikasi transparan, membangun kepercayaan jangka panjang, dan menghadirkan solusi kolaboratif atas hambatan teknis mitra."
       },
       {
         "pattern": "Adaptasi di Lingkungan/Tim Baru",
         "question": "Anda ditugaskan bergabung dalam satuan tugas percepatan reformasi birokrasi yang anggotanya berasal dari berbagai direktorat dengan kebiasaan rapat dan pelaporan yang belum Anda kenal. Sikap Anda adalah ....",
         "options": [
-          "A. Menunggu diajak berdiskusi oleh anggota senior sambil fokus menyelesaikan bagian administrasi pribadi",
+          "A. Mengamati jalannya rapat dari kejauhan selama beberapa minggu sebelum menyampaikan pendapat kerja",
           "B. Memperkenalkan diri secara aktif, mempelajari alur kerja tim, dan menawarkan kontribusi sesuai keahlian",
-          "C. Mengusulkan perubahan langsung pada seluruh tata cara pelaporan satuan tugas agar sesuai kebiasaan unit Anda",
-          "D. Mengamati jalannya rapat dari kejauhan selama beberapa minggu sebelum menyampaikan pendapat kerja",
-          "E. Membandingkan metode kerja satuan tugas baru dengan tim lama Anda yang dinilai jauh lebih rapi"
+          "C. Membandingkan metode kerja satuan tugas baru dengan tim lama Anda yang dinilai jauh lebih rapi",
+          "D. Menunggu diajak berdiskusi oleh anggota senior sambil fokus menyelesaikan bagian administrasi pribadi",
+          "E. Mengusulkan perubahan langsung pada seluruh tata cara pelaporan satuan tugas agar sesuai kebiasaan unit Anda"
         ],
         "answer": "B",
         "explanation": "Pada dimensi **Adaptasi di Lingkungan/Tim Baru**, pilihan **skor 5** adalah **B** karena menunjukkan inisiatif memperkenalkan diri, memahami budaya kerja tim baru, dan langsung menawarkan kontribusi nyata."
@@ -8639,13 +8639,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Tanggung Jawab Kegagalan Bersama",
         "question": "Kegiatan uji coba sistem antrean daring lintas loket mengalami kendala teknis pada hari pertama peluncuran sehingga menimbulkan keluhan dari sejumlah pengunjung kantor. Sikap Anda adalah ....",
         "options": [
-          "A. Menjelaskan kepada pimpinan bahwa gangguan terjadi karena bagian infrastruktur jaringan kurang siap",
-          "B. Menerima hasil evaluasi uji coba dan menunggu instruksi tertulis atasan untuk langkah selanjutnya",
-          "C. Mengajak tim mengevaluasi kelemahan alur sistem secara terbuka dan menyusun langkah perbaikan bersama",
-          "D. Menghentikan penggunaan sistem antrean daring dan kembali sepenuhnya ke pengambilan nomor kertas",
-          "E. Menyampaikan bahwa unit Anda sudah menjalankan prosedur sesuai panduan sehingga bukan pihak yang keliru"
+          "A. Menyampaikan bahwa unit Anda sudah menjalankan prosedur sesuai panduan sehingga bukan pihak yang keliru",
+          "B. Menghentikan penggunaan sistem antrean daring dan kembali sepenuhnya ke pengambilan nomor kertas",
+          "C. Menerima hasil evaluasi uji coba dan menunggu instruksi tertulis atasan untuk langkah selanjutnya",
+          "D. Menjelaskan kepada pimpinan bahwa gangguan terjadi karena bagian infrastruktur jaringan kurang siap",
+          "E. Mengajak tim mengevaluasi kelemahan alur sistem secara terbuka dan menyusun langkah perbaikan bersama"
         ],
-        "answer": "C",
+        "answer": "E",
         "explanation": "Dimensi **Tanggung Jawab Kegagalan Bersama** pada **skor 5** mengutamakan **evaluasi berbasis sistem tanpa saling menyalahkan (*no-blame culture*)** serta menyusun langkah korektif bersama (**C**)."
       }
     ],
@@ -8654,63 +8654,63 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 20 Tahun 2023 (UU ASN)",
         "question": "Dalam pembentukan kelompok kerja penyusunan standar kompetensi jabatan, muncul usulan agar hak suara perumusan hanya diberikan kepada pegawai berstatus PNS saja. Sikap Anda adalah ....",
         "options": [
-          "A. Mendukung usulan tersebut karena pegawai PNS dianggap lebih memahami struktur jabatan di instansi",
-          "B. Menyarankan pelibatan setara antara pegawai PNS dan PPPK sesuai kompetensi serta prinsip sistem merit",
-          "C. Meminta pegawai PPPK bertindak sebagai pencatat notulen saja tanpa ikut memberikan usulan materi",
-          "D. Menyerahkan penentuan hak suara sepenuhnya kepada ketua kelompok kerja tanpa menyampaikan saran",
-          "E. Mengusulkan pemisahan kelompok kerja antara PNS dan PPPK agar masing-masing menyusun draf terpisah"
+          "A. Mengusulkan pemisahan kelompok kerja antara PNS dan PPPK agar masing-masing menyusun draf terpisah",
+          "B. Menyerahkan penentuan hak suara sepenuhnya kepada ketua kelompok kerja tanpa menyampaikan saran",
+          "C. Menyarankan pelibatan setara antara pegawai PNS dan PPPK sesuai kompetensi serta prinsip sistem merit",
+          "D. Meminta pegawai PPPK bertindak sebagai pencatat notulen saja tanpa ikut memberikan usulan materi",
+          "E. Mendukung usulan tersebut karena pegawai PNS dianggap lebih memahami struktur jabatan di instansi"
         ],
-        "answer": "B",
-        "explanation": "Sesuai **UU No. 20 Tahun 2023**, PNS dan PPPK memiliki kesetaraan hak pengembangan serta kontribusi berbasis **Sistem Merit**. Pilihan **B** meraih **skor 5** karena mendorong kolaborasi inklusif tanpa diskriminasi status ASN."
+        "answer": "C",
+        "explanation": "Sesuai **UU No. 20 Tahun 2023**, PNS dan PPPK memiliki kesetaraan hak pengembangan serta kontribusi berbasis **Sistem Merit**. Pilihan **C** meraih **skor 5** karena mendorong kolaborasi inklusif tanpa diskriminasi status ASN."
       },
       {
         "pattern": "Core Values ASN **BerAKHLAK**",
         "question": "Tim Anda diminta menyusun rancangan sistem pemantauan kinerja yang melibatkan masukan dari unit layanan, bagian perencanaan, dan perwakilan pengguna layanan. Sikap Anda adalah ....",
         "options": [
-          "A. Membuka ruang diskusi kolaboratif lintas unit dan menampung masukan pengguna layanan secara terstruktur",
-          "B. Menyusun rancangan sistem berdasarkan pandangan internal tim saja agar proses perumusan cepat selesai",
-          "C. Mengundang unit lain hanya pada tahap sosialisasi akhir setelah seluruh fitur sistem selesai dibangun",
-          "D. Mengutamakan usulan bagian perencanaan saja karena berkaitan langsung dengan indikator kinerja utama",
-          "E. Meminta setiap unit mengirimkan usulan tertulis tanpa perlu mengadakan forum penyelarasan bersama"
+          "A. Mengundang unit lain hanya pada tahap sosialisasi akhir setelah seluruh fitur sistem selesai dibangun",
+          "B. Mengutamakan usulan bagian perencanaan saja karena berkaitan langsung dengan indikator kinerja utama",
+          "C. Meminta setiap unit mengirimkan usulan tertulis tanpa perlu mengadakan forum penyelarasan bersama",
+          "D. Menyusun rancangan sistem berdasarkan pandangan internal tim saja agar proses perumusan cepat selesai",
+          "E. Membuka ruang diskusi kolaboratif lintas unit dan menampung masukan pengguna layanan secara terstruktur"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Nilai **Kolaboratif** dan **Berorientasi Pelayanan** dalam **BerAKHLAK** diwujudkan melalui keterbukaan bekerja sama lintas unit serta melibatkan penerima manfaat layanan (**A**, **skor 5**)."
       },
       {
         "pattern": "UU No. 25 Tahun 2009 (Pelayanan Publik)",
         "question": "Unit pengaduan dan unit teknis perizinan sering berbeda penjelasan mengenai batas waktu penyelesaian berkas sehingga masyarakat bingung saat bertanya di kedua loket tersebut. Sikap Anda adalah ....",
         "options": [
-          "A. Meminta masyarakat mengikuti penjelasan dari loket teknis perizinan karena unit tersebut yang menerbitkan izin",
-          "B. Menyelaraskan standar waktu layanan antara kedua unit agar informasi yang diterima warga seragam dan pasti",
-          "C. Mengusulkan penghapusan layanan informasi waktu penyelesaian di loket pengaduan agar tidak membingungkan",
-          "D. Membiarkan perbedaan penjelasan tersebut karena masing-masing unit memiliki catatan kerja internal sendiri",
-          "E. Menyarankan warga menanyakan kepastian waktu penyelesaian langsung kepada kepala bidang perizinan"
+          "A. Menyarankan warga menanyakan kepastian waktu penyelesaian langsung kepada kepala bidang perizinan",
+          "B. Meminta masyarakat mengikuti penjelasan dari loket teknis perizinan karena unit tersebut yang menerbitkan izin",
+          "C. Menyelaraskan standar waktu layanan antara kedua unit agar informasi yang diterima warga seragam dan pasti",
+          "D. Mengusulkan penghapusan layanan informasi waktu penyelesaian di loket pengaduan agar tidak membingungkan",
+          "E. Membiarkan perbedaan penjelasan tersebut karena masing-masing unit memiliki catatan kerja internal sendiri"
         ],
-        "answer": "B",
-        "explanation": "Sesuai asas **kepastian hukum dan keterbukaan** dalam **UU No. 25 Tahun 2009**, standar pelayanan harus konsisten di seluruh lini. Opsi **B** memperoleh **skor 5** karena menyelaraskan koordinasi antarunit demi kepastian informasi bagi publik."
+        "answer": "C",
+        "explanation": "Sesuai asas **kepastian hukum dan keterbukaan** dalam **UU No. 25 Tahun 2009**, standar pelayanan harus konsisten di seluruh lini. Opsi **C** memperoleh **skor 5** karena menyelaraskan koordinasi antarunit demi kepastian informasi bagi publik."
       },
       {
         "pattern": "UU No. 27 Tahun 2022 (Pelindungan Data Pribadi / PDP)",
         "question": "Seorang rekan dari seksi lain meminta Anda mengirimkan file Excel berisi nomor induk kependudukan dan riwayat kesehatan peserta tes melalui grup percakapan umum agar cepat diunduh. Sikap Anda adalah ....",
         "options": [
-          "A. Mengirimkan file tersebut ke grup percakapan umum lalu menghapusnya setelah lima menit diunduh rekan",
-          "B. Menolak pengiriman lewat grup terbuka dan mengarahkan transfer lewat kanal resmi terenkripsi berizin",
-          "C. Mengirimkan file tersebut melalui pesan pribadi aplikasi percakapan tanpa mengaktifkan kata sandi dokumen",
-          "D. Meminta rekan tersebut datang membawa flashdisk pribadi untuk menyalin seluruh data peserta tes",
-          "E. Mengunggah file data peserta ke tautan penyimpanan awan terbuka yang dapat diakses siapa saja"
+          "A. Mengirimkan file tersebut melalui pesan pribadi aplikasi percakapan tanpa mengaktifkan kata sandi dokumen",
+          "B. Mengunggah file data peserta ke tautan penyimpanan awan terbuka yang dapat diakses siapa saja",
+          "C. Mengirimkan file tersebut ke grup percakapan umum lalu menghapusnya setelah lima menit diunduh rekan",
+          "D. Menolak pengiriman lewat grup terbuka dan mengarahkan transfer lewat kanal resmi terenkripsi berizin",
+          "E. Meminta rekan tersebut datang membawa flashdisk pribadi untuk menyalin seluruh data peserta tes"
         ],
-        "answer": "B",
-        "explanation": "Riwayat kesehatan dan nomor identitas termasuk **Data Pribadi** yang dilindungi **UU No. 27 Tahun 2022**. Opsi **B** mendapat **skor 5** karena mencegah kebocoran data lewat grup terbuka sekaligus memfasilitasi kerja sama melalui kanal resmi terenkripsi."
+        "answer": "D",
+        "explanation": "Riwayat kesehatan dan nomor identitas termasuk **Data Pribadi** yang dilindungi **UU No. 27 Tahun 2022**. Opsi **D** mendapat **skor 5** karena mencegah kebocoran data lewat grup terbuka sekaligus memfasilitasi kerja sama melalui kanal resmi terenkripsi."
       },
       {
         "pattern": "PP No. 94 Tahun 2021 (Disiplin PNS)",
         "question": "Sebuah vendor penyedia jasa percetakan mengajak tim panitia pengadaan makan malam bersama dan menawarkan cenderamata bernilai tinggi menjelang pengumuman pemenang lelang. Sikap Anda adalah ....",
         "options": [
-          "A. Menghadiri jamuan makan malam tersebut demi menjaga hubungan baik tetapi menolak cenderamata yang diberikan",
+          "A. Menerima tawaran tersebut dengan syarat vendor tetap mengikuti seluruh ketentuan spesifikasi lelang",
           "B. Menolak ajakan makan malam dan cenderamata tersebut secara sopan demi menjaga integritas proses lelang",
-          "C. Menerima cenderamata tersebut untuk dibagikan kepada seluruh staf kantor setelah pengumuman selesai",
-          "D. Meminta ketua panitia mewakili tim menghadiri undangan vendor agar komunikasi kemitraan tetap terjaga",
-          "E. Menerima tawaran tersebut dengan syarat vendor tetap mengikuti seluruh ketentuan spesifikasi lelang"
+          "C. Meminta ketua panitia mewakili tim menghadiri undangan vendor agar komunikasi kemitraan tetap terjaga",
+          "D. Menerima cenderamata tersebut untuk dibagikan kepada seluruh staf kantor setelah pengumuman selesai",
+          "E. Menghadiri jamuan makan malam tersebut demi menjaga hubungan baik tetapi menolak cenderamata yang diberikan"
         ],
         "answer": "B",
         "explanation": "Sesuai **PP No. 94 Tahun 2021**, ASN wajib menolak gratifikasi dan menghindari konflik kepentingan. Pilihan **B** meraih **skor 5** karena menolak seluruh bentuk jamuan maupun cenderamata dari peserta lelang secara santun dan berintegritas."
@@ -8719,13 +8719,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
         "question": "Dalam diskusi lintas tim di ruang istirahat, seorang rekan mengajak rekan lainnya untuk tidak mengikuti upacara peringatan hari besar nasional karena dianggap bertentangan dengan pandangannya. Sikap Anda adalah ....",
         "options": [
-          "A. Meninggalkan ruang istirahat tanpa berkomentar agar tidak terlibat perdebatan dengan rekan tersebut",
-          "B. Memberikan pemahaman santun mengenai kewajiban kesetiaan ASN terhadap negara serta melapor bila berlanjut",
-          "C. Memarahi rekan tersebut di hadapan seluruh pegawai karena dinilai tidak memiliki jiwa nasionalisme",
-          "D. Menganggap ajakan tersebut sebagai candaan ringan biasa yang tidak perlu ditanggapi secara serius",
+          "A. Memberikan pemahaman santun mengenai kewajiban kesetiaan ASN terhadap negara serta melapor bila berlanjut",
+          "B. Meninggalkan ruang istirahat tanpa berkomentar agar tidak terlibat perdebatan dengan rekan tersebut",
+          "C. Menganggap ajakan tersebut sebagai candaan ringan biasa yang tidak perlu ditanggapi secara serius",
+          "D. Memarahi rekan tersebut di hadapan seluruh pegawai karena dinilai tidak memiliki jiwa nasionalisme",
           "E. Mendukung kebebasan rekan tersebut untuk tidak hadir upacara asalkan pekerjaan kantornya tetap selesai"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Berdasarkan **SKB 11 Kementerian/Lembaga**, sikap tepat menghadapi ajakan anti-nasionalisme di lingkungan kerja adalah **memberi edukasi persuasif secara santun** serta **melaporkan melalui jalur resmi apabila terindikasi berlanjut** (**B**, **skor 5**)."
       }
     ],
@@ -8734,79 +8734,79 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "1. Pelayanan Publik (`TKP-01`)",
         "question": "Seorang pemohon datang membawa surat rujukan dari dinas terkait, tetapi petugas bagian verifikasi berkas sedang mengikuti rapat koordinasi hingga siang hari. Sikap Anda adalah ....",
         "options": [
-          "A. Meminta maaf dengan ramah dan menyarankan pemohon menunggu di lobi hingga rapat koordinasi selesai",
-          "B. Membantu memeriksa kelengkapan berkas pemohon lebih dulu dan berkoordinasi dengan verifikator agar diproses",
-          "C. Meminta pemohon meninggalkan berkasnya di meja resepsionis tanpa memberikan tanda terima pemeriksaan",
+          "A. Meminta pemohon meninggalkan berkasnya di meja resepsionis tanpa memberikan tanda terima pemeriksaan",
+          "B. Mengarahkan pemohon ke loket lain yang tidak menangani jenis surat rujukan dari dinas tersebut",
+          "C. Membantu memeriksa kelengkapan berkas pemohon lebih dulu dan berkoordinasi dengan verifikator agar diproses",
           "D. Menyarankan pemohon pulang dan kembali lagi besok pagi agar dapat bertemu langsung dengan verifikator",
-          "E. Mengarahkan pemohon ke loket lain yang tidak menangani jenis surat rujukan dari dinas tersebut"
+          "E. Meminta maaf dengan ramah dan menyarankan pemohon menunggu di lobi hingga rapat koordinasi selesai"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada Pelayanan Publik mengedepankan **inisiatif membantu langsung hingga tuntas** (**B**), bukan sekadar meminta maaf dan membuat pemohon menunggu tanpa kepastian seperti jebakan **skor 4** pada opsi **A**."
+        "answer": "C",
+        "explanation": "Pola **skor 5** pada Pelayanan Publik mengedepankan **inisiatif membantu langsung hingga tuntas** (**B**), bukan sekadar meminta maaf dan membuat pemohon menunggu tanpa kepastian seperti jebakan **skor 4** pada opsi **E**."
       },
       {
         "pattern": "2. Jejaring Kerja (`TKP-02`)",
         "question": "Subbagian umum dan subbagian kepegawaian memiliki jadwal penggunaan aula kantor yang bentrok untuk dua kegiatan pelatihan internal pada tanggal yang sama. Tindakan Anda adalah ....",
         "options": [
-          "A. Mengalah dan membatalkan jadwal pelatihan unit Anda agar subbagian lain dapat memakai aula lebih dulu",
-          "B. Menghubungi koordinator kedua subbagian untuk mendiskusikan penyesuaian jam atau pembagian ruang aula",
-          "C. Tetap memasang perlengkapan pelatihan unit Anda lebih awal di aula agar tidak ditempati bagian lain",
-          "D. Meminta petugas kebersihan aula menentukan bagian mana yang lebih berhak menggunakan ruangan tersebut",
-          "E. Mengeluhkan kurangnya koordinasi peminjaman ruangan di grup percakapan pegawai kantor"
+          "A. Mengeluhkan kurangnya koordinasi peminjaman ruangan di grup percakapan pegawai kantor",
+          "B. Meminta petugas kebersihan aula menentukan bagian mana yang lebih berhak menggunakan ruangan tersebut",
+          "C. Mengalah dan membatalkan jadwal pelatihan unit Anda agar subbagian lain dapat memakai aula lebih dulu",
+          "D. Tetap memasang perlengkapan pelatihan unit Anda lebih awal di aula agar tidak ditempati bagian lain",
+          "E. Menghubungi koordinator kedua subbagian untuk mendiskusikan penyesuaian jam atau pembagian ruang aula"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada Jejaring Kerja adalah **mendiskusikan perbedaan secara konstruktif dan menyelaraskan solusi bersama** (**B**). Opsi **A** merupakan jebakan **skor 4** karena mengalah pasif dengan mengorbankan jadwal pelatihan sendiri."
+        "answer": "E",
+        "explanation": "Pola **skor 5** pada Jejaring Kerja adalah **mendiskusikan perbedaan secara konstruktif dan menyelaraskan solusi bersama** (**B**). Opsi **C** merupakan jebakan **skor 4** karena mengalah pasif dengan mengorbankan jadwal pelatihan sendiri."
       },
       {
         "pattern": "3. Sosial Budaya (`TKP-03`)",
         "question": "Dalam tim kerja proyek lintas daerah, seorang rekan dari luar pulau tampak pendiam saat makan siang bersama karena menu yang disediakan kurang cocok dengan kebiasaan daerah asalnya. Sikap Anda adalah ....",
         "options": [
-          "A. Tetap menikmati makan siang seperti biasa tanpa mengganggu kenyamanan rekan yang sedang diam tersebut",
-          "B. Mengajaknya berbincang hangat dan menanyakan pilihan menu yang sesuai agar ia merasa nyaman di tim",
-          "C. Memintanya membiasakan diri menyantap menu lokal karena seluruh anggota tim memakan hidangan yang sama",
-          "D. Membicarakan ketidaksukaannya terhadap makanan lokal bersama rekan lain di meja makan yang berbeda",
-          "E. Menyarankannya membawa bekal makanan sendiri dari rumah pada pertemuan kerja tim berikutnya"
+          "A. Memintanya membiasakan diri menyantap menu lokal karena seluruh anggota tim memakan hidangan yang sama",
+          "B. Membicarakan ketidaksukaannya terhadap makanan lokal bersama rekan lain di meja makan yang berbeda",
+          "C. Menyarankannya membawa bekal makanan sendiri dari rumah pada pertemuan kerja tim berikutnya",
+          "D. Mengajaknya berbincang hangat dan menanyakan pilihan menu yang sesuai agar ia merasa nyaman di tim",
+          "E. Tetap menikmati makan siang seperti biasa tanpa mengganggu kenyamanan rekan yang sedang diam tersebut"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada Sosial Budaya adalah **berpartisipasi aktif membangun inklusivitas dan keakraban lintas budaya** (**B**), bukan sekadar menghormati secara pasif dengan membiarkannya menyendiri seperti pada opsi **A**."
+        "answer": "D",
+        "explanation": "Pola **skor 5** pada Sosial Budaya adalah **berpartisipasi aktif membangun inklusivitas dan keakraban lintas budaya** (**B**), bukan sekadar menghormati secara pasif dengan membiarkannya menyendiri seperti pada opsi **E**."
       },
       {
         "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
         "question": "Instansi Anda mengintegrasikan sistem pelaporan surat masuk ke aplikasi berbasis awan, namun beberapa staf tata usaha masih menyimpan catatan surat secara terpisah di komputer masing-masing. Sikap Anda adalah ....",
         "options": [
-          "A. Menjelaskan manfaat sinkronisasi data dan memandu staf tata usaha memindahkan catatan surat bersama-sama",
-          "B. Mengunggah catatan surat bagian Anda sendiri ke aplikasi awan dan menyuruh staf lain membaca panduannya",
-          "C. Meminta bagian teknologi informasi mengirimkan surat peringatan kepada staf yang belum memakai aplikasi",
+          "A. Meminta bagian teknologi informasi mengirimkan surat peringatan kepada staf yang belum memakai aplikasi",
+          "B. Menjelaskan manfaat sinkronisasi data dan memandu staf tata usaha memindahkan catatan surat bersama-sama",
+          "C. Mengunggah catatan surat bagian Anda sendiri ke aplikasi awan dan menyuruh staf lain membaca panduannya",
           "D. Mengumpulkan seluruh file catatan dari staf tata usaha lalu mengunggahkannya sendirian setiap sore",
           "E. Membiarkan staf tata usaha menggunakan pencatatan terpisah selama laporan bulanan tetap terkumpul"
         ],
-        "answer": "A",
-        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **membimbing rekan agar mampu mengadopsi sistem digital secara mandiri** (**A**), bukan menyuruh membaca panduan sendiri (jebakan **skor 4** pada opsi **B**)."
+        "answer": "B",
+        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **membimbing rekan agar mampu mengadopsi sistem digital secara mandiri** (**A**), bukan menyuruh membaca panduan sendiri (jebakan **skor 4** pada opsi **C**)."
       },
       {
         "pattern": "5. Profesionalisme (`TKP-05`)",
         "question": "Menjelang penutupan tahun anggaran, Anda mendapat tugas menyusun laporan pertanggungjawaban kegiatan sekaligus diminta rekan menggantikan tugas piketnya karena alasan keluarga. Sikap Anda adalah ....",
         "options": [
           "A. Menerima penggantian piket terlebih dahulu dan menunda penyusunan laporan pertanggungjawaban ke besok",
-          "B. Menyelesaikan laporan pertanggungjawaban utama sesuai tenggat dulu lalu membantu mengatur jadwal piket",
-          "C. Mengeluhkan padatnya jadwal akhir tahun kepada rekan tersebut sebelum menyetujui permintaannya",
-          "D. Menolak membantu sama sekali meskipun laporan pertanggungjawaban Anda sudah selesai lebih awal",
-          "E. Mengerjakan laporan pertanggungjawaban di meja piket sehingga konsentrasi pemeriksaan bukti terpecah"
+          "B. Mengerjakan laporan pertanggungjawaban di meja piket sehingga konsentrasi pemeriksaan bukti terpecah",
+          "C. Menyelesaikan laporan pertanggungjawaban utama sesuai tenggat dulu lalu membantu mengatur jadwal piket",
+          "D. Mengeluhkan padatnya jadwal akhir tahun kepada rekan tersebut sebelum menyetujui permintaannya",
+          "E. Menolak membantu sama sekali meskipun laporan pertanggungjawaban Anda sudah selesai lebih awal"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama terlebih dahulu melalui skala prioritas yang jelas** (**B**), baru membantu rekan secara terukur."
       },
       {
         "pattern": "6. Anti Radikalisme (`TKP-06`)",
         "question": "Seorang rekan kerja membagikan tautan artikel berisi ajakan memusuhi kelompok masyarakat tertentu di grup koordinasi proyek dengan alasan sekadar meneruskan informasi. Sikap Anda adalah ....",
         "options": [
-          "A. Langsung keluar dari grup koordinasi proyek agar terhindar dari diskusi yang tidak berkaitan dengan kerja",
+          "A. Membiarkan tautan tersebut tenggelam oleh pesan pekerjaan lain agar suasana grup tidak menjadi canggung",
           "B. Mengingatkan rekan dengan sopan bahwa artikel itu berisi provokasi keliru dan mengarahkan grup tetap fokus",
           "C. Menghapus tautan tersebut dari riwayat obrolan pribadi tanpa memberikan penjelasan kepada anggota grup",
-          "D. Membalas dengan tautan artikel pembanding tanpa menjelaskan bahaya penyebaran narasi permusuhan",
-          "E. Membiarkan tautan tersebut tenggelam oleh pesan pekerjaan lain agar suasana grup tidak menjadi canggung"
+          "D. Langsung keluar dari grup koordinasi proyek agar terhindar dari diskusi yang tidak berkaitan dengan kerja",
+          "E. Membalas dengan tautan artikel pembanding tanpa menjelaskan bahaya penyebaran narasi permusuhan"
         ],
         "answer": "B",
-        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **proaktif meluruskan provokasi secara santun dan menjaga kondusivitas ruang kerja** (**B**), bukan langsung keluar grup tanpa edukasi seperti jebakan **skor 4** pada opsi **A**."
+        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **proaktif meluruskan provokasi secara santun dan menjaga kondusivitas ruang kerja** (**B**), bukan langsung keluar grup tanpa edukasi seperti jebakan **skor 4** pada opsi **D**."
       }
     ]
   },
@@ -8815,25 +8815,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Anda ditugaskan menjadi ketua kelompok kerja yang beranggotakan pegawai dari berbagai latar belakang suku dan daerah asal, namun pada pertemuan awal mereka cenderung berkelompok berdasarkan kesamaan daerah saja. Sikap Anda adalah ....",
         "options": [
-          "A. Membiarkan pembagian kelompok berdasarkan kesamaan daerah agar komunikasi awal berjalan lebih nyaman",
-          "B. Merancang subtim campuran lintas daerah asal dan membuka sesi perkenalan santai agar semua berbaur",
-          "C. Menegur anggota kelompok yang hanya berbicara dengan rekan sedaerahnya di hadapan forum pertemuan",
-          "D. Membagikan tugas secara tertulis melalui surel sehingga setiap anggota bekerja dari meja masing-masing",
-          "E. Menunggu anggota kelompok menyadari pentingnya pembauran seiring berjalannya waktu pelaksanaan proyek"
+          "A. Merancang subtim campuran lintas daerah asal dan membuka sesi perkenalan santai agar semua berbaur",
+          "B. Menunggu anggota kelompok menyadari pentingnya pembauran seiring berjalannya waktu pelaksanaan proyek",
+          "C. Membagikan tugas secara tertulis melalui surel sehingga setiap anggota bekerja dari meja masing-masing",
+          "D. Menegur anggota kelompok yang hanya berbicara dengan rekan sedaerahnya di hadapan forum pertemuan",
+          "E. Membiarkan pembagian kelompok berdasarkan kesamaan daerah agar komunikasi awal berjalan lebih nyaman"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Peran ASN sebagai **Perekat dan Pemersatu Bangsa** menuntut tindakan aktif **mencegah terbentuknya kelompok eksklusif berbasis daerah** dan membangun kerja sama inklusif (**B**, **skor 5**)."
       },
       {
         "question": "Seorang pemohon penyandang disabilitas pengguna kursi roda datang ke kantor pelayanan Anda untuk mengurus legalisasi dokumen, sementara meja loket reguler memiliki tinggi yang sulit dijangkaunya. Tindakan Anda adalah ....",
         "options": [
-          "A. Memintanya menunggu di depan loket sambil mencoba meraih berkas dari balik kaca pembatas tinggi",
-          "B. Segera menghampirinya di area tunggu yang sejajar dengan ramah dan memproses legalisasi hingga selesai",
-          "C. Menyarankannya meminta bantuan pengunjung lain untuk menyerahkan berkas ke atas meja loket reguler",
-          "D. Menjelaskan bahwa kantor belum memiliki meja rendah sehingga ia perlu didampingi keluarga lain kali",
-          "E. Memintanya berpindah ke ruang tata usaha di bagian belakang gedung yang memiliki meja lebih rendah"
+          "A. Menjelaskan bahwa kantor belum memiliki meja rendah sehingga ia perlu didampingi keluarga lain kali",
+          "B. Memintanya berpindah ke ruang tata usaha di bagian belakang gedung yang memiliki meja lebih rendah",
+          "C. Segera menghampirinya di area tunggu yang sejajar dengan ramah dan memproses legalisasi hingga selesai",
+          "D. Menyarankannya meminta bantuan pengunjung lain untuk menyerahkan berkas ke atas meja loket reguler",
+          "E. Memintanya menunggu di depan loket sambil mencoba meraih berkas dari balik kaca pembatas tinggi"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Toleransi aktif dan inklusif terhadap **penyandang disabilitas** diwujudkan dengan **menyediakan layanan bermartabat dan mudah diakses secara langsung** (**B**, **skor 5**) tanpa menyulitkan pemohon."
       }
     ],
@@ -8842,66 +8842,66 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Ditempatkan di daerah dengan bahasa dan adat berbeda",
         "question": "Anda dipindahtugaskan ke kantor unit pelayanan di wilayah kepulauan yang masyarakatnya memiliki tata cara sapaan adat khas sebelum menyampaikan keperluan resmi. Sikap Anda adalah ....",
         "options": [
-          "A. Bersikap sopan, menghormati adat setempat, dan langsung melayani warga sesuai urutan prosedur baku",
-          "B. Mempelajari ungkapan sapaan adat setempat, menerapkannya dengan ramah, dan tetap patuh pada SOP",
-          "C. Meminta warga langsung menyampaikan inti keperluan administrasi agar waktu antrean menjadi lebih singkat",
-          "D. Menggunakan gaya komunikasi dari daerah asal Anda karena merasa cara tersebut lebih praktis dan lugas",
-          "E. Menyerahkan seluruh pelayanan tatap muka kepada rekan asli daerah setempat agar tidak salah ucap"
+          "A. Meminta warga langsung menyampaikan inti keperluan administrasi agar waktu antrean menjadi lebih singkat",
+          "B. Menggunakan gaya komunikasi dari daerah asal Anda karena merasa cara tersebut lebih praktis dan lugas",
+          "C. Bersikap sopan, menghormati adat setempat, dan langsung melayani warga sesuai urutan prosedur baku",
+          "D. Menyerahkan seluruh pelayanan tatap muka kepada rekan asli daerah setempat agar tidak salah ucap",
+          "E. Mempelajari ungkapan sapaan adat setempat, menerapkannya dengan ramah, dan tetap patuh pada SOP"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena **proaktif mempelajari tata krama lokal dan berbaur dengan warga** tanpa meninggalkan SOP. Opsi **A** merupakan pengecoh **skor 4** karena bersikap sopan tetapi masih menjaga jarak secara kultural."
+        "answer": "E",
+        "explanation": "Opsi **E** meraih **skor 5** karena **proaktif mempelajari tata krama lokal dan berbaur dengan warga** tanpa meninggalkan SOP. Opsi **C** merupakan pengecoh **skor 4** karena bersikap sopan tetapi masih menjaga jarak secara kultural."
       },
       {
         "pattern": "Ditawari hidangan adat yang dilarang agama pribadi",
         "question": "Saat menghadiri jamuan syukuran panen bersama tokoh masyarakat setempat, panitia menyuguhkan minuman fermentasi tradisional yang dilarang oleh keyakinan agama Anda. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak minuman tersebut dengan sopan lalu segera mengalihkan pembicaraan ke topik program kerja",
+          "A. Meninggalkan ruang jamuan lebih awal agar tidak merasa canggung saat warga lain menikmati minuman tersebut",
           "B. Menolak dengan penuh hormat atas sambutan hangat warga, menjelaskan batasan keyakinan, dan menikmati hidangan lain",
-          "C. Mencicipi sedikit minuman tersebut sebagai bentuk penghormatan tertinggi kepada tokoh adat setempat",
-          "D. Menyampaikan secara tegas bahwa panitia seharusnya tidak menyajikan minuman terlarang dalam acara resmi",
-          "E. Meninggalkan ruang jamuan lebih awal agar tidak merasa canggung saat warga lain menikmati minuman tersebut"
+          "C. Menolak minuman tersebut dengan sopan lalu segera mengalihkan pembicaraan ke topik program kerja",
+          "D. Mencicipi sedikit minuman tersebut sebagai bentuk penghormatan tertinggi kepada tokoh adat setempat",
+          "E. Menyampaikan secara tegas bahwa panitia seharusnya tidak menyajikan minuman terlarang dalam acara resmi"
         ],
         "answer": "B",
-        "explanation": "Opsi **B** memperoleh **skor 5** karena menjaga prinsip keyakinan pribadi sekaligus **menghargai niat baik tuan rumah dan menjaga keakraban** dengan menikmati hidangan lain yang sesuai. Opsi **A** adalah pengecoh **skor 4** yang kurang hangat secara sosial."
+        "explanation": "Opsi **B** memperoleh **skor 5** karena menjaga prinsip keyakinan pribadi sekaligus **menghargai niat baik tuan rumah dan menjaga keakraban** dengan menikmati hidangan lain yang sesuai. Opsi **C** adalah pengecoh **skor 4** yang kurang hangat secara sosial."
       },
       {
         "pattern": "Rapat tim berbenturan dengan jadwal ibadah rutin anggota",
         "question": "Penyusunan laporan akhir tahun tim Anda dijadwalkan berlangsung hingga sore hari, bertepatan dengan waktu pelaksanaan ibadah rutin salah satu anggota tim yang berbeda keyakinan. Sikap Anda adalah ....",
         "options": [
-          "A. Mempersilakan anggota yang bersangkutan meninggalkan rapat lebih awal untuk menjalankan ibadahnya",
-          "B. Memberikan jeda waktu istirahat ibadah bagi semua anggota dan menyesuaikan jadwal agar tetap efektif",
-          "C. Meminta anggota tersebut menunda waktu ibadahnya sebentar hingga seluruh bagian laporan selesai dibahas",
-          "D. Menyarankan anggota tersebut mengirimkan masukan laporan secara tertulis tanpa perlu hadir di rapat",
-          "E. Tetap melanjutkan rapat tanpa jeda dan membagikan hasil keputusan rapat kepadanya keesokan hari"
+          "A. Meminta anggota tersebut menunda waktu ibadahnya sebentar hingga seluruh bagian laporan selesai dibahas",
+          "B. Mempersilakan anggota yang bersangkutan meninggalkan rapat lebih awal untuk menjalankan ibadahnya",
+          "C. Menyarankan anggota tersebut mengirimkan masukan laporan secara tertulis tanpa perlu hadir di rapat",
+          "D. Tetap melanjutkan rapat tanpa jeda dan membagikan hasil keputusan rapat kepadanya keesokan hari",
+          "E. Memberikan jeda waktu istirahat ibadah bagi semua anggota dan menyesuaikan jadwal agar tetap efektif"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena mengakomodasi hak beribadah sekaligus menjaga partisipasi penuh anggota dalam rapat. Opsi **A** adalah pengecoh **skor 4** karena mengizinkan ibadah tetapi mengurangi keterlibatan anggota tersebut di sesi akhir rapat."
+        "answer": "E",
+        "explanation": "Opsi **E** meraih **skor 5** karena mengakomodasi hak beribadah sekaligus menjaga partisipasi penuh anggota dalam rapat. Opsi **B** adalah pengecoh **skor 4** karena mengizinkan ibadah tetapi mengurangi keterlibatan anggota tersebut di sesi akhir rapat."
       },
       {
         "pattern": "Candaan bernuansa stereotip suku/logat di ruang kerja",
         "question": "Di sela waktu istirahat di ruang kerja, seorang rekan melontarkan candaan yang mengaitkan kebiasaan bekerja lambat dengan asal suku tertentu di hadapan rekan lainnya. Sikap Anda adalah ....",
         "options": [
-          "A. Tidak ikut tertawa agar rekan tersebut menyadari sendiri bahwa candaannya kurang pantas diucapkan",
+          "A. Meninggalkan ruang kerja menuju kantin tanpa menanggapi ucapan yang dilontarkan rekan tersebut",
           "B. Menegur secara santun bahwa candaan stereotip dapat melukai perasaan dan mengalihkan ke topik positif",
-          "C. Ikut tersenyum sekadar menjaga suasana santai agar tidak terjadi ketegangan antarrekan di ruangan",
-          "D. Memarahi rekan tersebut dengan suara keras di depan pegawai lain agar ia merasa jera",
-          "E. Meninggalkan ruang kerja menuju kantin tanpa menanggapi ucapan yang dilontarkan rekan tersebut"
+          "C. Tidak ikut tertawa agar rekan tersebut menyadari sendiri bahwa candaannya kurang pantas diucapkan",
+          "D. Ikut tersenyum sekadar menjaga suasana santai agar tidak terjadi ketegangan antarrekan di ruangan",
+          "E. Memarahi rekan tersebut dengan suara keras di depan pegawai lain agar ia merasa jera"
         ],
         "answer": "B",
-        "explanation": "Opsi **B** mendapat **skor 5** karena berani **menegur secara santun namun jelas** untuk mencegah prasangka SARA dan menjaga keharmonisan ruang kerja, sedangkan opsi **A** adalah pengecoh **skor 4** yang bersifat pasif."
+        "explanation": "Opsi **B** mendapat **skor 5** karena berani **menegur secara santun namun jelas** untuk mencegah prasangka SARA dan menjaga keharmonisan ruang kerja, sedangkan opsi **C** adalah pengecoh **skor 4** yang bersifat pasif."
       },
       {
         "pattern": "Warga adat menolak program pemerintah karena mitos/tradisi",
         "question": "Masyarakat di wilayah binaan Anda menolak program penanaman bibit tanaman pelindung lereng karena meyakini mitos bahwa jenis pohon tersebut membawa kesialan bagi kampung. Sikap Anda adalah ....",
         "options": [
-          "A. Menjelaskan manfaat ilmiah pohon pelindung secara logis dan berulang kali kepada warga setempat",
-          "B. Berdialog terbuka bersama tokoh adat dengan hormat untuk mencari jenis pohon lokal yang selaras tradisi",
-          "C. Tetap menanam bibit pohon tersebut di lereng kampung karena program sudah dianggarkan pemerintah",
+          "A. Mengatakan kepada warga bahwa kepercayaan terhadap mitos sudah ketinggalan zaman di era modern",
+          "B. Tetap menanam bibit pohon tersebut di lereng kampung karena program sudah dianggarkan pemerintah",
+          "C. Berdialog terbuka bersama tokoh adat dengan hormat untuk mencari jenis pohon lokal yang selaras tradisi",
           "D. Membatalkan seluruh program penghijauan di kampung tersebut dan memindahkannya ke wilayah lain",
-          "E. Mengatakan kepada warga bahwa kepercayaan terhadap mitos sudah ketinggalan zaman di era modern"
+          "E. Menjelaskan manfaat ilmiah pohon pelindung secara logis dan berulang kali kepada warga setempat"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena **berdialog penuh hormat dengan tokoh adat** untuk menemukan titik temu kultural tanpa merendahkan nilai lokal. Opsi **A** adalah pengecoh **skor 4** karena hanya mengulang penjelasan logis tanpa pendekatan budaya."
+        "answer": "C",
+        "explanation": "Opsi **C** meraih **skor 5** karena **berdialog penuh hormat dengan tokoh adat** untuk menemukan titik temu kultural tanpa merendahkan nilai lokal. Opsi **E** adalah pengecoh **skor 4** karena hanya mengulang penjelasan logis tanpa pendekatan budaya."
       }
     ],
     "2": [
@@ -8909,50 +8909,50 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Bahasa & Komunikasi Lintas Suku",
         "question": "Dalam diskusi kelompok lintas kabupaten yang diikuti peserta dari beragam latar belakang daerah, beberapa peserta mulai menggunakan istilah lokal yang tidak dipahami peserta lain. Sikap Anda adalah ....",
         "options": [
-          "A. Memilih diam dan mencatat bagian diskusi yang disampaikan menggunakan bahasa Indonesia saja",
-          "B. Mengajak seluruh peserta menggunakan bahasa Indonesia yang jelas agar gagasan dipahami bersama secara adil",
-          "C. Membalas diskusi menggunakan istilah dari daerah asal Anda agar peserta lain merasakan hal yang sama",
-          "D. Menertawakan penggunaan logat dan istilah lokal tersebut sebagai pencair suasana di tengah rapat",
-          "E. Meminta panitia memisahkan kelompok diskusi berdasarkan kesamaan bahasa daerah masing-masing peserta"
+          "A. Membalas diskusi menggunakan istilah dari daerah asal Anda agar peserta lain merasakan hal yang sama",
+          "B. Meminta panitia memisahkan kelompok diskusi berdasarkan kesamaan bahasa daerah masing-masing peserta",
+          "C. Memilih diam dan mencatat bagian diskusi yang disampaikan menggunakan bahasa Indonesia saja",
+          "D. Mengajak seluruh peserta menggunakan bahasa Indonesia yang jelas agar gagasan dipahami bersama secara adil",
+          "E. Menertawakan penggunaan logat dan istilah lokal tersebut sebagai pencair suasana di tengah rapat"
         ],
-        "answer": "B",
-        "explanation": "Pada dimensi **Bahasa & Komunikasi Lintas Suku**, opsi **B** mendapat **skor 5** karena mengutamakan **bahasa persatuan di forum majemuk** agar tidak ada peserta yang merasa terpinggirkan."
+        "answer": "D",
+        "explanation": "Pada dimensi **Bahasa & Komunikasi Lintas Suku**, opsi **D** mendapat **skor 5** karena mengutamakan **bahasa persatuan di forum majemuk** agar tidak ada peserta yang merasa terpinggirkan."
       },
       {
         "pattern": "Inklusivitas Penyandang Disabilitas",
         "question": "Unit kerja Anda akan menyelenggarakan sosialisasi layanan publik berbasis daring yang juga diikuti oleh beberapa peserta penyandang disabilitas sensorik penglihatan. Sikap Anda adalah ....",
         "options": [
-          "A. Membagikan salinan salindia presentasi standar tanpa penyesuaian karena materi sudah cukup jelas",
-          "B. Menyiapkan materi teks yang ramah pembaca layar serta memandu jalannya sesi secara deskriptif",
-          "C. Menyarankan peserta penyandang disabilitas penglihatan untuk meminta bantuan keluarga saat menyimak sesi",
-          "D. Mengadakan sesi sosialisasi terpisah khusus bagi peserta disabilitas setelah acara utama selesai",
-          "E. Mengurangi porsi materi teknis dalam sosialisasi agar peserta disabilitas tidak kesulitan mengikuti"
+          "A. Mengadakan sesi sosialisasi terpisah khusus bagi peserta disabilitas setelah acara utama selesai",
+          "B. Membagikan salinan salindia presentasi standar tanpa penyesuaian karena materi sudah cukup jelas",
+          "C. Menyiapkan materi teks yang ramah pembaca layar serta memandu jalannya sesi secara deskriptif",
+          "D. Mengurangi porsi materi teknis dalam sosialisasi agar peserta disabilitas tidak kesulitan mengikuti",
+          "E. Menyarankan peserta penyandang disabilitas penglihatan untuk meminta bantuan keluarga saat menyimak sesi"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Dimensi **Inklusivitas Penyandang Disabilitas** pada **skor 5** diwujudkan dengan **menyediakan akses informasi ramah difabel dan kesempatan setara dalam forum bersama** (**B**)."
       },
       {
         "pattern": "Konflik & Hoaks Bernuansa SARA",
         "question": "Beredar kabar tidak benar di lingkungan sekitar kantor bahwa penutupan jalan untuk perbaikan saluran air sengaja diarahkan untuk menghambat kegiatan keagamaan warga tertentu. Sikap Anda adalah ....",
         "options": [
-          "A. Menghindari pembahasan isu penutupan jalan tersebut dan menunggu penjelasan resmi dari dinas pekerjaan umum",
-          "B. Menjelaskan jadwal teknis perbaikan secara transparan kepada warga serta merangkul tokoh setempat meredam isu",
-          "C. Membalas komentar warga di media sosial dengan menyalahkan pihak yang menyebarkan kabar bohong",
-          "D. Membuka paksa penutup jalan proyek agar tidak menimbulkan prasangka buruk dari kelompok warga",
+          "A. Membalas komentar warga di media sosial dengan menyalahkan pihak yang menyebarkan kabar bohong",
+          "B. Menghindari pembahasan isu penutupan jalan tersebut dan menunggu penjelasan resmi dari dinas pekerjaan umum",
+          "C. Membuka paksa penutup jalan proyek agar tidak menimbulkan prasangka buruk dari kelompok warga",
+          "D. Menjelaskan jadwal teknis perbaikan secara transparan kepada warga serta merangkul tokoh setempat meredam isu",
           "E. Menyampaikan bahwa urusan teknis perbaikan jalan bukan merupakan tanggung jawab unit kerja Anda"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "Pada dimensi **Konflik & Hoaks Bernuansa SARA**, pilihan **skor 5** adalah **B** karena meredam emosi, memberikan fakta transparan, dan melibatkan tokoh masyarakat secara netral."
       },
       {
         "pattern": "Tradisi Lokal vs Aturan Hukum/Gratifikasi",
         "question": "Setelah tim Anda selesai memberikan pelatihan kewirausahaan di sebuah desa wisata, pengurus desa menyerahkan kain tenun bernilai mahal sebagai tanda ikatan persaudaraan adat. Sikap Anda adalah ....",
         "options": [
-          "A. Menerima kain tenun tersebut dengan senang hati karena menolak pemberian adat dianggap tidak sopan",
+          "A. Membawa pulang kain tenun tersebut lalu menjadikannya pajangan pribadi di ruang kerja kantor",
           "B. Menghargai niat baik warga, menjelaskan batas aturan gratifikasi secara santun, dan menolak pemberian bernilai",
           "C. Menolak pemberian tersebut secara kaku sambil membacakan pasal hukuman disiplin pegawai negeri",
-          "D. Meminta pengurus desa menitipkan kain tenun tersebut di kantor kelurahan untuk diambil bulan depan",
-          "E. Membawa pulang kain tenun tersebut lalu menjadikannya pajangan pribadi di ruang kerja kantor"
+          "D. Menerima kain tenun tersebut dengan senang hati karena menolak pemberian adat dianggap tidak sopan",
+          "E. Meminta pengurus desa menitipkan kain tenun tersebut di kantor kelurahan untuk diambil bulan depan"
         ],
         "answer": "B",
         "explanation": "Pada dimensi **Tradisi Lokal vs Aturan Hukum/Gratifikasi**, opsi **B** memperoleh **skor 5** karena **menghormati niat baik budaya setempat sembari mengedukasi batas hukum secara santun**."
@@ -8963,26 +8963,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 20 Tahun 2023 (UU ASN)",
         "question": "Dalam seleksi internal pengiriman peserta pelatihan kepemimpinan daerah, beberapa pegawai mengusulkan agar prioritas hanya diberikan kepada pegawai asli daerah setempat. Sikap Anda adalah ....",
         "options": [
-          "A. Menyetujui usulan tersebut sebagai bentuk penghargaan terhadap putra daerah yang lama mengabdi",
-          "B. Mengusulkan penetapan peserta berdasarkan rekam jejak kompetensi dan kebutuhan organisasi secara objektif",
-          "C. Membagi kuota pelatihan secara seimbang berdasarkan jumlah suku pegawai yang ada di kantor",
-          "D. Menyerahkan penentuan peserta kepada hasil pemungutan suara seluruh pegawai di ruang rapat",
-          "E. Mengusulkan penundaan pengiriman peserta pelatihan hingga seluruh pegawai menyepakati kriteria asal daerah"
+          "A. Mengusulkan penundaan pengiriman peserta pelatihan hingga seluruh pegawai menyepakati kriteria asal daerah",
+          "B. Menyetujui usulan tersebut sebagai bentuk penghargaan terhadap putra daerah yang lama mengabdi",
+          "C. Menyerahkan penentuan peserta kepada hasil pemungutan suara seluruh pegawai di ruang rapat",
+          "D. Membagi kuota pelatihan secara seimbang berdasarkan jumlah suku pegawai yang ada di kantor",
+          "E. Mengusulkan penetapan peserta berdasarkan rekam jejak kompetensi dan kebutuhan organisasi secara objektif"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Sesuai **UU No. 20 Tahun 2023**, manajemen dan pengembangan kompetensi ASN wajib berlandaskan **Sistem Merit** (kualifikasi, kompetensi, dan kinerja) tanpa diskriminasi suku atau asal daerah (**B**, **skor 5**)."
       },
       {
         "pattern": "Core Values ASN **BerAKHLAK**",
         "question": "Suasana ruang kerja di bidang Anda terasa kurang harmonis setelah terjadi perbedaan pendapat mengenai penentuan lokasi kegiatan bakti sosial di wilayah pinggiran kota. Sikap Anda adalah ....",
         "options": [
-          "A. Mengajak seluruh rekan berdiskusi dengan kepala dingin untuk menyepakati lokasi yang paling bermanfaat bagi warga",
-          "B. Memilih tidak ikut campur dalam perdebatan dan menyerahkan keputusan lokasi kepada panitia inti saja",
-          "C. Tetap mempertahankan usulan lokasi pilihan Anda karena dianggap paling dekat dari kantor dinas",
-          "D. Mengusulkan pembatalan kegiatan bakti sosial tahun ini agar suasana ruang kerja kembali tenang",
+          "A. Mengusulkan pembatalan kegiatan bakti sosial tahun ini agar suasana ruang kerja kembali tenang",
+          "B. Mengajak seluruh rekan berdiskusi dengan kepala dingin untuk menyepakati lokasi yang paling bermanfaat bagi warga",
+          "C. Memilih tidak ikut campur dalam perdebatan dan menyerahkan keputusan lokasi kepada panitia inti saja",
+          "D. Tetap mempertahankan usulan lokasi pilihan Anda karena dianggap paling dekat dari kantor dinas",
           "E. Mengikuti kelompok rekan yang suaranya paling banyak tanpa mempertimbangkan kebutuhan warga sekitar"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Nilai **Harmonis** dan **Kolaboratif** dalam **BerAKHLAK** mendorong ASN menjaga suasana kerja kondusif serta menyatukan perbedaan demi kepentingan masyarakat luas (**A**, **skor 5**)."
       },
       {
@@ -8990,23 +8990,23 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Seorang warga lanjut usia yang menggunakan alat bantu jalan datang ke loket layanan terpadu ketika seluruh petugas pendamping khusus sedang menangani pemohon lain. Sikap Anda adalah ....",
         "options": [
           "A. Memintanya berdiri menunggu di samping meja informasi hingga petugas pendamping khusus selesai bertugas",
-          "B. Segera menghampirinya, mempersilakannya duduk di kursi prioritas, dan membantu proses administrasinya",
-          "C. Menyarankannya datang kembali pada sore hari saat kondisi ruang pelayanan sudah tidak terlalu ramai",
-          "D. Mengarahkannya mengambil nomor antrean reguler seperti warga lainnya demi menjaga persamaan aturan",
-          "E. Meminta petugas keamanan mencarikan kursi kosong di luar gedung untuk tempatnya menunggu giliran"
+          "B. Menyarankannya datang kembali pada sore hari saat kondisi ruang pelayanan sudah tidak terlalu ramai",
+          "C. Segera menghampirinya, mempersilakannya duduk di kursi prioritas, dan membantu proses administrasinya",
+          "D. Meminta petugas keamanan mencarikan kursi kosong di luar gedung untuk tempatnya menunggu giliran",
+          "E. Mengarahkannya mengambil nomor antrean reguler seperti warga lainnya demi menjaga persamaan aturan"
         ],
-        "answer": "B",
-        "explanation": "Salah satu asas utama dalam **UU No. 25 Tahun 2009** adalah **fasilitas dan perlakuan khusus bagi kelompok rentan** (lansia, ibu hamil, penyandang disabilitas). Opsi **B** mendapat **skor 5** karena langsung memberikan pelayanan prioritas yang manusiawi."
+        "answer": "C",
+        "explanation": "Salah satu asas utama dalam **UU No. 25 Tahun 2009** adalah **fasilitas dan perlakuan khusus bagi kelompok rentan** (lansia, ibu hamil, penyandang disabilitas). Opsi **C** mendapat **skor 5** karena langsung memberikan pelayanan prioritas yang manusiawi."
       },
       {
         "pattern": "UU No. 27 Tahun 2022 (Pelindungan Data Pribadi / PDP)",
         "question": "Seorang panitia acara komunitas budaya meminta daftar nama, alamat lengkap, dan agama seluruh pegawai di unit Anda untuk keperluan pengiriman undangan kegiatan. Sikap Anda adalah ....",
         "options": [
-          "A. Memberikan daftar nama dan alamat saja tanpa mencantumkan agama pegawai agar privasi tetap terjaga",
+          "A. Meminta panitia menanyakan sendiri data alamat dan agama kepada masing-masing pegawai di ruangan",
           "B. Menolak memberikan rincian data pribadi pegawai dan menyarankan pengiriman undangan melalui tata usaha",
-          "C. Mengirimkan salinan daftar pegawai tersebut setelah meminta panitia berjanji tidak menyebarluaskannya",
-          "D. Meminta panitia menanyakan sendiri data alamat dan agama kepada masing-masing pegawai di ruangan",
-          "E. Menempelkan formulir pendaftaran terbuka di papan pengumuman agar panitia menyalin sendiri datanya"
+          "C. Memberikan daftar nama dan alamat saja tanpa mencantumkan agama pegawai agar privasi tetap terjaga",
+          "D. Menempelkan formulir pendaftaran terbuka di papan pengumuman agar panitia menyalin sendiri datanya",
+          "E. Mengirimkan salinan daftar pegawai tersebut setelah meminta panitia berjanji tidak menyebarluaskannya"
         ],
         "answer": "B",
         "explanation": "Dalam **UU No. 27 Tahun 2022 (UU PDP)**, agama dan alamat merupakan **Data Pribadi** yang tidak boleh diserahkan kepada pihak luar tanpa persetujuan sah pemilik data. Opsi **B** memperoleh **skor 5** karena melindungi privasi pegawai sekaligus memberi jalur surat resmi."
@@ -9015,24 +9015,24 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "PP No. 94 Tahun 2021 (Disiplin PNS)",
         "question": "Seorang rekan kerja mengajak Anda pulang lebih awal sebelum jam kerja berakhir untuk menghadiri acara syukuran keluarga besar di luar kota dengan alasan pekerjaan hari itu sudah sepi. Sikap Anda adalah ....",
         "options": [
-          "A. Mengikuti ajakan rekan tersebut karena seluruh tugas harian Anda memang sudah selesai dikerjakan",
-          "B. Menolak ajakan pulang awal secara sopan dan tetap berada di tempat kerja hingga jam pulang resmi",
-          "C. Pulang lebih awal setelah menitipkan pesan kepada petugas keamanan apabila ada pimpinan mencari",
-          "D. Mengajukan izin keluar kantor sebentar untuk menghadiri syukuran lalu tidak kembali lagi ke kantor",
-          "E. Menyarankan rekan tersebut pulang lebih dulu sementara Anda menutupi ketidakhadirannya jika ditanya"
+          "A. Pulang lebih awal setelah menitipkan pesan kepada petugas keamanan apabila ada pimpinan mencari",
+          "B. Mengikuti ajakan rekan tersebut karena seluruh tugas harian Anda memang sudah selesai dikerjakan",
+          "C. Menolak ajakan pulang awal secara sopan dan tetap berada di tempat kerja hingga jam pulang resmi",
+          "D. Menyarankan rekan tersebut pulang lebih dulu sementara Anda menutupi ketidakhadirannya jika ditanya",
+          "E. Mengajukan izin keluar kantor sebentar untuk menghadiri syukuran lalu tidak kembali lagi ke kantor"
         ],
-        "answer": "B",
-        "explanation": "Sesuai **PP No. 94 Tahun 2021**, menaati ketentuan jam kerja merupakan kewajiban disiplin setiap PNS. Opsi **B** meraih **skor 5** karena menolak pelanggaran jam kerja dengan sopan dan menjaga integritas kehadiran."
+        "answer": "C",
+        "explanation": "Sesuai **PP No. 94 Tahun 2021**, menaati ketentuan jam kerja merupakan kewajiban disiplin setiap PNS. Opsi **C** meraih **skor 5** karena menolak pelanggaran jam kerja dengan sopan dan menjaga integritas kehadiran."
       },
       {
         "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
         "question": "Anda menemukan pamflet digital berisi ujaran kebencian terhadap kelompok pemeluk agama tertentu yang dicetak menggunakan mesin pencetak milik kantor oleh oknum pegawai. Sikap Anda adalah ....",
         "options": [
-          "A. Membuang lembaran pamflet tersebut ke tempat sampah agar tidak terbaca oleh pegawai maupun warga",
+          "A. Menegur seluruh pegawai di ruangan secara terbuka dengan nada tinggi untuk mencari pelaku pencetakan",
           "B. Mengamankan bukti pamflet tersebut secara hati-hati dan melaporkannya ke atasan berwenang sesuai aturan",
-          "C. Menegur seluruh pegawai di ruangan secara terbuka dengan nada tinggi untuk mencari pelaku pencetakan",
-          "D. Memfoto pamflet tersebut lalu menyebarkannya ke media sosial agar masyarakat mengetahui pelakunya",
-          "E. Membiarkan lembaran tersebut di meja mesin pencetak karena khawatir dianggap mencampuri urusan orang"
+          "C. Membiarkan lembaran tersebut di meja mesin pencetak karena khawatir dianggap mencampuri urusan orang",
+          "D. Membuang lembaran pamflet tersebut ke tempat sampah agar tidak terbaca oleh pegawai maupun warga",
+          "E. Memfoto pamflet tersebut lalu menyebarkannya ke media sosial agar masyarakat mengetahui pelakunya"
         ],
         "answer": "B",
         "explanation": "Penyebaran ujaran kebencian SARA menggunakan fasilitas negara merupakan pelanggaran serius dalam **SKB 11 Kementerian/Lembaga**. Opsi **B** mendapat **skor 5** karena mengamankan bukti dan menempuh pelaporan resmi kepada atasan berwenang."
@@ -9044,25 +9044,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Seorang warga pendatang yang belum fasih berbahasa Indonesia tampak kebingungan mengisi formulir pendaftaran layanan kesehatan di meja administrasi unit Anda. Sikap Anda adalah ....",
         "options": [
           "A. Tersenyum ramah dan memintanya mencari contoh pengisian formulir yang tertempel di dinding ruang tunggu",
-          "B. Mendekatinya dengan ramah, menjelaskan isi kolom dengan bahasa sederhana, dan membantunya hingga selesai",
-          "C. Memintanya pulang terlebih dahulu untuk membawa pendamping yang fasih berbahasa Indonesia dengan baik",
-          "D. Mengisi seluruh formulirnya secara sepihak tanpa menanyakan kebenaran data pribadi yang bersangkutan",
-          "E. Menyarankannya bertanya kepada pemohon lain di antrean sebelah agar dapat membantu menerjemahkan"
+          "B. Memintanya pulang terlebih dahulu untuk membawa pendamping yang fasih berbahasa Indonesia dengan baik",
+          "C. Mendekatinya dengan ramah, menjelaskan isi kolom dengan bahasa sederhana, dan membantunya hingga selesai",
+          "D. Menyarankannya bertanya kepada pemohon lain di antrean sebelah agar dapat membantu menerjemahkan",
+          "E. Mengisi seluruh formulirnya secara sepihak tanpa menanyakan kebenaran data pribadi yang bersangkutan"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **memberi pendampingan langsung secara empatik hingga tuntas** (**B**), bukan sekadar menyuruh warga melihat contoh di dinding seperti jebakan **skor 4** pada opsi **A**."
       },
       {
         "pattern": "2. Jejaring Kerja (`TKP-02`)",
         "question": "Pelaksanaan festival budaya daerah yang melibatkan dinas pariwisata dan dinas pendidikan mengalami perbedaan jadwal gladi bersih sehingga berpotensi mengacaukan urutan acara. Sikap Anda adalah ....",
         "options": [
-          "A. Menunggu keputusan akhir dari ketua panitia daerah tanpa menghubungi perwakilan kedua dinas tersebut",
-          "B. Menghubungi perwakilan kedua dinas untuk menyusun ulang jadwal gladi bersih bersama agar acara lancar",
-          "C. Melaksanakan gladi bersih khusus bagi pengisi acara dari unit Anda saja sesuai jadwal awal yang dibuat",
-          "D. Melaporkan ketidaksiapan jadwal gladi bersih kedua dinas kepada pimpinan daerah sebelum acara dimulai",
-          "E. Meminta pembawa acara menyesuaikan urutan penampilan secara mendadak pada hari pelaksanaan festival"
+          "A. Melaksanakan gladi bersih khusus bagi pengisi acara dari unit Anda saja sesuai jadwal awal yang dibuat",
+          "B. Meminta pembawa acara menyesuaikan urutan penampilan secara mendadak pada hari pelaksanaan festival",
+          "C. Melaporkan ketidaksiapan jadwal gladi bersih kedua dinas kepada pimpinan daerah sebelum acara dimulai",
+          "D. Menghubungi perwakilan kedua dinas untuk menyusun ulang jadwal gladi bersih bersama agar acara lancar",
+          "E. Menunggu keputusan akhir dari ketua panitia daerah tanpa menghubungi perwakilan kedua dinas tersebut"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "Pola **skor 5** pada Jejaring Kerja menekankan **komunikasi aktif lintas instansi dan penyelarasan jadwal bersama** (**B**) demi keberhasilan acara bersama."
       },
       {
@@ -9071,9 +9071,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. Mengikuti usulan memakai pakaian adat daerah mayoritas saja agar terlihat seragam dalam foto bersama",
           "B. Mengusulkan kebebasan mengenakan ragam pakaian adat nusantara yang sopan agar keberagaman dihargai",
-          "C. Menyarankan penggunaan seragam dinas harian biasa saja agar tidak memicu perdebatan pilihan adat",
+          "C. Meminta pegawai dari daerah lain menyesuaikan diri memakai pakaian adat setempat tanpa pengecualian",
           "D. Membiarkan keputusan tersebut tanpa pendapat karena Anda berasal dari daerah mayoritas di kantor",
-          "E. Meminta pegawai dari daerah lain menyesuaikan diri memakai pakaian adat setempat tanpa pengecualian"
+          "E. Menyarankan penggunaan seragam dinas harian biasa saja agar tidak memicu perdebatan pilihan adat"
         ],
         "answer": "B",
         "explanation": "Pola **skor 5** pada Sosial Budaya mendorong **partisipasi inklusif yang menghargai seluruh latar belakang budaya** (**B**), bukan memaksakan keseragaman satu kelompok saja."
@@ -9082,13 +9082,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
         "question": "Aplikasi layanan informasi publik instansi Anda belum menyediakan fitur pengaturan ukuran huruf sehingga menyulitkan warga lanjut usia saat membaca pengumuman daring. Sikap Anda adalah ....",
         "options": [
-          "A. Menjelaskan kepada warga lanjut usia bahwa tampilan aplikasi memang sudah diatur baku dari pusat",
-          "B. Mengusulkan penambahan fitur pembesar teks ke tim pengembang dan membantu membacakan informasi warga",
-          "C. Menyarankan warga lanjut usia meminta bantuan anggota keluarga muda untuk membacakan isi aplikasi",
+          "A. Meminta warga lanjut usia datang langsung ke kantor setiap hari untuk menanyakan pengumuman baru",
+          "B. Menyarankan warga lanjut usia meminta bantuan anggota keluarga muda untuk membacakan isi aplikasi",
+          "C. Mengusulkan penambahan fitur pembesar teks ke tim pengembang dan membantu membacakan informasi warga",
           "D. Mengoperasikan aplikasi hanya untuk keperluan internal petugas tanpa memperhatikan keluhan warga",
-          "E. Meminta warga lanjut usia datang langsung ke kantor setiap hari untuk menanyakan pengumuman baru"
+          "E. Menjelaskan kepada warga lanjut usia bahwa tampilan aplikasi memang sudah diatur baku dari pusat"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Pola **skor 5** pada TIK & Digitalisasi memadukan **inovasi perbaikan sistem digital yang inklusif sekaligus pendampingan langsung bagi warga** (**B**)."
       },
       {
@@ -9096,9 +9096,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Saat Anda bertugas memverifikasi berkas bantuan pendidikan, seorang kerabat jauh menghubungi Anda dan meminta berkas anaknya diloloskan meski nilai rapornya belum memenuhi syarat. Sikap Anda adalah ....",
         "options": [
           "A. Menolak permintaan tersebut secara santun dengan menjelaskan standar penilaian yang adil bagi semua",
-          "B. Mempertimbangkan meloloskan berkas tersebut sebagai cadangan apabila masih terdapat sisa kuota bantuan",
-          "C. Meminta kerabat tersebut menghubungi rekan verifikator lain agar Anda tidak terlibat secara langsung",
-          "D. Menolak permintaannya dengan nada kesal sambil menegurnya karena mencoba memengaruhi tugas Anda",
+          "B. Meminta kerabat tersebut menghubungi rekan verifikator lain agar Anda tidak terlibat secara langsung",
+          "C. Menolak permintaannya dengan nada kesal sambil menegurnya karena mencoba memengaruhi tugas Anda",
+          "D. Mempertimbangkan meloloskan berkas tersebut sebagai cadangan apabila masih terdapat sisa kuota bantuan",
           "E. Menyimpan berkas anaknya di tumpukan terpisah sambil menunggu arahan dari pimpinan unit kerja"
         ],
         "answer": "A",
@@ -9109,12 +9109,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Dalam forum diskusi daring pegawai muda, muncul komentar yang mengajak menolak bekerja sama dengan rekan kerja yang berbeda pandangan keyakinan. Sikap Anda adalah ....",
         "options": [
           "A. Langsung keluar dari forum diskusi daring tersebut agar tidak terbawa suasana perdebatan yang sensitif",
-          "B. Meluruskan pernyataan secara santun dengan nilai persatuan ASN dan melapor bila ujaran terus berulang",
+          "B. Membalas komentar tersebut dengan sindiran tajam agar pengirimnya merasa malu di hadapan peserta lain",
           "C. Menghapus komentar tersebut dari tampilan layar pribadi tanpa memberikan tanggapan di dalam forum",
-          "D. Membalas komentar tersebut dengan sindiran tajam agar pengirimnya merasa malu di hadapan peserta lain",
-          "E. Mengabaikan komentar tersebut dengan harapan anggota forum lain akan mengganti topik pembicaraan"
+          "D. Mengabaikan komentar tersebut dengan harapan anggota forum lain akan mengganti topik pembicaraan",
+          "E. Meluruskan pernyataan secara santun dengan nilai persatuan ASN dan melapor bila ujaran terus berulang"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Pola **skor 5** pada Anti Radikalisme menuntut sikap **dialogis berbasis nilai persatuan ASN serta pelaporan resmi jika berlanjut** (**B**), bukan sekadar keluar forum seperti jebakan **skor 4** pada opsi **A**."
       }
     ]
@@ -9124,26 +9124,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Instansi Anda beralih menggunakan sistem e-Office untuk seluruh proses disposisi surat masuk, tetapi sebagian pegawai masih mencetak surat fisik karena merasa lebih terbiasa. Sikap Anda adalah ....",
         "options": [
-          "A. Tetap mencetak surat fisik agar pegawai lain mudah membaca isi disposisi di meja kerja",
-          "B. Menggunakan e-Office untuk tugas pribadi dan membiarkan rekan lain memakai cara lama",
-          "C. Menerapkan e-Office secara konsisten serta memandu rekan mempraktikkan alur disposisinya",
-          "D. Melaporkan pegawai yang masih mencetak surat fisik kepada atasan agar segera ditegur",
-          "E. Menunggu seluruh pegawai beralih ke e-Office terlebih dahulu sebelum meninggalkan kertas"
+          "A. Menggunakan e-Office untuk tugas pribadi dan membiarkan rekan lain memakai cara lama",
+          "B. Tetap mencetak surat fisik agar pegawai lain mudah membaca isi disposisi di meja kerja",
+          "C. Menunggu seluruh pegawai beralih ke e-Office terlebih dahulu sebelum meninggalkan kertas",
+          "D. Menerapkan e-Office secara konsisten serta memandu rekan mempraktikkan alur disposisinya",
+          "E. Melaporkan pegawai yang masih mencetak surat fisik kepada atasan agar segera ditegur"
         ],
-        "answer": "C",
-        "explanation": "Sesuai prinsip **SPBE** dan nilai **Adaptif BerAKHLAK**, ASN perlu aktif memakai sistem digital lebih dulu sekaligus membimbing rekan kerja beradaptasi (**C**, **skor 5**). Opsi **B** hanya menerapkan untuk diri sendiri tanpa membantu rekan lain."
+        "answer": "D",
+        "explanation": "Sesuai prinsip **SPBE** dan nilai **Adaptif BerAKHLAK**, ASN perlu aktif memakai sistem digital lebih dulu sekaligus membimbing rekan kerja beradaptasi (**C**, **skor 5**). Opsi **A** hanya menerapkan untuk diri sendiri tanpa membantu rekan lain."
       },
       {
         "question": "Anda menerima pesan singkat dari nomor tidak dikenal yang mengaku sebagai petugas pusat data instansi dan meminta kode OTP yang baru masuk ke ponsel Anda untuk pembaruan akun. Tindakan Anda adalah ....",
         "options": [
-          "A. Segera memberikan kode OTP tersebut agar pembaruan sistem akun kerja berjalan lancar",
-          "B. Mengabaikan pesan tersebut lalu menanyakan kebenarannya di grup percakapan umum kantor",
-          "C. Menolak memberikan kode OTP, memblokir pengirim, dan melapor ke tim keamanan TI resmi",
-          "D. Meminta pengirim pesan menyebutkan nama atasan Anda sebelum memberikan kode verifikasi",
-          "E. Mengirimkan tangkapan layar kode OTP kepada rekan kerja untuk memastikan keaslian pesan"
+          "A. Mengirimkan tangkapan layar kode OTP kepada rekan kerja untuk memastikan keaslian pesan",
+          "B. Segera memberikan kode OTP tersebut agar pembaruan sistem akun kerja berjalan lancar",
+          "C. Meminta pengirim pesan menyebutkan nama atasan Anda sebelum memberikan kode verifikasi",
+          "D. Mengabaikan pesan tersebut lalu menanyakan kebenarannya di grup percakapan umum kantor",
+          "E. Menolak memberikan kode OTP, memblokir pengirim, dan melapor ke tim keamanan TI resmi"
         ],
-        "answer": "C",
-        "explanation": "Menjaga keamanan digital dan rahasia kredensial berarti **dilarang membagikan kode OTP kepada siapa pun** tanpa tawar-menawar. Opsi **C** meraih **skor 5** karena melindungi akun sekaligus melaporkan potensi serangan siber ke saluran TI resmi."
+        "answer": "E",
+        "explanation": "Menjaga keamanan digital dan rahasia kredensial berarti **dilarang membagikan kode OTP kepada siapa pun** tanpa tawar-menawar. Opsi **E** meraih **skor 5** karena melindungi akun sekaligus melaporkan potensi serangan siber ke saluran TI resmi."
       }
     ],
     "1": [
@@ -9151,66 +9151,66 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Rekan senior kesulitan beradaptasi dengan aplikasi kerja baru",
         "question": "Seorang pegawai senior di seksi Anda terlihat bingung memasukkan data indikator kinerja ke aplikasi pelaporan baru yang memiliki banyak menu validasi berlapis. Sikap Anda adalah ....",
         "options": [
-          "A. Membantu menginputkan seluruh data pekerjaannya agar target waktu unit tidak terhambat",
+          "A. Memintanya membaca buku manual aplikasi yang sudah dibagikan di grup percakapan kantor",
           "B. Membuatkan panduan singkat bergambar dan mendampinginya praktik input hingga mahir",
-          "C. Menyarankannya meminta bantuan petugas teknologi informasi setiap kali hendak melapor",
-          "D. Memintanya membaca buku manual aplikasi yang sudah dibagikan di grup percakapan kantor",
-          "E. Mengusulkan pengecualian pelaporan manual khusus bagi pegawai senior di seksi Anda"
+          "C. Mengusulkan pengecualian pelaporan manual khusus bagi pegawai senior di seksi Anda",
+          "D. Membantu menginputkan seluruh data pekerjaannya agar target waktu unit tidak terhambat",
+          "E. Menyarankannya meminta bantuan petugas teknologi informasi setiap kali hendak melapor"
         ],
         "answer": "B",
-        "explanation": "Opsi **B** mendapat **skor 5** karena menyusun panduan visual langkah demi langkah dan **mendampingi praktik langsung hingga pegawai senior mandiri**. Opsi **A** adalah pengecoh **skor 4** karena mengambil alih pekerjaan tanpa membangun kemandirian."
+        "explanation": "Opsi **B** mendapat **skor 5** karena menyusun panduan visual langkah demi langkah dan **mendampingi praktik langsung hingga pegawai senior mandiri**. Opsi **D** adalah pengecoh **skor 4** karena mengambil alih pekerjaan tanpa membangun kemandirian."
       },
       {
         "pattern": "Atasan/rekan meminta kata sandi akun atau PIN TTE karena sedang sibuk",
         "question": "Rekan satu tim yang sedang mengikuti rapat luar kota meminta kata sandi akun sistem pengadaan milik Anda agar ia dapat mengunggah dokumen penawaran sebelum batas waktu ditutup. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak memberikan kata sandi secara tegas karena melanggar aturan keamanan sistem",
-          "B. Memberikan kata sandi sementara dan langsung menggantinya setelah dokumen terunggah",
-          "C. Menolak berbagi sandi secara santun lalu meminta ia mengirim berkas agar Anda unggah resmi",
+          "A. Menolak berbagi sandi secara santun lalu meminta ia mengirim berkas agar Anda unggah resmi",
+          "B. Meminta izin tertulis dari kepala bagian sebelum membagikan kata sandi akun kerja Anda",
+          "C. Menolak memberikan kata sandi secara tegas karena melanggar aturan keamanan sistem",
           "D. Menyarankannya memakai akun milik staf tata usaha lain yang sedang berada di ruangan",
-          "E. Meminta izin tertulis dari kepala bagian sebelum membagikan kata sandi akun kerja Anda"
+          "E. Memberikan kata sandi sementara dan langsung menggantinya setelah dokumen terunggah"
         ],
-        "answer": "C",
-        "explanation": "Opsi **C** meraih **skor 5** karena menolak berbagi kredensial secara santun demi menjaga jejak audit sistem sekaligus **menawarkan solusi legal** agar berkas tetap terunggah tepat waktu. Opsi **A** adalah pengecoh **skor 4** karena menolak tanpa jalan keluar."
+        "answer": "A",
+        "explanation": "Opsi **A** meraih **skor 5** karena menolak berbagi kredensial secara santun demi menjaga jejak audit sistem sekaligus **menawarkan solusi legal** agar berkas tetap terunggah tepat waktu. Opsi **C** adalah pengecoh **skor 4** karena menolak tanpa jalan keluar."
       },
       {
         "pattern": "Aplikasi baru mengalami bug/lambat saat peluncuran perdana",
         "question": "Aplikasi pencatatan kunjungan tamu dan layanan publik versi terbaru mengalami gangguan tampilan tombol simpan saat digunakan pada hari pertama uji coba di meja depan. Tindakan Anda adalah ....",
         "options": [
           "A. Melaporkan gangguan kepada tim TI dan meminta pemohon bersabar menunggu perbaikan sistem",
-          "B. Menghentikan seluruh pencatatan kunjungan tamu hingga aplikasi diperbarui oleh pengembang",
-          "C. Mengambil tangkapan layar galat untuk laporan tim TI sambil mencatat data di buku cadangan",
-          "D. Mengeluhkan kesiapan aplikasi baru tersebut di hadapan para tamu yang sedang mengantre",
-          "E. Mencoba menginstal ulang aplikasi secara mandiri tanpa berkoordinasi dengan pengelola TI"
+          "B. Mengambil tangkapan layar galat untuk laporan tim TI sambil mencatat data di buku cadangan",
+          "C. Menghentikan seluruh pencatatan kunjungan tamu hingga aplikasi diperbarui oleh pengembang",
+          "D. Mencoba menginstal ulang aplikasi secara mandiri tanpa berkoordinasi dengan pengelola TI",
+          "E. Mengeluhkan kesiapan aplikasi baru tersebut di hadapan para tamu yang sedang mengantre"
         ],
-        "answer": "C",
-        "explanation": "Opsi **C** memperoleh **skor 5** karena mendokumentasikan galat secara rinci bagi tim TI sekaligus **menyiapkan pencatatan cadangan agar layanan tidak macet**. Opsi **A** adalah pengecoh **skor 4** karena melapor tetapi membiarkan layanan berhenti."
+        "answer": "B",
+        "explanation": "Opsi **B** memperoleh **skor 5** karena mendokumentasikan galat secara rinci bagi tim TI sekaligus **menyiapkan pencatatan cadangan agar layanan tidak macet**. Opsi **A** adalah pengecoh **skor 4** karena melapor tetapi membiarkan layanan berhenti."
       },
       {
         "pattern": "Ditemukan dokumen berisi data pribadi warga terbuka untuk umum di tautan cloud",
         "question": "Anda mendapati tautan folder cloud laporan kegiatan yang dibagikan ke mitra eksternal ternyata masih memuat subfile berisi nomor rekening dan alamat pribadi penerima bantuan. Sikap Anda adalah ....",
         "options": [
-          "A. Langsung mengubah pengaturan tautan menjadi privat agar tidak dapat diakses pihak luar",
-          "B. Membatasi akses tautan, memeriksa riwayat unduhan, melapor ke TI, dan menata izin folder",
-          "C. Menghapus subfile data pribadi tersebut secara diam-diam tanpa memberitahu anggota tim",
-          "D. Menghubungi mitra eksternal agar berjanji tidak membuka subfile data pribadi di folder itu",
-          "E. Membiarkan tautan tersebut aktif karena mitra eksternal dianggap sudah terikat kerahasiaan"
+          "A. Membiarkan tautan tersebut aktif karena mitra eksternal dianggap sudah terikat kerahasiaan",
+          "B. Menghubungi mitra eksternal agar berjanji tidak membuka subfile data pribadi di folder itu",
+          "C. Membatasi akses tautan, memeriksa riwayat unduhan, melapor ke TI, dan menata izin folder",
+          "D. Menghapus subfile data pribadi tersebut secara diam-diam tanpa memberitahu anggota tim",
+          "E. Langsung mengubah pengaturan tautan menjadi privat agar tidak dapat diakses pihak luar"
         ],
-        "answer": "B",
-        "explanation": "Sesuai **UU No. 27 Tahun 2022 (UU PDP)**, insiden keterbukaan data pribadi wajib ditangani menyeluruh: **batasi akses, audit riwayat akses, lapor pengelola TI/atasan, dan perbaiki tata kelola** (**B**, **skor 5**). Opsi **A** adalah pengecoh **skor 4**."
+        "answer": "C",
+        "explanation": "Sesuai **UU No. 27 Tahun 2022 (UU PDP)**, insiden keterbukaan data pribadi wajib ditangani menyeluruh: **batasi akses, audit riwayat akses, lapor pengelola TI/atasan, dan perbaiki tata kelola** (**B**, **skor 5**). Opsi **E** adalah pengecoh **skor 4**."
       },
       {
         "pattern": "Pekerjaan rekap data berulang menyita waktu dan rawan salah hitung",
         "question": "Setiap akhir pekan Anda harus menggabungkan laporan kehadiran dan capaian kerja dari lima belas subtim secara manual yang memakan waktu lama dan kerap salah jumlah. Inisiatif Anda adalah ....",
         "options": [
-          "A. Menggunakan rumus spreadsheet otomatis untuk mempercepat perhitungan laporan milik pribadi",
-          "B. Merancang templat rekap otomatis tervalidasi lalu melatih koordinator subtim memakainya",
-          "C. Meminta tambahan staf administrasi baru untuk membantu menyalin data laporan setiap pekan",
-          "D. Mengusulkan pengurangan frekuensi pelaporan menjadi satu bulan sekali agar tidak melelahkan",
+          "A. Mengusulkan pengurangan frekuensi pelaporan menjadi satu bulan sekali agar tidak melelahkan",
+          "B. Meminta tambahan staf administrasi baru untuk membantu menyalin data laporan setiap pekan",
+          "C. Menggunakan rumus spreadsheet otomatis untuk mempercepat perhitungan laporan milik pribadi",
+          "D. Merancang templat rekap otomatis tervalidasi lalu melatih koordinator subtim memakainya",
           "E. Mengerjakan rekapitulasi manual lebih awal di luar jam kantor agar terhindar dari salah hitung"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena **merancang otomasi sederhana yang teruji akurasinya lalu berbagi dan melatih rekan tim** agar seluruh unit bekerja lebih efisien. Opsi **A** adalah pengecoh **skor 4** karena hanya dipakai untuk diri sendiri."
+        "answer": "D",
+        "explanation": "Opsi **D** meraih **skor 5** karena **merancang otomasi sederhana yang teruji akurasinya lalu berbagi dan melatih rekan tim** agar seluruh unit bekerja lebih efisien. Opsi **C** adalah pengecoh **skor 4** karena hanya dipakai untuk diri sendiri."
       }
     ],
     "2": [
@@ -9218,37 +9218,37 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Penerapan Sistem & Aplikasi Baru",
         "question": "Instansi Anda meluncurkan fitur analitik baru pada aplikasi manajemen aset untuk memantau kondisi barang inventaris secara langsung dari ponsel pegawai. Sikap Anda adalah ....",
         "options": [
-          "A. Menggunakan fitur dasar pencatatan barang saja sebatas memenuhi kewajiban rutin bulanan",
-          "B. Mempelajari seluruh fitur analitik, memberi masukan perbaikan, dan memandu rekan sekantor",
+          "A. Menunggu pelatihan resmi dari pusat sebelum mencoba memasang aplikasi tersebut di ponsel",
+          "B. Mengeluhkan pembaruan fitur yang dianggap menambah beban kerja administrasi pegawai",
           "C. Tetap memakai buku inventaris cetak karena pencatatan digital dinilai rawan hilang sinyal",
-          "D. Menunggu pelatihan resmi dari pusat sebelum mencoba memasang aplikasi tersebut di ponsel",
-          "E. Mengeluhkan pembaruan fitur yang dianggap menambah beban kerja administrasi pegawai"
+          "D. Menggunakan fitur dasar pencatatan barang saja sebatas memenuhi kewajiban rutin bulanan",
+          "E. Mempelajari seluruh fitur analitik, memberi masukan perbaikan, dan memandu rekan sekantor"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Sikap **skor 5** pada dimensi **Penerapan Sistem & Aplikasi Baru** adalah **cepat mempelajari inovasi sistem, memberi umpan balik konstruktif, dan membimbing rekan lain** (**B**)."
       },
       {
         "pattern": "Keamanan Data, Perangkat & AI",
         "question": "Saat menyusun ringkasan hasil pemeriksaan kesehatan berkala pegawai untuk laporan internal, seorang rekan berniat mengunggah file mentah tersebut ke situs AI gratis agar cepat dirangkum. Sikap Anda adalah ....",
         "options": [
-          "A. Menyetujui ide tersebut asalkan nama lengkap pegawai dihapus sebagian sebelum diunggah",
-          "B. Mencegah pengunggahan data sensitif ke AI publik dan menyusun ringkasan secara aman",
-          "C. Menggunakan perangkat lunak pembuat ringkasan bajakan yang terpasang di laptop pribadi",
-          "D. Mengunggah file tersebut melalui akun email pribadi agar tidak terlacak jaringan kantor",
+          "A. Mencegah pengunggahan data sensitif ke AI publik dan menyusun ringkasan secara aman",
+          "B. Menggunakan perangkat lunak pembuat ringkasan bajakan yang terpasang di laptop pribadi",
+          "C. Mengunggah file tersebut melalui akun email pribadi agar tidak terlacak jaringan kantor",
+          "D. Menyetujui ide tersebut asalkan nama lengkap pegawai dihapus sebagian sebelum diunggah",
           "E. Membiarkan rekan mengunggah file tersebut karena situs AI menjanjikan privasi pengguna"
         ],
-        "answer": "B",
-        "explanation": "Data kesehatan merupakan **Data Pribadi Spesifik** yang dilarang keras diunggah ke layanan AI publik gratis. Opsi **B** meraih **skor 5** karena menjaga kerahasiaan data dan memilih pengolahan aman sesuai aturan."
+        "answer": "A",
+        "explanation": "Data kesehatan merupakan **Data Pribadi Spesifik** yang dilarang keras diunggah ke layanan AI publik gratis. Opsi **A** meraih **skor 5** karena menjaga kerahasiaan data dan memilih pengolahan aman sesuai aturan."
       },
       {
         "pattern": "Kolaborasi & Komunikasi Daring",
         "question": "Tim lintas bidang Anda kerap kesulitan menemukan versi terbaru draf pedoman kerja di folder bersama karena setiap anggota menyimpan file dengan nama acak tanpa catatan perubahan. Tindakan Anda adalah ....",
         "options": [
-          "A. Menyimpan salinan draf terbaru di komputer pribadi agar tidak tertukar dengan file rekan lain",
+          "A. Mengirimkan draf revisi melalui pesan pribadi ke ketua tim tanpa mengunggahnya ke folder",
           "B. Menyusun aturan penamaan berkas, menata folder bersama, dan mengajak tim disiplin mencatat",
-          "C. Mengirimkan draf revisi melalui pesan pribadi ke ketua tim tanpa mengunggahnya ke folder",
-          "D. Menghapus file lama milik rekan kerja di folder bersama tanpa konfirmasi agar terlihat rapi",
-          "E. Menunggu rapat tatap muka mingguan untuk mencocokkan versi dokumen satu per satu"
+          "C. Menunggu rapat tatap muka mingguan untuk mencocokkan versi dokumen satu per satu",
+          "D. Menyimpan salinan draf terbaru di komputer pribadi agar tidak tertukar dengan file rekan lain",
+          "E. Menghapus file lama milik rekan kerja di folder bersama tanpa konfirmasi agar terlihat rapi"
         ],
         "answer": "B",
         "explanation": "Pada dimensi **Kolaborasi & Komunikasi Daring**, opsi **B** mendapat **skor 5** karena **menata repositori bersama secara rapi dan membangun disiplin penamaan berkas tim**."
@@ -9257,13 +9257,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Pendampingan Kesenjangan Digital",
         "question": "Di loket pendaftaran layanan mandiri berbasis layar sentuh, seorang warga dari desa terpencil tampak ragu menyentuh layar karena takut salah menekan tombol dan merusak data pengajuannya. Sikap Anda adalah ....",
         "options": [
-          "A. Mengambil alih layar dan menekan seluruh tombol pengisian agar antrean cepat berkurang",
-          "B. Mendampinginya dengan ramah, menjelaskan fungsi tiap tombol, dan memandunya mengisi mandiri",
-          "C. Memintanya bergeser ke samping untuk mengamati cara pemohon lain mengoperasikan layar",
-          "D. Menyarankannya pulang dan meminta bantuan anak muda di desanya untuk mendaftar daring",
-          "E. Tersenyum maklum sambil menyuruhnya membaca petunjuk penggunaan yang tertempel di mesin"
+          "A. Mendampinginya dengan ramah, menjelaskan fungsi tiap tombol, dan memandunya mengisi mandiri",
+          "B. Tersenyum maklum sambil menyuruhnya membaca petunjuk penggunaan yang tertempel di mesin",
+          "C. Mengambil alih layar dan menekan seluruh tombol pengisian agar antrean cepat berkurang",
+          "D. Memintanya bergeser ke samping untuk mengamati cara pemohon lain mengoperasikan layar",
+          "E. Menyarankannya pulang dan meminta bantuan anak muda di desanya untuk mendaftar daring"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Dimensi **Pendampingan Kesenjangan Digital** pada **skor 5** mengutamakan **empati dan bimbingan bertahap untuk membangun kemandirian pengguna** (**B**), bukan mengambil alih terus-menerus atau menyuruh baca sendiri."
       }
     ],
@@ -9272,39 +9272,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 20 Tahun 2023 (UU ASN)",
         "question": "Dalam program pelatihan transformasi digital instansi, muncul usulan agar kuota sertifikasi kompetensi TI diprioritaskan hanya bagi pegawai berstatus PNS dibandingkan pegawai PPPK. Sikap Anda adalah ....",
         "options": [
-          "A. Mendukung usulan tersebut karena pegawai PNS memiliki masa kerja lebih panjang di instansi",
-          "B. Mengusulkan akses pengembangan kompetensi digital yang setara bagi PNS maupun PPPK",
+          "A. Mengusulkan penundaan pelatihan digital hingga seluruh pegawai memiliki status kepegawaian sama",
+          "B. Mendukung usulan tersebut karena pegawai PNS memiliki masa kerja lebih panjang di instansi",
           "C. Memberikan materi pelatihan dasar saja kepada PPPK dan materi lanjutan khusus bagi PNS",
           "D. Menyerahkan pembagian kuota sertifikasi sepenuhnya kepada panitia tanpa memberi masukan",
-          "E. Mengusulkan penundaan pelatihan digital hingga seluruh pegawai memiliki status kepegawaian sama"
+          "E. Mengusulkan akses pengembangan kompetensi digital yang setara bagi PNS maupun PPPK"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Sesuai **UU No. 20 Tahun 2023**, PNS dan PPPK memiliki kesetaraan hak pengembangan kompetensi berbasis **Sistem Merit** dalam organisasi pembelajar (*learning organization*) (**B**, **skor 5**)."
       },
       {
         "pattern": "Core Values ASN **BerAKHLAK**",
         "question": "Unit Anda diminta meningkatkan keterbukaan informasi anggaran kegiatan melalui portal publik instansi agar masyarakat dapat memantau realisasi program secara akuntabel. Sikap Anda adalah ....",
         "options": [
-          "A. Mengunggah ringkasan data yang akurat, mudah dipahami warga, dan diperbarui tepat waktu",
-          "B. Mengunggah dokumen mentah berformat rumit agar masyarakat tidak banyak mengajukan tanya",
-          "C. Menunda pembaruan data portal hingga akhir tahun anggaran agar angka tidak sering berubah",
-          "D. Menampilkan capaian kegiatan yang berhasil saja untuk menjaga citra positif unit kerja",
-          "E. Menunggu instruksi berulang dari pimpinan sebelum memperbarui informasi pada portal publik"
+          "A. Menunggu instruksi berulang dari pimpinan sebelum memperbarui informasi pada portal publik",
+          "B. Mengunggah ringkasan data yang akurat, mudah dipahami warga, dan diperbarui tepat waktu",
+          "C. Menampilkan capaian kegiatan yang berhasil saja untuk menjaga citra positif unit kerja",
+          "D. Mengunggah dokumen mentah berformat rumit agar masyarakat tidak banyak mengajukan tanya",
+          "E. Menunda pembaruan data portal hingga akhir tahun anggaran agar angka tidak sering berubah"
         ],
-        "answer": "A",
-        "explanation": "Opsi **A** mencerminkan nilai **Akuntabel, Adaptif, dan Berorientasi Pelayanan** dalam **BerAKHLAK** dengan menyajikan informasi publik yang jujur, transparan, dan mudah diakses masyarakat (**skor 5**)."
+        "answer": "B",
+        "explanation": "Opsi **B** mencerminkan nilai **Akuntabel, Adaptif, dan Berorientasi Pelayanan** dalam **BerAKHLAK** dengan menyajikan informasi publik yang jujur, transparan, dan mudah diakses masyarakat (**skor 5**)."
       },
       {
         "pattern": "UU No. 25 Tahun 2009 (Pelayanan Publik)",
         "question": "Sistem pendaftaran layanan daring instansi Anda belum menyediakan panduan suara maupun kontras warna tinggi sehingga menyulitkan pemohon penyandang disabilitas penglihatan. Tindakan Anda adalah ....",
         "options": [
-          "A. Mengusulkan penambahan fitur aksesibilitas ramah difabel dan menyediakan pendampingan khusus",
+          "A. Mengabaikan keluhan tersebut karena jumlah pengguna disabilitas dinilai masih sangat sedikit",
           "B. Meminta pemohon disabilitas selalu datang langsung ke kantor tanpa perlu memakai aplikasi",
-          "C. Menjelaskan bahwa tampilan aplikasi sudah mengikuti standar umum bagi seluruh masyarakat",
-          "D. Menyarankan pemohon meminta bantuan kerabat setiap kali mengakses portal layanan daring",
-          "E. Mengabaikan keluhan tersebut karena jumlah pengguna disabilitas dinilai masih sangat sedikit"
+          "C. Menyarankan pemohon meminta bantuan kerabat setiap kali mengakses portal layanan daring",
+          "D. Menjelaskan bahwa tampilan aplikasi sudah mengikuti standar umum bagi seluruh masyarakat",
+          "E. Mengusulkan penambahan fitur aksesibilitas ramah difabel dan menyediakan pendampingan khusus"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Sesuai asas **fasilitas dan perlakuan khusus bagi kelompok rentan** dalam **UU No. 25 Tahun 2009**, layanan digital maupun tatap muka wajib ramah difabel dan didukung pendampingan aktif (**A**, **skor 5**)."
       },
       {
@@ -9312,12 +9312,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Tim pengembang aplikasi layanan masyarakat meminta sampel data asli penduduk termasuk nomor induk kependudukan dan data biometrik untuk menguji fitur pencarian sistem baru. Sikap Anda adalah ....",
         "options": [
           "A. Memberikan salinan data asli penduduk setelah meminta tim pengembang menjaga kerahasiaannya",
-          "B. Menolak pemberian data asli dan menyiapkan data tiruan anonim untuk keperluan pengujian sistem",
-          "C. Mengirimkan data penduduk dari satu kecamatan saja agar risiko kebocoran data lebih kecil",
+          "B. Menyerahkan data penduduk tanpa nomor telepon agar pengujian aplikasi tetap berjalan cepat",
+          "C. Menolak pemberian data asli dan menyiapkan data tiruan anonim untuk keperluan pengujian sistem",
           "D. Meminta tim pengembang menguji sistem langsung pada database utama yang sedang beroperasi",
-          "E. Menyerahkan data penduduk tanpa nomor telepon agar pengujian aplikasi tetap berjalan cepat"
+          "E. Mengirimkan data penduduk dari satu kecamatan saja agar risiko kebocoran data lebih kecil"
         ],
-        "answer": "B",
+        "answer": "C",
         "explanation": "Sesuai prinsip **minimalisasi dan kerahasiaan data** dalam **UU No. 27 Tahun 2022 (UU PDP)**, pengujian sistem tidak boleh memakai data pribadi asli warga tanpa dasar sah, melainkan wajib memakai **data tiruan anonim** (**B**, **skor 5**)."
       },
       {
@@ -9325,23 +9325,23 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Saat menjalani tugas kerja jarak jauh resmi, aplikasi presensi berbasis lokasi ponsel Anda mengalami gangguan sinyal sehingga titik koordinat tidak terbaca tepat waktu. Tindakan Anda adalah ....",
         "options": [
           "A. Menggunakan aplikasi pengubah lokasi palsu agar presensi tercatat tepat berada di titik tugas",
-          "B. Melapor segera ke atasan dan admin kepegawaian disertai bukti foto kegiatan serta kendala sinyal",
-          "C. Membiarkan presensi kosong hari itu dan baru melapor pada akhir bulan saat rekap tunjangan",
-          "D. Meminta rekan di kantor masuk ke akun presensi Anda untuk melakukan rekam kehadiran",
-          "E. Menghentikan pekerjaan harian hingga gangguan sinyal pada aplikasi presensi kembali normal"
+          "B. Membiarkan presensi kosong hari itu dan baru melapor pada akhir bulan saat rekap tunjangan",
+          "C. Menghentikan pekerjaan harian hingga gangguan sinyal pada aplikasi presensi kembali normal",
+          "D. Melapor segera ke atasan dan admin kepegawaian disertai bukti foto kegiatan serta kendala sinyal",
+          "E. Meminta rekan di kantor masuk ke akun presensi Anda untuk melakukan rekam kehadiran"
         ],
-        "answer": "B",
-        "explanation": "Berdasarkan **PP No. 94 Tahun 2021**, kejujuran disiplin kehadiran wajib dijaga tanpa memanipulasi sistem. Opsi **B** meraih **skor 5** karena melapor transparan disertai bukti sah kepada atasan dan admin kepegawaian."
+        "answer": "D",
+        "explanation": "Berdasarkan **PP No. 94 Tahun 2021**, kejujuran disiplin kehadiran wajib dijaga tanpa memanipulasi sistem. Opsi **D** meraih **skor 5** karena melapor transparan disertai bukti sah kepada atasan dan admin kepegawaian."
       },
       {
         "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
         "question": "Anda melihat seorang rekan pegawai membagikan tautan video ceramah yang merendahkan dasar negara Pancasila melalui fitur status media sosial pribadinya yang terhubung dengan banyak rekan kantor. Sikap Anda adalah ....",
         "options": [
           "A. Mengajaknya berdiskusi santun untuk mengingatkan aturan netralitas serta melapor ke jalur resmi",
-          "B. Menyebarkan tangkapan layar statusnya ke grup publik warga untuk memberi sanksi sosial",
-          "C. Membiarkan unggahan tersebut karena fitur status media sosial dianggap ruang pribadi pegawai",
-          "D. Menyerang kolom balasannya dengan komentar pedas agar ia malu di hadapan rekan kantor",
-          "E. Memutus pertemanan media sosial dengannya tanpa memberikan pengingat atau laporan resmi"
+          "B. Membiarkan unggahan tersebut karena fitur status media sosial dianggap ruang pribadi pegawai",
+          "C. Memutus pertemanan media sosial dengannya tanpa memberikan pengingat atau laporan resmi",
+          "D. Menyebarkan tangkapan layar statusnya ke grup publik warga untuk memberi sanksi sosial",
+          "E. Menyerang kolom balasannya dengan komentar pedas agar ia malu di hadapan rekan kantor"
         ],
         "answer": "A",
         "explanation": "Sesuai **SKB 11 Kementerian/Lembaga**, ASN dilarang menyebarkan konten anti-Pancasila di media sosial. Opsi **A** mendapat **skor 5** karena menggabungkan **edukasi persuasif secara santun dan pelaporan berjenjang ke jalur resmi**."
@@ -9352,24 +9352,24 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "1. Pelayanan Publik (`TKP-01`)",
         "question": "Seorang pemohon mengeluh karena bukti pendaftaran daringnya tidak muncul di loket verifikasi akibat salah memilih kode jenis layanan saat mengisi formulir di rumah. Sikap Anda adalah ....",
         "options": [
-          "A. Meminta maaf lalu menyuruhnya keluar antrean untuk mendaftar ulang sendiri lewat ponsel",
-          "B. Membantu memperbaiki pilihan kode layanannya di sistem loket dan memproses berkasnya tuntas",
-          "C. Menjelaskan bahwa kesalahan pemilihan kode sepenuhnya menjadi tanggung jawab pemohon",
-          "D. Mengarahkannya ke bagian pengaduan teknologi informasi agar dibuatkan laporan gangguan",
-          "E. Memintanya datang kembali keesokan hari dengan membawa bukti pendaftaran yang baru"
+          "A. Memintanya datang kembali keesokan hari dengan membawa bukti pendaftaran yang baru",
+          "B. Meminta maaf lalu menyuruhnya keluar antrean untuk mendaftar ulang sendiri lewat ponsel",
+          "C. Mengarahkannya ke bagian pengaduan teknologi informasi agar dibuatkan laporan gangguan",
+          "D. Membantu memperbaiki pilihan kode layanannya di sistem loket dan memproses berkasnya tuntas",
+          "E. Menjelaskan bahwa kesalahan pemilihan kode sepenuhnya menjadi tanggung jawab pemohon"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **langsung membantu memberi solusi konkret sesuai SOP hingga tuntas** (**B**), bukan sekadar meminta maaf dan menyuruh warga mengulang sendiri (jebakan **skor 4** pada opsi **A**)."
+        "answer": "D",
+        "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **langsung membantu memberi solusi konkret sesuai SOP hingga tuntas** (**B**), bukan sekadar meminta maaf dan menyuruh warga mengulang sendiri (jebakan **skor 4** pada opsi **B**)."
       },
       {
         "pattern": "2. Jejaring Kerja (`TKP-02`)",
         "question": "Bagian perencanaan dan bagian keuangan menggunakan aplikasi penganggaran yang belum terhubung otomatis sehingga sering terjadi perbedaan rincian angka kegiatan lintas bidang. Tindakan Anda adalah ....",
         "options": [
           "A. Menginisiasi pertemuan teknis kedua bagian untuk menyepakati jadwal sinkronisasi data rutin",
-          "B. Menghindari perdebatan dengan menyusun catatan angka versi unit Anda sendiri secara terpisah",
+          "B. Menyalahkan bagian lain setiap kali ditemukan selisih angka dalam rapat evaluasi anggaran",
           "C. Menunggu bagian teknologi informasi membangun jembatan otomatis sebelum mencocokkan angka",
-          "D. Menyalahkan bagian lain setiap kali ditemukan selisih angka dalam rapat evaluasi anggaran",
-          "E. Meminta staf junior menyalin ulang seluruh angka secara manual tanpa koordinasi antarbagian"
+          "D. Meminta staf junior menyalin ulang seluruh angka secara manual tanpa koordinasi antarbagian",
+          "E. Menghindari perdebatan dengan menyusun catatan angka versi unit Anda sendiri secara terpisah"
         ],
         "answer": "A",
         "explanation": "Pola **skor 5** pada Jejaring Kerja adalah **membuka komunikasi aktif lintas unit dan menyelaraskan alur kerja bersama** (**A**) agar target organisasi tercapai."
@@ -9378,39 +9378,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "3. Sosial Budaya (`TKP-03`)",
         "question": "Saat memandu sosialisasi aplikasi layanan warga di kecamatan yang mayoritas penduduknya fasih berbahasa daerah, beberapa warga lansia kesulitan memahami istilah menu berbahasa Inggris di aplikasi. Sikap Anda adalah ....",
         "options": [
-          "A. Menerjemahkan fungsi tiap menu ke bahasa lokal sederhana sambil memandu warga berlatih",
-          "B. Menyampaikan materi sesuai bahasa buku panduan resmi tanpa menyesuaikan istilah teknisnya",
-          "C. Meminta warga lansia membawa pendamping muda agar tidak memperlambat jalannya sosialisasi",
+          "A. Menyampaikan materi sesuai bahasa buku panduan resmi tanpa menyesuaikan istilah teknisnya",
+          "B. Mengarahkan warga lansia menghafal istilah bahasa Inggris pada layar agar terbiasa",
+          "C. Menerjemahkan fungsi tiap menu ke bahasa lokal sederhana sambil memandu warga berlatih",
           "D. Menghormati warga dengan membagikan brosur cetak saja tanpa mempraktikkan aplikasinya",
-          "E. Mengarahkan warga lansia menghafal istilah bahasa Inggris pada layar agar terbiasa"
+          "E. Meminta warga lansia membawa pendamping muda agar tidak memperlambat jalannya sosialisasi"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Pola **skor 5** pada Sosial Budaya adalah **beradaptasi aktif dengan bahasa lokal secara empatik** untuk menjembatani kesenjangan pemahaman warga (**A**)."
       },
       {
         "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
         "question": "Instansi Anda mewajibkan pencadangan otomatis dokumen kerja ke server cloud kantor setiap akhir minggu, namun beberapa rekan belum memahami cara mengatur sinkronisasi foldernya. Sikap Anda adalah ....",
         "options": [
-          "A. Mengatur sinkronisasi untuk komputer pribadi dan menyuruh rekan membaca panduan sendiri",
-          "B. Mendemonstrasikan langkah pengaturan sinkronisasi dan mengecek hasilnya di komputer rekan",
-          "C. Meminta tim TI mendatangi meja setiap pegawai setiap hari Jumat untuk mencadangkan berkas",
-          "D. Mengumpulkan flashdisk seluruh pegawai setiap pekan untuk Anda salinkan ke cloud kantor",
-          "E. Membiarkan rekan menyimpan berkas di komputer masing-masing selama tidak terjadi kerusakan"
+          "A. Mendemonstrasikan langkah pengaturan sinkronisasi dan mengecek hasilnya di komputer rekan",
+          "B. Mengumpulkan flashdisk seluruh pegawai setiap pekan untuk Anda salinkan ke cloud kantor",
+          "C. Mengatur sinkronisasi untuk komputer pribadi dan menyuruh rekan membaca panduan sendiri",
+          "D. Membiarkan rekan menyimpan berkas di komputer masing-masing selama tidak terjadi kerusakan",
+          "E. Meminta tim TI mendatangi meja setiap pegawai setiap hari Jumat untuk mencadangkan berkas"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **mengadopsi sistem digital sekaligus membimbing rekan hingga mampu mandiri** (**B**), bukan menyuruh baca panduan sendiri (jebakan **skor 4** pada opsi **A**)."
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **mengadopsi sistem digital sekaligus membimbing rekan hingga mampu mandiri** (**B**), bukan menyuruh baca panduan sendiri (jebakan **skor 4** pada opsi **C**)."
       },
       {
         "pattern": "5. Profesionalisme (`TKP-05`)",
         "question": "Ketika Anda tengah mengejar batas waktu pengunggahan laporan realisasi fisik triwulanan ke sistem pusat, seorang rekan meminta bantuan Anda mendesain poster ucapan hari besar kantor. Sikap Anda adalah ....",
         "options": [
-          "A. Menghentikan sementara pengunggahan laporan triwulanan untuk membantu mendesain poster",
-          "B. Menuntaskan pengunggahan laporan triwulanan sesuai tenggat dulu baru membantu desain poster",
+          "A. Mengerjakan desain poster bersamaan dengan pengunggahan laporan agar keduanya cepat selesai",
+          "B. Menolak membantu desain poster meskipun laporan triwulanan sudah selesai diunggah lebih awal",
           "C. Mengeluhkan padatnya jadwal pengunggahan laporan kepada rekan sebelum mulai mengerjakannya",
-          "D. Menolak membantu desain poster meskipun laporan triwulanan sudah selesai diunggah lebih awal",
-          "E. Mengerjakan desain poster bersamaan dengan pengunggahan laporan agar keduanya cepat selesai"
+          "D. Menuntaskan pengunggahan laporan triwulanan sesuai tenggat dulu baru membantu desain poster",
+          "E. Menghentikan sementara pengunggahan laporan triwulanan untuk membantu mendesain poster"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama dan menyusun skala prioritas kerja** (**B**), baru membantu tugas tambahan yang tidak mendesak."
       },
       {
@@ -9419,9 +9419,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. Menyembunyikan komentar hasutan, menyimpan tangkapan layar bukti, dan melapor ke pimpinan",
           "B. Langsung menghapus komentar tersebut tanpa menyimpan bukti maupun melaporkannya ke atasan",
-          "C. Membalas komentar akun anonim tersebut dengan kalimat emosional agar ia berhenti menghasut",
+          "C. Membiarkan komentar hasutan tersebut terbuka agar warganet lain ikut membantahnya sendiri",
           "D. Menutup seluruh kolom komentar media sosial instansi secara permanen agar tidak ada keributan",
-          "E. Membiarkan komentar hasutan tersebut terbuka agar warganet lain ikut membantahnya sendiri"
+          "E. Membalas komentar akun anonim tersebut dengan kalimat emosional agar ia berhenti menghasut"
         ],
         "answer": "A",
         "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **mengamankan bukti digital, mencegah penyebaran provokasi, dan melapor berjenjang lewat jalur resmi** (**A**), bukan sekadar menghapus tanpa laporan (jebakan **skor 4** pada opsi **B**)."
@@ -9433,11 +9433,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Anda ditunjuk menjadi anggota tim penilai proposal bantuan usaha mikro dan mendapati salah satu proposal yang masuk merupakan milik sahabat dekat Anda yang usahanya belum memenuhi syarat izin operasional. Sikap Anda adalah ....",
         "options": [
-          "A. Tetap menilai proposal sahabat secara objektif sesuai pedoman tanpa memberitahu anggota tim",
+          "A. Membantu meloloskan proposal sahabat pada tahap awal agar ia bisa melengkapi izin menyusul",
           "B. Melaporkan benturan kepentingan kepada ketua tim dan menarik diri dari penilaian berkas itu",
-          "C. Membantu meloloskan proposal sahabat pada tahap awal agar ia bisa melengkapi izin menyusul",
-          "D. Meminta anggota tim lain meloloskan proposal sahabat dengan jaminan usahanya layak dibantu",
-          "E. Menolak seluruh proposal dari wilayah usaha sahabat agar Anda terhindar dari tuduhan memihak"
+          "C. Menolak seluruh proposal dari wilayah usaha sahabat agar Anda terhindar dari tuduhan memihak",
+          "D. Tetap menilai proposal sahabat secara objektif sesuai pedoman tanpa memberitahu anggota tim",
+          "E. Meminta anggota tim lain meloloskan proposal sahabat dengan jaminan usahanya layak dibantu"
         ],
         "answer": "B",
         "explanation": "Untuk menjaga **integritas dan objektivitas keputusan**, ASN wajib **melaporkan benturan kepentingan secara terbuka dan menarik diri dari proses penilaian** pihak yang memiliki kedekatan pribadi (**B**, **skor 5**)."
@@ -9445,13 +9445,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Menjelang akhir triwulan, dua anggota tim Anda jatuh sakit secara bersamaan sehingga beban verifikasi puluhan dokumen pertanggungjawaban kegiatan harus diselesaikan dalam waktu tiga hari kerja. Sikap Anda adalah ....",
         "options": [
-          "A. Mengerjakan dokumen sesuai porsi awal saja agar kualitas pemeriksaan tetap terjaga baik",
-          "B. Menyusun skala prioritas, berkoordinasi membagi ulang beban kerja, dan menuntaskannya tepat waktu",
+          "A. Mengeluhkan kekurangan personel tim kepada pimpinan sebelum mulai memeriksa dokumen tersisa",
+          "B. Mempercepat pemeriksaan dokumen dengan melewati tahap pengecekan bukti lampiran kecil",
           "C. Mengajukan permohonan penundaan batas waktu pelaporan triwulan hingga rekan sembuh bekerja",
-          "D. Mempercepat pemeriksaan dokumen dengan melewati tahap pengecekan bukti lampiran kecil",
-          "E. Mengeluhkan kekurangan personel tim kepada pimpinan sebelum mulai memeriksa dokumen tersisa"
+          "D. Mengerjakan dokumen sesuai porsi awal saja agar kualitas pemeriksaan tetap terjaga baik",
+          "E. Menyusun skala prioritas, berkoordinasi membagi ulang beban kerja, dan menuntaskannya tepat waktu"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Profesionalisme menuntut ASN tetap **menyelesaikan tugas utama tepat waktu tanpa mengorbankan ketelitian SOP** melalui perencanaan prioritas dan koordinasi tim (**B**, **skor 5**)."
       }
     ],
@@ -9460,66 +9460,66 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Tugas mendadak berbenturan dengan acara pribadi di luar jam kerja",
         "question": "Lima belas menit menjelang jam pulang, pimpinan meminta Anda menyiapkan ringkasan data capaian program untuk bahan rapat koordinasi mendadak pukul 07.00 WIB esok hari, bertepatan dengan jadwal makan malam keluarga Anda. Sikap Anda adalah ....",
         "options": [
-          "A. Meminta izin menunda pengerjaan ringkasan hingga esok pagi agar dapat hadir makan malam tepat waktu",
+          "A. Menyerahkan tugas penyusunan ringkasan data tersebut kepada rekan staf baru yang masih lajang",
           "B. Menuntaskan ringkasan data secara teliti terlebih dahulu dan mengabari keluarga jika hadir terlambat",
-          "C. Menyusun ringkasan data secara cepat seadanya agar tetap bisa berangkat ke acara makan malam",
-          "D. Menyerahkan tugas penyusunan ringkasan data tersebut kepada rekan staf baru yang masih lajang",
+          "C. Meminta izin menunda pengerjaan ringkasan hingga esok pagi agar dapat hadir makan malam tepat waktu",
+          "D. Menyusun ringkasan data secara cepat seadanya agar tetap bisa berangkat ke acara makan malam",
           "E. Menyampaikan kepada pimpinan bahwa tugas mendadak di luar jam kerja mengganggu waktu keluarga"
         ],
         "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena **mendahulukan kewajiban dinas hingga tuntas berkualitas** sembari menjaga komunikasi santun dengan keluarga. Opsi **A** adalah pengecoh **skor 4** karena menunda tugas kritis esok pagi."
+        "explanation": "Opsi **B** meraih **skor 5** karena **mendahulukan kewajiban dinas hingga tuntas berkualitas** sembari menjaga komunikasi santun dengan keluarga. Opsi **C** adalah pengecoh **skor 4** karena menunda tugas kritis esok pagi."
       },
       {
         "pattern": "Mitra/pemohon memberikan bingkisan atau uang tanda terima kasih setelah layanan selesai",
         "question": "Seorang perwakilan kontraktor mengirimkan bingkisan makanan mahal melalui kurir ke meja kerja Anda setelah proses pencairan termin proyek selesai diverifikasi sesuai prosedur. Sikap Anda adalah ....",
         "options": [
-          "A. Mengembalikan bingkisan tersebut secara langsung tanpa memberikan penjelasan aturan kepada pengirim",
-          "B. Menolak dan mengembalikan bingkisan secara santun dengan menjelaskan aturan larangan gratifikasi",
-          "C. Membagikan bingkisan makanan tersebut kepada seluruh pegawai ruangan agar tidak mubazir",
+          "A. Membagikan bingkisan makanan tersebut kepada seluruh pegawai ruangan agar tidak mubazir",
+          "B. Menerima bingkisan tersebut karena proses pencairan termin sudah selesai dan tidak memengaruhi putusan",
+          "C. Menolak dan mengembalikan bingkisan secara santun dengan menjelaskan aturan larangan gratifikasi",
           "D. Menyimpan bingkisan tersebut di ruang rapat untuk hidangan tamu kantor pada keesokan hari",
-          "E. Menerima bingkisan tersebut karena proses pencairan termin sudah selesai dan tidak memengaruhi putusan"
+          "E. Mengembalikan bingkisan tersebut secara langsung tanpa memberikan penjelasan aturan kepada pengirim"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** memperoleh **skor 5** karena **menolak gratifikasi secara sopan disertai edukasi aturan integritas** kepada mitra. Opsi **A** merupakan pengecoh **skor 4** karena menolak tanpa penjelasan edukatif."
+        "answer": "C",
+        "explanation": "Opsi **C** memperoleh **skor 5** karena **menolak gratifikasi secara sopan disertai edukasi aturan integritas** kepada mitra. Opsi **E** merupakan pengecoh **skor 4** karena menolak tanpa penjelasan edukatif."
       },
       {
         "pattern": "Menemukan kekeliruan data pada laporan yang sudah telanjur dikirim ke pimpinan",
         "question": "Setelah mengunggah laporan rekapitulasi realisasi anggaran ke portal pimpinan, Anda menyadari terdapat dua transaksi yang tercatat ganda sehingga selisih sebesar lima juta rupiah. Tindakan Anda adalah ....",
         "options": [
-          "A. Langsung mengganti file laporan di portal secara diam-diam tanpa memberitahu pimpinan unit",
-          "B. Segera melapor secara jujur kepada atasan, mengirim revisi tervalidasi, dan memperbaiki dampaknya",
-          "C. Menunggu hingga rapat evaluasi bulanan untuk menjelaskan kekeliruan pencatatan ganda tersebut",
-          "D. Menyalahkan staf penginput bukti transaksi apabila pimpinan menanyakan selisih angka laporan",
-          "E. Membiarkan angka tersebut karena selisihnya dianggap kecil dibandingkan total pagu anggaran"
+          "A. Menunggu hingga rapat evaluasi bulanan untuk menjelaskan kekeliruan pencatatan ganda tersebut",
+          "B. Menyalahkan staf penginput bukti transaksi apabila pimpinan menanyakan selisih angka laporan",
+          "C. Membiarkan angka tersebut karena selisihnya dianggap kecil dibandingkan total pagu anggaran",
+          "D. Segera melapor secara jujur kepada atasan, mengirim revisi tervalidasi, dan memperbaiki dampaknya",
+          "E. Langsung mengganti file laporan di portal secara diam-diam tanpa memberitahu pimpinan unit"
         ],
-        "answer": "B",
-        "explanation": "Integritas menuntut keberanian **mengakui kesalahan secara jujur, segera mengirim revisi valid, dan mengoreksi dampaknya** (**B**, **skor 5**). Opsi **A** adalah pengecoh **skor 4** karena memperbaiki tanpa transparansi."
+        "answer": "D",
+        "explanation": "Integritas menuntut keberanian **mengakui kesalahan secara jujur, segera mengirim revisi valid, dan mengoreksi dampaknya** (**B**, **skor 5**). Opsi **E** adalah pengecoh **skor 4** karena memperbaiki tanpa transparansi."
       },
       {
         "pattern": "Atasan atau kerabat meminta meloloskan berkas yang tidak memenuhi syarat administratif",
         "question": "Seorang pejabat struktural dari bidang lain meminta Anda meloloskan berkas pengajuan tunjangan kinerja kenalannya yang belum melampirkan bukti kehadiran sah bulan berjalan. Sikap Anda adalah ....",
         "options": [
-          "A. Menyampaikan berkas belum dapat diproses dan menyarankannya berkonsultasi ke pimpinan Anda",
+          "A. Menolak permintaan tersebut dengan nada keras agar pejabat itu tidak lagi mengintervensi tugas",
           "B. Menolak secara santun dengan menunjukkan dasar aturan serta memandu cara melengkapi buktinya",
           "C. Meloloskan berkas tersebut sementara waktu dengan syarat bukti kehadiran diserahkan bulan depan",
-          "D. Menolak permintaan tersebut dengan nada keras agar pejabat itu tidak lagi mengintervensi tugas",
+          "D. Menyampaikan berkas belum dapat diproses dan menyarankannya berkonsultasi ke pimpinan Anda",
           "E. Meminta rekan verifikator lain memproses berkas tersebut agar bukan Anda yang menandatangani"
         ],
         "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena **menolak intervensi secara santun berbasis regulasi sekaligus memberi panduan kelengkapan sah**. Opsi **A** adalah pengecoh **skor 4** karena kurang memberi solusi prosedural."
+        "explanation": "Opsi **B** meraih **skor 5** karena **menolak intervensi secara santun berbasis regulasi sekaligus memberi panduan kelengkapan sah**. Opsi **D** adalah pengecoh **skor 4** karena kurang memberi solusi prosedural."
       },
       {
         "pattern": "Mendapat penugasan di bidang baru yang belum pernah ditangani dengan tenggat ketat",
         "question": "Anda ditugaskan menyusun draf naskah kerja sama lintas kementerian dalam waktu empat hari kerja, padahal selama ini Anda bertugas di bagian pengelolaan barang milik negara. Sikap Anda adalah ....",
         "options": [
-          "A. Menerima penugasan tersebut dan berupaya mengerjakannya semampu pengetahuan yang dimiliki",
-          "B. Mempelajari regulasi tata naskah, berdiskusi dengan bagian hukum, dan menyusunnya tepat waktu",
-          "C. Mengajukan keberatan kepada pimpinan agar tugas tersebut dialihkan ke bagian hukum saja",
-          "D. Menyalin langsung contoh naskah kerja sama tahun lalu tanpa menyesuaikan isi ketentuannya",
-          "E. Meminta perpanjangan tenggat waktu selama dua minggu sebelum mulai menyusun kerangka naskah"
+          "A. Meminta perpanjangan tenggat waktu selama dua minggu sebelum mulai menyusun kerangka naskah",
+          "B. Mengajukan keberatan kepada pimpinan agar tugas tersebut dialihkan ke bagian hukum saja",
+          "C. Menerima penugasan tersebut dan berupaya mengerjakannya semampu pengetahuan yang dimiliki",
+          "D. Mempelajari regulasi tata naskah, berdiskusi dengan bagian hukum, dan menyusunnya tepat waktu",
+          "E. Menyalin langsung contoh naskah kerja sama tahun lalu tanpa menyesuaikan isi ketentuannya"
         ],
-        "answer": "B",
-        "explanation": "Nilai **Kompeten** dan **Profesional** diwujudkan dengan **proaktif memetakan regulasi, berkonsultasi dengan ahli internal, dan menuntaskan tugas tepat waktu** (**B**, **skor 5**). Opsi **A** adalah pengecoh **skor 4**."
+        "answer": "D",
+        "explanation": "Nilai **Kompeten** dan **Profesional** diwujudkan dengan **proaktif memetakan regulasi, berkonsultasi dengan ahli internal, dan menuntaskan tugas tepat waktu** (**B**, **skor 5**). Opsi **C** adalah pengecoh **skor 4**."
       }
     ],
     "2": [
@@ -9528,10 +9528,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Dalam pemeriksaan bukti pertanggungjawaban perjalanan dinas, Anda menemukan kuitansi penginapan rekan satu tim yang nominalnya lebih tinggi daripada tarif riil yang tertera di sistem pemesanan. Sikap Anda adalah ....",
         "options": [
           "A. Menolak pengesahan kuitansi secara santun sesuai aturan dan meminta bukti transaksi yang sah",
-          "B. Mengesahkan kuitansi tersebut karena selisih nominalnya masih berada di bawah batas maksimal",
-          "C. Mengembalikan berkas tanpa penjelasan agar rekan tersebut menyadari sendiri kekeliruannya",
+          "B. Mengembalikan berkas tanpa penjelasan agar rekan tersebut menyadari sendiri kekeliruannya",
+          "C. Memotong langsung selisih dana pada kuitansi tanpa memberitahu rekan yang bersangkutan",
           "D. Menunggu arahan dari bendahara pengeluaran sebelum memutuskan keabsahan kuitansi tersebut",
-          "E. Memotong langsung selisih dana pada kuitansi tanpa memberitahu rekan yang bersangkutan"
+          "E. Mengesahkan kuitansi tersebut karena selisih nominalnya masih berada di bawah batas maksimal"
         ],
         "answer": "A",
         "explanation": "Indikator **skor 5** adalah **berani menegakkan aturan secara santun, jujur, dan proaktif memberikan solusi legal** (**A**)."
@@ -9540,40 +9540,40 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Skor 4",
         "question": "Seorang pemohon izin mendirikan bangunan meminta percepatan penerbitan rekomendasi teknis di luar alur resmi karena jadwal pembangunan proyeknya sudah dimulai minggu ini. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak permintaan percepatan tersebut secara singkat tanpa menjelaskan perkiraan jadwal resmi",
-          "B. Menolak percepatan ilegal secara santun, menjelaskan alur resmi, dan menjadwalkan pemeriksaan",
-          "C. Membantu mempercepat penerbitan rekomendasi agar pembangunan proyek tidak mengalami kerugian",
+          "A. Membantu mempercepat penerbitan rekomendasi agar pembangunan proyek tidak mengalami kerugian",
+          "B. Menolak permintaan percepatan tersebut secara singkat tanpa menjelaskan perkiraan jadwal resmi",
+          "C. Memproses berkasnya seperti biasa sambil mengabaikan pertanyaan pemohon mengenai jadwal terbit",
           "D. Menyarankan pemohon menemui kepala bidang secara langsung untuk meminta dispensasi khusus",
-          "E. Memproses berkasnya seperti biasa sambil mengabaikan pertanyaan pemohon mengenai jadwal terbit"
+          "E. Menolak percepatan ilegal secara santun, menjelaskan alur resmi, dan menjadwalkan pemeriksaan"
         ],
-        "answer": "B",
-        "explanation": "Pada soal ini, opsi **A** menunjukkan pola **skor 4** (patuh aturan tetapi menolak tanpa memberi penjelasan maupun solusi lanjutan), sedangkan opsi **B** adalah **skor 5** yang tuntas dan solutif."
+        "answer": "E",
+        "explanation": "Pada soal ini, opsi **B** menunjukkan pola **skor 4** (patuh aturan tetapi menolak tanpa memberi penjelasan maupun solusi lanjutan), sedangkan opsi **E** adalah **skor 5** yang tuntas dan solutif."
       },
       {
         "pattern": "Skor 3",
         "question": "Saat pimpinan unit sedang cuti, muncul permohonan peminjaman aula kantor dari dua lembaga masyarakat untuk hari yang sama dengan tingkat kepentingan yang sama mendesaknya. Tindakan Anda adalah ....",
         "options": [
-          "A. Menunggu pimpinan kembali dari cuti sebelum memberikan jawaban kepada kedua lembaga tersebut",
-          "B. Mengecek jadwal resmi, memprioritaskan pendaftar lebih awal sesuai SOP, dan memberi opsi jadwal lain",
-          "C. Memberikan izin kepada lembaga yang pengurusnya lebih dikenal oleh pegawai bagian umum",
+          "A. Mengecek jadwal resmi, memprioritaskan pendaftar lebih awal sesuai SOP, dan memberi opsi jadwal lain",
+          "B. Memberikan izin kepada lembaga yang pengurusnya lebih dikenal oleh pegawai bagian umum",
+          "C. Menyerahkan surat permohonan kepada petugas keamanan untuk diatur sendiri pada hari pelaksanaan",
           "D. Menolak permohonan kedua lembaga tersebut agar tidak menimbulkan perselisihan di kemudian hari",
-          "E. Menyerahkan surat permohonan kepada petugas keamanan untuk diatur sendiri pada hari pelaksanaan"
+          "E. Menunggu pimpinan kembali dari cuti sebelum memberikan jawaban kepada kedua lembaga tersebut"
         ],
-        "answer": "B",
-        "explanation": "Opsi **A** mencerminkan sikap **skor 3** (ragu mengambil keputusan sehingga menunda pelayanan). Pilihan **skor 5** adalah **B** karena bertindak tegas sesuai aturan urutan pendaftaran dan memberi solusi alternatif."
+        "answer": "A",
+        "explanation": "Opsi **E** mencerminkan sikap **skor 3** (ragu mengambil keputusan sehingga menunda pelayanan). Pilihan **skor 5** adalah **B** karena bertindak tegas sesuai aturan urutan pendaftaran dan memberi solusi alternatif."
       },
       {
         "pattern": "Skor 2",
         "question": "Pada Jumat sore menjelang akhir pekan, Anda mendapati data transaksi layanan harian pada sistem kasir belum cocok dengan bukti setoran bank sebesar seratus ribu rupiah. Sikap Anda adalah ....",
         "options": [
-          "A. Menunda pengecekan selisih transaksi hingga hari Senin pagi agar bisa segera pulang beristirahat",
-          "B. Menelusuri ulang seluruh bukti transaksi sore itu juga hingga catatan kasir dan bank seimbang",
-          "C. Menutup selisih tersebut menggunakan uang pribadi agar laporan harian dapat segera dicetak",
-          "D. Membiarkan selisih seratus ribu rupiah tersebut karena nilainya dianggap tidak terlalu besar",
-          "E. Meminta petugas sif berikutnya mencari penyebab selisih transaksi pada jadwal kerja besok"
+          "A. Meminta petugas sif berikutnya mencari penyebab selisih transaksi pada jadwal kerja besok",
+          "B. Menutup selisih tersebut menggunakan uang pribadi agar laporan harian dapat segera dicetak",
+          "C. Membiarkan selisih seratus ribu rupiah tersebut karena nilainya dianggap tidak terlalu besar",
+          "D. Menunda pengecekan selisih transaksi hingga hari Senin pagi agar bisa segera pulang beristirahat",
+          "E. Menelusuri ulang seluruh bukti transaksi sore itu juga hingga catatan kasir dan bank seimbang"
         ],
-        "answer": "B",
-        "explanation": "Opsi **A** dan **D** menggambarkan sikap **skor 2** (mendahulukan kenyamanan pribadi dan menunda penyelesaian pekerjaan kritis), sedangkan opsi **B** meraih **skor 5** karena menuntaskan akurasi data hari itu juga."
+        "answer": "E",
+        "explanation": "Opsi **D** dan **D** menggambarkan sikap **skor 2** (mendahulukan kenyamanan pribadi dan menunda penyelesaian pekerjaan kritis), sedangkan opsi **E** meraih **skor 5** karena menuntaskan akurasi data hari itu juga."
       },
       {
         "pattern": "Skor 1",
@@ -9581,9 +9581,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "options": [
           "A. Menolak ajakan pemalsuan tanggal secara tegas namun sopan dan mencatat sesuai tanggal riil",
           "B. Mengikuti ajakan rekan demi menjaga kekompakan tim serta penilaian kinerja pimpinan unit",
-          "C. Mengubah tanggal pada dokumen hanya untuk barang yang nilainya tidak terlalu signifikan",
+          "C. Meminta rekan lain menandatangani berita acara tersebut supaya Anda tidak menanggung risiko",
           "D. Menandatangani berita acara tanpa mencantumkan tanggal agar dapat diisi oleh bagian keuangan",
-          "E. Meminta rekan lain menandatangani berita acara tersebut supaya Anda tidak menanggung risiko"
+          "E. Mengubah tanggal pada dokumen hanya untuk barang yang nilainya tidak terlalu signifikan"
         ],
         "answer": "A",
         "explanation": "Opsi **B** adalah pelanggaran berat **skor 1** (memanipulasi dokumen negara demi target semu). Pilihan **skor 5** adalah **A** karena menjaga kejujuran dan akuntabilitas pencatatan resmi."
@@ -9594,78 +9594,78 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 20 Tahun 2023 (UU ASN)",
         "question": "Menjelang masa kampanye pemilihan kepala daerah, seorang teman lama yang mencalonkan diri meminta Anda membagikan jadwal kegiatan sosialisasinya di status media sosial Anda. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak permintaan tersebut secara santun karena ASN wajib menjaga netralitas dari politik praktis",
-          "B. Membagikan jadwal kegiatan tersebut pada hari libur akhir pekan di luar jam kerja dinas",
+          "A. Mengarahkan teman tersebut menghubungi rekan kantor lain yang berdomisili di daerah pemilihannya",
+          "B. Menolak permintaan tersebut secara santun karena ASN wajib menjaga netralitas dari politik praktis",
           "C. Menyukai unggahan kampanyenya saja tanpa ikut membagikan tautan ke halaman profil Anda",
-          "D. Membagikan jadwal tersebut dengan menambahkan keterangan bahwa unggahan bersifat pribadi",
-          "E. Mengarahkan teman tersebut menghubungi rekan kantor lain yang berdomisili di daerah pemilihannya"
+          "D. Membagikan jadwal kegiatan tersebut pada hari libur akhir pekan di luar jam kerja dinas",
+          "E. Membagikan jadwal tersebut dengan menambahkan keterangan bahwa unggahan bersifat pribadi"
         ],
-        "answer": "A",
-        "explanation": "**UU No. 20 Tahun 2023** menegaskan kewajiban **netralitas ASN dari pengaruh dan kepentingan semua golongan maupun partai politik**. Opsi **A** meraih **skor 5** karena menolak secara santun dan tegas demi menjaga netralitas."
+        "answer": "B",
+        "explanation": "**UU No. 20 Tahun 2023** menegaskan kewajiban **netralitas ASN dari pengaruh dan kepentingan semua golongan maupun partai politik**. Opsi **B** meraih **skor 5** karena menolak secara santun dan tegas demi menjaga netralitas."
       },
       {
         "pattern": "Core Values ASN **BerAKHLAK**",
         "question": "Anda ditugaskan mengelola anggaran operasional kegiatan bimbingan teknis dan menemukan peluang efisiensi biaya pencetakan modul dengan memanfaatkan materi digital interaktif. Sikap Anda adalah ....",
         "options": [
-          "A. Menerapkan modul digital yang efisien, mencatat penggunaan anggaran jujur, dan mengembalikan sisa",
+          "A. Menggunakan modul digital lalu mengalihkan sisa anggaran cetak untuk konsumsi tambahan panitia",
           "B. Tetap mencetak seluruh modul fisik sesuai pagu awal agar penyerapan anggaran mencapai seratus persen",
-          "C. Menggunakan modul digital lalu mengalihkan sisa anggaran cetak untuk konsumsi tambahan panitia",
-          "D. Menunda penggunaan modul digital hingga tahun anggaran berikutnya agar tidak mengubah rincian",
-          "E. Mencetak sebagian modul fisik saja sambil melaporkan biaya cetak penuh sesuai rencana awal"
+          "C. Menunda penggunaan modul digital hingga tahun anggaran berikutnya agar tidak mengubah rincian",
+          "D. Mencetak sebagian modul fisik saja sambil melaporkan biaya cetak penuh sesuai rencana awal",
+          "E. Menerapkan modul digital yang efisien, mencatat penggunaan anggaran jujur, dan mengembalikan sisa"
         ],
-        "answer": "A",
-        "explanation": "Opsi **A** memadukan nilai **Akuntabel, Adaptif, dan Kompeten** dalam **BerAKHLAK** melalui inovasi efisiensi kerja sekaligus pengelolaan keuangan negara yang jujur dan transparan (**skor 5**)."
+        "answer": "E",
+        "explanation": "Opsi **E** memadukan nilai **Akuntabel, Adaptif, dan Kompeten** dalam **BerAKHLAK** melalui inovasi efisiensi kerja sekaligus pengelolaan keuangan negara yang jujur dan transparan (**skor 5**)."
       },
       {
         "pattern": "UU No. 25 Tahun 2009 (Pelayanan Publik)",
         "question": "Dalam evaluasi standar pelayanan publik, ditemukan bahwa petugas loket sering meminta syarat surat pengantar tambahan yang sebenarnya tidak tercantum dalam maklumat pelayanan resmi. Sikap Anda adalah ....",
         "options": [
-          "A. Mengingatkan rekan petugas agar mematuhi standar resmi dan menghapus syarat tambahan tidak sah",
-          "B. Tetap meminta surat pengantar tambahan tersebut sebagai bentuk kehati-hatian pemeriksaan berkas",
-          "C. Mengusulkan penambahan syarat baru tersebut ke dalam maklumat pelayanan tanpa kajian hukum",
-          "D. Membiarkan kebiasaan petugas loket selama masyarakat tidak mengajukan keberatan tertulis",
-          "E. Meminta pemohon mengurus surat pengantar tambahan hanya jika berkas utamanya diragukan"
+          "A. Mengusulkan penambahan syarat baru tersebut ke dalam maklumat pelayanan tanpa kajian hukum",
+          "B. Membiarkan kebiasaan petugas loket selama masyarakat tidak mengajukan keberatan tertulis",
+          "C. Mengingatkan rekan petugas agar mematuhi standar resmi dan menghapus syarat tambahan tidak sah",
+          "D. Meminta pemohon mengurus surat pengantar tambahan hanya jika berkas utamanya diragukan",
+          "E. Tetap meminta surat pengantar tambahan tersebut sebagai bentuk kehati-hatian pemeriksaan berkas"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Sesuai asas **kepastian hukum dan akuntabilitas** dalam **UU No. 25 Tahun 2009**, petugas dilarang menambah syarat di luar Standar Pelayanan yang ditetapkan (**A**, **skor 5**)."
       },
       {
         "pattern": "UU No. 27 Tahun 2022 (Pelindungan Data Pribadi / PDP)",
         "question": "Anda menerima tugas memusnahkan arsip fisik lamaran seleksi pegawai tidak tetap tahun lalu yang memuat salinan kartu keluarga, ijazah, dan catatan kesehatan pelamar. Tindakan Anda adalah ....",
         "options": [
-          "A. Menghancurkan seluruh dokumen menggunakan mesin penghancur kertas sesuai berita acara resmi",
-          "B. Menjual tumpukan kertas arsip tersebut ke pengepul barang bekas untuk menambah kas ruangan",
+          "A. Menjual tumpukan kertas arsip tersebut ke pengepul barang bekas untuk menambah kas ruangan",
+          "B. Menyimpan seluruh berkas lamaran di gudang terbuka tanpa kunci hingga diminta bagian arsip",
           "C. Membuang berkas lamaran tersebut ke tempat sampah umum di halaman belakang gedung kantor",
           "D. Memanfaatkan bagian belakang kertas arsip lamaran sebagai kertas catatan draf surat internal",
-          "E. Menyimpan seluruh berkas lamaran di gudang terbuka tanpa kunci hingga diminta bagian arsip"
+          "E. Menghancurkan seluruh dokumen menggunakan mesin penghancur kertas sesuai berita acara resmi"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Berdasarkan **UU No. 27 Tahun 2022 (UU PDP)**, pemusnahan data pribadi wajib dilakukan secara aman agar informasi pemilik data tidak bocor atau disalahgunakan (**A**, **skor 5**)."
       },
       {
         "pattern": "PP No. 94 Tahun 2021 (Disiplin PNS)",
         "question": "Atasan langsung Anda memerintahkan Anda menandatangani surat persetujuan pencairan dana hibah untuk lembaga yang belum lolos verifikasi lapangan dengan alasan agar serapan anggaran cepat naik. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak perintah tersebut secara santun dengan menjelaskan risiko pelanggaran hukum dan aturan",
-          "B. Menaati perintah atasan langsung tersebut karena PNS wajib patuh terhadap pimpinan unit kerja",
-          "C. Menandatangani surat persetujuan setelah meminta atasan membuat surat jaminan tanggung jawab",
-          "D. Menunda penandatanganan surat hingga atasan lupa dan mengalihkan berkas ke meja rekan lain",
-          "E. Menandatangani surat tersebut sambil mencatat keberatan pribadi di buku agenda harian Anda"
+          "A. Menaati perintah atasan langsung tersebut karena PNS wajib patuh terhadap pimpinan unit kerja",
+          "B. Menunda penandatanganan surat hingga atasan lupa dan mengalihkan berkas ke meja rekan lain",
+          "C. Menandatangani surat tersebut sambil mencatat keberatan pribadi di buku agenda harian Anda",
+          "D. Menolak perintah tersebut secara santun dengan menjelaskan risiko pelanggaran hukum dan aturan",
+          "E. Menandatangani surat persetujuan setelah meminta atasan membuat surat jaminan tanggung jawab"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Dalam **PP No. 94 Tahun 2021**, kewajiban menaati perintah atasan hanya berlaku selama perintah tersebut **sah dan tidak bertentangan dengan peraturan perundang-undangan** (**A**, **skor 5**)."
       },
       {
         "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
         "question": "Saat menyeleksi calon narasumber seminar peningkatan integritas ASN, Anda menemukan rekam jejak digital salah satu kandidat yang pernah menyebarkan ujaran kebencian terhadap dasar negara. Sikap Anda adalah ....",
         "options": [
-          "A. Menyampaikan temuan bukti digital kepada tim panitia dan mengusulkan penggantian narasumber",
+          "A. Membatalkan seminar peningkatan integritas tahun ini agar tidak memicu polemik di kantor",
           "B. Tetap mengundang kandidat tersebut selama materi seminarnya dibatasi pada topik teknis kerja",
           "C. Mengabaikan rekam jejak digital lama karena dianggap tidak berkaitan dengan tema integritas",
-          "D. Membatalkan seminar peningkatan integritas tahun ini agar tidak memicu polemik di kantor",
-          "E. Menyerahkan keputusan pengundangan sepenuhnya kepada pihak penyedia acara tanpa catatan"
+          "D. Menyerahkan keputusan pengundangan sepenuhnya kepada pihak penyedia acara tanpa catatan",
+          "E. Menyampaikan temuan bukti digital kepada tim panitia dan mengusulkan penggantian narasumber"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Sesuai **SKB 11 Kementerian/Lembaga**, instansi pemerintah wajib mencegah masuknya paham intoleran dan anti-Pancasila ke lingkungan ASN melalui deteksi dini dan pelaporan bukti (**A**, **skor 5**)."
       }
     ],
@@ -9674,50 +9674,50 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "1. Pelayanan Publik (`TKP-01`)",
         "question": "Seorang pemohon datang mengurus penggantian kartu kepesertaan yang hilang saat petugas loket sedang mendampingi tamu pimpinan meninjau ruang pelayanan. Sikap Anda adalah ....",
         "options": [
-          "A. Meminta maaf dengan ramah dan menyarankan pemohon menunggu hingga peninjauan ruang selesai",
-          "B. Segera mengambil alih pelayanan di loket dengan ramah dan memproses penggantian kartu tuntas",
+          "A. Segera mengambil alih pelayanan di loket dengan ramah dan memproses penggantian kartu tuntas",
+          "B. Meminta maaf dengan ramah dan menyarankan pemohon menunggu hingga peninjauan ruang selesai",
           "C. Meminta pemohon meninggalkan berkasnya di meja loket tanpa memberikan tanda bukti penerimaan",
-          "D. Menyarankan pemohon datang kembali pada jadwal pelayanan sore hari agar lebih cepat dilayani",
-          "E. Mengarahkan pemohon bertanya kepada petugas keamanan mengenai kapan loket dibuka kembali"
+          "D. Mengarahkan pemohon bertanya kepada petugas keamanan mengenai kapan loket dibuka kembali",
+          "E. Menyarankan pemohon datang kembali pada jadwal pelayanan sore hari agar lebih cepat dilayani"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **segera membantu dan menuntaskan kebutuhan pemohon sesuai SOP** (**B**), bukan sekadar meminta maaf dan membuat warga menunggu (jebakan **skor 4** pada opsi **A**)."
+        "answer": "A",
+        "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **segera membantu dan menuntaskan kebutuhan pemohon sesuai SOP** (**B**), bukan sekadar meminta maaf dan membuat warga menunggu (jebakan **skor 4** pada opsi **B**)."
       },
       {
         "pattern": "2. Jejaring Kerja (`TKP-02`)",
         "question": "Penyusunan laporan capaian kinerja instansi terkendala karena dua subbagian menyerahkan data indikator dengan satuan hitung yang berbeda satu sama lain. Tindakan Anda adalah ....",
         "options": [
-          "A. Menghubungi kedua subbagian untuk menyamakan satuan hitung bersama agar laporan akurat",
+          "A. Mencantumkan kedua angka dengan satuan berbeda dalam laporan tanpa catatan penjelasan",
           "B. Mengubah sendiri satuan hitung salah satu subbagian tanpa melakukan konfirmasi terlebih dahulu",
           "C. Menunggu masing-masing kepala subbagian menyadari perbedaan satuan hitung pada rapat nanti",
           "D. Melaporkan ketidaksinkronan data kedua subbagian kepada pimpinan agar diberikan sanksi",
-          "E. Mencantumkan kedua angka dengan satuan berbeda dalam laporan tanpa catatan penjelasan"
+          "E. Menghubungi kedua subbagian untuk menyamakan satuan hitung bersama agar laporan akurat"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Pola **skor 5** pada Jejaring Kerja mengutamakan **komunikasi aktif lintas unit untuk menyelaraskan perbedaan secara konstruktif** (**A**)."
       },
       {
         "pattern": "3. Sosial Budaya (`TKP-03`)",
         "question": "Saat bertugas di daerah dengan tradisi musyawarah adat yang panjang sebelum pengambilan keputusan warga, jadwal sosialisasi program bantuan Anda mundur dari rencana awal. Sikap Anda adalah ....",
         "options": [
-          "A. Mengikuti jalannya musyawarah adat dengan hormat lalu menyampaikan inti program secara lugas",
-          "B. Memotong jalannya musyawarah adat agar petugas dinas dapat segera menyampaikan materi",
-          "C. Meninggalkan lokasi sosialisasi dan menjadwalkan ulang pertemuan di kantor kecamatan saja",
-          "D. Duduk menunggu di kendaraan dinas hingga warga selesai bermusyawarah tanpa berinteraksi",
+          "A. Duduk menunggu di kendaraan dinas hingga warga selesai bermusyawarah tanpa berinteraksi",
+          "B. Meninggalkan lokasi sosialisasi dan menjadwalkan ulang pertemuan di kantor kecamatan saja",
+          "C. Memotong jalannya musyawarah adat agar petugas dinas dapat segera menyampaikan materi",
+          "D. Mengikuti jalannya musyawarah adat dengan hormat lalu menyampaikan inti program secara lugas",
           "E. Meminta kepala desa membagikan brosur program saja tanpa perlu mengadakan sesi penjelasan"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Pola **skor 5** pada Sosial Budaya adalah **menghargai adat setempat secara aktif tanpa mengorbankan tujuan utama tugas ASN** (**A**)."
       },
       {
         "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
         "question": "Unit Anda menerapkan sistem pengarsipan digital berindeks kode batang, tetapi beberapa pegawai masih menumpuk berkas fisik tanpa memindainya ke dalam sistem. Sikap Anda adalah ....",
         "options": [
-          "A. Memindai seluruh berkas bagian Anda sendiri dan menyuruh rekan membaca panduan pemindaian",
+          "A. Meminta petugas magang memindai seluruh berkas pegawai lain tanpa mengajarkan prosesnya",
           "B. Menunjukkan cara pemindaian cepat dan memandu rekan menata arsip digital secara bertahap",
-          "C. Meminta petugas magang memindai seluruh berkas pegawai lain tanpa mengajarkan prosesnya",
+          "C. Membiarkan berkas fisik menumpuk di lemari selama dokumen aslinya masih tersimpan rapi",
           "D. Melaporkan pegawai yang belum memindai berkas kepada pimpinan agar diberi teguran lisan",
-          "E. Membiarkan berkas fisik menumpuk di lemari selama dokumen aslinya masih tersimpan rapi"
+          "E. Memindai seluruh berkas bagian Anda sendiri dan menyuruh rekan membaca panduan pemindaian"
         ],
         "answer": "B",
         "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **mengadopsi teknologi sekaligus membimbing rekan agar mampu mengoperasikannya mandiri** (**B**)."
@@ -9726,27 +9726,27 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "5. Profesionalisme (`TKP-05`)",
         "question": "Saat Anda sedang menyelesaikan evaluasi dokumen pengadaan yang tenggatnya pukul 15.00 WIB hari ini, seorang rekan meminta Anda menemaninya mencari perlengkapan acara minggu depan. Sikap Anda adalah ....",
         "options": [
-          "A. Menuntaskan evaluasi dokumen pengadaan terlebih dahulu baru membantu mencari perlengkapan",
-          "B. Menemani rekan mencari perlengkapan sebentar lalu melanjutkan evaluasi dokumen pengadaan",
-          "C. Mengeluhkan padatnya tenggat evaluasi dokumen kepada rekan sebelum menolak ajakannya",
-          "D. Menolak membantu mencari perlengkapan meskipun evaluasi dokumen sudah selesai lebih awal",
-          "E. Membawa berkas evaluasi dokumen ke luar kantor agar bisa diperiksa sambil mencari barang"
+          "A. Menolak membantu mencari perlengkapan meskipun evaluasi dokumen sudah selesai lebih awal",
+          "B. Mengeluhkan padatnya tenggat evaluasi dokumen kepada rekan sebelum menolak ajakannya",
+          "C. Membawa berkas evaluasi dokumen ke luar kantor agar bisa diperiksa sambil mencari barang",
+          "D. Menuntaskan evaluasi dokumen pengadaan terlebih dahulu baru membantu mencari perlengkapan",
+          "E. Menemani rekan mencari perlengkapan sebentar lalu melanjutkan evaluasi dokumen pengadaan"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama sesuai tenggat melalui skala prioritas tegas** (**A**), baru membantu kebutuhan sekunder."
       },
       {
         "pattern": "6. Anti Radikalisme (`TKP-06`)",
         "question": "Di grup percakapan pegawai lintas bidang muncul pesan yang mengajak menolak aturan seragam nasional dengan alasan tidak sesuai dengan pandangan kelompok tertentu. Sikap Anda adalah ....",
         "options": [
-          "A. Langsung keluar dari grup percakapan tersebut agar tidak terlibat perdebatan aturan dinas",
-          "B. Mengingatkan secara santun kewajiban disiplin ASN sesuai aturan dan melapor bila berlanjut",
-          "C. Menghapus pesan tersebut dari layar ponsel pribadi tanpa memberikan tanggapan di dalam grup",
+          "A. Menghapus pesan tersebut dari layar ponsel pribadi tanpa memberikan tanggapan di dalam grup",
+          "B. Langsung keluar dari grup percakapan tersebut agar tidak terlibat perdebatan aturan dinas",
+          "C. Membiarkan pesan tersebut agar anggota grup lain yang lebih senior memberikan tanggapan",
           "D. Membalas pesan tersebut dengan ucapan emosional agar pengirimnya merasa malu di grup",
-          "E. Membiarkan pesan tersebut agar anggota grup lain yang lebih senior memberikan tanggapan"
+          "E. Mengingatkan secara santun kewajiban disiplin ASN sesuai aturan dan melapor bila berlanjut"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **memberi edukasi dialogis berbasis aturan negara secara santun dan melapor resmi jika berlanjut** (**B**), bukan sekadar keluar grup (jebakan **skor 4** pada opsi **A**)."
+        "answer": "E",
+        "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **memberi edukasi dialogis berbasis aturan negara secara santun dan melapor resmi jika berlanjut** (**B**), bukan sekadar keluar grup (jebakan **skor 4** pada opsi **B**)."
       }
     ]
   },
@@ -9755,11 +9755,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Anda mendapati tautan buku elektronik berisi ajaran yang membenarkan aksi kekerasan terhadap aparat negara tersimpan di komputer ruang baca umum kantor pelayanan. Tindakan paling tepat Anda adalah ....",
         "options": [
-          "A. Menghapus tautan buku tersebut secara diam-diam agar tidak dibaca oleh pengunjung kantor",
+          "A. Membuka dan membagikan isi buku tersebut ke grup kantor untuk menanyakan siapa pengunduhnya",
           "B. Mengamankan bukti riwayat akses perangkat dan melaporkannya segera kepada pimpinan unit",
-          "C. Membuka dan membagikan isi buku tersebut ke grup kantor untuk menanyakan siapa pengunduhnya",
-          "D. Membiarkan komputer ruang baca tersebut tanpa tindakan karena bukan tanggung jawab bidang Anda",
-          "E. Menegur seluruh pengunjung yang sedang berada di ruang baca dengan suara keras dan curiga"
+          "C. Membiarkan komputer ruang baca tersebut tanpa tindakan karena bukan tanggung jawab bidang Anda",
+          "D. Menegur seluruh pengunjung yang sedang berada di ruang baca dengan suara keras dan curiga",
+          "E. Menghapus tautan buku tersebut secara diam-diam agar tidak dibaca oleh pengunjung kantor"
         ],
         "answer": "B",
         "explanation": "Dalam penanganan paham ekstremis sesuai **SKB 11 Kementerian/Lembaga**, ASN wajib **mengamankan bukti temuan secara hati-hati dan melaporkannya berjenjang kepada atasan** (**B**, **skor 5**) tanpa memicu kepanikan."
@@ -9767,13 +9767,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
       {
         "question": "Saat Anda melayani pendaftaran bantuan sosial di meja depan, seorang pemohon melontarkan ucapan merendahkan pemohon lain dari kelompok agama berbeda yang sedang mengantre di sampingnya. Sikap Anda adalah ....",
         "options": [
-          "A. Menegur secara santun agar saling menghormati di ruang publik dan tetap melayani sesuai urutan",
-          "B. Menghentikan pelayanan pemohon tersebut dan memintanya keluar dari gedung kantor seketika",
-          "C. Membiarkan ucapan tersebut tanpa tanggapan agar antrean pelayanan tetap berjalan cepat",
-          "D. Mendahulukan pemohon yang direndahkan sebagai bentuk pembelaan di hadapan antrean warga",
-          "E. Membalas ucapan pemohon tersebut dengan nada tinggi agar ia menyadari kesalahan sikapnya"
+          "A. Membalas ucapan pemohon tersebut dengan nada tinggi agar ia menyadari kesalahan sikapnya",
+          "B. Mendahulukan pemohon yang direndahkan sebagai bentuk pembelaan di hadapan antrean warga",
+          "C. Menghentikan pelayanan pemohon tersebut dan memintanya keluar dari gedung kantor seketika",
+          "D. Membiarkan ucapan tersebut tanpa tanggapan agar antrean pelayanan tetap berjalan cepat",
+          "E. Menegur secara santun agar saling menghormati di ruang publik dan tetap melayani sesuai urutan"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "ASN wajib menjaga **kerukunan dan keadilan pelayanan bagi seluruh warga** (**A**, **skor 5**) dengan menegur perilaku intoleran secara santun tanpa melanggar SOP urutan pelayanan."
       }
     ],
@@ -9783,65 +9783,65 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Seorang rekan kerja mengirimkan potongan berita yang dipelintir untuk memicu kebencian terhadap kelompok masyarakat tertentu di grup koordinasi pegawai kantor. Sikap Anda adalah ....",
         "options": [
           "A. Langsung menghapus pesan tersebut dan meminta rekan tidak lagi mengirim konten sensitif di grup",
-          "B. Mengingatkan secara santun, meluruskan fakta dengan sumber valid, dan melapor bila berulang",
-          "C. Keluar dari grup koordinasi kantor agar terhindar dari diskusi yang memicu perpecahan",
-          "D. Membalas pesan tersebut dengan menyalahkan tingkat pemahaman rekan di hadapan semua anggota",
-          "E. Meneruskan pesan tersebut ke grup kantor lain untuk memastikan kebenaran isi beritanya"
+          "B. Membalas pesan tersebut dengan menyalahkan tingkat pemahaman rekan di hadapan semua anggota",
+          "C. Mengingatkan secara santun, meluruskan fakta dengan sumber valid, dan melapor bila berulang",
+          "D. Meneruskan pesan tersebut ke grup kantor lain untuk memastikan kebenaran isi beritanya",
+          "E. Keluar dari grup koordinasi kantor agar terhindar dari diskusi yang memicu perpecahan"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena menggabungkan **pengingat santun, verifikasi fakta objektif, dan pelaporan prosedural bila berulang**. Opsi **A** adalah pengecoh **skor 4** karena belum meluruskan fakta dan belum memiliki mekanisme eskalasi."
+        "answer": "C",
+        "explanation": "Opsi **C** meraih **skor 5** karena menggabungkan **pengingat santun, verifikasi fakta objektif, dan pelaporan prosedural bila berulang**. Opsi **A** adalah pengecoh **skor 4** karena belum meluruskan fakta dan belum memiliki mekanisme eskalasi."
       },
       {
         "pattern": "Menemukan selebaran atau buku berideologi ekstremis anti-Pancasila di ruang kerja",
         "question": "Ketika membersihkan loker cadangan di ruang arsip pegawai, Anda menemukan beberapa buku saku yang berisi seruan menolak UUD 1945 dan mengganti dasar negara Pancasila. Tindakan Anda adalah ....",
         "options": [
-          "A. Membuang dan membakar buku saku tersebut agar tidak terbaca oleh pegawai maupun tamu kantor",
-          "B. Mengamankan buku tersebut sebagai bukti awal secara tenang dan melapor berjenjang ke pimpinan",
-          "C. Memfoto halaman buku tersebut lalu mengunggahnya ke media sosial untuk memperingatkan warga",
-          "D. Meletakkan kembali buku tersebut ke dalam loker agar tidak dianggap mencampuri barang pribadi",
-          "E. Mengumpulkan seluruh pegawai ruangan untuk menginterogasi pemilik loker cadangan tersebut"
+          "A. Meletakkan kembali buku tersebut ke dalam loker agar tidak dianggap mencampuri barang pribadi",
+          "B. Membuang dan membakar buku saku tersebut agar tidak terbaca oleh pegawai maupun tamu kantor",
+          "C. Mengumpulkan seluruh pegawai ruangan untuk menginterogasi pemilik loker cadangan tersebut",
+          "D. Mengamankan buku tersebut sebagai bukti awal secara tenang dan melapor berjenjang ke pimpinan",
+          "E. Memfoto halaman buku tersebut lalu mengunggahnya ke media sosial untuk memperingatkan warga"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** memperoleh **skor 5** karena **mengamankan temuan sebagai bukti awal tanpa kepanikan dan melapor berjenjang ke pimpinan**. Opsi **A** adalah pengecoh **skor 4** karena memusnahkan barang bukti tanpa pelaporan resmi."
+        "answer": "D",
+        "explanation": "Opsi **D** memperoleh **skor 5** karena **mengamankan temuan sebagai bukti awal tanpa kepanikan dan melapor berjenjang ke pimpinan**. Opsi **B** adalah pengecoh **skor 4** karena memusnahkan barang bukti tanpa pelaporan resmi."
       },
       {
         "pattern": "Rekan sekantor mengajak mengikuti kajian tertutup yang mempertanyakan keabsahan NKRI",
         "question": "Rekan satu ruangan mengajak Anda menghadiri pertemuan diskusi malam hari yang menurutnya bertujuan mengkaji ulang bentuk negara NKRI karena dianggap tidak sesuai pandangannya. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak ajakan tersebut secara sopan dengan alasan memiliki kesibukan keluarga di malam hari",
-          "B. Menolak santun sambil menegaskan kesetiaan pada NKRI serta melaporkan indikasinya ke pimpinan",
-          "C. Menghadiri pertemuan tersebut satu kali saja untuk menghormati ajakan rekan satu ruangan",
-          "D. Memarahi rekan tersebut di ruang kerja karena dianggap telah mengkhianati sumpah jabatan",
-          "E. Mengabaikan ajakannya dan menjauhi rekan tersebut dalam seluruh urusan pekerjaan kantor"
+          "A. Mengabaikan ajakannya dan menjauhi rekan tersebut dalam seluruh urusan pekerjaan kantor",
+          "B. Memarahi rekan tersebut di ruang kerja karena dianggap telah mengkhianati sumpah jabatan",
+          "C. Menolak santun sambil menegaskan kesetiaan pada NKRI serta melaporkan indikasinya ke pimpinan",
+          "D. Menghadiri pertemuan tersebut satu kali saja untuk menghormati ajakan rekan satu ruangan",
+          "E. Menolak ajakan tersebut secara sopan dengan alasan memiliki kesibukan keluarga di malam hari"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena **menolak tegas secara santun dengan menegaskan komitmen Pancasila/NKRI sekaligus melaporkan indikasi penyebaran paham tersebut ke pimpinan**. Opsi **A** adalah pengecoh **skor 4** karena menghindar dengan alasan sibuk."
+        "answer": "C",
+        "explanation": "Opsi **C** meraih **skor 5** karena **menolak tegas secara santun dengan menegaskan komitmen Pancasila/NKRI sekaligus melaporkan indikasi penyebaran paham tersebut ke pimpinan**. Opsi **E** adalah pengecoh **skor 4** karena menghindar dengan alasan sibuk."
       },
       {
         "pattern": "Warga pemohon layanan melontarkan hasutan antipemerintah di ruang tunggu pelayanan",
         "question": "Saat menunggu panggilan verifikasi berkas di ruang pelayanan terpadu, seorang warga berpidato menghasut warga lain agar tidak mempercayai program dan aturan pemerintah. Tindakan Anda adalah ....",
         "options": [
           "A. Tetap memproses berkas pemohon dengan wajah datar tanpa menanggapi ucapannya sama sekali",
-          "B. Melayani pemohon tenang sesuai SOP sambil meredam hasutan dengan penjelasan faktual tertib",
-          "C. Menolak melayani berkas warga tersebut hingga ia meminta maaf kepada seluruh petugas kantor",
-          "D. Berdebat keras dengan warga tersebut di ruang tunggu untuk membela kebijakan pemerintah",
-          "E. Meninggalkan meja loket dan meminta petugas keamanan mengusir warga tersebut dari gedung"
+          "B. Berdebat keras dengan warga tersebut di ruang tunggu untuk membela kebijakan pemerintah",
+          "C. Meninggalkan meja loket dan meminta petugas keamanan mengusir warga tersebut dari gedung",
+          "D. Menolak melayani berkas warga tersebut hingga ia meminta maaf kepada seluruh petugas kantor",
+          "E. Melayani pemohon tenang sesuai SOP sambil meredam hasutan dengan penjelasan faktual tertib"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** memperoleh **skor 5** karena **tetap profesional melayani sesuai SOP sekaligus meredam provokasi secara faktual dan tenang** agar antrean tetap kondusif. Opsi **A** adalah pengecoh **skor 4** karena membiarkan hasutan meluas."
+        "answer": "E",
+        "explanation": "Opsi **E** memperoleh **skor 5** karena **tetap profesional melayani sesuai SOP sekaligus meredam provokasi secara faktual dan tenang** agar antrean tetap kondusif. Opsi **A** adalah pengecoh **skor 4** karena membiarkan hasutan meluas."
       },
       {
         "pattern": "Anggota keluarga mulai terpapar konten radikalisme daring dan membenarkan kekerasan",
         "question": "Keponakan Anda yang tinggal serumah mulai rutin menonton kanal video ekstremis dan melontarkan pandangan bahwa kekerasan terhadap kelompok berbeda dapat dibenarkan. Sikap Anda adalah ....",
         "options": [
-          "A. Memblokir akses internet dan menyita gawainya agar ia tidak lagi membuka situs ekstremis",
-          "B. Berdialog empatik, meluruskan pemahaman moderat, dan berkonsultasi ke lembaga deradikalisasi",
-          "C. Membiarkan pandangannya berubah sendiri seiring bertambahnya usia dan pengalaman bergaul",
-          "D. Memarahinya di hadapan keluarga besar agar ia takut mengulangi pernyataan ekstrem tersebut",
+          "A. Membiarkan pandangannya berubah sendiri seiring bertambahnya usia dan pengalaman bergaul",
+          "B. Memarahinya di hadapan keluarga besar agar ia takut mengulangi pernyataan ekstrem tersebut",
+          "C. Memblokir akses internet dan menyita gawainya agar ia tidak lagi membuka situs ekstremis",
+          "D. Berdialog empatik, meluruskan pemahaman moderat, dan berkonsultasi ke lembaga deradikalisasi",
           "E. Menghindari pembahasan topik kebangsaan di rumah agar tidak memicu pertengkaran keluarga"
         ],
-        "answer": "B",
-        "explanation": "Opsi **B** meraih **skor 5** karena **membuka dialog empatik tanpa menghakimi, meluruskan dengan rujukan moderat, dan menggandeng lembaga pendamping**. Opsi **A** adalah pengecoh **skor 4** karena hanya memblokir akses tanpa menyentuh akar pemikiran."
+        "answer": "D",
+        "explanation": "Opsi **D** meraih **skor 5** karena **membuka dialog empatik tanpa menghakimi, meluruskan dengan rujukan moderat, dan menggandeng lembaga pendamping**. Opsi **C** adalah pengecoh **skor 4** karena hanya memblokir akses tanpa menyentuh akar pemikiran."
       }
     ],
     "2": [
@@ -9850,10 +9850,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Anda menerima pesan berantai berisi ajakan memboikot produk dan usaha milik kelompok etnis tertentu yang disertai tuduhan palsu terhadap aparatur negara. Tindakan paling tepat Anda adalah ....",
         "options": [
           "A. Memverifikasi fakta resmi, meluruskan informasi secara santun, dan melapor bila menyebar luas",
-          "B. Menghapus pesan tersebut dari ponsel pribadi tanpa memberikan klarifikasi kepada pengirimnya",
-          "C. Meneruskan pesan tersebut ke grup rekan kerja untuk menanyakan kebenaran tuduhan tersebut",
+          "B. Meneruskan pesan tersebut ke grup rekan kerja untuk menanyakan kebenaran tuduhan tersebut",
+          "C. Membalas pengirim pesan dengan umpatan keras agar ia berhenti menyebarkan berita hasutan",
           "D. Membiarkan pesan tersebut beredar karena masyarakat dianggap sudah cerdas menyaring berita",
-          "E. Membalas pengirim pesan dengan umpatan keras agar ia berhenti menyebarkan berita hasutan"
+          "E. Menghapus pesan tersebut dari ponsel pribadi tanpa memberikan klarifikasi kepada pengirimnya"
         ],
         "answer": "A",
         "explanation": "Indikator **skor 5** adalah **deteksi dini, verifikasi fakta, edukasi persuasif, dan pelaporan prosedural** (**A**)."
@@ -9862,52 +9862,52 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "Skor 4",
         "question": "Di papan pengumuman umum kantor pelayanan tertempel selebaran liar berisi ujaran intoleran yang mendiskreditkan kelompok minoritas tertentu. Sikap Anda adalah ....",
         "options": [
-          "A. Mencopot dan membuang selebaran liar tersebut ke tempat sampah tanpa melapor ke pimpinan",
-          "B. Mendokumentasikan selebaran, mencopotnya agar tidak terbaca, dan melapor ke pimpinan unit",
-          "C. Membiarkan selebaran tersebut terpasang hingga petugas kebersihan kantor membersihkannya",
-          "D. Memfoto selebaran tersebut lalu menyebarkannya ke grup percakapan umum warga sekitar",
-          "E. Menegur seluruh pegawai yang melintas di depan papan pengumuman dengan nada curiga"
+          "A. Membiarkan selebaran tersebut terpasang hingga petugas kebersihan kantor membersihkannya",
+          "B. Menegur seluruh pegawai yang melintas di depan papan pengumuman dengan nada curiga",
+          "C. Memfoto selebaran tersebut lalu menyebarkannya ke grup percakapan umum warga sekitar",
+          "D. Mendokumentasikan selebaran, mencopotnya agar tidak terbaca, dan melapor ke pimpinan unit",
+          "E. Mencopot dan membuang selebaran liar tersebut ke tempat sampah tanpa melapor ke pimpinan"
         ],
-        "answer": "B",
-        "explanation": "Pada soal ini, opsi **A** mencerminkan pola **skor 4** (menolak konten intoleran tetapi membuang materi tanpa pelaporan resmi), sedangkan opsi **B** adalah **skor 5** yang mengamankan bukti sekaligus melapor."
+        "answer": "D",
+        "explanation": "Pada soal ini, opsi **E** mencerminkan pola **skor 4** (menolak konten intoleran tetapi membuang materi tanpa pelaporan resmi), sedangkan opsi **D** adalah **skor 5** yang mengamankan bukti sekaligus melapor."
       },
       {
         "pattern": "Skor 3",
         "question": "Dalam rapat koordinasi persiapan hari kemerdekaan, seorang rekan mengusulkan menghapus pembacaan teks Pancasila dengan alasan menghemat durasi acara. Sikap Anda adalah ....",
         "options": [
-          "A. Membiarkan usulan tersebut dibahas anggota lain karena tidak ingin memicu perdebatan rapat",
-          "B. Menolak usulan secara santun dan menegaskan pentingnya pembacaan Pancasila dalam acara resmi",
+          "A. Menolak usulan secara santun dan menegaskan pentingnya pembacaan Pancasila dalam acara resmi",
+          "B. Keluar dari ruang rapat sebelum pemungutan suara dilakukan agar tidak perlu memilih sikap",
           "C. Mendukung penghapusan pembacaan Pancasila agar susunan acara berlangsung lebih ringkas",
-          "D. Keluar dari ruang rapat sebelum pemungutan suara dilakukan agar tidak perlu memilih sikap",
+          "D. Membiarkan usulan tersebut dibahas anggota lain karena tidak ingin memicu perdebatan rapat",
           "E. Menyarankan penggantian pembacaan Pancasila dengan sambutan panjang dari panitia pelaksana"
         ],
-        "answer": "B",
-        "explanation": "Opsi **A** dan **D** menggambarkan sikap **skor 3** (pasif atau menghindar dari isu ideologi negara), sedangkan opsi **B** meraih **skor 5** karena menegakkan simbol dan nilai kebangsaan secara santun."
+        "answer": "A",
+        "explanation": "Opsi **D** dan **D** menggambarkan sikap **skor 3** (pasif atau menghindar dari isu ideologi negara), sedangkan opsi **A** meraih **skor 5** karena menegakkan simbol dan nilai kebangsaan secara santun."
       },
       {
         "pattern": "Skor 2",
         "question": "Seorang rekan kerja mengunggah komentar yang merendahkan tradisi budaya daerah lain di grup percakapan resmi kantor sehingga memicu ketegangan antaranggota. Tindakan Anda adalah ....",
         "options": [
-          "A. Mempermalukan rekan tersebut dengan sindiran tajam di depan seluruh anggota grup percakapan",
-          "B. Mengingatkan secara santun untuk menjaga kerukunan dan mengalihkan grup ke fokus pekerjaan",
-          "C. Meneruskan tangkapan layar komentarnya ke grup luar kantor untuk meminta penilaian orang lain",
-          "D. Mendukung komentar rekan tersebut agar perdebatan di grup percakapan cepat berakhir",
-          "E. Mengabaikan ketegangan di grup percakapan karena bukan Anda yang memulai pembahasan itu"
+          "A. Mengabaikan ketegangan di grup percakapan karena bukan Anda yang memulai pembahasan itu",
+          "B. Mendukung komentar rekan tersebut agar perdebatan di grup percakapan cepat berakhir",
+          "C. Mengingatkan secara santun untuk menjaga kerukunan dan mengalihkan grup ke fokus pekerjaan",
+          "D. Mempermalukan rekan tersebut dengan sindiran tajam di depan seluruh anggota grup percakapan",
+          "E. Meneruskan tangkapan layar komentarnya ke grup luar kantor untuk meminta penilaian orang lain"
         ],
-        "answer": "B",
-        "explanation": "Opsi **A** dan **C** menunjukkan sikap **skor 2** (reaktif emosional dan memperluas konflik), sedangkan opsi **B** meraih **skor 5** karena meredam konflik secara santun dan menjaga persatuan."
+        "answer": "C",
+        "explanation": "Opsi **D** dan **C** menunjukkan sikap **skor 2** (reaktif emosional dan memperluas konflik), sedangkan opsi **C** meraih **skor 5** karena meredam konflik secara santun dan menjaga persatuan."
       },
       {
         "pattern": "Skor 1",
         "question": "Kenalan lama Anda mengajak bergabung dalam organisasi kemasyarakatan yang secara terbuka menolak pengakuan terhadap UUD 1945 dan sistem pemerintahan sah Indonesia. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak ajakan tersebut secara tegas dan melaporkan aktivitas organisasi terlarang ke jalur resmi",
+          "A. Menyarankan rekan kantor lain yang memiliki pandangan serupa untuk bergabung ke organisasi itu",
           "B. Ikut mendaftar sebagai anggota pasif sekadar untuk menjaga hubungan pertemanan masa sekolah",
           "C. Menghormati pilihan organisasi kenalan tersebut dengan menyumbangkan dana kegiatan rutinnya",
-          "D. Menyarankan rekan kantor lain yang memiliki pandangan serupa untuk bergabung ke organisasi itu",
-          "E. Meminta izin pimpinan untuk menjadi penghubung kerja sama antara kantor dan organisasi itu"
+          "D. Meminta izin pimpinan untuk menjadi penghubung kerja sama antara kantor dan organisasi itu",
+          "E. Menolak ajakan tersebut secara tegas dan melaporkan aktivitas organisasi terlarang ke jalur resmi"
         ],
-        "answer": "A",
+        "answer": "E",
         "explanation": "Opsi **B** dan **C** mencerminkan pelanggaran berat **skor 1** (simpatik dan terlibat dalam organisasi anti-konstitusi). Pilihan **skor 5** adalah **A** karena menolak tegas dan melapor lewat jalur resmi."
       }
     ],
@@ -9916,26 +9916,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 20 Tahun 2023 (UU ASN)",
         "question": "Dalam seleksi pengisian jabatan pimpinan pratama di instansi Anda, muncul kampanye terselubung yang mengajak memilih kandidat berdasarkan kesamaan kelompok agama tertentu. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak politik identitas dan mendukung penilaian kandidat berbasis rekam jejak sistem merit",
+          "A. Memilih kandidat berdasarkan kedekatan asal daerah tanpa melihat hasil uji kompetensinya",
           "B. Ikut menyebarkan pesan dukungan berbasis kesamaan kelompok agar kandidat pilihan menang",
-          "C. Membiarkan pesan kampanye identitas tersebut beredar selama tidak mengganggu pekerjaan harian",
+          "C. Menolak politik identitas dan mendukung penilaian kandidat berbasis rekam jejak sistem merit",
           "D. Mengusulkan pembatalan seluruh proses seleksi jabatan hingga isu kelompok mereda sendiri",
-          "E. Memilih kandidat berdasarkan kedekatan asal daerah tanpa melihat hasil uji kompetensinya"
+          "E. Membiarkan pesan kampanye identitas tersebut beredar selama tidak mengganggu pekerjaan harian"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "**UU No. 20 Tahun 2023** menegakkan **Sistem Merit, profesionalitas, dan netralitas ASN** dari segala bentuk diskriminasi maupun politik identitas (**A**, **skor 5**)."
       },
       {
         "pattern": "Core Values ASN **BerAKHLAK**",
         "question": "Anda ditugaskan menjadi fasilitator forum musyawarah warga lintas agama dan suku untuk menyepakati lokasi pembangunan taman bacaan masyarakat di kelurahan. Sikap Anda adalah ....",
         "options": [
-          "A. Mendengarkan aspirasi semua kelompok secara adil dan memandu kesepakatan yang bermanfaat",
-          "B. Menentukan lokasi taman bacaan secara sepihak berdasarkan usulan kelompok mayoritas saja",
-          "C. Menyerahkan perdebatan antarwarga tanpa arah hingga mereka menemukan kesepakatan sendiri",
-          "D. Memilih lokasi yang paling menguntungkan pengurus kelurahan tanpa mempertimbangkan warga",
+          "A. Memilih lokasi yang paling menguntungkan pengurus kelurahan tanpa mempertimbangkan warga",
+          "B. Mendengarkan aspirasi semua kelompok secara adil dan memandu kesepakatan yang bermanfaat",
+          "C. Menentukan lokasi taman bacaan secara sepihak berdasarkan usulan kelompok mayoritas saja",
+          "D. Menyerahkan perdebatan antarwarga tanpa arah hingga mereka menemukan kesepakatan sendiri",
           "E. Membatalkan pembangunan taman bacaan karena warga memiliki perbedaan pendapat di awal"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Nilai **Harmonis, Kolaboratif, dan Loyal** dalam **BerAKHLAK** diwujudkan dengan **menghargai perbedaan dan menyatukan masyarakat secara adil** (**A**, **skor 5**)."
       },
       {
@@ -9943,10 +9943,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Saat bertugas di loket pendaftaran layanan kependudukan, Anda melihat seorang pemohon mengenakan atribut keagamaan minoritas tampak ragu mendekati loket karena khawatir dipersulit. Sikap Anda adalah ....",
         "options": [
           "A. Menyambutnya dengan ramah, melayani secara setara sesuai SOP, dan menuntaskan berkasnya",
-          "B. Memintanya menunggu hingga seluruh pemohon lain selesai dilayani agar tidak menarik perhatian",
+          "B. Mengarahkannya ke loket lain yang petugasnya memiliki kesamaan latar belakang dengannya",
           "C. Melayaninya dengan sikap kaku tanpa senyum untuk menunjukkan netralitas petugas loket",
-          "D. Menyarankannya mengurus dokumen melalui pendaftaran daring saja agar tidak perlu ke kantor",
-          "E. Mengarahkannya ke loket lain yang petugasnya memiliki kesamaan latar belakang dengannya"
+          "D. Memintanya menunggu hingga seluruh pemohon lain selesai dilayani agar tidak menarik perhatian",
+          "E. Menyarankannya mengurus dokumen melalui pendaftaran daring saja agar tidak perlu ke kantor"
         ],
         "answer": "A",
         "explanation": "Asas **kesamaan hak dan persamaan perlakuan tanpa diskriminasi** dalam **UU No. 25 Tahun 2009** menuntut ASN menyambut dan melayani setiap warga secara ramah dan setara (**A**, **skor 5**)."
@@ -9955,39 +9955,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "UU No. 27 Tahun 2022 (Pelindungan Data Pribadi / PDP)",
         "question": "Seorang pengurus kelompok masyarakat meminta daftar nama, alamat, dan agama seluruh penerima bantuan sosial di kelurahan Anda untuk dijadikan sasaran dakwah khusus kelompoknya. Sikap Anda adalah ....",
         "options": [
-          "A. Menolak permintaan tersebut secara santun karena data pribadi warga wajib dijaga kerahasiaannya",
-          "B. Memberikan daftar nama dan alamat warga saja tanpa mencantumkan kolom agama masing-masing",
-          "C. Menyerahkan salinan data warga setelah pengurus kelompok berjanji menjaga ketertiban umum",
-          "D. Meminta pengurus kelompok mencatat sendiri data warga dari papan pengumuman sementara",
+          "A. Menyerahkan salinan data warga setelah pengurus kelompok berjanji menjaga ketertiban umum",
+          "B. Menolak permintaan tersebut secara santun karena data pribadi warga wajib dijaga kerahasiaannya",
+          "C. Meminta pengurus kelompok mencatat sendiri data warga dari papan pengumuman sementara",
+          "D. Memberikan daftar nama dan alamat warga saja tanpa mencantumkan kolom agama masing-masing",
           "E. Mengarahkan pengurus kelompok meminta data tersebut langsung kepada petugas pendata lapangan"
         ],
-        "answer": "A",
+        "answer": "B",
         "explanation": "Berdasarkan **UU No. 27 Tahun 2022 (UU PDP)**, data pribadi warga termasuk agama dan alamat dilindungi hukum sehingga tidak boleh diserahkan kepada pihak lain tanpa dasar sah (**A**, **skor 5**)."
       },
       {
         "pattern": "PP No. 94 Tahun 2021 (Disiplin PNS)",
         "question": "Seorang rekan kerja meminta izin meninggalkan kantor setiap hari Jumat selama tiga jam dengan alasan mengikuti kegiatan kelompoknya di luar tanpa mengajukan izin resmi. Sikap Anda adalah ....",
         "options": [
-          "A. Mengingatkan secara sopan aturan disiplin jam kerja dan menyarankan pengajuan izin resmi",
-          "B. Menutupi ketidakhadirannya selama jam kerja sebagai bentuk penghormatan atas kegiatannya",
+          "A. Menutupi ketidakhadirannya selama jam kerja sebagai bentuk penghormatan atas kegiatannya",
+          "B. Memarahi rekan tersebut di depan tamu pelayanan karena dianggap melanggar disiplin kerja",
           "C. Membiarkan kebiasaan rekan tersebut selama tugas-tugas pokoknya tetap dikumpulkan tepat waktu",
-          "D. Ikut meninggalkan kantor pada jam kerja karena pimpinan unit jarang memeriksa ruangan siang hari",
-          "E. Memarahi rekan tersebut di depan tamu pelayanan karena dianggap melanggar disiplin kerja"
+          "D. Mengingatkan secara sopan aturan disiplin jam kerja dan menyarankan pengajuan izin resmi",
+          "E. Ikut meninggalkan kantor pada jam kerja karena pimpinan unit jarang memeriksa ruangan siang hari"
         ],
-        "answer": "A",
-        "explanation": "Sesuai **PP No. 94 Tahun 2021**, setiap PNS wajib menaati ketentuan jam kerja dan prosedur perizinan resmi. Opsi **A** meraih **skor 5** karena mengingatkan secara santun sesuai ketentuan disiplin."
+        "answer": "D",
+        "explanation": "Sesuai **PP No. 94 Tahun 2021**, setiap PNS wajib menaati ketentuan jam kerja dan prosedur perizinan resmi. Opsi **D** meraih **skor 5** karena mengingatkan secara santun sesuai ketentuan disiplin."
       },
       {
         "pattern": "SKB 11 Kementerian/Lembaga (Penanganan Radikalisme ASN)",
         "question": "Anda mengetahui seorang rekan pegawai aktif menjadi pengurus organisasi yang telah resmi dilarang pemerintah karena terbukti menyebarkan paham radikalisme anti-Pancasila. Tindakan Anda adalah ....",
         "options": [
-          "A. Mengumpulkan informasi awal secara objektif dan melaporkannya melalui portal aduanasn.id",
-          "B. Membiarkan keterlibatannya selama ia tidak pernah membicarakan hal tersebut di ruang kantor",
-          "C. Mengonfrontasi rekan tersebut secara terbuka di halaman kantor saat apel pagi berlangsung",
+          "A. Membiarkan keterlibatannya selama ia tidak pernah membicarakan hal tersebut di ruang kantor",
+          "B. Mengonfrontasi rekan tersebut secara terbuka di halaman kantor saat apel pagi berlangsung",
+          "C. Mengumpulkan informasi awal secara objektif dan melaporkannya melalui portal aduanasn.id",
           "D. Menyebarkan identitas dan foto rekan tersebut ke media sosial agar masyarakat mewaspadainya",
           "E. Meminta rekan lain menjauhinya secara diam-diam tanpa melaporkannya kepada pimpinan instansi"
         ],
-        "answer": "A",
+        "answer": "C",
         "explanation": "Sesuai **SKB 11 Kementerian/Lembaga**, ASN dilarang bergabung dengan organisasi terlarang dan pelaporan indikasi radikalisme dilakukan melalui atasan berwenang atau portal resmi **aduanasn.id** (**A**, **skor 5**)."
       }
     ],
@@ -9996,13 +9996,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "1. Pelayanan Publik (`TKP-01`)",
         "question": "Seorang warga difabel netra datang mengurus surat keterangan domisili usaha di loket pelayanan yang sedang padat pengunjung. Sikap Anda adalah ....",
         "options": [
-          "A. Meminta maaf atas ramainya antrean dan menyarankannya menunggu hingga ruang tunggu lengang",
-          "B. Segera mendampinginya ke jalur prioritas, membacakan formulir, dan memprosesnya tuntas",
-          "C. Mengarahkannya mengambil nomor antrean reguler seperti warga lainnya agar tidak memicu protes",
-          "D. Menyarankannya pulang terlebih dahulu untuk mengajak pendamping keluarga yang bisa melihat",
+          "A. Mengarahkannya mengambil nomor antrean reguler seperti warga lainnya agar tidak memicu protes",
+          "B. Meminta maaf atas ramainya antrean dan menyarankannya menunggu hingga ruang tunggu lengang",
+          "C. Menyarankannya pulang terlebih dahulu untuk mengajak pendamping keluarga yang bisa melihat",
+          "D. Segera mendampinginya ke jalur prioritas, membacakan formulir, dan memprosesnya tuntas",
           "E. Meminta pemohon lain di antrean sebelah untuk membantu mengisikan formulir warga tersebut"
         ],
-        "answer": "B",
+        "answer": "D",
         "explanation": "Pola **skor 5** pada Pelayanan Publik adalah **memberikan fasilitas dan pendampingan prioritas bagi kelompok rentan secara tertib hingga tuntas** (**B**)."
       },
       {
@@ -10010,10 +10010,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Dua unit kerja yang berkolaborasi menyelenggarakan seminar wawasan kebangsaan berbeda pendapat mengenai pembagian anggaran narasumber dan publikasi acara. Tindakan Anda adalah ....",
         "options": [
           "A. Mengajak perwakilan kedua unit berdiskusi bersama menyusun ulang rincian anggaran secara adil",
-          "B. Mengalah pasif dengan menyerahkan seluruh anggaran unit Anda agar perdebatan cepat selesai",
-          "C. Menjalankan publikasi seminar secara terpisah tanpa berkoordinasi dengan unit kerja mitra",
-          "D. Melaporkan ketidaksepakatan anggaran kedua unit kepada pimpinan sebelum mencari titik temu",
-          "E. Menunda persiapan seminar hingga salah satu unit bersedia menurunkan usulan anggarannya"
+          "B. Menjalankan publikasi seminar secara terpisah tanpa berkoordinasi dengan unit kerja mitra",
+          "C. Menunda persiapan seminar hingga salah satu unit bersedia menurunkan usulan anggarannya",
+          "D. Mengalah pasif dengan menyerahkan seluruh anggaran unit Anda agar perdebatan cepat selesai",
+          "E. Melaporkan ketidaksepakatan anggaran kedua unit kepada pimpinan sebelum mencari titik temu"
         ],
         "answer": "A",
         "explanation": "Pola **skor 5** pada Jejaring Kerja mengutamakan **komunikasi konstruktif lintas unit untuk menyelaraskan peran dan target bersama** (**A**)."
@@ -10022,39 +10022,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "pattern": "3. Sosial Budaya (`TKP-03`)",
         "question": "Saat bertugas di wilayah yang warganya memiliki kebiasaan gotong royong membersihkan lingkungan setiap Minggu pagi, Anda diajak pengurus warga ikut berpartisipasi. Sikap Anda adalah ....",
         "options": [
-          "A. Menghormati kegiatan warga dari rumah saja tanpa ikut turun membersihkan lingkungan sekitar",
-          "B. Ikut berpartisipasi aktif bergotong royong bersama warga untuk membangun kedekatan sosial",
-          "C. Menolak ajakan tersebut karena hari Minggu merupakan waktu istirahat pribadi pegawai negeri",
-          "D. Mengirimkan bantuan makanan ringan saja tanpa perlu hadir berbaur dengan warga setempat",
+          "A. Mengirimkan bantuan makanan ringan saja tanpa perlu hadir berbaur dengan warga setempat",
+          "B. Menolak ajakan tersebut karena hari Minggu merupakan waktu istirahat pribadi pegawai negeri",
+          "C. Menghormati kegiatan warga dari rumah saja tanpa ikut turun membersihkan lingkungan sekitar",
+          "D. Ikut berpartisipasi aktif bergotong royong bersama warga untuk membangun kedekatan sosial",
           "E. Mengusulkan pengubahan jadwal gotong royong warga menjadi hari Jumat agar sesuai jam kantor"
         ],
-        "answer": "B",
-        "explanation": "Pola **skor 5** pada Sosial Budaya adalah **berpartisipasi aktif secara proporsional dalam kegiatan sosial lokal** untuk memperkuat kebersamaan (**B**), bukan sekadar menghormati secara pasif (jebakan **skor 4** pada opsi **A**)."
+        "answer": "D",
+        "explanation": "Pola **skor 5** pada Sosial Budaya adalah **berpartisipasi aktif secara proporsional dalam kegiatan sosial lokal** untuk memperkuat kebersamaan (**B**), bukan sekadar menghormati secara pasif (jebakan **skor 4** pada opsi **C**)."
       },
       {
         "pattern": "4. TIK & Digitalisasi (`TKP-04`)",
         "question": "Kantor Anda memperbarui sistem keamanan akun surel dinas menggunakan autentikasi dua faktor, namun beberapa rekan kesulitan memasang aplikasi autentikatornya. Sikap Anda adalah ....",
         "options": [
-          "A. Memasang autentikasi untuk akun sendiri dan menyuruh rekan membaca panduan dari tim TI",
-          "B. Membantu memandu rekan memasang aplikasi autentikator dan menguji masuk surel bersama",
-          "C. Meminta tim TI mematikan fitur autentikasi dua faktor karena dianggap merepotkan pegawai",
+          "A. Membantu memandu rekan memasang aplikasi autentikator dan menguji masuk surel bersama",
+          "B. Memasang autentikasi untuk akun sendiri dan menyuruh rekan membaca panduan dari tim TI",
+          "C. Menyarankan rekan tetap memakai surel pribadi untuk mengirim dokumen resmi kantor",
           "D. Mengumpulkan ponsel seluruh rekan kerja untuk Anda aturkan sendiri tanpa memberi penjelasan",
-          "E. Menyarankan rekan tetap memakai surel pribadi untuk mengirim dokumen resmi kantor"
+          "E. Meminta tim TI mematikan fitur autentikasi dua faktor karena dianggap merepotkan pegawai"
         ],
-        "answer": "B",
+        "answer": "A",
         "explanation": "Pola **skor 5** pada TIK & Digitalisasi adalah **menerapkan keamanan digital sekaligus membimbing rekan hingga mahir mandiri** (**B**)."
       },
       {
         "pattern": "5. Profesionalisme (`TKP-05`)",
         "question": "Menjelang batas waktu penyerahan laporan pertanggungjawaban keuangan kegiatan, seorang rekan meminta Anda membantu menyusun konsep dekorasi ruangan acara bulan depan. Sikap Anda adalah ....",
         "options": [
-          "A. Menuntaskan laporan pertanggungjawaban keuangan tepat waktu dulu baru membantu konsep dekorasi",
+          "A. Menolak membantu konsep dekorasi meskipun laporan keuangan sudah selesai diperiksa lebih awal",
           "B. Menghentikan sementara penyusunan laporan keuangan untuk membantu merancang konsep dekorasi",
-          "C. Mengeluhkan padatnya jadwal pemeriksaan bukti keuangan sebelum menolak permintaan rekan",
-          "D. Menolak membantu konsep dekorasi meskipun laporan keuangan sudah selesai diperiksa lebih awal",
-          "E. Mengerjakan konsep dekorasi bersamaan dengan penghitungan laporan agar keduanya cepat selesai"
+          "C. Mengerjakan konsep dekorasi bersamaan dengan penghitungan laporan agar keduanya cepat selesai",
+          "D. Menuntaskan laporan pertanggungjawaban keuangan tepat waktu dulu baru membantu konsep dekorasi",
+          "E. Mengeluhkan padatnya jadwal pemeriksaan bukti keuangan sebelum menolak permintaan rekan"
         ],
-        "answer": "A",
+        "answer": "D",
         "explanation": "Pola **skor 5** pada Profesionalisme adalah **menjaga tanggung jawab utama melalui skala prioritas yang jelas** (**A**)."
       },
       {
@@ -10062,12 +10062,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "question": "Dalam grup diskusi daring komunitas pemuda binaan instansi, seorang anggota membagikan narasi bahwa kekerasan dibenarkan untuk memaksakan pandangan kelompok. Sikap Anda adalah ....",
         "options": [
           "A. Langsung keluar dari grup komunitas pemuda tersebut agar tidak terlibat perdebatan ideologi",
-          "B. Meluruskan narasi secara dialogis berbasis nilai Pancasila dan melapor ke pimpinan pembina",
+          "B. Membiarkan pesan tersebut berlalu dengan harapan anggota pemuda lain tidak terpengaruh",
           "C. Menghapus pesan tersebut dari riwayat obrolan pribadi tanpa memberikan edukasi di forum",
           "D. Membalas pesan tersebut dengan nada marah agar pengirimnya merasa takut di hadapan anggota",
-          "E. Membiarkan pesan tersebut berlalu dengan harapan anggota pemuda lain tidak terpengaruh"
+          "E. Meluruskan narasi secara dialogis berbasis nilai Pancasila dan melapor ke pimpinan pembina"
         ],
-        "answer": "B",
+        "answer": "E",
         "explanation": "Pola **skor 5** pada Anti Radikalisme adalah **memberi pemahaman moderat berbasis Pancasila secara dialogis sekaligus melapor ke jalur resmi** (**B**), bukan sekadar keluar grup (jebakan **skor 4** pada opsi **A**)."
       }
     ]
