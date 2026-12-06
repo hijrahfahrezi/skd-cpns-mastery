@@ -9,120 +9,177 @@ export const tiuF02Ketidaksamaan: StudyModule = {
     'Membedah anomali rotasi murni terhadap refleksi (pencerminan), paritas jumlah sisi, konsistensi arsiran, momen kopel, dan relasi posisi elemen via SVG parametrik.',
   estimatedMinutes: 45,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Konsep Dasar: Rotasi (Putaran) vs Refleksi (Pencerminan)',
-      fundamentalConcept:
-        'Soal Ketidaksamaan Gambar menampilkan lima pilihan $A, B, C, D, E$. **Empat gambar memiliki sifat tetap yang sama** ($I(G) = k$), sedangkan **satu gambar menyalahi sifat tersebut**. Kasus yang paling sering keluar di SKD CPNS adalah membedakan **rotasi 2D (putaran datar)** dengan **refleksi (pencerminan)**. Pada rotasi ($\\det(R) = +1$), susunan kiri dan kanan tetap sama sehingga keempat gambar bisa disamakan posisinya hanya dengan diputar. Sebaliknya, pada pencerminan ($\\det(M) = -1$), posisi kiri dan kanan saling tertukar sehingga gambar **tidak bisa disamakan tanpa dibalik**.',
-      fastTrick:
-        'Gunakan **Cara Cek Arah Hadap (Kiri-Kanan)**: tentukan arah dari pangkal ke ujung kepala bangun utama (misalnya ujung panah atau puncak segitiga). Setelah itu, cek apakah tanda kecil berada di sebelah **kanan** atau **kiri** arah hadap tersebut. Semua gambar hasil putaran memiliki letak tanda di sisi yang sama, sedangkan gambar hasil pencerminan pasti berpindah ke sisi lawannya.',
-      commonTrap:
-        'Peserta sering langsung memilih **gambar yang posisinya miring ($45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ$)** sebagai jawaban berbeda. Padahal, keempat gambar yang sama justru diputar ke sudut miring, sedangkan gambar hasil pencerminan sering ditampilkan dalam posisi tegak ($0^\\circ$ atau $180^\\circ$).',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Enam Penyebab Gambar Berbeda di Soal SKD',
-      headers: ['Arketipe Anomali', 'Invarian pada 4 Gambar Benar', 'Ciri Pelanggaran pada 1 Gambar Anomali'],
-      rows: [
-        [
-          '1. Rotasi vs Refleksi (Kiralitas)',
-          'Penanda selalu di sisi kanan (atau kiri) sumbu utama saat diputar di bidang 2D.',
-          'Penanda berpindah ke sisi berlawanan akibat pencerminan sumbu (`flipX`/`flipY`).',
-        ],
-        [
-          '2. Jumlah Sisi & Paritas Poligon',
-          'Semua memiliki jumlah sisi ganjil (3, 5) atau genap (4, 6), atau $n_{\\text{sisi}} = n_{\\text{titik}}$.',
-          'Satu bangun berparitas beda atau jumlah titik tidak sama dengan jumlah sisi.',
-        ],
-        [
-          '3. Urutan Siklis & Momen Kopel',
-          'Urutan 3 elemen selalu searah jarum jam (CW) atau panah berpasangan memutar CW.',
-          'Urutan berbalik berlawanan jarum jam (CCW) meskipun bentuknya tampak mirip.',
-        ],
-        [
-          '4. Relasi Sudut & Topologi Irisan',
-          'Dua panah selalu tegak lurus ($90^\\circ$) atau titik berada di dalam irisan dua bangun.',
-          'Sudut berubah ($180^\\circ$) atau titik keluar dari daerah irisan.',
-        ],
-        [
-          '5. Korelasi Atribut Ganda',
-          'Sisi ganjil selalu hitam & genap putih, atau warna luar-dalam selalu kontras.',
-          'Satu panel melanggar aturan bersyarat (misal sisi genap tetapi berwarna hitam).',
-        ],
-        [
-          '6. Posisi Relatif terhadap Sudut/Sisi',
-          'Penanda selalu menempel pada titik sudut poligon atau dua titik selalu berseberangan diagonal.',
-          'Penanda bergeser ke tengah sisi datar atau dua titik berada pada sisi bersebelahan.',
-        ],
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Soal Ketidaksamaan Gambar dan Komponen Dasarnya",
+    "content": "Bayangkan Anda memiliki lima buah gantungan kunci berbentuk sama yang diletakkan acak di atas meja. Empat gantungan kunci berasal dari cetakan yang sama sehingga hanya berbeda posisi putarannya, sedangkan satu gantungan kunci memiliki cacat cetak seperti jumlah titik yang kurang atau warna yang berbeda. Tugas Anda pada soal **Figural: Ketidaksamaan Gambar** di Tes Intelegensi Umum (TIU) SKD CPNS adalah menemukan tepat **satu gambar yang berbeda aturan** dari empat gambar lainnya.\n\nAturan utama pada soal ketidaksamaan gambar sangat sederhana: empat pilihan jawaban mengikuti satu pola yang seragam, sedangkan satu pilihan jawaban melanggar pola tersebut. Untuk menemukan pelanggarnya, kita tidak boleh menebak hanya dari kesan sekilas karena gambar sering diputar agar terlihat berbeda. Kita harus memeriksa bagian penyusun gambar satu per satu secara teratur.\n\nSetiap gambar pada soal TIU-F02 dibangun dari empat komponen dasar, yaitu: (1) **garis atau sisi bangun** (lurus, melengkung, atau membentuk segi banyak), (2) **elemen kecil** (titik hitam, titik putih, kotak kecil, atau segitiga kecil), (3) **corak isian** (putih polos, hitam penuh, abu-abu, atau arsiran garis miring), dan (4) **arah serta posisi** (menghadap ke mana dan menempel di mana). Pada tahap awal, kita mengenal dua simbol perbandingan dasar: simbol **$=$** (dibaca **\"sama dengan\"**, artinya jumlah atau nilainya tepat sama, contoh kalimat: *\"Jumlah titik di kotak A $=$ jumlah titik di kotak B, yaitu $4$ buah\"*) dan simbol **$\\neq$** (dibaca **\"tidak sama dengan\"**, artinya jumlah atau nilainya berbeda, contoh kalimat: *\"Jumlah titik hitam di opsi C $\\neq$ jumlah titik hitam di empat opsi lainnya\"*).",
+    "keyPoints": [
+      "Tujuan soal: mencari satu gambar dari lima pilihan (A sampai E) yang aturannya tidak sama dengan empat gambar lainnya.",
+      "Empat komponen dasar gambar: garis atau sisi bangun, elemen kecil (titik atau bangun mini), corak isian (warna atau arsiran), serta arah atau posisi.",
+      "Kamus simbol dasar: $=$ dibaca \"sama dengan\" untuk menyatakan kesamaan jumlah atau ukuran; $\\neq$ dibaca \"tidak sama dengan\" untuk menyatakan perbedaan.",
+      "Langkah paling awal sebelum memutar gambar di kepala adalah menghitung jumlah elemen kecil dan memeriksa corak warnanya terlebih dahulu."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Aturan Jumlah Sisi dan Sifat Ganjil-Genap (Paritas)",
+    "content": "Bayangkan Anda diminta mengelompokkan lima potong kue berdasarkan jumlah sisinya: potongan segitiga ($3$ sisi), segilima ($5$ sisi), dan segitujuh ($7$ sisi) semuanya memiliki jumlah sisi **ganjil**, sedangkan satu potongan segienam ($6$ sisi) memiliki jumlah sisi **genap**. Dalam soal figural SKD CPNS, pembuat soal sering menyembunyikan perbedaan kelompok melalui jumlah sisi bangun datar atau jumlah titik di dalamnya.\n\nKonsep **paritas** (artinya **sifat ganjil atau genap suatu bilangan**) berlaku karena bilangan bulat hanya terbagi menjadi dua kelompok tersebut. Bilangan **ganjil** ($1, 3, 5, 7, 9, \\dots$) tidak habis dibagi $2$, sedangkan bilangan **genap** ($2, 4, 6, 8, 10, \\dots$) selalu habis dibagi $2$. Jika empat bangun memiliki jumlah sisi ganjil, maka satu bangun yang bersisi genap pasti menjadi jawaban yang berbeda meskipun ukurannya tampak mirip.\n\nUntuk mengecek aturan ini dengan cepat, hitung jumlah sudut atau garis tepi bangun luar terlebih dahulu, lalu hitung jumlah titik atau elemen di dalamnya. Perhatikan apakah jumlah sisi bangun luar sama dengan jumlah titik di dalam, atau apakah keduanya sama-sama ganjil maupun sama-sama genap.",
+    "keyPoints": [
+      "Paritas adalah pengelompokan bilangan menjadi ganjil (1, 3, 5, 7, ...) dan genap (2, 4, 6, 8, ...).",
+      "Hitung jumlah sisi segi banyak (poligon) secara berurutan agar tidak terlewat, terutama pada segilima, segienam, dan segitujuh yang tampak mirip sekilas.",
+      "Periksa kecocokan antara jumlah sisi bangun luar dan jumlah titik di dalamnya (misalnya bangun bersisi $5$ berisi $5$ titik)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Kamus Sudut Putar dan Hubungan Sudut Antar-Elemen",
+    "content": "Perhatikan jarum panjang jam dinding saat bergerak dari angka $12$ ke angka $3$, lalu ke angka $6$, lalu ke angka $9$, dan kembali ke angka $12$. Gerakan berputar tersebut diukur menggunakan satuan sudut dengan simbol **$^\\circ$** (dibaca **\"derajat\"**). Contoh penggunaannya dalam kalimat sehari-hari: *\"Jarum jam berputar sejauh $90^\\circ$ dari angka 12 ke angka 3\"*. Satu putaran penuh kembali ke posisi semula bernilai **$360^\\circ$**, setengah putaran bernilai **$180^\\circ$**, seperempat putaran bernilai **$90^\\circ$**, dan seperdelapan putaran (arah miring diagonal) bernilai **$45^\\circ$**.\n\nMengapa aturan sudut penting pada soal ketidaksamaan gambar? Karena dua garis atau dua panah di dalam sebuah kotak memiliki sudut bukaan yang tetap saat seluruh gambar diputar bersama-sama. Jika dua panah awalnya membentuk sudut siku-siku (**$90^\\circ$**, saling tegak lurus seperti huruf L), maka setelah kotak diputar ke arah mana pun, sudut di antara kedua panah tersebut harus tetap **$90^\\circ$**.\n\nSebaliknya, jika pada salah satu opsi kedua panah justru berhadapan atau bertolak belakang lurus (**$180^\\circ$**, membentuk satu garis lurus), atau menyempit menjadi sudut lancip (**$45^\\circ$**), maka gambar tersebut dipastikan melanggar hubungan sudut dan merupakan gambar yang berbeda.",
+    "keyPoints": [
+      "Kamus simbol: $^\\circ$ dibaca \"derajat\" untuk menyatakan besar sudut atau jauhnya putaran (contoh: $90^\\circ$ dibaca \"sembilan puluh derajat\").",
+      "Patokan sudut utama: $45^\\circ$ (miring setengah siku), $90^\\circ$ (tegak lurus atau siku-siku), $180^\\circ$ (garis lurus atau berlawanan arah), $270^\\circ$ (tiga perempat putaran), dan $360^\\circ$ (kembali ke posisi awal).",
+      "Jika seluruh gambar diputar secara utuh, besar sudut di antara dua garis atau dua panah di dalamnya tidak pernah berubah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Posisi Relatif Elemen terhadap Sudut, Sisi, dan Irisan",
+    "content": "Bayangkan Anda meletakkan sebuah koin kecil di atas meja berbentuk persegi, lalu meletakkan koin di tepat di ujung pojok meja pada empat foto, tetapi di tengah pinggiran meja pada satu foto. Meskipun meja tersebut dipotret dari arah yang berbeda-beda, posisi koin pada **titik sudut** (pertemuan dua sisi) tetap berbeda secara aturan dari posisi koin pada **sisi datar** (bagian tengah garis tepi).\n\nSelain menempel pada sudut atau sisi, soal SKD juga sering menumpuk dua bangun datar sehingga terbentuk daerah tumpang tindih di tengahnya yang disebut **daerah irisan** (wilayah yang masuk ke dalam kedua bangun sekaligus). Bayangkan dua piring transparan yang diletakkan saling menimpa sebagian; area di tengah yang tertutup oleh kedua piring sekaligus adalah daerah irisannya.\n\nAturan ini tetap bertahan walaupun gambar diputar ke segala arah. Jika pada empat pilihan jawaban sebuah titik hitam selalu berada tepat di dalam daerah irisan kedua bangun, maka satu pilihan di mana titik hitam keluar dari daerah irisan (hanya berada di dalam satu bangun saja) adalah jawaban yang berbeda.",
+    "keyPoints": [
+      "Periksa tempat menempelnya elemen kecil: apakah tepat di titik sudut (ujung lancip/pojok) atau di bagian tengah sisi datar.",
+      "Daerah irisan adalah wilayah tumpang tindih yang dimiliki oleh dua bangun sekaligus.",
+      "Putaran gambar tidak akan mengeluarkan sebuah titik dari dalam daerah irisan, sehingga titik yang keluar dari irisan pasti merupakan gambar yang berbeda."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Aturan Korelasi Bersyarat antara Dua Ciri Gambar",
+    "content": "Di kehidupan sehari-hari, kita sering menjumpai aturan berpasangan seperti: *\"Jika lampu lalu lintas berwarna merah, maka kendaraan harus berhenti; jika berwarna hijau, maka kendaraan berjalan\"*. Pada soal TIU figural, aturan berpasangan semacam ini disebut **korelasi atribut ganda** (hubungan bersyarat antara dua ciri gambar sekaligus, biasanya antara bentuk bangun luar dan warna atau bentuk isi di dalamnya).\n\nMengapa soal seperti ini sering mengecoh peserta? Karena bangun luarnya sengaja dibuat berbeda-beda di kelima pilihan jawaban—ada segitiga, segiempat, segilima, segienam, hingga belah ketupat—sehingga peserta mengira semuanya berbeda. Padahal, keempat gambar yang benar sedang mematuhi satu **aturan bersyarat jika-maka** yang sama.\n\nCara memeriksanya sangat mudah: catat pasangan ciri dari tiap pilihan satu per satu. Misalnya, periksa jumlah sisi bangun luar (ganjil atau genap) lalu pasangkan dengan warna bangun kecil di dalamnya (hitam atau putih). Jika empat opsi konsisten mengikuti pola misalnya *ganjil berpasangan dengan hitam* dan *genap berpasangan dengan putih*, maka satu opsi yang melanggar pasangan tersebut adalah jawabannya.",
+    "keyPoints": [
+      "Jangan bingung jika bentuk bangun luar di semua opsi berbeda; carilah hubungan antara ciri bangun luar dan ciri bangun di dalamnya.",
+      "Pasangan yang paling sering diuji adalah paritas jumlah sisi bangun luar (ganjil atau genap) dengan warna bangun dalam (hitam atau putih).",
+      "Tuliskan temuan secara singkat di kertas coretan, misalnya: \"A: 3-Hitam, B: 4-Putih, C: 5-Hitam, D: 6-Hitam (melanggar), E: 4-Putih\"."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Konsep Inti Rotasi (Putaran) vs Refleksi (Pencerminan)",
+    "content": "Ambil selembar kartu bergambar huruf **L** lalu letakkan mendatar di atas meja. Anda boleh memutar kartu tersebut ke kanan, ke bawah, atau ke kiri selama kartu tetap menempel di permukaan meja; gerakan memutar di atas bidang datar inilah yang disebut **rotasi** (putaran). Sebaliknya, jika Anda mengangkat kartu itu lalu membalik bagian belakangnya ke atas, atau melihat bayangannya di cermin, sisi kiri dan kanannya akan tertukar; gerakan membalik inilah yang disebut **refleksi** (pencerminan).\n\nPada soal SKD CPNS, empat gambar dibuat dari satu pola asli yang hanya mengalami **rotasi**, sedangkan satu gambar dibuat dengan **refleksi**. Inilah konsep terpenting dalam modul TIU-F02. Mengapa? Karena bangun yang sudah dicerminkan tidak akan pernah bisa kembali sama persis hanya dengan diputar di atas kertas, bagaimanapun sudut putarnya.\n\nUntuk menyatakan arah putaran secara tepat, kita memakai dua singkatan baku: **CW** (singkatan dari *clockwise*, dibaca **\"searah jarum jam\"**, yaitu berputar ke kanan seperti jarum jam dari angka 12 ke 3, contoh: *\"Gambar B merupakan hasil putaran $90^\\circ$ CW dari gambar acuan\"*) dan **CCW** (singkatan dari *counter-clockwise*, dibaca **\"berlawanan arah jarum jam\"**, yaitu berputar ke kiri dari angka 12 ke 9, contoh: *\"Putaran $90^\\circ$ CCW sama posisinya dengan putaran $270^\\circ$ CW\"*).",
+    "keyPoints": [
+      "Rotasi adalah putaran di atas bidang datar (tanpa dibalik); sifat sisi kiri dan kanan gambar selalu tetap.",
+      "Refleksi adalah pencerminan atau pembalikan kartu; posisi sisi kiri dan sisi kanan gambar saling tertukar.",
+      "Kamus singkatan arah: CW dibaca \"searah jarum jam\" (memutar ke kanan); CCW dibaca \"berlawanan arah jarum jam\" (memutar ke kiri).",
+      "Kesamaan sudut putar: putaran $90^\\circ$ CCW sama dengan $270^\\circ$ CW, dan putaran $180^\\circ$ CW sama dengan $180^\\circ$ CCW."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Teknik Sumbu Utama untuk Menguji Kiri-Kanan Tanpa Gambar Acuan",
+    "content": "Pada sebagian soal, tidak ada gambar acuan di bagian atas soal; Anda langsung diberi lima gambar pilihan A sampai E dan diminta mencari satu gambar yang berbeda. Jika Anda mencoba memutar lima gambar tersebut satu per satu di dalam pikiran, kepala mudah pusing dan waktu ujian cepat habis. Solusinya adalah memakai **teknik sumbu utama**.\n\nCaranya seperti membayangkan Anda berjalan di atas jalan lurus. Pilih satu garis atau panah utama yang jelas pangkal dan ujungnya, lalu gunakan simbol **$\\to$** (dibaca **\"menuju\"** atau **\"mengarah ke\"**, contoh kalimat: *\"Berjalan dari pangkal panah $\\to$ ujung panah\"*). Bayangkan wajah Anda menghadap searah dari titik pangkal menuju titik ujung tersebut.\n\nSetelah menghadap ke arah ujung panah, perhatikan elemen kecil yang menempel di samping garis: elemen mana yang berada di **tangan kiri** Anda dan elemen mana yang berada di **tangan kanan** Anda. Pada empat gambar hasil rotasi, pasangan posisi kiri dan kanan tersebut tidak akan pernah berubah walaupun panahnya mengarah ke atas, ke kanan, ke bawah, atau ke kiri. Satu gambar yang posisi kiri-kanannya tertukar dipastikan merupakan hasil pencerminan.",
+    "keyPoints": [
+      "Kamus simbol: $\\to$ dibaca \"menuju\" atau \"mengarah ke\" untuk menunjukkan arah pandang atau urutan langkah.",
+      "Tentukan dua titik patokan pada sumbu utama (misalnya pangkal panah $\\to$ kepala panah, atau ujung polos $\\to$ sudut siku).",
+      "Bayangkan posisi Anda berdiri menghadap searah sumbu tersebut, lalu catat objek apa yang ada di sebelah kiri dan sebelah kanan Anda.",
+      "Hindari istilah atas-bawah karena akan berubah saat diputar; gunakan patokan kiri-kanan relatif terhadap arah sumbu."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Menelusuri Jalur Belokan dan Urutan Melingkar (Siklis)",
+    "content": "Tidak semua gambar memiliki panah lurus yang bisa dijadikan sumbu. Terkadang soal menampilkan jalur berbelok-belok seperti denah jalan atau tiga bangun kecil yang disusun melingkar. Pada kondisi seperti ini, kita tetap bisa membedakan rotasi dan pencerminan tanpa perlu memutar gambar di kepala.\n\nUntuk gambar berupa **jalur berbelok**, tentukan titik awal dan titik akhir (misalnya dari kotak hitam $\\to$ lingkaran putih). Bayangkan Anda menyetir mobil menyusuri jalur itu dan catat urutan belokannya, misalnya **belok kanan lalu belok kiri**. Gambar hasil rotasi selalu menghasilkan urutan belokan yang persis sama, sedangkan gambar hasil pencerminan membalik belokan menjadi **belok kiri lalu belok kanan**.\n\nUntuk gambar berupa **susunan melingkar (siklis)**, gunakan simbol bentuk seperti **$●$** (lingkaran hitam), **$■$** (persegi hitam atau abu-abu), dan **$△$** (segitiga putih) yang dirangkai dengan tanda panah urutan. Contoh cara membacanya: **`● → ■ → △` secara CW** dibaca **\"Mulai dari lingkaran hitam, bergerak searah jarum jam menuju persegi, lalu menuju segitiga putih\"**. Empat gambar hasil rotasi selalu menjaga urutan melingkar ini, sedangkan pencerminan membalik arah urutannya.",
+    "keyPoints": [
+      "Pada jalur berbelok, berjalanlah dari tanda awal menuju tanda akhir dan catat arah tiap tikungan (belok kanan atau belok kiri).",
+      "Pada susunan melingkar (siklis), baca elemen secara berurutan searah jarum jam (CW) mulai dari salah satu simbol patokan.",
+      "Contoh pembacaan notasi urutan: ● → ■ → △ (CW) dibaca \"dari lingkaran hitam bergerak searah jarum jam menuju persegi lalu menuju segitiga putih\".",
+      "Jika urutan belokan atau urutan melingkarnya terbalik pada satu opsi, opsi itulah hasil pencerminannya."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Arah Aliran Putar Bersama (Momen Kopel)",
+    "content": "Bayangkan sebuah kincir angin mainan yang memiliki tiga atau empat bilah panah di sekeliling titik pusatnya. Jika seluruh bilah mendorong ke arah yang sama mengelilingi pusat, kincir itu akan berputar mulus searah jarum jam (**CW**) atau berlawanan arah jarum jam (**CCW**). Dalam fisika dasar, dorongan memutar bersama mengelilingi titik pusat ini disebut **momen kopel** (artinya **arah aliran putar bersama**).\n\nMengapa konsep ini muncul pada soal ketidaksamaan gambar? Karena bentuk tiga panah di pinggir lingkaran akan tampak identik jika hanya dilihat satu per satu. Namun, ketika Anda menelusuri aliran seluruh kepala panah mengelilingi titik pusat, empat opsi mendorong kincir berputar ke satu arah (misalnya semuanya **CW**), sedangkan satu opsi mendorong ke arah sebaliknya (**CCW**).\n\nCara tercepat mengeceknya adalah memilih satu panah paling atas atau paling kanan, lalu ikuti arah ujung panah tersebut menyusuri keliling lingkaran. Apakah gerakan menyusuri keliling itu berputar ke kanan (**CW**) atau berputar ke kiri (**CCW**)? Cukup cek satu arah aliran putar tersebut pada kelima opsi.",
+    "keyPoints": [
+      "Momen kopel pada soal gambar adalah arah aliran putar bersama dari beberapa panah yang mengelilingi satu titik pusat.",
+      "Pilih panah yang paling mudah dibaca (misalnya di posisi atas) dan lihat ke mana ujungnya mengarah di sepanjang lingkaran.",
+      "Kelompokkan tiap opsi menjadi aliran CW (searah jarum jam) atau CCW (berlawanan arah jarum jam) untuk menemukan satu yang berlawanan arah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Penerapan Arah pada Bagan Garis Lurus dan Meja Bundar",
+    "content": "Pemahaman arah kiri-kanan dan putaran melingkar tidak hanya dipakai pada soal gambar murni, tetapi juga menjadi jembatan penting untuk menyelesaikan soal **penalaran analitis** berbasis bagan posisi. Ada dua jenis bagan posisi yang sering muncul, yaitu **urutan garis lurus (linear)** seperti deretan kursi antrean, dan **meja bundar (siklis)** seperti posisi duduk melingkar.\n\nPada soal urutan garis lurus, syarat posisi sering ditulis menggunakan simbol **$< $** (dibaca **\"berada di sebelah kiri dari\"** atau **\"lebih dulu dari\"**, contoh kalimat: *\"$\\text{Ulfa} < \\text{Sinta} < \\text{Tono}$\"* dibaca **\"Ulfa duduk di sebelah kiri Sinta, dan Sinta duduk di sebelah kiri Tono\"**). Mulailah mengisi bagan dari syarat yang posisinya sudah pasti (misalnya ujung paling kanan atau paling kiri), lalu susun posisi lain secara berurutan.\n\nSementara itu, pada soal meja bundar, kesalahan paling umum adalah menentukan kiri dan kanan berdasarkan tangan pembaca yang melihat layar. Aturan yang benar adalah: **posisi kiri dan kanan selalu dilihat dari sudut pandang orang yang duduk menghadap ke pusat meja**. Jika seseorang duduk di kursi paling atas dan menghadap ke bawah (ke pusat meja), maka tangan kirinya justru mengarah ke sisi kanan layar.",
+    "keyPoints": [
+      "Kamus simbol urutan: $A < B$ dibaca \"A berada di sebelah kiri B\" atau \"A lebih awal daripada B\"; tanda $=$ dibaca \"menempati posisi\" (contoh: Vino $= 5$ berarti Vino di kursi 5).",
+      "Pada bagan garis lurus, kunci terlebih dahulu syarat yang bersifat mutlak (posisi paling ujung atau nomor kursi tertentu).",
+      "Pada bagan meja bundar, bayangkan diri Anda duduk di kursi tersebut dan menghadap ke titik tengah meja sebelum menentukan arah kiri atau kanan."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Matriks Eliminasi Logika untuk Soal Penugasan",
+    "content": "Ketika Anda harus memasangkan tiga atau empat orang dengan tiga atau empat tugas yang berbeda berdasarkan beberapa petunjuk larangan (*\"si A tidak melakukan tugas X\"*), membaca kalimat soal berulang-ulang sering membuat ingatan tercampur. Solusinya adalah menuangkan petunjuk tersebut ke dalam **matriks eliminasi** (tabel kotak-kotak yang barisnya berisi nama orang dan kolomnya berisi pilihan tugas).\n\nDi dalam tabel tersebut, kita menggunakan simbol **$\\times$** (tanda silang, dibaca **\"tidak mungkin\"** atau **\"bukan pasangannya\"**, contoh kalimat: *\"Tanda $\\times$ di baris Gilang kolom Logika dibaca: Gilang tidak mungkin mengajar kelas Logika\"*). Setiap kali suatu syarat menyebut larangan, langsung beri tanda **$\\times$** pada kotak pertemuan yang sesuai.\n\nMengapa cara ini sangat cepat dan akurat? Karena jika satu baris yang berisi tiga pilihan sudah memiliki dua tanda **$\\times$**, maka satu kotak yang tersisa pasti merupakan pasangannya. Setelah pasangan itu dikunci, kolom tugas tersebut otomatis terisi sehingga orang lain tidak boleh mengambil tugas yang sama.",
+    "keyPoints": [
+      "Kamus simbol matriks: tanda $\\times$ (silang) dibaca \"tidak mungkin\" atau \"bukan pasangannya\".",
+      "Buat tabel sederhana dengan baris untuk nama orang dan kolom untuk nama tugas/kelas.",
+      "Jika dalam satu baris atau satu kolom hanya tersisa satu kotak kosong setelah dicoret dengan $\\times$, kotak itulah pasangan pastinya."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Pola Bertingkat pada Soal Serial dan Analogi Gambar",
+    "content": "Setelah menguasai rotasi, sudut, dan perubahan warna satu per satu, sekarang kita menggabungkan beberapa aturan sekaligus untuk menyelesaikan dua jenis soal tingkat lanjut, yaitu **Serial (Lanjutan Gambar)** dan **Analogi Gambar**. Soal **Serial** menuntut Anda melacak perubahan bertahap dari kotak pertama, kedua, ketiga, hingga menebak kotak keempat.\n\nPada soal Serial, perhatikan perubahan setiap komponen secara terpisah. Sudut putar panah bisa bertambah secara bertingkat, misalnya memakai notasi **`$+45^\\circ, +90^\\circ, +135^\\circ$`** (tanda **$+$** dibaca **\"ditambah putaran searah jarum jam sebesar\"**, artinya langkah pertama berputar $45^\\circ$, langkah kedua berputar $90^\\circ$, dan langkah ketiga berputar $135^\\circ$). Pada saat bersamaan, jumlah titik di sudut kotak dapat bertambah satu tiap langkah.\n\nAdapun soal **Analogi** memakai format perbandingan **`$A : B = C : D$`** yang dibaca **\"Gambar A berubah menjadi gambar B dengan aturan yang sama seperti gambar C berubah menjadi gambar D\"** (simbol **`:`** dibaca **\"berubah menjadi\"** dan **`=`** dibaca **\"sama polanya dengan\"**). Amati perubahan dari A ke B—misalnya mengalami **rotasi $180^\\circ$** sekaligus **inversi warna** (pembalikan warna hitam menjadi putih dan putih menjadi hitam)—lalu terapkan tepat kedua aturan tersebut pada gambar C.",
+    "keyPoints": [
+      "Kamus simbol: pada serial, $+45^\\circ$ dibaca \"diputar bertambah 45 derajat\"; pada analogi, $A : B = C : D$ dibaca \"A berubah menjadi B sama polanya dengan C berubah menjadi D\".",
+      "Pada soal Serial, lacak tiap elemen secara terpisah (arah panah dulu, lalu jumlah titik) agar tidak tertukar.",
+      "Pada soal Analogi, bongkar seluruh perubahan dari gambar ke-1 menjadi ke-2 (rotasi + pembalikan warna) sebelum menerapkannya ke gambar ke-3."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Hukum Hapus Garis Kembar (XOR) pada Matriks 3x3 dan Jebakan Sudut Miring",
+    "content": "Pada soal **matriks gambar $3 \\times 3$** (dibaca **\"matriks tiga kali tiga\"**, artinya tabel berisi $3$ baris dan $3$ kolom kotak gambar), aturan yang paling sering muncul adalah **hukum penghapusan garis kembar** atau dalam logika komputer disebut **XOR** (singkatan dari *Exclusive OR*, dibaca **\"aturan garis kembar saling menghapus\"**). Contoh penerapannya: *\"Jika satu ruas garis muncul di kotak kiri dan muncul lagi di kotak tengah pada posisi yang sama, maka garis kembar tersebut hilang di kotak kanan; sebaliknya, garis yang hanya muncul di salah satu kotak tetap bertahan di kotak kanan\"*.\n\nSelain matriks $3 \\times 3$, jebakan tersulit di soal ketidaksamaan gambar adalah **jebakan sudut miring dan bangun bersiku**. Pembuat soal sering memutar empat gambar ke arah miring ($45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ$) dan membiarkan satu gambar tampil dalam posisi tegak atau mendatar. Secara psikologis, mata manusia cenderung menganggap gambar yang berdiri tegak sebagai gambar acuan yang benar, padahal gambar tegak tersebut justru hasil pencerminan!\n\nKarena itu, jangan pernah menilai kesamaan gambar berdasarkan posisi tegak atau miringnya. Terapkan selalu **teknik sumbu utama** atau **patokan sudut siku** yang sudah Anda pelajari di Bagian 7, bahkan ketika garisnya berada pada posisi miring $45^\\circ$.",
+    "keyPoints": [
+      "Kamus istilah & simbol: $3 \\times 3$ dibaca \"tiga kali tiga\" (tabel 3 baris dan 3 kolom); XOR adalah aturan di mana dua garis yang sama persis di kolom 1 dan 2 saling menghapus sehingga tidak muncul di kolom 3.",
+      "Jebakan sudut miring: empat gambar dibuat miring ($45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ$) agar terlihat asing, sementara satu gambar pencerminan sengaja dibuat berdiri tegak agar tampak wajar.",
+      "Cara anti-jebakan: tetap tarik garis pandang dari pangkal menuju ujung bertitik (atau dari ujung batang panjang menuju sudut siku) dan periksa apakah elemen pendamping berada di sisi kiri atau kanan."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Rangkuman Strategi Cek Cepat 15 Detik",
+    "headers": [
+      "Tahap Audit (Waktu)",
+      "Fokus Pemeriksaan",
+      "Cara Kerja Singkat",
+      "Ciri Opsi yang Berbeda (Jawaban)"
+    ],
+    "rows": [
+      [
+        "Fase 1: Audit Kuantitatif (0–3 Detik)",
+        "Jumlah elemen, jumlah sisi (paritas), dan corak isian",
+        "Hitung cepat titik/garis atau lihat corak warna tanpa memutar gambar di pikiran",
+        "Jumlah titik berbeda, paritas sisi ganjil vs genap berbeda, atau corak isian (polos/arsiran/abu-abu) menyimpang"
       ],
-    },
-    {
-      type: 'summary',
-      title: '3. Langkah Cek Cepat 15 Detik (Dari yang Paling Mudah)',
-      content:
-        'Jangan langsung membayangkan putaran gambar di awal karena cara itu memakan waktu. Periksa gambar secara berurutan mulai dari ciri jumlah yang paling cepat dilihat hingga pengecekan arah hadap.',
-      keyPoints: [
-        '**Langkah 1 — Hitung Jumlah & Corak (3 detik)**: Cek jumlah bagian gambar, jumlah sisi segi banyak ($n$), jumlah titik hitam atau putih, serta corak isinya (kosong, hitam penuh, abu-abu, atau garis miring).',
-        '**Langkah 2 — Cek Hubungan Bagian Dalam (5 detik)**: Periksa hubungan antarbagian di satu kotak, seperti selisih sisi bangun luar dan dalam, sudut antara dua panah, letak titik di dalam atau luar irisan, serta posisi tanda di sudut atau tengah sisi datar.',
-        '**Langkah 3 — Cek Arah Hadap Kiri-Kanan (7 detik)**: Jika jumlah dan bentuk semua gambar sama persis, tentukan satu garis arah acuan (pangkal $\\to$ ujung). Lalu cek apakah bagian pendamping berada di sebelah kanan atau kiri garis arah tersebut.',
+      [
+        "Fase 2: Relasi Internal & Sudut (3–8 Detik)",
+        "Sudut antar-elemen, letak sudut/sisi, irisan, dan korelasi bersyarat",
+        "Cek sudut antar-panah ($90^\\circ$ vs $180^\\circ$), titik di sudut vs sisi, di dalam vs luar irisan, serta aturan pasangan luar-dalam",
+        "Sudut antar-elemen berubah, titik keluar dari daerah irisan/bergeser ke tengah sisi, atau melanggar aturan pasangan ciri"
       ],
-    },
-    {
-      type: 'formula_derivation',
-      title: '4. Cara Cek Arah Putar untuk Gambar dengan Banyak Bagian',
-      fundamentalConcept:
-        'Jika kotak gambar tidak memiliki panah atau segitiga yang jelas, perhatikan susunan 3 bagian berbeda $P, Q, R$ yang membentuk pola segitiga atau huruf L. Kesamaan hasil putaran ditentukan oleh **urutan arah putarnya** ($P \\to Q \\to R$ searah jarum jam atau berlawanan jarum jam). Secara hitungan, tanda nilai penentu $\\det([\\vec{PQ}, \\vec{PR}])$ selalu tetap untuk semua putaran $R(\\theta) \\in SO(2)$, tetapi tandanya berubah menjadi berlawanan saat gambar dicerminkan.',
-      fastTrick:
-        'Tarik garis urutan dari bagian $P \\to Q \\to R$ lewat jalur terdekatnya. Lihat arah putarnya, apakah **searah jarum jam (CW)** atau **berlawanan arah jarum jam (CCW)**. Pada 4 pilihan jawaban, arah putarnya selalu sama, sedangkan pada 1 pilihan arahnya terbalik.',
-      commonTrap:
-        'Jangan hanya menghafal letak di layar (misalnya "lingkaran selalu di atas"), karena putaran $90^\\circ$ atau $180^\\circ$ pasti menggeser lingkaran ke samping atau ke bawah. Yang selalu tetap saat gambar diputar adalah **urutan letak antarbagiannya**, bukan letak atas-bawahnya di layar.',
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Matriks Penalaran Analitis & Transformasi Figural',
-      headers: ['Tipe Soal', 'Aturan / Strategi Inti', 'Ciri & Jebakan Umum'],
-      rows: [
-        ['Urutan Linear (Antrean/Ranking)', 'Gunakan tanda `>` atau slot bernomor $1\\dots n$; kunci dulu syarat mutlak (ujung/tengah/berjarak tepat).', 'Jangan mengasumsikan "A di depan B" berarti tepat di sebelahnya kecuali ada kata "tepat/langsung".'],
-        ['Meja Bundar (Siklis)', 'Gambar lingkaran dengan slot bernomor searah jam; "berhadapan" pada $n$ kursi genap = selisih posisi $n/2$.', 'Kiri/kanan dilihat dari perspektif orang yang **menghadap ke pusat meja**, bukan dari mata pembaca!'],
-        ['Jadwal & Penugasan Kombinasi', 'Buat matriks baris $\\times$ kolom; beri tanda $\\checkmark$ untuk pasti dan $\\times$ untuk larangan.', 'Mulai dari premis negatif ("tidak boleh bersama", "bukan hari Senin") untuk mencoret kandidat cepat.'],
-        ['Figural: Analogi ($A : B = C : D$)', 'Audit 4 parameter: (1) Rotasi sudut, (2) Refleksi cermin, (3) Perubahan jumlah sisi/titik, (4) Inversi warna/arsiran.', 'Sering ada aturan gabungan: rotasi $90^\\circ$ CW + inversi arsiran (hitam $\\leftrightarrow$ putih).'],
-        ['Figural: Ketidaksamaan (Rotasi vs Refleksi)', 'Bangun hasil **rotasi** murni tetap kongruen orientasinya (urutan jarum jam elemen sama); hasil **refleksi** membalik orientasi kiri-kanan.', 'Gunakan metode "jalan searah jarum jam" dari ujung panah/titik: jika urutan titik-arsiran berbalik, itulah cerminan (anomali)!'],
-        ['Figural: Serial (Lanjutan Gambar)', 'Lacak tiap elemen secara terpisah (elemen 1 gerak $+45^\\circ$ CW, elemen 2 gerak $+90^\\circ$ CCW atau lompat sudut).', 'Waspadai pola rotasi bertambah bertingkat: $+45^\\circ, +90^\\circ, +135^\\circ, +180^\\circ$.'],
-        ['Figural: Matriks $3 \\times 3$', 'Cek baris demi baris atau kolom demi kolom untuk 3 hukum: (1) Penjumlahan elemen, (2) Pengurangan, (3) **XOR** (sama hilang, beda tetap).', 'Hukum XOR paling sering muncul di HOTS: garis/titik yang muncul di sel 1 dan sel 2 akan **hilang** di sel 3!'],
+      [
+        "Fase 3: Uji Putaran vs Pencerminan (8–15 Detik)",
+        "Sumbu utama, jalur belokan, urutan siklis, dan aliran putar (momen kopel)",
+        "Gunakan teknik berjalan di sumbu (pangkal $\\to$ ujung), catat belokan kanan-kiri, atau telusuri urutan CW/CCW mengelilingi pusat",
+        "Posisi kiri-kanan elemen tertukar, urutan belokan berbalik, atau arah aliran putar berlawanan (CW vs CCW)"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '6. Ringkasan Hafalan Cepat & Cara Cek Pilihan dalam 15 Detik',
-      headers: [
-        'Fase Pindai (Target Waktu)',
-        'Parameter SVG yang Diaudit',
-        'Kriteria Coret Cepat & Anti-Jebakan',
-      ],
-      rows: [
-        [
-          'Fase 1 (0–3 Detik): Audit Kuantitatif',
-          'Jumlah elemen, jumlah sisi poligon ($n$ ganjil vs genap), jumlah titik hitam/putih, dan tipe isian (`none`, `solid`, `gray`, `striped`).',
-          'Jika 4 panel bersisi ganjil ($3, 5$) dan 1 genap ($4$), atau 4 berarsir `striped` dan 1 `gray`, langsung pilih tanpa memutar gambar.',
-        ],
-        [
-          'Fase 2 (3–8 Detik): Relasi Internal & Sudut',
-          'Sudut antar-dua garis/panah ($90^\\circ$ vs $180^\\circ$), posisi titik (di dalam vs luar irisan), serta tempelan pada sudut vs sisi datar.',
-          'Cek korelasi bersyarat: misal poligon ganjil wajib `solid` dan genap wajib `none`—satu pelanggar korelasi adalah anomali.',
-        ],
-        [
-          'Fase 3 (8–15 Detik): Uji Kiralitas (Rotasi vs Refleksi)',
-          'Aturan **Putar Kepala / Jalan Searah Jarum Jam (CW)**: tentukan vektor ekor $\\to$ kepala lalu cek sisi **kiri/kanan** penanda atau urutan siklis $P \\to Q \\to R$.',
-          'Semua rotasi 2D murni ($\\det=+1$) menjaga sisi penanda dan urutan CW/CCW identik; hanya refleksi (`flipX`/`flipY`, $\\det=-1$) yang membalik sisi.',
-        ],
-        [
-          'Anti-Jebakan Sudut Miring',
-          'Panel berotasi miring ($45^\\circ, 135^\\circ, 225^\\circ, 315^\\circ$) vs panel tegak ($0^\\circ, 180^\\circ$).',
-          'Jangan pernah menebak gambar miring sebagai anomali! Sering kali 4 gambar rotasi berada pada sudut miring sedangkan gambar cerminan justru tampil tegak.',
-        ],
-      ],
-    },
-  ],
+      [
+        "Tahap Lanjutan & Anti-Jebakan",
+        "Sudut miring ($45^\\circ$), bagan posisi, serial/analogi, dan matriks $3 \\times 3$ (XOR)",
+        "Jangan tertipu gambar tegak vs miring; cek kiri-kanan menghadap pusat meja bundar; terapkan aturan bertingkat & hapus garis kembar",
+        "Gambar tegak yang ternyata hasil cermin, pelanggaran arah pandang pusat meja, atau garis kembar gagal terhapus pada aturan XOR"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-F02-MD-01',
