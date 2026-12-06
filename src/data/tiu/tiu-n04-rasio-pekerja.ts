@@ -9,137 +9,222 @@ export const tiuN04RasioPekerja: StudyModule = {
     'Konsep laju kerja dan rumus universal Subjek-Waktu-Objek untuk proyek terhenti dan penambahan pekerja.',
   estimatedMinutes: 55,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Dasar Hitungan: Kecepatan Kerja & Rumus Umum Subjek-Waktu-Objek (SWO)',
-      fundamentalConcept:
-        'Semua soal perbandingan pekerjaan memakai satu aturan tetap: **jumlah pekerja dan lama waktu bekerja selalu seimbang dengan besar pekerjaannya**.\n\nJika satu orang menyelesaikan $W$ pekerjaan dalam $t$ hari, maka **kecepatan kerjanya** (laju kerja) adalah $r = \\frac{W}{t}$ pekerjaan per hari. Jika ada $n$ pekerja dengan kemampuan sama bekerja bersama selama $T$ hari, rumus dasarnya adalah:\n$$n \\times T = \\frac{W}{r} = \\text{tetap}$$\n\nAturan ini disebut **rumus SWO (Subjek-Waktu-Objek)**, yaitu Subjek (pekerja), Waktu (hari atau jam), dan Objek (hasil kerja). Dari rumus ini, ada dua hubungan utama:\n- **Perbandingan berbalik nilai** (pekerja dengan waktu): Jika jumlah pekerja dikali $k$, waktu yang dibutuhkan berkurang menjadi $\\frac{1}{k}$ kalinya. Makin banyak pekerja, makin cepat pekerjaan selesai.\n- **Perbandingan senilai** (pekerjaan dengan waktu): Jika jumlah pekerjaan dikali $k$, waktu yang dibutuhkan juga dikali $k$. Makin banyak pekerjaan, makin lama waktu yang dibutuhkan.\n\nRumus perbandingan yang dipakai:\n$$\\frac{n_1}{n_2} = \\frac{T_2}{T_1} \\quad \\text{(Pekerja dan Waktu: berbalik nilai)}$$\n$$\\frac{W_1}{W_2} = \\frac{T_1}{T_2} \\quad \\text{(Pekerjaan dan Waktu: senilai)}$$',
-      fastTrick:
-        'Cara cepat 4 langkah: (1) Anggap satu pekerjaan utuh bernilai $W = 1$. (2) Hitung **kecepatan kerja** tiap orang (contoh: $r_A = \\frac{1}{t_A}$). (3) Jika bekerja bersama-sama, **jumlahkan kecepatannya**: $r_{\\text{total}} = r_A + r_B + \\cdots$. (4) Hitung waktu selesai dengan rumus $T = \\frac{1}{r_{\\text{total}}}$. Jika pekerjaan sempat berhenti sebelum selesai, hitung dulu **sisa pekerjaan** yang belum selesai, lalu bagi dengan kecepatan kerja yang baru.',
-      commonTrap:
-        'Jebakan yang paling sering muncul: **berbalik nilai bukan berarti langsung dikurangi**. Jika $6$ pekerja butuh $12$ hari, maka $4$ pekerja **bukan** butuh $12 - 2 = 10$ hari, melainkan $\\frac{6 \\times 12}{4} = 18$ hari. Selalu pakai rumus perkalian tetap $n_1 T_1 = n_2 T_2$, bukan selisih angka.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Perbedaan: Perbandingan Senilai dan Berbalik Nilai',
-      headers: [
-        'Aspek',
-        'Perbandingan Senilai',
-        'Perbandingan Berbalik Nilai',
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Konsep Perbandingan, Laju Kerja, dan Simbol Dasar",
+    "content": "Dalam kehidupan sehari-hari, kita sering membandingkan dua hal yang saling berkaitan. Contohnya adalah membandingkan banyak bahan tepung yang dibutuhkan untuk membuat sejumlah kue, atau membandingkan lama waktu bekerja dengan jumlah dokumen yang selesai dicetak. Pada ujian TIU SKD CPNS, soal perbandingan menguji kemampuan Anda menentukan suatu nilai baru secara tepat ketika kondisi awalnya diubah, seperti menghitung kebutuhan bahan, jumlah pekerja agar proyek selesai tepat waktu, lama pengisian tangki air, hingga waktu dua kendaraan bertemu di jalan.\n\nSetiap soal perbandingan pada dasarnya tersusun dari tiga komponen utama, yaitu **pelaku** (orang, mesin, pipa air, atau kendaraan), **waktu** (detik, menit, jam, atau hari), dan **hasil atau beban kerja** (lembar dokumen, potong baju, volume air, atau jarak tempuh). Dari hubungan antara hasil dan waktu, lahirlah konsep paling dasar bernama **laju kerja**, yaitu banyaknya hasil yang diselesaikan dalam satu satuan waktu. Aturan dasarnya adalah membagi total hasil dengan total waktu. Sebagai ilustrasi, jika seorang pegawai dapat menyusun $120$ halaman arsip dalam $4$ jam, maka laju kerjanya adalah $120$ dibagi $4$, yaitu $30$ halaman per jam.\n\nSebelum memasuki rumus selanjutnya, pahami dahulu empat simbol dasar matematika yang akan terus dipakai. Pertama, simbol **sama dengan** ($=$) dibaca \"sama dengan\", menandakan nilai di sisi kiri setara dengan sisi kanan, contohnya $30 \\times 5 = 150$. Kedua, simbol **kali** ($\\times$) dibaca \"dikali\", untuk menggabungkan kelompok bernilai sama. Ketiga, simbol **pecahan atau garis bagi** ($\\frac{a}{b}$) dibaca \"$a$ per $b$\" atau \"$a$ dibagi $b$\", contohnya $\\frac{180}{6} = 30$ berarti $180$ dibagi $6$ sama dengan $30$. Keempat, simbol **panah ganda** ($\\implies$) dibaca \"sehingga menghasilkan\" atau \"maka diperoleh\", contohnya $r = \\frac{180}{6} \\implies r = 30$ dibaca \"laju kerja sama dengan seratus delapan puluh dibagi enam, sehingga menghasilkan laju kerja tiga puluh\".",
+    "keyPoints": [
+      "Tiga komponen dasar soal cerita perbandingan: **pelaku**, **waktu**, dan **hasil atau beban kerja**.",
+      "Rumus laju kerja satu pelaku: $\\text{Laju Kerja } (r) = \\frac{\\text{Hasil Pekerjaan}}{\\text{Waktu}}$.",
+      "Rumus mencari total hasil dengan laju tetap: $\\text{Hasil} = r \\times \\text{Waktu}$.",
+      "Kamus simbol dasar: $=$ (sama dengan), $\\times$ (dikali), $\\frac{a}{b}$ ($a$ dibagi $b$), dan $\\implies$ (sehingga menghasilkan)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Perbandingan Senilai (Berubah ke Arah yang Sama)",
+    "content": "**Perbandingan senilai** adalah hubungan antara dua besaran yang selalu berubah ke arah yang sama dengan kelipatan tetap. Artinya, jika nilai besaran pertama naik menjadi dua kali lipat, nilai besaran kedua ikut naik menjadi dua kali lipat; sebaliknya, jika besaran pertama turun menjadi separuhnya, besaran kedua juga ikut turun menjadi separuhnya. Aturan ini berlaku karena setiap satu satuan dari besaran pertama memiliki jatah atau hasil yang selalu tetap pada besaran kedua.\n\nSebagai ilustrasi sehari-hari, bayangkan sebuah mobil yang membutuhkan bensin untuk berjalan. Jika $10$ liter bensin cukup untuk menempuh jarak $140$ kilometer pada kondisi jalan yang sama, maka untuk menempuh jarak lebih jauh (misalnya $210$ kilometer), mobil tentu membutuhkan bensin yang lebih banyak pula. Jarak tempuh bertambah dan kebutuhan bensin ikut bertambah. Contoh serupa terjadi saat membuat kue: semakin banyak loyang kue yang dipesan, semakin banyak pula berat tepung terigu yang diperlukan.\n\nUntuk membedakan angka sebelum dan sesudah perubahan, kita memakai **indeks** (angka kecil di kanan bawah huruf) sebagai penanda urutan kondisi. Huruf dengan indeks $_1$ seperti $A_1$ dan $B_1$ dibaca \"$A$ kondisi awal\" dan \"$B$ kondisi awal\", sedangkan indeks $_2$ seperti $A_2$ dan $B_2$ dibaca \"$A$ kondisi baru\" dan \"$B$ kondisi baru\". Rumus perbandingan senilai ditulis sejajar atas-bawah sebagai $\\frac{A_1}{A_2} = \\frac{B_1}{B_2}$, yang dibaca \"perbandingan $A$ awal terhadap $A$ baru sama dengan perbandingan $B$ awal terhadap $B$ baru\". Nilai yang belum diketahui dicari dengan menyederhanakan pecahan lalu melakukan **perkalian silang** ($A_1 \\times B_2 = A_2 \\times B_1$).",
+    "keyPoints": [
+      "Ciri **perbandingan senilai**: besaran pertama **naik**, besaran kedua **ikut naik**; besaran pertama **turun**, besaran kedua **ikut turun**.",
+      "Kamus simbol: angka kecil di bawah huruf ($A_1, B_1$) berarti nilai pada kondisi awal, sedangkan ($A_2, B_2$) berarti nilai pada kondisi baru.",
+      "Rumus perbandingan senilai: $\\frac{A_1}{A_2} = \\frac{B_1}{B_2}$.",
+      "Tips cepat: sederhanakan dahulu angka pecahan di satu sisi sebelum melakukan perkalian silang."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Perbandingan Berbalik Nilai (Berubah ke Arah Berlawanan)",
+    "content": "**Perbandingan berbalik nilai** adalah hubungan antara dua besaran yang selalu berubah ke arah yang berlawanan. Jika besaran pertama naik, nilai besaran kedua justru turun; dan jika besaran pertama turun, nilai besaran kedua justru naik. Aturan ini berlaku karena **total beban kerja atau total persediaan yang ada bernilai tetap**. Ketika satu beban yang sama dikerjakan oleh lebih banyak pelaku, waktu yang diperlukan masing-masing menjadi lebih singkat.\n\nSebagai ilustrasi sehari-hari, bayangkan persediaan pakan ternak di sebuah kandang yang cukup untuk memberi makan $30$ ekor sapi selama $16$ hari. Apabila peternak membeli $10$ ekor sapi lagi sehingga jumlah sapi naik menjadi $40$ ekor, persediaan pakan yang sama tentu akan habis lebih cepat (kurang dari $16$ hari). Jumlah sapi bertambah, tetapi jumlah hari habisnya pakan justru berkurang. Hal yang sama berlaku pada pembangunan rumah: semakin banyak tukang yang bekerja secara bersamaan, semakin sedikit hari yang dibutuhkan hingga rumah selesai.\n\nDalam soal pekerja atau persediaan, kita memakai simbol $n_1$ dan $n_2$ untuk menyatakan **jumlah pelaku** (awal dan baru), serta $T_1$ dan $T_2$ untuk menyatakan **lama waktu** (awal dan baru). Karena perkalian pelaku dan waktu selalu menghasilkan total beban yang sama, rumusnya **dikali sejajar** (bukan dibagi atas-bawah): $n_1 \\times T_1 = n_2 \\times T_2$. Persamaan ini dibaca \"jumlah pelaku awal dikali waktu awal sama dengan jumlah pelaku baru dikali waktu baru\".",
+    "keyPoints": [
+      "Ciri **perbandingan berbalik nilai**: besaran pertama **naik**, besaran kedua **turun** (atau sebaliknya).",
+      "Kamus simbol: $n_1, n_2$ menyatakan jumlah pelaku awal dan baru; $T_1, T_2$ menyatakan lama waktu awal dan baru.",
+      "Rumus perkalian sejajar: $n_1 \\times T_1 = n_2 \\times T_2$.",
+      "Hati-hati dengan kalimat **ditambah** atau **dikurangi**: hitung dahulu nilai $n_2$ sebenarnya sebelum dimasukkan ke rumus."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Rumus Universal Subjek-Waktu-Objek (SWO)",
+    "content": "Dalam soal SKD CPNS tingkat lanjut, kondisi awal dan kondisi baru sering mengubah **tiga komponen sekaligus**: jumlah pelaku, lama waktu kerja, dan banyaknya hasil produksi. Untuk mengatasi perubahan tiga variabel secara serempak tanpa bingung memilah senilai atau berbalik nilai, kita menggunakan rumus gabungan bernama **Subjek-Waktu-Objek (SWO)**. Aturan ini berlaku karena bagi hasil yang sama, subjek dan waktu bersifat berbalik nilai sehingga dikalikan di bagian atas pecahan, sedangkan hasil kerja bersifat senilai dengan subjek maupun waktu sehingga diletakkan di bagian bawah pecahan sebagai pembagi.\n\nSebagai ilustrasi sehari-hari, bayangkan $4$ mesin jahit bekerja selama $3$ jam dan menghasilkan $60$ potong baju. Kini, pabrik menggunakan $6$ mesin jahit identik (berkemampuan sama) selama $5$ jam. Di sini, jumlah mesin berubah, jam kerja berubah, dan jumlah baju yang dihasilkan pasti ikut berubah. Satu syarat wajib sebelum memakai rumus SWO adalah **menyamakan satuan waktu** antara kondisi awal dan kondisi baru. Jika soal menyebut \"$6$ jam per hari selama $5$ hari\", gabungkan keduanya dengan perkalian menjadi $30$ jam total waktu kerja.\n\nRumus universal SWO ditulis sebagai $\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$. Pada rumus ini, $S$ adalah **Subjek** (pelaku seperti orang atau mesin), $W$ adalah **Waktu** (total durasi kerja), dan $O$ adalah **Objek** (hasil pekerjaan atau jumlah barang). Simbol **titik tengah** ($\\cdot$) dibaca \"dikali\", memiliki arti yang sama persis dengan simbol $\\times$. Jadi, $\\frac{S_1 \\cdot W_1}{O_1}$ dibaca \"subjek awal dikali waktu awal, lalu dibagi objek awal\".",
+    "keyPoints": [
+      "Rumus universal SWO: $\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$ (simbol titik $\\cdot$ berarti dikali).",
+      "Pemetaan komponen: **$S$** untuk Subjek (pekerja/mesin), **$W$** untuk total Waktu, dan **$O$** untuk Objek (hasil/target produk).",
+      "Jika durasi kerja ditulis dalam jam per hari selama beberapa hari, kalikan keduanya menjadi **total jam** sebelum masuk ke $W_1$ dan $W_2$.",
+      "Jika objek yang dikerjakan tidak berubah ($O_1 = O_2$), angka $O$ boleh dicoret sehingga rumus kembali menjadi $S_1 \\cdot W_1 = S_2 \\cdot W_2$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Proyek Terhenti dan Percepatan Target (Pekerja Tambahan)",
+    "content": "Pola soal pekerjaan yang sangat sering muncul di ujian SKD CPNS adalah proyek yang sudah berjalan beberapa hari, lalu **terhenti** karena libur atau cuaca buruk, atau **diminta selesai lebih cepat** dari rencana awal. Prinsip dasarnya berangkat dari total beban kerja: beban keseluruhan proyek adalah perkalian pekerja awal dengan target hari awal. Pekerjaan yang sudah diselesaikan pada hari-hari pertama mengurangi total beban tersebut, sehingga **sisa beban kerja** harus dibagi merata ke **sisa hari efektif** (hari kerja yang benar-benar masih tersedia).\n\nSebagai ilustrasi, sebuah gedung direncanakan selesai dalam $45$ hari oleh $20$ pekerja. Setelah bekerja $15$ hari, proyek terhenti selama $6$ hari karena hujan deras. Agar proyek tetap selesai tepat pada hari ke-$45$, sisa waktu yang benar-benar bisa dipakai bekerja bukanlah $45 - 15 = 30$ hari, melainkan harus dikurangi lagi masa berhenti $6$ hari menjadi $24$ hari efektif. Untuk kasus proyek terhenti dengan target tanggal selesai tetap, berlaku rumus pintas $P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}}$. Namun, jika target akhir dipercepat (misalnya diminta selesai $8$ hari lebih awal), hitung **sisa beban** lalu bagi dengan **sisa waktu baru** untuk memperoleh **total pekerja baru**.\n\nPada rumus tersebut, simbol $P_{\\text{awal}}$ dibaca \"jumlah pekerja awal\", $t_{\\text{henti}}$ dibaca \"lama hari proyek terhenti\", $t_{\\text{sisa}}$ dibaca \"sisa hari efektif yang tersisa\", dan $P_{\\text{tambahan}}$ dibaca \"jumlah pekerja tambahan\". Selalu periksa kalimat tanya di akhir soal dengan teliti: jika ditanya **pekerja tambahan**, Anda harus mengurangkan total pekerja baru dengan jumlah pekerja awal ($P_{\\text{baru}} - P_{\\text{awal}}$); jika ditanya **total pekerja**, jangan dikurangi lagi.",
+    "keyPoints": [
+      "Hitung sisa hari efektif: $t_{\\text{sisa}} = \\text{Target Awal} - \\text{Hari Berjalan} - \\text{Hari Terhenti}$ (atau dikurangi hari percepatan).",
+      "Rumus pintas khusus proyek terhenti (target akhir tetap): $P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}}$.",
+      "Rumus umum sisa beban (cocok untuk percepatan target): $\\text{Sisa Beban} = P_{\\text{baru}} \\times t_{\\text{sisa}}$.",
+      "Bedakan kata kunci pertanyaan: **pekerja tambahan** ($P_{\\text{baru}} - P_{\\text{awal}}$) versus **total pekerja** ($P_{\\text{baru}}$)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Kerja Bersama-Sama (Kolaborasi Dua atau Lebih Pelaku)",
+    "content": "Ketika dua orang, dua mesin, atau dua pipa bekerja **bersama-sama** menyelesaikan satu pekerjaan yang sama, kesalahan paling umum adalah menjumlahkan atau merata-ratakan waktu penyelesaian mereka. Padahal, jika dikerjakan beramai-ramai, pekerjaan pasti selesai **lebih cepat daripada waktu pekerja tercepat sekalipun**. Mengapa demikian? Karena yang bisa dijumlahkan bukanlah durasi waktunya, melainkan **laju kerja** mereka dalam satu satuan waktu. Jika seseorang butuh $A$ jam untuk menuntaskan satu tugas utuh, artinya setiap $1$ jam ia menyelesaikan $\\frac{1}{A}$ bagian tugas.\n\nSebagai ilustrasi sehari-hari, bayangkan Rina dapat mengetik satu laporan lengkap dalam $10$ jam, sedangkan Sinta menyelesaikannya dalam $15$ jam. Dalam $1$ jam, Rina menyelesaikan $\\frac{1}{10}$ bagian dan Sinta menyelesaikan $\\frac{1}{15}$ bagian. Jika mereka mengetik bersama selama $1$ jam, total bagian yang tuntas adalah $\\frac{1}{10} + \\frac{1}{15} = \\frac{3}{30} + \\frac{2}{30} = \\frac{5}{30} = \\frac{1}{6}$ bagian. Karena tiap $1$ jam selesai $\\frac{1}{6}$ bagian, maka seluruh laporan ($1$ bagian utuh) selesai dalam $6$ jam.\n\nWaktu penyelesaian bersama ditulis dengan simbol $t_{\\text{gab}}$, yang dibaca \"waktu gabungan\". Untuk dua, tiga, atau lebih pelaku yang bekerja bersamaan dengan waktu masing-masing $A$, $B$, dan $C$, rumusnya adalah menjumlahkan seluruh laju pecahan: $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{A} + \\frac{1}{B} + \\frac{1}{C}$, lalu balikkan hasil pecahan akhirnya untuk mendapatkan $t_{\\text{gab}}$. Khusus untuk **dua pelaku**, penjumlahan pecahan tersebut dapat diringkas menjadi rumus cepat **Kali Bagi Jumlah**: $t_{\\text{gab}} = \\frac{A \\times B}{A + B}$, dibaca \"waktu gabungan sama dengan waktu A dikali waktu B, dibagi hasil penjumlahan waktu A dan waktu B\".",
+    "keyPoints": [
+      "Prinsip kerja bersama: yang dijumlahkan adalah **laju kerja** ($\\frac{1}{\\text{waktu}}$), bukan waktunya.",
+      "Rumus umum ($2$ atau lebih pelaku): $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{A} + \\frac{1}{B} + \\frac{1}{C}$.",
+      "Rumus cepat khusus **$2$ pelaku**: $t_{\\text{gab}} = \\frac{A \\times B}{A + B}$ (Kali Bagi Jumlah).",
+      "Selalu periksa kewajaran jawaban: nilai $t_{\\text{gab}}$ wajib **lebih kecil** dari waktu tercepat di antara para pelaku."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Pipa Pengisi, Pipa Penguras, dan Pekerjaan Sebagian",
+    "content": "Pada soal pengisian bak air atau tangki, sering kali terdapat keran yang **mengisi** air sementara di saat bersamaan pipa pembuangan atau kebocoran sedang **menguras** air. Karena kedua aliran bekerja saling berlawanan, laju pipa pengisi diberi tanda **tambah** ($+$) karena menambah isi bak, sedangkan laju pipa penguras diberi tanda **kurang** ($-$) karena mengurangi isi bak. Laju pengisian bersih tiap satuan waktu diperoleh dengan mengurangkan laju penguras dari laju pengisi. Agar bak benar-benar bisa penuh, laju pengisi harus lebih besar daripada laju penguras (waktu pengisi lebih singkat daripada waktu penguras).\n\nSebagai ilustrasi, sebuah keran masuk dapat memenuhi tangki kosong dalam $12$ jam (laju $\\frac{1}{12}$ bagian per jam), sementara keran pembuangan menguras tangki penuh dalam $20$ jam (laju $\\frac{1}{20}$ bagian per jam). Jika keduanya dibuka bersamaan saat tangki kosong, dalam $1$ jam tangki hanya terisi bersih $\\frac{1}{12} - \\frac{1}{20} = \\frac{2}{60} = \\frac{1}{30}$ bagian, sehingga tangki penuh dalam $30$ jam. Namun, perhatikan variasi soal ketika tangki **sudah terisi sebagian** sebelum keran dibuka (misalnya sudah terisi $\\frac{1}{3}$ bagian). Pada kasus tersebut, bagian yang masih perlu diisi bukan $1$ bagian utuh, melainkan **sisa bagian** yaitu $1 - \\frac{1}{3} = \\frac{2}{3}$ bagian.\n\nUntuk satu pipa pengisi (waktu penuh $A$) dan satu pipa penguras (waktu habis $B$) dari kondisi kosong, rumus cepat **Kali Bagi Selisih** ditulis $t = \\frac{A \\times B}{B - A}$, yang dibaca \"waktu penuh sama dengan waktu pengisi dikali waktu penguras, lalu dibagi selisih waktu penguras dikurangi waktu pengisi\". Jika kondisi awal wadah sudah terisi sebagian, gunakan simbol **bagi** ($\\div$, dibaca \"dibagi\") untuk mencari waktu sisa: $\\text{Waktu} = \\text{Sisa Bagian} \\div \\text{Laju Bersih}$, yang diselesaikan dengan membalik pecahan pembagi lalu mengalikannya.",
+    "keyPoints": [
+      "Laju aliran masuk bertanda positif ($+$) dan aliran keluar/bocor bertanda negatif ($-$): $\\text{Laju Bersih} = \\frac{1}{A} - \\frac{1}{B}$.",
+      "Rumus cepat $1$ pengisi dan $1$ penguras dari keadaan kosong: $t = \\frac{A \\times B}{B - A}$.",
+      "Jika wadah **sudah terisi sebagian**, hitung target sisanya terlebih dahulu: $\\text{Sisa Bagian} = 1 - \\text{Bagian Terisi}$.",
+      "Waktu penyelesaian sisa bagian: $\\text{Waktu} = \\text{Sisa Bagian} \\div \\text{Laju Bersih}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Kerja Bergantian (Siklus Harian) dan Pekerjaan Berlanjut",
+    "content": "Dalam beberapa soal SKD CPNS, dua orang pekerja tidak bekerja pada waktu yang bersamaan, melainkan bekerja **bergantian** tiap hari (hari ke-$1$ oleh pekerja A, hari ke-$2$ oleh pekerja B, hari ke-$3$ kembali pekerja A, dan seterusnya) atau bekerja secara **berlanjut** (pekerja A mengerjakan beberapa hari lalu berhenti, sisanya diteruskan oleh pekerja B). Karena mereka tidak bekerja di hari yang sama, rumus kerja bersama biasa tidak dapat dipakai langsung. Pada kasus kerja bergantian, kita harus mengelompokkan giliran menjadi **satu siklus penuh** (satu putaran lengkap dari seluruh pelaku).\n\nSebagai ilustrasi, Tono dapat menyelesaikan lukisan dalam $4$ hari (laju $\\frac{1}{4}$ per hari) dan Wawan dalam $6$ hari (laju $\\frac{1}{6}$ per hari). Jika mereka bekerja bergantian tiap hari dimulai oleh Tono pada hari pertama, maka **1 siklus penuh** berlangsung selama $2$ hari (hari ke-$1$ Tono, hari ke-$2$ Wawan) dengan total hasil $\\frac{1}{4} + \\frac{1}{6} = \\frac{5}{12}$ bagian. Dalam **2 siklus** ($4$ hari), pekerjaan selesai $2 \\times \\frac{5}{12} = \\frac{10}{12}$ bagian, menyisakan $\\frac{2}{12}$ bagian. Jangan langsung membagi $1$ dengan $\\frac{5}{12}$, melainkan berhenti tepat sebelum hasil siklus melewati $1$ bagian utuh, lalu cek siapa yang bertugas di hari berikutnya.\n\nPada hari ke-$5$, giliran jatuh kepada Tono dengan laju harian $\\frac{1}{4} = \\frac{3}{12}$. Untuk memeriksa apakah sisa pekerjaan selesai pada hari tersebut, kita memakai simbol **lebih besar dari** ($>$), yang dibaca \"lebih besar dari\". Karena $\\frac{3}{12} > \\frac{2}{12}$ (kemampuan kerja Tono per hari lebih besar daripada sisa beban), maka lukisan langsung selesai pada hari ke-$5$. Sementara itu, untuk kasus pekerjaan berlanjut (pekerja A berhenti lalu dilanjutkan pekerja B), cukup hitung bagian yang diselesaikan A ($\text{Hari A} \\times \\text{Laju A}$), kurangkan dari $1$, lalu bagi sisa bagian tersebut dengan laju B.",
+    "keyPoints": [
+      "Pada **kerja bergantian**, hitung progres **$1$ siklus penuh** terlebih dahulu dengan menjumlahkan laju semua pelaku dalam satu putaran.",
+      "Ulangi siklus hingga mendekati $1$ bagian utuh (**jangan melebihi $1$**), lalu lacak giliran pekerja pada hari sisa secara berurutan.",
+      "Kamus simbol: $>$ dibaca \"lebih besar dari\"; jika laju pekerja pada hari giliran $>$ sisa beban, pekerjaan tuntas pada hari tersebut.",
+      "Pada **kerja berlanjut** (A berhenti lalu diteruskan B): hitung $\\text{Sisa} = 1 - (\\text{Waktu A} \\times \\text{Laju A})$, lalu $\\text{Waktu B} = \\text{Sisa} \\div \\text{Laju B}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Penyetaraan Kapasitas Pekerja (Konversi Satuan Tenaga)",
+    "content": "Soal pekerjaan tingkat lanjut sering menggabungkan dua jenis pelaku dengan kemampuan kerja yang berbeda dalam satu tim, misalnya gabungan pekerja dewasa dan pekerja remaja, atau gabungan mesin tipe X dan mesin tipe Y. Kita tidak boleh langsung menjumlahkan \"$4$ dewasa ditambah $3$ remaja\" menjadi \"$7$ pekerja\", karena kecepatan kerja satu orang dewasa tidak sama dengan satu orang remaja. Aturan utamanya adalah **mengubah seluruh anggota tim ke dalam satu jenis satuan pekerja yang sama** terlebih dahulu.\n\nSebagai ilustrasi sehari-hari, misalkan soal menyatakan bahwa tenaga $2$ orang dewasa setara dengan $3$ orang remaja. Agar perhitungan menjadi seragam dan mudah, kita dapat mengonversi semua tenaga remaja menjadi satuan tenaga dewasa (atau sebaliknya, pilih yang tidak menghasilkan pecahan). Jika tim pertama terdiri dari $4$ dewasa dan $3$ remaja, maka $3$ remaja langsung diganti dengan $2$ dewasa, sehingga tim pertama setara dengan $4 + 2 = 6$ orang dewasa. Jika tim kedua terdiri dari $6$ dewasa dan $6$ remaja, karena $6$ remaja adalah dua kali lipat dari $3$ remaja ($2 \\times 2 = 4$ dewasa), tim kedua setara dengan $6 + 4 = 10$ orang dewasa.\n\nDalam menuliskan penyetaraan, kita menggunakan tanda sama dengan ($=$) di antara kedua satuan pelaku, misalnya $2\\text{ dewasa} = 3\\text{ remaja}$, yang dibaca \"tenaga dua orang dewasa setara dengan tenaga tiga orang remaja\". Begitu jumlah tenaga tim pertama ($n_1$) dan tim kedua ($n_2$) sudah berada dalam **satuan yang sama**, soal langsung berubah menjadi perbandingan berbalik nilai biasa menggunakan rumus $n_1 \\times T_1 = n_2 \\times T_2$ (atau rumus SWO apabila target hasil kerjanya ikut berubah).",
+    "keyPoints": [
+      "Jangan pernah menjumlahkan jumlah pekerja dari dua kapasitas yang berbeda secara langsung.",
+      "Gunakan rasio kesetaraan dari soal (contoh: $2\\text{ dewasa} = 3\\text{ remaja}$) untuk mengubah seluruh tim ke **satu satuan yang sama**.",
+      "Pilih satuan konversi yang menghasilkan bilangan bulat agar perkalian dan pembagian berlangsung cepat.",
+      "Setelah satuan tenaga seragam, selesaikan dengan rumus perbandingan berbalik nilai $n_1 \\times T_1 = n_2 \\times T_2$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Gerak Berpapasan (Arah Berlawanan, Waktu Sama dan Berbeda)",
+    "content": "Soal gerak mengenai **jarak, kecepatan, dan waktu** pada dasarnya menggunakan prinsip laju yang sama. Pada kasus **berpapasan**, dua kendaraan berangkat dari dua kota berbeda dan melaju **saling mendekati** (berlawanan arah). Karena kedua kendaraan sama-sama memangkas jarak yang memisahkan mereka di setiap jamnya, laju pendekatan keduanya merupakan **hasil penjumlahan kedua kecepatan** ($v_1 + v_2$). Ketika keduanya berangkat pada jam yang sama, waktu hingga berpapasan cukup dihitung dengan membagi jarak awal oleh jumlah kecepatan tersebut.\n\nNamun, sering kali kendaraan pertama berangkat lebih awal dari kendaraan kedua. Sebagai ilustrasi, jarak kota P dan Q adalah $270$ km. Mobil A berangkat dari P pukul $07.00$ dengan kecepatan $60$ km/jam, lalu $1$ jam kemudian (pukul $08.00$) mobil B berangkat dari Q dengan kecepatan $80$ km/jam. Selama $1$ jam pertama antara pukul $07.00$ hingga $08.00$, mobil A bergerak sendirian dan sudah menempuh jarak $60 \\times 1 = 60$ km. Akibatnya, tepat saat mobil B mulai berjalan pukul $08.00$, **sisa jarak** di antara mereka tinggal $270 - 60 = 210$ km. Sisa jarak inilah yang kemudian dibagi dengan gabungan kecepatan ($60 + 80 = 140$ km/jam).\n\nDalam soal gerak, simbol $S$ menyatakan **jarak**, $v_1$ dan $v_2$ menyatakan **kecepatan** kendaraan pertama dan kedua, serta $t_{\\text{papas}}$ dibaca \"waktu berpapasan\". Pada kasus waktu berangkat berbeda, muncul simbol $\\Delta S$ (huruf Yunani **Delta** diikuti $S$), yang dibaca \"delta $S$\" atau **selisih jarak awal**, yaitu jarak yang sudah ditempuh kendaraan pertama sebelum kendaraan kedua berangkat ($\\Delta S = v_1 \\times \\Delta t$, dengan $\\Delta t$ adalah selisih waktu berangkat). Rumusnya menjadi $t_{\\text{papas}} = \\frac{S - \\Delta S}{v_1 + v_2}$, dan jam berpapasan dihitung dengan menambahkan hasil waktu tersebut ke **jam berangkat kendaraan kedua**.",
+    "keyPoints": [
+      "Kamus simbol: $S$ (jarak), $v$ (kecepatan), $t_{\\text{papas}}$ (waktu berpapasan), serta $\\Delta S$ (delta $S$, dibaca \"selisih jarak awal\").",
+      "Waktu berangkat **sama**: $t_{\\text{papas}} = \\frac{S}{v_1 + v_2}$.",
+      "Waktu berangkat **berbeda**: hitung dahulu jarak kendaraan pertama ($\\Delta S = v_1 \\times \\Delta t$), lalu $t_{\\text{papas}} = \\frac{S - \\Delta S}{v_1 + v_2}$.",
+      "Jebakan waktu: tambahkan $t_{\\text{papas}}$ ke **jam berangkat kendaraan yang berangkat belakangan**, bukan yang pertama."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Gerak Susul-Menyusul (Arah Sama dari Titik yang Sama)",
+    "content": "Berbeda dengan berpapasan, pada kasus **susul-menyusul**, kedua kendaraan berangkat dari titik awal yang sama dan berjalan ke **arah yang sama**. Kendaraan pertama berangkat lebih dulu dengan kecepatan lebih lambat, kemudian kendaraan kedua berangkat belakangan dengan kecepatan lebih tinggi untuk mengejar. Mengapa pada kasus ini kedua kecepatan **dikurangkan** ($v_{\\text{cepat}} - v_{\\text{lambat}}$)? Karena selama kendaraan kedua mengejar, kendaraan pertama juga tetap melaju ke depan. Jadi, jarak ketertinggalan hanya menyusut sebesar **selisih kecepatan** mereka setiap jamnya.\n\nSebagai ilustrasi sehari-hari, bayangkan sebuah sepeda motor berangkat pukul $08.00$ dengan kecepatan $45$ km/jam. Dua jam kemudian (pukul $10.00$), sebuah mobil berangkat dari titik yang sama dengan kecepatan $75$ km/jam. Pada pukul $10.00$, motor tersebut sudah unggul sejauh $45 \\times 2 = 90$ km di depan mobil. Setiap $1$ jam setelah pukul $10.00$, mobil melaju $75$ km sementara motor melaju $45$ km, sehingga mobil memangkas jarak ketertinggalan sebanyak $75 - 45 = 30$ km per jam. Untuk menutup jarak $90$ km, mobil membutuhkan waktu $\\frac{90}{30} = 3$ jam.\n\nSimbol yang dipakai sama dengan bagian sebelumnya: $\\Delta S$ (\"delta $S$\") menyatakan jarak awal yang sudah ditempuh kendaraan pertama sebelum kendaraan kedua berangkat, dihitung dengan $\\Delta S = v_{\\text{lambat}} \\times \\Delta t$ (dibaca \"kecepatan kendaraan lambat dikali selisih waktu berangkat\"). Simbol $v_{\\text{cepat}}$ adalah kecepatan pengejar, $v_{\\text{lambat}}$ adalah kecepatan yang dikejar, dan $t_{\\text{susul}}$ dibaca \"waktu menyusul\". Rumusnya ditulis $t_{\\text{susul}} = \\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}}$. Sama seperti berpapasan dengan waktu berbeda, jika ditanya pukul berapa menyusul, tambahkan $t_{\\text{susul}}$ ke **jam berangkat kendaraan penyusul**.",
+    "keyPoints": [
+      "Ciri soal susul-menyusul: kedua pelaku bergerak ke **arah yang sama** dari titik awal yang sama.",
+      "Langkah 1: hitung jarak ketertinggalan awal sebelum pelaku kedua berangkat ($\\Delta S = v_{\\text{lambat}} \\times \\Delta t$).",
+      "Langkah 2: bagi jarak tersebut dengan **selisih kecepatan**: $t_{\\text{susul}} = \\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}}$.",
+      "Tambahkan hasil $t_{\\text{susul}}$ ke **jam berangkat kendaraan yang lebih cepat (penyusul)**."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Kecepatan Rata-Rata Pergi-Pulang (Rata-Rata Harmonik)",
+    "content": "Salah satu jebakan klasik paling sering mengecoh peserta TIU SKD CPNS adalah menghitung **kecepatan rata-rata** untuk perjalanan pergi dan pulang pada rute yang sama dengan kecepatan berbeda. Banyak peserta langsung menjumlahkan kedua kecepatan lalu membaginya dua ($\\frac{v_1 + v_2}{2}$). Cara tersebut keliru karena definisi asli kecepatan rata-rata adalah **total seluruh jarak dibagi total seluruh waktu tempuh**, sementara waktu yang dihabiskan saat melaju lambat pasti lebih lama dibandingkan saat melaju cepat.\n\nSebagai ilustrasi, Dina pergi dari rumah ke kantor berjarak $30$ km dengan kecepatan $30$ km/jam, sehingga perjalanan berangkat memakan waktu $\\frac{30}{30} = 1$ jam. Saat pulang melewati jalan yang sama ($30$ km), jalannya lancar sehingga kecepatannya $60$ km/jam dan ia hanya butuh waktu $\\frac{30}{60} = 0{,}5$ jam. Total jarak pergi-pulang adalah $30 + 30 = 60$ km, sedangkan total waktunya adalah $1 + 0{,}5 = 1{,}5$ jam. Jadi, kecepatan rata-rata sebenarnya adalah $\\frac{60}{1{,}5} = 40$ km/jam, bukan $\\frac{30 + 60}{2} = 45$ km/jam.\n\nApabila jarak pergi sama persis dengan jarak pulang (bahkan jika angka jaraknya tidak disebutkan di soal), kita tidak perlu memisalkan angka jarak, melainkan langsung memakai rumus **rata-rata harmonik** (rata-rata khusus untuk perbandingan laju pada jarak yang sama): $v_{\\text{rata}} = \\frac{2 \\cdot v_1 \\cdot v_2}{v_1 + v_2}$. Simbol $v_{\\text{rata}}$ dibaca \"kecepatan rata-rata keseluruhan\", $v_1$ adalah kecepatan saat pergi, dan $v_2$ adalah kecepatan saat pulang. Rumus tersebut dibaca \"dua dikali kecepatan pergi dikali kecepatan pulang, lalu dibagi penjumlahan kedua kecepatan\".",
+    "keyPoints": [
+      "Jangan gunakan rata-rata biasa $\\frac{v_1 + v_2}{2}$ untuk perjalanan pergi-pulang dengan kecepatan berbeda.",
+      "Rumus dasar selalu berlaku: $v_{\\text{rata}} = \\frac{\\text{Total Jarak}}{\\text{Total Waktu}}$.",
+      "Jika jarak pergi **sama dengan** jarak pulang, gunakan rumus cepat rata-rata harmonik: $v_{\\text{rata}} = \\frac{2 v_1 v_2}{v_1 + v_2}$.",
+      "Rumus rata-rata harmonik tetap dapat langsung dipakai meskipun angka jarak kota tidak dicantumkan pada soal."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Trik Hitung Cepat Aljabar dan Bilangan Berpangkat",
+    "content": "Dalam mengerjakan soal perbandingan maupun hitungan cepat TIU, peserta sering berhadapan dengan perkalian bilangan kuadrat besar seperti $105^2 - 95^2$ atau pecahan bilangan berpangkat seperti $\\frac{2^7 \\times 2^5}{2^9}$. Menghitung perkalian satu per satu secara manual akan menyita banyak waktu dan meningkatkan risiko salah hitung. Untuk itu, kita memakai **identitas aljabar** (persamaan bentuk huruf yang selalu bernilai benar untuk bilangan apa saja) dan **sifat eksponen** (aturan bilangan berpangkat) guna menyederhanakan perhitungan dalam hitungan detik.\n\nSebelum melihat polanya, kenali arti penulisan simbol pangkat dan perkalian rapat. Pertama, $a^2$ dibaca \"$a$ kuadrat\" atau \"$a$ pangkat dua\", artinya $a$ dikali dirinya sendiri sebanyak dua kali ($a \\times a$, contoh: $10^2 = 10 \\times 10 = 100$). Kedua, $a^3$ dibaca \"$a$ kubik\" atau \"$a$ pangkat tiga\", artinya $a \\times a \\times a$. Ketiga, penulisan huruf rapat seperti $ab$ atau tanda kurung berdampingan $(a + b)(a - b)$ berarti dikalikan ($a \\times b$ dan hasil kurung pertama dikali hasil kurung kedua).\n\nAda empat rumus ringkas yang wajib dikuasai. Pertama, **selisih kuadrat**: $a^2 - b^2 = (a + b)(a - b)$, contohnya $105^2 - 95^2 = (105 + 95)(105 - 95) = 200 \\times 10 = 2.000$. Kedua, **ubahan kuadrat jumlah**: $a^2 + b^2 = (a + b)^2 - 2ab$. Ketiga, **selisih kubik**: $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$, sehingga faktor $(a^2 + ab + b^2)$ pada pecahan dapat langsung dicoret. Keempat, **sifat pangkat berdasar sama**: jika dikali, pangkat **ditambah** ($a^m \\times a^n = a^{m + n}$); jika dibagi, pangkat **dikurang** ($\\frac{a^m}{a^n} = a^{m - n}$).",
+    "keyPoints": [
+      "Kamus simbol: $a^2$ ($a$ kuadrat $= a \\times a$), $a^3$ ($a$ kubik $= a \\times a \\times a$), dan $ab$ atau $(a+b)(a-b)$ menandakan perkalian.",
+      "Identitas aljabar: $a^2 - b^2 = (a + b)(a - b)$, serta $a^2 + b^2 = (a + b)^2 - 2ab$.",
+      "Identitas kubik untuk pencoretan pecahan: $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$.",
+      "Sifat bilangan berpangkat berdasar sama: $a^m \\times a^n = a^{m + n}$ dan $\\frac{a^m}{a^n} = a^{m - n}$."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Ringkasan Rumus dan Matriks Anti-Jebakan SKD",
+    "headers": [
+      "Pola Soal",
+      "Ciri Utama di Soal",
+      "Rumus atau Langkah Kunci",
+      "Jebakan yang Wajib Dihindari"
+    ],
+    "rows": [
+      [
+        "Perbandingan Senilai",
+        "Besaran satu naik, besaran lain ikut naik (contoh: jarak dan bensin)",
+        "$\\frac{A_1}{A_2} = \\frac{B_1}{B_2}$",
+        "Posisi pecahan terbalik atau langsung mengalikan tanpa menyederhanakan angka"
       ],
-      rows: [
-        [
-          'Definisi',
-          'Jika variabel A naik, variabel B ikut naik secara proporsional',
-          'Jika variabel A naik, variabel B turun secara proporsional',
-        ],
-        [
-          'Rumus',
-          '$\\frac{A_1}{A_2} = \\frac{B_1}{B_2}$, atau $A_1 B_2 \\ne A_2 B_1$ (tidak disilangkan)',
-          '$A_1 \\cdot B_1 = A_2 \\cdot B_2 = k$ (konstanta)',
-        ],
-        [
-          'Contoh konteks SKD',
-          'Pekerjaan (W) vs Waktu (T): makin banyak pekerjaan, makin lama waktu',
-          'Pekerja (n) vs Waktu (T): makin banyak pekerja, makin singkat waktu',
-        ],
-        [
-          'Cara cepat mengenali',
-          'Kedua variabel bergerak ke arah yang SAMA (naik-naik, turun-turun)',
-          'Kedua variabel bergerak ke arah BERLAWANAN (naik-turun)',
-        ],
-        [
-          'Formula kunci',
-          '$\\frac{W_1}{W_2} = \\frac{T_1}{T_2}$ (pekerjaan tetap, pekerja sama)',
-          '$n_1 \\cdot T_1 = n_2 \\cdot T_2$ (pekerjaan tetap)',
-        ],
-        [
-          'Formula SWO lengkap',
-          '—',
-          '$n_1 \\cdot T_1 \\cdot W_1^{-1} = n_2 \\cdot T_2 \\cdot W_2^{-1}$, atau $\\frac{n_1 T_1}{W_1} = \\frac{n_2 T_2}{W_2}$',
-        ],
+      [
+        "Perbandingan Berbalik Nilai",
+        "Besaran satu naik, besaran lain turun (contoh: pekerja dan hari)",
+        "$n_1 \\times T_1 = n_2 \\times T_2$",
+        "Menggunakan pembagian senilai, padahal seharusnya perkalian sejajar"
       ],
-    },
-    {
-      type: 'summary',
-      title: '3. Daftar Pola Soal Pekerjaan yang Wajib Hafal',
-      content:
-        'Semua soal perbandingan pekerjaan di SKD CPNS berasal dari enam pola berikut. Pahami polanya supaya kamu bisa menjawab dalam waktu kurang dari 60 detik:',
-      keyPoints: [
-        '**Pola 1 — Kerja Bersama-sama:** A butuh $a$ hari, B butuh $b$ hari. Jika bekerja bersama, waktu selesainya adalah $T = \\frac{ab}{a+b}$ hari. Ingat cara cepatnya: **kali bagi jumlah**.',
-        '**Pola 2 — Pekerjaan Berhenti di Tengah Waktu:** A bekerja selama $d$ hari lalu berhenti. Sisa pekerjaan sebesar $1 - d \\cdot r_A$ dilanjutkan oleh B atau dikerjakan bersama. Hitung dulu **sisa pekerjaan**, lalu bagi dengan **kecepatan kerja baru**.',
-        '**Pola 3 — Pekerja Ditambah atau Dikurangi di Tengah Waktu:** Hitung dulu bagian pekerjaan yang sudah selesai pada **tahap pertama**, lalu hitung sisanya memakai **kecepatan kerja pekerja baru** pada tahap kedua.',
-        '**Pola 4 — Pekerja Punya Kemampuan Berbeda (Anak dan Dewasa):** Ubah semua pekerja ke satu jenis yang sama sesuai perbandingan tenaganya. Contoh: jika 1 orang dewasa setara dengan 2 anak, maka $n$ anak setara dengan $n/2$ orang dewasa.',
-        '**Pola 5 — Tiga Unsur Berubah Bersamaan (Rumus SWO Lengkap):** Pakai rumus $\\frac{n_1 T_1}{W_1} = \\frac{n_2 T_2}{W_2}$. Gunakan rumus ini saat **jumlah pekerja, waktu, dan hasil kerja** semuanya ikut berubah.',
-        '**Pola 6 — Jadwal Dipercepat:** Pekerjaan sudah berjalan beberapa hari, lalu diminta selesai lebih cepat dari rencana awal. Hitung **sisa pekerjaan** dan **sisa waktu yang ada**, lalu cari tambahan pekerjanya: $\\Delta n = \\frac{W_{\\text{sisa}}}{T_{\\text{sisa}} \\cdot r_1} - n_{\\text{sekarang}}$.',
+      [
+        "SWO Universal (3 Variabel)",
+        "Pelaku ($S$), waktu ($W$), dan hasil ($O$) berubah bersamaan",
+        "$\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$",
+        "Lupa menggabungkan jam per hari dikali jumlah hari menjadi total jam"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '4. Rumus Pintas TIU: Aljabar, SWO Pekerja, Pipa & Kinematika',
-      headers: ['Topik', 'Rumus Pintas / Identitas', 'Kondisi & Keterangan'],
-      rows: [
-        ['Selisih Kuadrat', '$a^2 - b^2 = (a + b)(a - b)$', 'Wajib dipakai pada pecahan besar, mis. $\\frac{2027^2 - 2025^2}{2}$'],
-        ['Kuadrat Jumlah & Selisih', '$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$', 'Dari sini: $a^2 + b^2 = (a+b)^2 - 2ab = (a-b)^2 + 2ab$'],
-        ['Identitas Kubik', '$a^3 \\pm b^3 = (a \\pm b)(a^2 \\mp ab + b^2)$', '$(a \\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3$'],
-        ['Sifat Eksponen & Akar', '$a^m \\cdot a^n = a^{m+n};\\ \\frac{a^m}{a^n} = a^{m-n};\\ a^{-n} = \\frac{1}{a^n}$', '$\\sqrt{a \\cdot b} = \\sqrt{a}\\sqrt{b}$; rasionalkan penyebut dengan sekawan'],
-        ['SWO Universal (Senilai vs Berbalik)', '$\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$', '$S$ = Subjek (pekerja/mesin), $W$ = Waktu, $O$ = Objek/hasil kerja'],
-        ['Proyek Terhenti (Tambahan Pekerja)', '$P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}}$', '$t_{\\text{sisa}} = t_{\\text{target}} - t_{\\text{berjalan}} - t_{\\text{henti}}$; bulatkan ke atas jika desimal'],
-        ['Kolaborasi 2 Pelaku', '$t_{\\text{gab}} = \\frac{A \\times B}{A + B}$', 'Untuk $n$ pelaku/pipa pengisi: $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{t_1} + \\frac{1}{t_2} + \\dots$'],
-        ['Pipa Pengisi + Pipa Penguras', '$\\frac{1}{t_{\\text{isi penuh}}} = \\frac{1}{t_{\\text{isi}}} - \\frac{1}{t_{\\text{kuras}}}$', 'Khusus 1 isi ($A$) & 1 kuras ($B$): $t = \\frac{A \\times B}{B - A}$ (syarat $A < B$)'],
-        ['Berpapasan (Waktu Berangkat Sama)', '$t_{\\text{papas}} = \\frac{S}{v_1 + v_2}$', 'Jarak total $S$; $t_{\\text{papas}}$ dihitung sejak berangkat'],
-        ['Berpapasan (Waktu Berangkat Beda)', '$t_{\\text{papas}} = \\frac{S - \\Delta S}{v_1 + v_2}$', '$\\Delta S = v_1 \\times \\Delta t$ (jarak tempuh orang pertama sebelum orang kedua jalan); $t$ dihitung sejak orang ke-2 berangkat'],
-        ['Susul-Menyusul (Arah Sama)', '$t_{\\text{susul}} = \\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}}$', '$\\Delta S = v_{\\text{lambat}} \\times \\Delta t$; syarat menyusul: $v_{\\text{cepat}} > v_{\\text{lambat}}$'],
-        ['Kecepatan Rata-Rata Harmonik', '$v_{\\text{rata}} = \\frac{2 v_1 v_2}{v_1 + v_2}$', 'Hanya berlaku jika jarak pergi = jarak pulang! Umum: $v_{\\text{rata}} = \\frac{\\sum S}{\\sum t}$'],
+      [
+        "Proyek Terhenti / Dipercepat",
+        "Berjalan sekian hari lalu berhenti atau target akhir dimajukan",
+        "$P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}}$ atau bagi sisa beban dengan sisa waktu",
+        "Lupa mengurangi masa henti dari sisa hari, atau tertukar antara **pekerja tambahan** dan **total pekerja**"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
-      headers: [
-        'Topik / Kasus Khusus',
-        'Rumus Pintas & Aturan Kunci',
-        'Jebakan Hitungan & Cara Menghindarinya',
+      [
+        "Kerja Bersama-Sama",
+        "Dua atau lebih pelaku bekerja bersamaan pada satu tugas",
+        "$\\frac{1}{t_{\\text{gab}}} = \\frac{1}{A} + \\frac{1}{B}$ (2 pelaku: $\\frac{A \\times B}{A + B}$)",
+        "Menjumlahkan atau merata-ratakan waktu masing-masing secara langsung"
       ],
-      rows: [
-        [
-          'SWO Universal (Senilai & Berbalik Nilai)',
-          '$\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$ (dengan efisiensi berbeda: $\\frac{S_1 \\cdot W_1 \\cdot E_1}{O_1} = \\frac{S_2 \\cdot W_2 \\cdot E_2}{O_2}$)',
-          'Berbalik nilai ($S_1 W_1 = S_2 W_2$) BUKAN pengurangan selisih! Samakan satuan waktu (hari vs jam/hari) dan jenis objek sebelum substitusi.',
-        ],
-        [
-          'Proyek Terhenti & Tambahan Pekerja',
-          '$P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}}$, dengan $t_{\\text{sisa}} = t_{\\text{target}} - t_{\\text{berjalan}} - t_{\\text{henti}}$',
-          'Jebakan: memakai $t_{\\text{target}} - t_{\\text{berjalan}}$ tanpa mengurangi $t_{\\text{henti}}$, atau lupa membulatkan ke atas (ceiling) jika $P_{\\text{tambahan}}$ berbentuk desimal.',
-        ],
-        [
-          'Target Waktu Dipercepat / Pekerja Berubah di Tengah',
-          'Beban total $= P_{\\text{awal}} \\times t_{\\text{target}}$; hitung beban terselesaikan $= P_1 t_1$, lalu $P_{\\text{baru}} = \\frac{\\text{Sisa Beban}}{t_{\\text{sisa}}}$',
-          'Jangan mencampur pekerja awal dan total pekerja baru: selalu baca apakah soal menanyakan "tambahan pekerja" ($\\Delta P$) atau "jumlah pekerja total" ($P_{\\text{baru}}$).',
-        ],
-        [
-          'Kolaborasi 2 & $n$ Pelaku Paralel',
-          '$2$ pelaku: $t_{\\text{gab}} = \\frac{A \\times B}{A + B}$; $n$ pelaku: $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{t_1} + \\frac{1}{t_2} + \\dots$; cari individu: $\\frac{1}{t_A} = \\frac{1}{t_{\\text{gab}}} - \\frac{1}{t_B}$',
-          'Jangan pernah merata-ratakan waktu ($\\frac{A+B}{2}$)! Untuk 3 pelaku, hitung $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{A} + \\frac{1}{B} + \\frac{1}{C}$ atau pakai KPK beban kerja.',
-        ],
-        [
-          'Pipa Pengisi + Pipa Penguras',
-          '$\\frac{1}{t_{\\text{isi penuh}}} = \\frac{1}{t_{\\text{isi}}} - \\frac{1}{t_{\\text{kuras}}}$; khusus $1$ isi ($A$) & $1$ kuras ($B$): $t = \\frac{A \\times B}{B - A}$ (syarat $A < B$)',
-          'Jika penguras lebih cepat ($B < A$), bak tidak pernah penuh (justru kosong!). Bila bak sudah terisi sebagian (mis. $\\frac{1}{3}$), target sisa volume hanya $\\frac{2}{3}$.',
-        ],
-        [
-          'Kerja Bergantian Harian (Siklus A lalu B)',
-          'Hitung progres $1$ siklus ($2$ hari) $= \\frac{1}{A} + \\frac{1}{B}$; cari jumlah siklus bulat sebelum $1$, lalu simulasi hari terakhir satu per satu',
-          'Jebakan klasik: membagi $1$ langsung dengan laju siklus lalu mengalikan $2$! Jika sisa pekerjaan $< \\frac{1}{A}$, pekerjaan selesai di tengah giliran A tanpa menunggu B.',
-        ],
-        [
-          'Pekerja Berbeda Kapasitas (Dewasa vs Anak / Mesin)',
-          'Konversi ke satu ekuivalensi satuan (mis. $2\\text{ dewasa} = 3\\text{ anak} \\implies 1\\text{ anak} = \\frac{2}{3}\\text{ dewasa}$), baru masuk rumus SWO',
-          'Jangan langsung menjumlahkan kepala pekerja berbeda produktivitas; jika efisiensi dinyatakan persen ($120\\%$ atau $2\\times$ lebih cepat), kalikan faktor efisiensi ke subjek.',
-        ],
+      [
+        "Pipa Pengisi & Penguras",
+        "Ada aliran masuk ($+$) dan keluar ($-$) sekaligus, atau wadah sudah terisi sebagian",
+        "$\\text{Laju bersih} = \\frac{1}{A} - \\frac{1}{B}$; jika terisi sebagian, targetnya $\\text{Sisa} = 1 - \\text{Isi}$",
+        "Menganggap wadah kosong padahal soal menyebut sudah terisi sebagian"
       ],
-    },
-  ],
+      [
+        "Kerja Bergantian & Beda Kapasitas",
+        "Bekerja bergiliran per hari atau tim terdiri dari dua jenis tenaga berbeda",
+        "Hitung hasil $1$ siklus penuh; atau ubah semua pekerja ke satu satuan sama",
+        "Langsung membagi $1$ dengan hasil siklus tanpa melacak giliran pada hari terakhir"
+      ],
+      [
+        "Berpapasan & Susul-Menyusul",
+        "Saling mendekat (papas) atau mengejar searah (susul)",
+        "Papas: $\\frac{S - \\Delta S}{v_1 + v_2}$; Susul: $\\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}}$",
+        "Menambahkan hasil waktu ke jam berangkat orang pertama (seharusnya orang kedua)"
+      ],
+      [
+        "Rata-Rata Pergi-Pulang",
+        "Jarak pergi sama dengan pulang tetapi kecepatan berbeda",
+        "$v_{\\text{rata}} = \\frac{2 v_1 v_2}{v_1 + v_2}$",
+        "Memakai rata-rata biasa $\\frac{v_1 + v_2}{2}$"
+      ],
+      [
+        "Hitung Cepat Aljabar & Pangkat",
+        "Operasi kuadrat besar, kubik, atau pangkat berdasar sama",
+        "$a^2 - b^2 = (a+b)(a-b)$; $a^m \\times a^n = a^{m+n}$",
+        "Menghitung manual kuadrat angka besar sehingga kehabisan waktu ujian"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-N04-MD-01',

@@ -5606,6 +5606,7 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-N04": {
     "0": [
       {
+        "pattern": "Laju Kerja Tetap",
         "question": "Sebuah printer mampu mencetak $180$ lembar dokumen dalam waktu $6$ menit. Berapa lembar dokumen yang dapat dicetak printer tersebut dalam waktu $15$ menit dengan kecepatan tetap?",
         "options": [
           "A. $360\\text{ lembar}$",
@@ -5615,24 +5616,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $480\\text{ lembar}$"
         ],
         "answer": "D",
-        "explanation": "Hitung **kecepatan kerja** printer terlebih dahulu: $r = \\frac{180\\text{ lembar}}{6\\text{ menit}} = 30\\text{ lembar/menit}$. Dalam waktu $15$ menit, hasil cetaknya adalah $30 \\times 15 = 450\\text{ lembar}$."
+        "explanation": "Hitung **laju kerja** printer terlebih dahulu: $r = \\frac{180\\text{ lembar}}{6\\text{ menit}} = 30\\text{ lembar/menit}$. Dalam waktu $15$ menit, hasil cetaknya adalah $30 \\times 15 = 450\\text{ lembar}$."
       },
       {
-        "question": "Sebanyak $4$ mesin jahit dapat menghasilkan $60$ potong baju dalam waktu $3$ jam. Jika digunakan $6$ mesin jahit identik selama $5$ jam, berapa potong baju yang dihasilkan?",
+        "pattern": "Laju Kerja Pengetikan",
+        "question": "Seorang staf administrasi dapat menyusun $240$ halaman arsip dalam waktu $8$ jam. Jika staf tersebut bekerja selama $5$ jam dengan kecepatan yang sama, berapa halaman arsip yang selesai disusun?",
         "options": [
-          "A. $120\\text{ potong}$",
-          "B. $135\\text{ potong}$",
-          "C. $150\\text{ potong}$",
-          "D. $165\\text{ potong}$",
-          "E. $180\\text{ potong}$"
+          "A. $120\\text{ halaman}$",
+          "B. $135\\text{ halaman}$",
+          "C. $150\\text{ halaman}$",
+          "D. $165\\text{ halaman}$",
+          "E. $180\\text{ halaman}$"
         ],
         "answer": "C",
-        "explanation": "Gunakan rumus **Subjek-Waktu-Objek (SWO)**: $\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$. Substitusikan angkanya: $\\frac{4 \\times 3}{60} = \\frac{6 \\times 5}{O_2} \\implies \\frac{1}{5} = \\frac{30}{O_2} \\implies O_2 = 150\\text{ potong}$."
+        "explanation": "Hitung **laju kerja** per jam: $r = \\frac{240\\text{ halaman}}{8\\text{ jam}} = 30\\text{ halaman/jam}$. Dalam waktu $5$ jam, jumlah arsip yang selesai adalah $30 \\times 5 = 150\\text{ halaman}$."
       }
     ],
     "1": [
       {
-        "pattern": "Definisi",
+        "pattern": "Perbandingan Senilai Jarak dan Bensin",
         "question": "Sebuah mobil menempuh jarak $140$ km dengan menghabiskan $10$ liter bensin. Jika mobil tersebut menempuh jarak $210$ km pada kondisi jalan yang sama, berapa liter bensin yang dibutuhkan?",
         "options": [
           "A. $12\\text{ liter}$",
@@ -5642,36 +5644,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $18\\text{ liter}$"
         ],
         "answer": "C",
-        "explanation": "Ketika jarak tempuh bertambah, kebutuhan bensin ikut bertambah secara proporsional (**perbandingan senilai**). Maka $\\frac{140}{210} = \\frac{10}{x} \\implies \\frac{2}{3} = \\frac{10}{x} \\implies x = 15\\text{ liter}$."
+        "explanation": "Ketika jarak tempuh bertambah, kebutuhan bensin ikut bertambah ke arah yang sama (**perbandingan senilai**). Maka $\\frac{140}{210} = \\frac{10}{x} \\implies \\frac{2}{3} = \\frac{10}{x} \\implies x = \\frac{3 \\times 10}{2} = 15\\text{ liter}$."
       },
       {
-        "pattern": "Rumus",
-        "question": "Persediaan pakan ternak cukup untuk $30$ ekor sapi selama $16$ hari. Jika peternak membeli $10$ ekor sapi lagi, berapa hari persediaan pakan tersebut akan habis?",
-        "options": [
-          "A. $10\\text{ hari}$",
-          "B. $11\\text{ hari}$",
-          "C. $12\\text{ hari}$",
-          "D. $13\\text{ hari}$",
-          "E. $14\\text{ hari}$"
-        ],
-        "answer": "C",
-        "explanation": "Jumlah sapi bertambah menjadi $30 + 10 = 40$ ekor. Gunakan rumus **perbandingan berbalik nilai** $A_1 \\cdot B_1 = A_2 \\cdot B_2$: $30 \\times 16 = 40 \\times T_2 \\implies 480 = 40 \\times T_2 \\implies T_2 = 12\\text{ hari}$."
-      },
-      {
-        "pattern": "Contoh konteks SKD",
-        "question": "Sebuah konveksi menerima pesanan seragam. Jika dikerjakan oleh $15$ penjahit, pesanan selesai dalam $12$ hari. Agar pesanan selesai dalam $9$ hari, berapa total penjahit yang harus bekerja?",
-        "options": [
-          "A. $18\\text{ penjahit}$",
-          "B. $19\\text{ penjahit}$",
-          "C. $20\\text{ penjahit}$",
-          "D. $21\\text{ penjahit}$",
-          "E. $22\\text{ penjahit}$"
-        ],
-        "answer": "C",
-        "explanation": "Makin singkat target waktu pengerjaan, makin banyak pekerja yang dibutuhkan (**berbalik nilai**): $15 \\times 12 = n_2 \\times 9 \\implies 180 = 9 n_2 \\implies n_2 = 20\\text{ penjahit}$."
-      },
-      {
-        "pattern": "Cara cepat mengenali",
+        "pattern": "Perbandingan Senilai Bahan Kue",
         "question": "Untuk membuat $8$ loyang kue bolu dibutuhkan $1{,}2$ kg tepung terigu. Jika toko kue mendapat pesanan $20$ loyang bolu yang sama, berapa kg tepung terigu yang diperlukan?",
         "options": [
           "A. $2{,}4\\text{ kg}$",
@@ -5681,10 +5657,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $3{,}6\\text{ kg}$"
         ],
         "answer": "C",
-        "explanation": "Jumlah loyang kue naik dan berat tepung juga ikut naik (**bergerak ke arah yang sama**, sehingga senilai): $\\frac{8}{20} = \\frac{1{,}2}{x} \\implies \\frac{2}{5} = \\frac{1{,}2}{x} \\implies x = \\frac{5 \\times 1{,}2}{2} = 3{,}0\\text{ kg}$."
+        "explanation": "Jumlah loyang kue naik dan berat tepung juga ikut naik (**perbandingan senilai**): $\\frac{8}{20} = \\frac{1{,}2}{x} \\implies \\frac{2}{5} = \\frac{1{,}2}{x} \\implies x = \\frac{5 \\times 1{,}2}{2} = 3{,}0\\text{ kg}$."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Perbandingan Berbalik Nilai Persediaan Pakan",
+        "question": "Persediaan pakan ternak cukup untuk $30$ ekor sapi selama $16$ hari. Jika peternak membeli $10$ ekor sapi lagi, berapa hari persediaan pakan tersebut akan habis?",
+        "options": [
+          "A. $10\\text{ hari}$",
+          "B. $11\\text{ hari}$",
+          "C. $12\\text{ hari}$",
+          "D. $13\\text{ hari}$",
+          "E. $14\\text{ hari}$"
+        ],
+        "answer": "C",
+        "explanation": "Jumlah sapi bertambah menjadi $n_2 = 30 + 10 = 40$ ekor. Gunakan rumus **perbandingan berbalik nilai** $n_1 \\times T_1 = n_2 \\times T_2$: $30 \\times 16 = 40 \\times T_2 \\implies 480 = 40 \\times T_2 \\implies T_2 = 12\\text{ hari}$."
       },
       {
-        "pattern": "Formula kunci",
+        "pattern": "Perbandingan Berbalik Nilai Pengurangan Pekerja",
         "question": "Pembangunan sebuah jembatan direncanakan selesai dalam $24$ hari oleh $18$ pekerja. Jika jumlah pekerja dikurangi $6$ orang sejak awal, berapa hari jembatan tersebut akan selesai?",
         "options": [
           "A. $30\\text{ hari}$",
@@ -5694,48 +5685,53 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $40\\text{ hari}$"
         ],
         "answer": "D",
-        "explanation": "Jumlah pekerja aktif menjadi $18 - 6 = 12$ orang. Gunakan formula $n_1 \\cdot T_1 = n_2 \\cdot T_2$: $18 \\times 24 = 12 \\times T_2 \\implies T_2 = \\frac{432}{12} = 36\\text{ hari}$."
-      },
-      {
-        "pattern": "Formula SWO lengkap",
-        "question": "Sebanyak $6$ orang pekerja mampu mengecat $4$ ruang kelas dalam waktu $2$ hari. Berapa hari yang dibutuhkan $9$ orang pekerja untuk mengecat $12$ ruang kelas dengan ukuran sama?",
-        "options": [
-          "A. $3\\text{ hari}$",
-          "B. $4\\text{ hari}$",
-          "C. $5\\text{ hari}$",
-          "D. $6\\text{ hari}$",
-          "E. $8\\text{ hari}$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan **formula SWO lengkap** $\\frac{n_1 T_1}{W_1} = \\frac{n_2 T_2}{W_2}$: $\\frac{6 \\times 2}{4} = \\frac{9 \\times T_2}{12} \\implies 3 = \\frac{3 T_2}{4} \\implies T_2 = 4\\text{ hari}$."
+        "explanation": "Jumlah pekerja aktif menjadi $n_2 = 18 - 6 = 12$ orang. Gunakan formula $n_1 \\times T_1 = n_2 \\times T_2$: $18 \\times 24 = 12 \\times T_2 \\implies T_2 = \\frac{432}{12} = 36\\text{ hari}$."
       }
     ],
-    "2": [
+    "3": [
       {
-        "question": "Rina dapat mengetik sebuah laporan dalam $10$ jam, sedangkan Sinta dapat menyelesaikan laporan yang sama dalam $15$ jam. Jika mereka bekerja bersama-sama, berapa jam laporan itu selesai?",
+        "pattern": "SWO Dasar (Mesin Jahit)",
+        "question": "Sebanyak $4$ mesin jahit dapat menghasilkan $60$ potong baju dalam waktu $3$ jam. Jika digunakan $6$ mesin jahit identik selama $5$ jam, berapa potong baju yang dihasilkan?",
         "options": [
-          "A. $5\\text{ jam}$",
-          "B. $6\\text{ jam}$",
-          "C. $7\\text{ jam}$",
-          "D. $8\\text{ jam}$",
-          "E. $9\\text{ jam}$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan rumus **kerja bersama-sama** (kali bagi jumlah): $T = \\frac{10 \\times 15}{10 + 15} = \\frac{150}{25} = 6\\text{ jam}$."
-      },
-      {
-        "question": "Dani dapat mengecat pagar dalam $12$ hari, sedangkan Eko dalam $18$ hari. Dani mengecat sendirian selama $4$ hari lalu berhenti, kemudian sisanya dilanjutkan oleh Eko sendirian. Berapa hari Eko bekerja menyelesaikan sisanya?",
-        "options": [
-          "A. $9\\text{ hari}$",
-          "B. $10\\text{ hari}$",
-          "C. $12\\text{ hari}$",
-          "D. $14\\text{ hari}$",
-          "E. $15\\text{ hari}$"
+          "A. $120\\text{ potong}$",
+          "B. $135\\text{ potong}$",
+          "C. $150\\text{ potong}$",
+          "D. $165\\text{ potong}$",
+          "E. $180\\text{ potong}$"
         ],
         "answer": "C",
-        "explanation": "Bagian pekerjaan yang diselesaikan Dani adalah $4 \\times \\frac{1}{12} = \\frac{1}{3}$, sehingga **sisa pekerjaan** tinggal $1 - \\frac{1}{3} = \\frac{2}{3}$. Waktu yang dibutuhkan Eko = $\\frac{2}{3} \\div \\frac{1}{18} = \\frac{2}{3} \\times 18 = 12\\text{ hari}$."
+        "explanation": "Gunakan rumus **Subjek-Waktu-Objek (SWO)**: $\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$. Substitusikan angkanya: $\\frac{4 \\times 3}{60} = \\frac{6 \\times 5}{O_2} \\implies \\frac{12}{60} = \\frac{30}{O_2} \\implies \\frac{1}{5} = \\frac{30}{O_2} \\implies O_2 = 150\\text{ potong}$."
       },
       {
+        "pattern": "SWO dengan Konversi Total Waktu",
+        "question": "Sebanyak $8$ mesin dengan kemampuan sama bekerja $6$ jam per hari dan menghasilkan $480$ unit barang dalam $5$ hari. Berapa unit barang yang dihasilkan $10$ mesin jika bekerja $9$ jam per hari selama $4$ hari?",
+        "options": [
+          "A. $600\\text{ unit}$",
+          "B. $640\\text{ unit}$",
+          "C. $700\\text{ unit}$",
+          "D. $720\\text{ unit}$",
+          "E. $750\\text{ unit}$"
+        ],
+        "answer": "D",
+        "explanation": "Samakan **satuan total waktu** terlebih dahulu: $W_1 = 6 \\times 5 = 30\\text{ jam}$ dan $W_2 = 9 \\times 4 = 36\\text{ jam}$. Masukkan ke rumus SWO: $\\frac{8 \\times 30}{480} = \\frac{10 \\times 36}{O_2} \\implies \\frac{240}{480} = \\frac{360}{O_2} \\implies \\frac{1}{2} = \\frac{360}{O_2} \\implies O_2 = 720\\text{ unit}$."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Proyek Terhenti (Tambahan Pekerja)",
+        "question": "Sebuah gedung direncanakan selesai dibangun dalam $45$ hari oleh $20$ pekerja. Setelah bekerja $15$ hari, proyek terhenti selama $6$ hari karena cuaca buruk. Agar gedung selesai tepat waktu, berapa pekerja tambahan yang dibutuhkan?",
+        "options": [
+          "A. $4\\text{ pekerja}$",
+          "B. $5\\text{ pekerja}$",
+          "C. $6\\text{ pekerja}$",
+          "D. $7\\text{ pekerja}$",
+          "E. $8\\text{ pekerja}$"
+        ],
+        "answer": "B",
+        "explanation": "Hitung **sisa hari efektif** terlebih dahulu: $t_{\\text{sisa}} = 45 - 15 - 6 = 24\\text{ hari}$. Masukkan ke rumus pintas: $P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}} = \\frac{20 \\times 6}{24} = \\frac{120}{24} = 5\\text{ pekerja}$."
+      },
+      {
+        "pattern": "Target Waktu Dipercepat (Tambahan Pekerja)",
         "question": "Sebuah proyek direncanakan selesai dalam $30$ hari dengan $16$ pekerja. Setelah berjalan $6$ hari, proyek diminta selesai $8$ hari lebih cepat dari jadwal semula. Berapa pekerja tambahan yang diperlukan?",
         "options": [
           "A. $6\\text{ pekerja}$",
@@ -5745,10 +5741,206 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $24\\text{ pekerja}$"
         ],
         "answer": "B",
-        "explanation": "Total beban = $30 \\times 16 = 480$, dan sudah dikerjakan $6 \\times 16 = 96$, sehingga **sisa beban** = $480 - 96 = 384$. **Sisa waktu** = $30 - 6 - 8 = 16\\text{ hari}$. Total pekerja baru = $384 \\div 16 = 24\\text{ orang}$, maka pekerja tambahannya adalah $24 - 16 = 8\\text{ pekerja}$."
+        "explanation": "Total beban $= 30 \\times 16 = 480$, dan sudah dikerjakan $6 \\times 16 = 96$, sehingga **sisa beban** $= 480 - 96 = 384$. **Sisa waktu efektif** $= 30 - 6 - 8 = 16\\text{ hari}$. Total pekerja baru $= 384 \\div 16 = 24\\text{ orang}$, maka pekerja tambahannya adalah $24 - 16 = 8\\text{ pekerja}$."
       }
     ],
-    "3": [
+    "5": [
+      {
+        "pattern": "Kolaborasi 2 Pelaku",
+        "question": "Rina dapat mengetik sebuah laporan dalam $10$ jam, sedangkan Sinta dapat menyelesaikan laporan yang sama dalam $15$ jam. Jika mereka bekerja bersama-sama, berapa jam laporan itu selesai?",
+        "options": [
+          "A. $5\\text{ jam}$",
+          "B. $6\\text{ jam}$",
+          "C. $7\\text{ jam}$",
+          "D. $8\\text{ jam}$",
+          "E. $9\\text{ jam}$"
+        ],
+        "answer": "B",
+        "explanation": "Gunakan rumus cepat **kerja bersama dua pelaku** (Kali Bagi Jumlah): $t_{\\text{gab}} = \\frac{10 \\times 15}{10 + 15} = \\frac{150}{25} = 6\\text{ jam}$."
+      },
+      {
+        "pattern": "Kolaborasi 3 Pelaku",
+        "question": "Pekerja A, B, dan C masing-masing dapat menyelesaikan sebuah tugas dalam $6$ hari, $12$ hari, dan $4$ hari. Jika ketiganya bekerja bersama-sama, berapa hari tugas tersebut selesai?",
+        "options": [
+          "A. $1\\text{ hari}$",
+          "B. $2\\text{ hari}$",
+          "C. $3\\text{ hari}$",
+          "D. $4\\text{ hari}$",
+          "E. $5\\text{ hari}$"
+        ],
+        "answer": "B",
+        "explanation": "Jumlahkan **laju kerja per hari** ketiga pelaku: $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{6} + \\frac{1}{12} + \\frac{1}{4} = \\frac{2 + 1 + 3}{12} = \\frac{6}{12} = \\frac{1}{2}$. Balikkan hasilnya sehingga waktu selesainya adalah $t_{\\text{gab}} = 2\\text{ hari}$."
+      }
+    ],
+    "6": [
+      {
+        "pattern": "Pipa Pengisi dan Penguras (Dari Kosong)",
+        "question": "Sebuah tangki dapat diisi penuh oleh keran masuk dalam $12$ jam, sedangkan keran pembuangan dapat menguras tangki penuh dalam $20$ jam. Jika kedua keran dibuka bersamaan saat tangki kosong, berapa jam tangki akan penuh?",
+        "options": [
+          "A. $24\\text{ jam}$",
+          "B. $28\\text{ jam}$",
+          "C. $30\\text{ jam}$",
+          "D. $32\\text{ jam}$",
+          "E. $36\\text{ jam}$"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan rumus khusus **satu pengisi dan satu penguras** dari keadaan kosong: $t = \\frac{A \\times B}{B - A} = \\frac{12 \\times 20}{20 - 12} = \\frac{240}{8} = 30\\text{ jam}$."
+      },
+      {
+        "pattern": "Pipa Pengisi dan Penguras (Sudah Terisi Sebagian)",
+        "question": "Sebuah bak penampungan sudah terisi $\\frac{1}{3}$ bagian. Keran pengisi dapat memenuhi bak kosong dalam $9$ jam, sedangkan pipa kuras dapat mengosongkan bak penuh dalam $18$ jam. Jika keduanya dibuka bersamaan, berapa jam hingga bak penuh?",
+        "options": [
+          "A. $9\\text{ jam}$",
+          "B. $10\\text{ jam}$",
+          "C. $12\\text{ jam}$",
+          "D. $15\\text{ jam}$",
+          "E. $18\\text{ jam}$"
+        ],
+        "answer": "C",
+        "explanation": "Laju pengisian bersih $= \\frac{1}{9} - \\frac{1}{18} = \\frac{1}{18}\\text{ bagian/jam}$. Karena bak sudah terisi $\\frac{1}{3}$, **sisa bagian** yang perlu diisi tinggal $1 - \\frac{1}{3} = \\frac{2}{3}$. Waktunya $= \\frac{2}{3} \\div \\frac{1}{18} = \\frac{2}{3} \\times 18 = 12\\text{ jam}$."
+      }
+    ],
+    "7": [
+      {
+        "pattern": "Kerja Bergantian Harian",
+        "question": "Tono dapat menyelesaikan sebuah lukisan dalam $4$ hari, sedangkan Wawan dalam $6$ hari. Jika mereka bekerja bergantian tiap hari dimulai oleh Tono pada hari pertama, pada hari keberapa lukisan tersebut selesai?",
+        "options": [
+          "A. $\\text{Hari ke-}3$",
+          "B. $\\text{Hari ke-}4$",
+          "C. $\\text{Hari ke-}5$",
+          "D. $\\text{Hari ke-}6$",
+          "E. $\\text{Hari ke-}7$"
+        ],
+        "answer": "C",
+        "explanation": "Hitung hasil **$1$ siklus penuh ($2$ hari)**: $\\frac{1}{4} + \\frac{1}{6} = \\frac{5}{12}$. Dalam **$2$ siklus ($4$ hari)**, selesai $2 \\times \\frac{5}{12} = \\frac{10}{12}$, tersisa $\\frac{2}{12}$. Pada hari ke-$5$ giliran Tono dengan laju $\\frac{1}{4} = \\frac{3}{12} > \\frac{2}{12}$, sehingga lukisan selesai pada hari ke-$5$."
+      },
+      {
+        "pattern": "Kerja Berlanjut (Berhenti lalu Diteruskan)",
+        "question": "Dani dapat mengecat pagar dalam $12$ hari, sedangkan Eko dalam $18$ hari. Dani mengecat sendirian selama $4$ hari lalu berhenti, kemudian sisanya dilanjutkan oleh Eko sendirian. Berapa hari Eko bekerja menyelesaikan sisanya?",
+        "options": [
+          "A. $9\\text{ hari}$",
+          "B. $10\\text{ hari}$",
+          "C. $12\\text{ hari}$",
+          "D. $14\\text{ hari}$",
+          "E. $15\\text{ hari}$"
+        ],
+        "answer": "C",
+        "explanation": "Bagian yang diselesaikan Dani adalah $4 \\times \\frac{1}{12} = \\frac{1}{3}$, sehingga **sisa pekerjaan** tinggal $1 - \\frac{1}{3} = \\frac{2}{3}$. Waktu yang dibutuhkan Eko $= \\frac{2}{3} \\div \\frac{1}{18} = \\frac{2}{3} \\times 18 = 12\\text{ hari}$."
+      }
+    ],
+    "8": [
+      {
+        "pattern": "Penyetaraan Kapasitas Pekerja (Dewasa dan Remaja)",
+        "question": "Tenaga kerja $2$ orang dewasa setara dengan $3$ orang remaja. Jika $4$ orang dewasa dan $3$ orang remaja dapat memanen kebun dalam $10$ hari, berapa hari yang dibutuhkan $6$ orang dewasa dan $6$ orang remaja untuk kebun yang sama?",
+        "options": [
+          "A. $5\\text{ hari}$",
+          "B. $6\\text{ hari}$",
+          "C. $7\\text{ hari}$",
+          "D. $8\\text{ hari}$",
+          "E. $9\\text{ hari}$"
+        ],
+        "answer": "B",
+        "explanation": "Ubah semua pekerja ke **satuan orang dewasa** ($3\\text{ remaja} = 2\\text{ dewasa}$). Tim pertama setara $4 + 2 = 6\\text{ dewasa}$ ($10\\text{ hari}$). Tim kedua setara $6 + 4 = 10\\text{ dewasa}$. Gunakan perbandingan berbalik nilai: $6 \\times 10 = 10 \\times T_2 \\implies T_2 = 6\\text{ hari}$."
+      },
+      {
+        "pattern": "Penyetaraan Kapasitas Mesin",
+        "question": "Kemampuan kerja $3$ mesin tipe X setara dengan $5$ mesin tipe Y. Jika $6$ mesin tipe X dan $5$ mesin tipe Y dapat menyelesaikan pesanan dalam $12$ hari, berapa hari yang dibutuhkan $6$ mesin tipe X dan $10$ mesin tipe Y untuk pesanan yang sama?",
+        "options": [
+          "A. $6\\text{ hari}$",
+          "B. $8\\text{ hari}$",
+          "C. $9\\text{ hari}$",
+          "D. $10\\text{ hari}$",
+          "E. $12\\text{ hari}$"
+        ],
+        "answer": "C",
+        "explanation": "Ubah semua ke **satuan mesin tipe X** ($5\\text{ mesin Y} = 3\\text{ mesin X}$). Tim pertama setara $6 + 3 = 9\\text{ mesin X}$ ($12\\text{ hari}$). Tim kedua setara $6 + 6 = 12\\text{ mesin X}$. Gunakan perbandingan berbalik nilai: $9 \\times 12 = 12 \\times T_2 \\implies T_2 = 9\\text{ hari}$."
+      }
+    ],
+    "9": [
+      {
+        "pattern": "Berpapasan (Waktu Berangkat Sama)",
+        "question": "Jarak kota A dan kota B adalah $240$ km. Budi berangkat dari kota A menuju B dengan kecepatan $50$ km/jam, pada saat yang sama Candra berangkat dari kota B menuju A dengan kecepatan $70$ km/jam. Setelah berapa jam mereka berpapasan?",
+        "options": [
+          "A. $1{,}5\\text{ jam}$",
+          "B. $2{,}0\\text{ jam}$",
+          "C. $2{,}4\\text{ jam}$",
+          "D. $3{,}0\\text{ jam}$",
+          "E. $4{,}0\\text{ jam}$"
+        ],
+        "answer": "B",
+        "explanation": "Karena **waktu berangkat sama**, langsung bagi jarak dengan jumlah kecepatan: $t_{\\text{papas}} = \\frac{S}{v_1 + v_2} = \\frac{240}{50 + 70} = \\frac{240}{120} = 2{,}0\\text{ jam}$."
+      },
+      {
+        "pattern": "Berpapasan (Waktu Berangkat Berbeda)",
+        "question": "Jarak kota P dan Q adalah $270$ km. Mobil A berangkat dari P ke Q pukul $07.00$ dengan kecepatan $60$ km/jam. Satu jam kemudian, mobil B berangkat dari Q ke P dengan kecepatan $80$ km/jam. Pukul berapa kedua mobil berpapasan?",
+        "options": [
+          "A. $\\text{Pukul } 09.00$",
+          "B. $\\text{Pukul } 09.15$",
+          "C. $\\text{Pukul } 09.30$",
+          "D. $\\text{Pukul } 09.45$",
+          "E. $\\text{Pukul } 10.00$"
+        ],
+        "answer": "C",
+        "explanation": "Hitung jarak awal mobil A selama $1$ jam: $\\Delta S = 60 \\times 1 = 60\\text{ km}$. Sisa jarak $= 270 - 60 = 210\\text{ km}$. Waktu berpapasan $= \\frac{210}{60 + 80} = 1{,}5\\text{ jam}$ dihitung dari pukul $08.00$ (jam berangkat mobil B), yaitu pukul $09.30$."
+      }
+    ],
+    "10": [
+      {
+        "pattern": "Susul-Menyusul (Mencari Lama Waktu)",
+        "question": "Sepeda motor berangkat pukul $08.00$ dengan kecepatan $45$ km/jam. Dua jam kemudian, sebuah mobil menyusul dari titik yang sama dengan kecepatan $75$ km/jam. Berapa jam waktu yang dibutuhkan mobil untuk menyusul sepeda motor?",
+        "options": [
+          "A. $2{,}0\\text{ jam}$",
+          "B. $2{,}5\\text{ jam}$",
+          "C. $3{,}0\\text{ jam}$",
+          "D. $3{,}5\\text{ jam}$",
+          "E. $4{,}0\\text{ jam}$"
+        ],
+        "answer": "C",
+        "explanation": "Hitung jarak yang sudah ditempuh motor selama $2$ jam: $\\Delta S = 45 \\times 2 = 90\\text{ km}$. Waktu menyusul $= \\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}} = \\frac{90}{75 - 45} = \\frac{90}{30} = 3{,}0\\text{ jam}$."
+      },
+      {
+        "pattern": "Susul-Menyusul (Mencari Jam Menyusul)",
+        "question": "Anton bersepeda dari rumah pukul $06.00$ dengan kecepatan $15$ km/jam. Pada pukul $07.30$, kakak menyusulnya dari rumah yang sama menggunakan motor berkecepatan $45$ km/jam. Pukul berapa kakak berhasil menyusul Anton?",
+        "options": [
+          "A. $\\text{Pukul } 08.00$",
+          "B. $\\text{Pukul } 08.15$",
+          "C. $\\text{Pukul } 08.30$",
+          "D. $\\text{Pukul } 08.45$",
+          "E. $\\text{Pukul } 09.00$"
+        ],
+        "answer": "B",
+        "explanation": "Selisih waktu berangkat $\\Delta t = 07.30 - 06.00 = 1{,}5\\text{ jam}$, sehingga jarak awal Anton $\\Delta S = 15 \\times 1{,}5 = 22{,}5\\text{ km}$. Waktu menyusul $= \\frac{22{,}5}{45 - 15} = \\frac{22{,}5}{30} = 0{,}75\\text{ jam} = 45\\text{ menit}$ setelah pukul $07.30$, yaitu pukul $08.15$."
+      }
+    ],
+    "11": [
+      {
+        "pattern": "Kecepatan Rata-Rata Pergi-Pulang (Dengan Jarak)",
+        "question": "Dina pergi dari rumah ke kantor menempuh jarak $30$ km dengan kecepatan $30$ km/jam, lalu pulang melewati rute yang sama dengan kecepatan $60$ km/jam. Berapa km/jam kecepatan rata-rata perjalanan pergi-pulang Dina?",
+        "options": [
+          "A. $36\\text{ km/jam}$",
+          "B. $40\\text{ km/jam}$",
+          "C. $45\\text{ km/jam}$",
+          "D. $48\\text{ km/jam}$",
+          "E. $50\\text{ km/jam}$"
+        ],
+        "answer": "B",
+        "explanation": "Karena **jarak pergi sama dengan jarak pulang**, gunakan rumus rata-rata harmonik: $v_{\\text{rata}} = \\frac{2 v_1 v_2}{v_1 + v_2} = \\frac{2 \\times 30 \\times 60}{30 + 60} = \\frac{3600}{90} = 40\\text{ km/jam}$."
+      },
+      {
+        "pattern": "Kecepatan Rata-Rata Pergi-Pulang (Tanpa Angka Jarak)",
+        "question": "Sebuah bus menempuh perjalanan dari kota X ke kota Y dengan kecepatan rata-rata $40$ km/jam. Saat kembali dari kota Y ke kota X melalui rute yang sama, kecepatan rata-ratanya menjadi $60$ km/jam. Berapa kecepatan rata-rata bus untuk seluruh perjalanan pergi-pulang?",
+        "options": [
+          "A. $45\\text{ km/jam}$",
+          "B. $48\\text{ km/jam}$",
+          "C. $50\\text{ km/jam}$",
+          "D. $52\\text{ km/jam}$",
+          "E. $54\\text{ km/jam}$"
+        ],
+        "answer": "B",
+        "explanation": "Meski angka jarak tidak diketahui, jarak pergi dan pulang bernilai sama sehingga berlaku rumus rata-rata harmonik: $v_{\\text{rata}} = \\frac{2 \\times 40 \\times 60}{40 + 60} = \\frac{4800}{100} = 48\\text{ km/jam}$."
+      }
+    ],
+    "12": [
       {
         "pattern": "Selisih Kuadrat",
         "question": "Nilai dari $\\dfrac{105^2 - 95^2}{20}$ adalah ....",
@@ -5763,33 +5955,7 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Gunakan identitas **selisih kuadrat** $a^2 - b^2 = (a + b)(a - b)$: $\\frac{(105 + 95)(105 - 95)}{20} = \\frac{200 \\times 10}{20} = 100$."
       },
       {
-        "pattern": "Kuadrat Jumlah & Selisih",
-        "question": "Jika diketahui $a + b = 12$ dan $ab = 27$, maka nilai dari $a^2 + b^2$ adalah ....",
-        "options": [
-          "A. $84$",
-          "B. $90$",
-          "C. $96$",
-          "D. $108$",
-          "E. $117$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan identitas $a^2 + b^2 = (a + b)^2 - 2ab$. Substitusikan nilainya: $12^2 - 2(27) = 144 - 54 = 90$."
-      },
-      {
-        "pattern": "Identitas Kubik",
-        "question": "Hasil dari $\\dfrac{17^3 - 13^3}{17^2 + 17 \\times 13 + 13^2}$ adalah ....",
-        "options": [
-          "A. $3$",
-          "B. $4$",
-          "C. $15$",
-          "D. $30$",
-          "E. $304$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan identitas $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$. Faktor $(17^2 + 17 \\times 13 + 13^2)$ pada pembilang dan penyebut saling membagi habis, sehingga tersisa $17 - 13 = 4$."
-      },
-      {
-        "pattern": "Sifat Eksponen & Akar",
+        "pattern": "Sifat Bilangan Berpangkat",
         "question": "Hasil dari $\\dfrac{2^7 \\times 2^5}{2^9}$ adalah ....",
         "options": [
           "A. $2$",
@@ -5799,142 +5965,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $32$"
         ],
         "answer": "C",
-        "explanation": "Gunakan **sifat perkalian dan pembagian eksponen** berbasis sama: $2^{7 + 5 - 9} = 2^3 = 8$."
-      },
-      {
-        "pattern": "SWO Universal (Senilai vs Berbalik)",
-        "question": "Sebanyak $10$ orang karyawan dapat mengemas $500$ paket dalam waktu $4$ jam. Jika ada $8$ karyawan bekerja selama $6$ jam, berapa paket yang dapat dikemas?",
-        "options": [
-          "A. $540\\text{ paket}$",
-          "B. $560\\text{ paket}$",
-          "C. $580\\text{ paket}$",
-          "D. $600\\text{ paket}$",
-          "E. $640\\text{ paket}$"
-        ],
-        "answer": "D",
-        "explanation": "Gunakan **SWO universal** $\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$: $\\frac{10 \\times 4}{500} = \\frac{8 \\times 6}{O_2} \\implies \\frac{40}{500} = \\frac{48}{O_2} \\implies \\frac{2}{25} = \\frac{48}{O_2} \\implies O_2 = 600\\text{ paket}$."
-      },
-      {
-        "pattern": "Proyek Terhenti (Tambahan Pekerja)",
-        "question": "Sebuah gedung direncanakan selesai dibangun dalam $45$ hari oleh $20$ pekerja. Setelah bekerja $15$ hari, proyek terhenti selama $6$ hari karena cuaca buruk. Agar gedung selesai tepat waktu, berapa pekerja tambahan yang dibutuhkan?",
-        "options": [
-          "A. $4\\text{ pekerja}$",
-          "B. $5\\text{ pekerja}$",
-          "C. $6\\text{ pekerja}$",
-          "D. $7\\text{ pekerja}$",
-          "E. $8\\text{ pekerja}$"
-        ],
-        "answer": "B",
-        "explanation": "Hitung **sisa waktu** terlebih dahulu: $t_{\\text{sisa}} = 45 - 15 - 6 = 24\\text{ hari}$. Masukkan ke rumus pintas: $P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}} = \\frac{20 \\times 6}{24} = \\frac{120}{24} = 5\\text{ pekerja}$."
-      },
-      {
-        "pattern": "Kolaborasi 2 Pelaku",
-        "question": "Pipa P dapat mengisi bak air hingga penuh dalam $20$ menit, sedangkan pipa Q membutuhkan $30$ menit. Jika kedua pipa dibuka bersamaan dari keadaan kosong, berapa menit bak tersebut penuh?",
-        "options": [
-          "A. $10\\text{ menit}$",
-          "B. $12\\text{ menit}$",
-          "C. $15\\text{ menit}$",
-          "D. $24\\text{ menit}$",
-          "E. $25\\text{ menit}$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan rumus **kolaborasi dua pelaku** $t_{\\text{gab}} = \\frac{A \\times B}{A + B} = \\frac{20 \\times 30}{20 + 30} = \\frac{600}{50} = 12\\text{ menit}$."
-      },
-      {
-        "pattern": "Pipa Pengisi + Pipa Penguras",
-        "question": "Sebuah tangki dapat diisi penuh oleh keran masuk dalam $12$ jam, sedangkan keran pembuangan dapat menguras tangki penuh dalam $20$ jam. Jika kedua keran dibuka bersamaan saat tangki kosong, berapa jam tangki akan penuh?",
-        "options": [
-          "A. $24\\text{ jam}$",
-          "B. $28\\text{ jam}$",
-          "C. $30\\text{ jam}$",
-          "D. $32\\text{ jam}$",
-          "E. $36\\text{ jam}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus khusus **satu pengisi dan satu penguras**: $t = \\frac{A \\times B}{B - A} = \\frac{12 \\times 20}{20 - 12} = \\frac{240}{8} = 30\\text{ jam}$."
-      },
-      {
-        "pattern": "Berpapasan (Waktu Berangkat Sama)",
-        "question": "Jarak kota A dan kota B adalah $240$ km. Budi berangkat dari kota A menuju B dengan kecepatan $50$ km/jam, pada saat yang sama Candra berangkat dari kota B menuju A dengan kecepatan $70$ km/jam. Setelah berapa jam mereka berpapasan?",
-        "options": [
-          "A. $1{,}5\\text{ jam}$",
-          "B. $2{,}0\\text{ jam}$",
-          "C. $2{,}4\\text{ jam}$",
-          "D. $3{,}0\\text{ jam}$",
-          "E. $4{,}0\\text{ jam}$"
-        ],
-        "answer": "B",
-        "explanation": "Karena **waktu berangkat sama**, gunakan rumus $t_{\\text{papas}} = \\frac{S}{v_1 + v_2} = \\frac{240}{50 + 70} = \\frac{240}{120} = 2{,}0\\text{ jam}$."
-      },
-      {
-        "pattern": "Berpapasan (Waktu Berangkat Beda)",
-        "question": "Jarak kota P dan Q adalah $270$ km. Mobil A berangkat dari P ke Q pukul $07.00$ dengan kecepatan $60$ km/jam. Satu jam kemudian, mobil B berangkat dari Q ke P dengan kecepatan $80$ km/jam. Pukul berapa kedua mobil berpapasan?",
-        "options": [
-          "A. $\\text{Pukul } 09.00$",
-          "B. $\\text{Pukul } 09.15$",
-          "C. $\\text{Pukul } 09.30$",
-          "D. $\\text{Pukul } 09.45$",
-          "E. $\\text{Pukul } 10.00$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung selisih jarak awal mobil A selama $1$ jam: $\\Delta S = 60 \\times 1 = 60\\text{ km}$. Sisa jarak = $270 - 60 = 210\\text{ km}$. Waktu berpapasan = $\\frac{210}{60 + 80} = 1{,}5\\text{ jam}$ setelah pukul $08.00$, yaitu pukul $09.30$."
-      },
-      {
-        "pattern": "Susul-Menyusul (Arah Sama)",
-        "question": "Sepeda motor berangkat pukul $08.00$ dengan kecepatan $45$ km/jam. Dua jam kemudian, sebuah mobil menyusul dari titik yang sama dengan kecepatan $75$ km/jam. Berapa jam waktu yang dibutuhkan mobil untuk menyusul sepeda motor?",
-        "options": [
-          "A. $2\\text{ jam}$",
-          "B. $2{,}5\\text{ jam}$",
-          "C. $3\\text{ jam}$",
-          "D. $3{,}5\\text{ jam}$",
-          "E. $4\\text{ jam}$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung jarak yang sudah ditempuh motor selama $2$ jam: $\\Delta S = 45 \\times 2 = 90\\text{ km}$. Waktu menyusul = $\\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}} = \\frac{90}{75 - 45} = \\frac{90}{30} = 3\\text{ jam}$."
-      },
-      {
-        "pattern": "Kecepatan Rata-Rata Harmonik",
-        "question": "Dina pergi dari rumah ke kantor menempuh jarak $30$ km dengan kecepatan $30$ km/jam, lalu pulang melewati rute yang sama dengan kecepatan $60$ km/jam. Berapa km/jam kecepatan rata-rata perjalanan pergi-pulang Dina?",
-        "options": [
-          "A. $36\\text{ km/jam}$",
-          "B. $40\\text{ km/jam}$",
-          "C. $45\\text{ km/jam}$",
-          "D. $48\\text{ km/jam}$",
-          "E. $50\\text{ km/jam}$"
-        ],
-        "answer": "B",
-        "explanation": "Karena **jarak pergi sama dengan jarak pulang**, gunakan rumus rata-rata harmonik: $v_{\\text{rata}} = \\frac{2 v_1 v_2}{v_1 + v_2} = \\frac{2 \\times 30 \\times 60}{30 + 60} = \\frac{3600}{90} = 40\\text{ km/jam}$."
+        "explanation": "Gunakan **sifat perkalian dan pembagian bilangan berpangkat** berdasar sama ($a^m \\times a^n = a^{m+n}$ dan $\\frac{a^m}{a^n} = a^{m-n}$): $2^{7 + 5 - 9} = 2^3 = 2 \\times 2 \\times 2 = 8$."
       }
     ],
-    "4": [
+    "13": [
       {
-        "pattern": "SWO Universal (Senilai & Berbalik Nilai)",
-        "question": "Sebanyak $8$ mesin dengan efisiensi sama bekerja $6$ jam per hari dan menghasilkan $480$ unit barang dalam $5$ hari. Berapa unit barang yang dihasilkan $10$ mesin jika bekerja $9$ jam per hari selama $4$ hari?",
-        "options": [
-          "A. $600\\text{ unit}$",
-          "B. $640\\text{ unit}$",
-          "C. $700\\text{ unit}$",
-          "D. $720\\text{ unit}$",
-          "E. $750\\text{ unit}$"
-        ],
-        "answer": "D",
-        "explanation": "Samakan **satuan total waktu** terlebih dahulu: $W_1 = 6 \\times 5 = 30\\text{ jam}$ dan $W_2 = 9 \\times 4 = 36\\text{ jam}$. Masukkan ke rumus SWO: $\\frac{8 \\times 30}{480} = \\frac{10 \\times 36}{O_2} \\implies \\frac{1}{2} = \\frac{360}{O_2} \\implies O_2 = 720\\text{ unit}$."
-      },
-      {
-        "pattern": "Proyek Terhenti & Tambahan Pekerja",
-        "question": "Sebuah jembatan direncanakan selesai dalam $25$ hari oleh $14$ pekerja. Setelah bekerja $10$ hari, pekerjaan terhenti selama $5$ hari. Berapa pekerja tambahan yang dibutuhkan agar jembatan selesai tepat waktu?",
-        "options": [
-          "A. $5\\text{ pekerja}$",
-          "B. $6\\text{ pekerja}$",
-          "C. $7\\text{ pekerja}$",
-          "D. $8\\text{ pekerja}$",
-          "E. $9\\text{ pekerja}$"
-        ],
-        "answer": "C",
-        "explanation": "Jangan lupa kurangkan waktu terhenti dari sisa waktu: $t_{\\text{sisa}} = 25 - 10 - 5 = 10\\text{ hari}$. Maka $P_{\\text{tambahan}} = \\frac{14 \\times 5}{10} = \\frac{70}{10} = 7\\text{ pekerja}$."
-      },
-      {
-        "pattern": "Target Waktu Dipercepat / Pekerja Berubah di Tengah",
+        "pattern": "Anti-Jebakan Target Dipercepat (Total Pekerja)",
         "question": "Sebuah proyek ditargetkan selesai dalam $32$ hari oleh $15$ pekerja. Setelah berjalan $8$ hari, proyek diminta selesai $6$ hari lebih awal dari target semula. Berapa total pekerja yang harus dipekerjakan pada tahap sisa?",
         "options": [
           "A. $5\\text{ pekerja}$",
@@ -5944,59 +5980,20 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $24\\text{ pekerja}$"
         ],
         "answer": "C",
-        "explanation": "Total beban = $32 \\times 15 = 480$, dan beban terselesaikan = $8 \\times 15 = 120$, sehingga **sisa beban** = $360$. Sisa waktu = $32 - 8 - 6 = 18\\text{ hari}$. Soal menanyakan **total pekerja baru**: $P_{\\text{baru}} = \\frac{360}{18} = 20\\text{ pekerja}$."
+        "explanation": "Total beban $= 32 \\times 15 = 480$, beban terselesaikan $= 8 \\times 15 = 120$, sehingga **sisa beban** $= 360$. Sisa waktu efektif $= 32 - 8 - 6 = 18\\text{ hari}$. Soal menanyakan **total pekerja baru** (bukan pekerja tambahan): $P_{\\text{baru}} = \\frac{360}{18} = 20\\text{ pekerja}$."
       },
       {
-        "pattern": "Kolaborasi 2 & $n$ Pelaku Paralel",
-        "question": "Pekerja A, B, dan C masing-masing dapat menyelesaikan sebuah tugas dalam $6$ hari, $12$ hari, dan $4$ hari. Jika ketiganya bekerja bersama-sama, berapa hari tugas tersebut selesai?",
+        "pattern": "Anti-Jebakan Proyek Terhenti (Pekerja Tambahan)",
+        "question": "Sebuah jembatan direncanakan selesai dalam $25$ hari oleh $14$ pekerja. Setelah bekerja $10$ hari, pekerjaan terhenti selama $5$ hari. Berapa pekerja tambahan yang dibutuhkan agar jembatan selesai tepat waktu?",
         "options": [
-          "A. $1\\text{ hari}$",
-          "B. $2\\text{ hari}$",
-          "C. $3\\text{ hari}$",
-          "D. $4\\text{ hari}$",
-          "E. $5\\text{ hari}$"
-        ],
-        "answer": "B",
-        "explanation": "Jumlahkan **laju kerja per hari** ketiga pelaku: $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{6} + \\frac{1}{12} + \\frac{1}{4} = \\frac{2 + 1 + 3}{12} = \\frac{6}{12} = \\frac{1}{2}$. Jadi waktu selesainya adalah $t_{\\text{gab}} = 2\\text{ hari}$."
-      },
-      {
-        "pattern": "Pipa Pengisi + Pipa Penguras",
-        "question": "Sebuah bak penampungan sudah terisi $\\frac{1}{3}$ bagian. Keran pengisi dapat memenuhi bak kosong dalam $9$ jam, sedangkan pipa kuras dapat mengosongkan bak penuh dalam $18$ jam. Jika keduanya dibuka bersamaan, berapa jam hingga bak penuh?",
-        "options": [
-          "A. $9\\text{ jam}$",
-          "B. $10\\text{ jam}$",
-          "C. $12\\text{ jam}$",
-          "D. $15\\text{ jam}$",
-          "E. $18\\text{ jam}$"
+          "A. $5\\text{ pekerja}$",
+          "B. $6\\text{ pekerja}$",
+          "C. $7\\text{ pekerja}$",
+          "D. $8\\text{ pekerja}$",
+          "E. $9\\text{ pekerja}$"
         ],
         "answer": "C",
-        "explanation": "Laju pengisian bersih = $\\frac{1}{9} - \\frac{1}{18} = \\frac{1}{18}\\text{ bagian/jam}$. Karena bak sudah terisi $\\frac{1}{3}$, **sisa volume yang perlu diisi** hanya $1 - \\frac{1}{3} = \\frac{2}{3}$. Waktunya = $\\frac{2}{3} \\div \\frac{1}{18} = 12\\text{ jam}$."
-      },
-      {
-        "pattern": "Kerja Bergantian Harian (Siklus A lalu B)",
-        "question": "Tono dapat menyelesaikan sebuah lukisan dalam $4$ hari, sedangkan Wawan dalam $6$ hari. Jika mereka bekerja bergantian tiap hari dimulai oleh Tono pada hari pertama, pada hari keberapa lukisan tersebut selesai?",
-        "options": [
-          "A. $\\text{Hari ke-}3$",
-          "B. $\\text{Hari ke-}4$",
-          "C. $\\text{Hari ke-}5$",
-          "D. $\\text{Hari ke-}6$",
-          "E. $\\text{Hari ke-}7$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung progres **1 siklus (2 hari)**: $\\frac{1}{4} + \\frac{1}{6} = \\frac{5}{12}$. Dalam **2 siklus (4 hari)**, selesai $2 \\times \\frac{5}{12} = \\frac{10}{12}$, tersisa $\\frac{2}{12} = \\frac{1}{6}$. Pada hari ke-$5$ giliran Tono (laju $\\frac{1}{4} = \\frac{3}{12} > \\frac{2}{12}$), sehingga lukisan selesai pada hari ke-$5$."
-      },
-      {
-        "pattern": "Pekerja Berbeda Kapasitas (Dewasa vs Anak / Mesin)",
-        "question": "Tenaga kerja $2$ orang dewasa setara dengan $3$ orang remaja. Jika $4$ orang dewasa dan $3$ orang remaja dapat memanen kebun dalam $10$ hari, berapa hari yang dibutuhkan $6$ orang dewasa dan $6$ orang remaja untuk kebun yang sama?",
-        "options": [
-          "A. $5\\text{ hari}$",
-          "B. $6\\text{ hari}$",
-          "C. $7\\text{ hari}$",
-          "D. $8\\text{ hari}$",
-          "E. $9\\text{ hari}$"
-        ],
-        "answer": "B",
-        "explanation": "Konversikan semua pekerja ke **satuan orang dewasa** ($3\\text{ remaja} = 2\\text{ dewasa}$). Tim pertama setara $4 + 2 = 6\\text{ dewasa}$ ($10\\text{ hari}$). Tim kedua setara $6 + 4 = 10\\text{ dewasa}$. Gunakan perbandingan berbalik nilai: $6 \\times 10 = 10 \\times T_2 \\implies T_2 = 6\\text{ hari}$."
+        "explanation": "Jangan lupa kurangkan waktu terhenti dari sisa hari: $t_{\\text{sisa}} = 25 - 10 - 5 = 10\\text{ hari}$. Karena ditanya **pekerja tambahan**, langsung gunakan rumus $P_{\\text{tambahan}} = \\frac{14 \\times 5}{10} = \\frac{70}{10} = 7\\text{ pekerja}$."
       }
     ]
   },
