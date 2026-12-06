@@ -9,149 +9,220 @@ export const tiuN05JarakKecepatan: StudyModule = {
     'Kinematika linear, berpapasan (waktu sama vs beda start), susul-menyusul, dan kecepatan rata-rata harmonik untuk jarak sama.',
   estimatedMinutes: 55,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Aturan Dasar: Hubungan Jarak, Kecepatan, dan Waktu (J–K–W)',
-      fundamentalConcept:
-        'Rumus dasar untuk menghitung gerak lurus adalah $J = K \\times W$. Di sini, $J$ adalah **jarak** (km atau meter), $K$ adalah **kecepatan** (km/jam atau m/detik), dan $W$ adalah **waktu** (jam atau detik).\n\nRumus ini **bisa dibalik** sesuai angka yang dicari:\n$$K = \\frac{J}{W} \\quad \\Leftrightarrow \\quad W = \\frac{J}{K} \\quad \\Leftrightarrow \\quad J = K \\times W$$\n\nJika ada dua orang atau kendaraan yang bergerak, berlaku aturan gabungan kecepatan:\n- **Bergerak searah:** Selisih jarak = $|K_1 - K_2| \\times W$ (kecepatan dikurangkan).\n- **Bergerak berlawanan arah:** Jumlah jarak = $(K_1 + K_2) \\times W$ (kecepatan dijumlahkan).\n\nDari aturan ini, semua jenis soal **berpapasan** dan **susul-menyusul** bisa diselesaikan.',
-      fastTrick:
-        'Cara cepat **ubah satuan**: $1 \\text{ km/jam} = \\frac{1}{3{,}6} \\text{ m/s} \\approx 0{,}278 \\text{ m/s}$, dan $1 \\text{ m/s} = 3{,}6 \\text{ km/jam}$. Jika satuan di soal berbeda, **samakan semua satuan** lebih dulu sebelum mulai menghitung.',
-      commonTrap:
-        'Jebakan yang paling sering muncul adalah lupa menghitung **jarak awal** pada soal susul-menyusul. Jika A berangkat lebih dulu selama $\\Delta t$ jam sebelum B jalan, maka saat B mulai berangkat, A sudah berada sejauh $K_A \\times \\Delta t$ km di depan.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Ringkasan 4 Jenis Soal Jarak dan Kecepatan SKD',
-      headers: ['Arketipe', 'Kondisi Soal', 'Rumus Kunci', 'Kata Peringatan Jebakan'],
-      rows: [
-        [
-          'Berpapasan (Waktu Sama)',
-          'Dua objek berangkat **bersamaan** dari dua titik berbeda saling mendekati.',
-          '$W_{\\text{temu}} = \\frac{J_{\\text{total}}}{K_1 + K_2}$',
-          '"Kapan bertemu?" — gunakan penjumlahan kecepatan, bukan pengurangan.',
-        ],
-        [
-          'Berpapasan (Waktu Beda Start)',
-          'Objek A berangkat lebih awal $\\Delta t$ jam, B menyusul dari arah berlawanan.',
-          '$J_{\\text{sisa}} = J_{\\text{total}} - K_A \\times \\Delta t$; lalu $W_{\\text{temu}} = \\frac{J_{\\text{sisa}}}{K_A + K_B}$',
-          'Hitung jarak yang sudah ditempuh A sebelum B berangkat!',
-        ],
-        [
-          'Susul-Menyusul',
-          'Dua objek dari titik sama atau titik beda (searah) dengan kecepatan berbeda.',
-          '$W_{\\text{kejar}} = \\frac{J_{\\text{keunggulan}}}{K_{\\text{cepat}} - K_{\\text{lambat}}}$',
-          '"Kapan menyusul?" — gunakan **selisih** kecepatan. Jika sama kecepatan, tidak pernah menyusul!',
-        ],
-        [
-          'Kecepatan Rata-Rata Harmonik',
-          'Satu objek menempuh **jarak yang sama** dua kali dengan kecepatan berbeda $v_1$ dan $v_2$.',
-          '$\\bar{K}_{\\text{harmonis}} = \\frac{2v_1 v_2}{v_1 + v_2}$',
-          'Jangan gunakan rata-rata aritmetika $\\frac{v_1 + v_2}{2}$! Itu SALAH untuk jarak sama.',
-        ],
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Konsep Jarak, Kecepatan, Waktu dan Kamus Simbol Dasar",
+    "content": "Bayangkan Anda berangkat dari rumah menuju kantor kecamatan menggunakan sepeda motor. Panjang jalan yang Anda lewati dari pagar rumah hingga halaman kantor disebut **jarak**. Angka yang ditunjukkan oleh jarum pengukur laju pada setang motor, misalnya 40 kilometer per jam, disebut **kecepatan**. Sementara itu, lama perjalanan yang tercatat di jam tangan Anda sejak mulai berjalan sampai tiba di kantor disebut **waktu**.\n\nPada tes Seleksi Kompetensi Dasar (SKD) CPNS bagian Tes Intelegensia Umum (TIU), soal cerita bertema perjalanan pada dasarnya selalu menguji hubungan ketiga komponen tersebut. Soal dapat menanyakan berapa jauh perjalanan seseorang, seberapa cepat ia bergerak, pukul berapa ia tiba, atau pukul berapa dua orang yang bergerak saling bertemu maupun saling menyusul.\n\nAgar penulisan rumus ringkas dan mudah dibaca, materi ini memakai tiga huruf singkatan bahasa Indonesia dan empat tanda hitung dasar. Huruf **$J$** berarti **jarak** (dibaca \"je\" atau \"jarak\"), huruf **$K$** berarti **kecepatan** (dibaca \"ka\" atau \"kecepatan\"), dan huruf **$W$** berarti **waktu** (dibaca \"we\" atau \"waktu\"). Tanda **$=$** dibaca \"sama dengan\" (contoh: $J = 60\\text{ km}$ dibaca \"jarak sama dengan enam puluh kilometer\"). Tanda **$\\times$** dibaca \"dikali\" (contoh: $60 \\times 2$ dibaca \"enam puluh dikali dua\"), sedangkan tanda **$\\div$** dibaca \"dibagi\" (contoh: $60 \\div 2$ dibaca \"enam puluh dibagi dua\").",
+    "keyPoints": [
+      "**$J$ (Jarak):** Panjang lintasan yang ditempuh oleh benda bergerak, umumnya memakai satuan kilometer ($\\text{km}$) atau meter ($\\text{m}$).",
+      "**$K$ (Kecepatan):** Seberapa jauh jarak yang ditempuh setiap satu satuan waktu, misalnya kilometer per jam ($\\text{km/jam}$) atau meter per detik ($\\text{m/s}$).",
+      "**$W$ (Waktu):** Lama durasi perjalanan berlangsung, umumnya memakai satuan jam, menit, atau detik.",
+      "**Cara membaca satuan garis miring ($\\text{/}$):** Tanda garis miring di antara dua satuan dibaca \"per\" atau \"setiap satu\". Contohnya, $40\\text{ km/jam}$ dibaca \"empat puluh kilometer per jam\", artinya dalam setiap $1$ jam benda menempuh jarak $40$ kilometer."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Kamus Satuan dan Cara Mengubah Menit, Jam, serta Meter per Detik",
+    "content": "Kesalahan paling sering pada soal perjalanan bukanlah salah menghafal rumus, melainkan langsung mengalikan angka yang satuannya belum seragam. Anda tidak boleh langsung mengalikan kecepatan dalam satuan $\\text{km/jam}$ dengan waktu dalam satuan menit, karena satuan \"jam\" dan \"menit\" tidak cocok. Sebelum mulai menghitung, satuan waktu harus disamakan menjadi jam, atau satuan kecepatan dan jarak disamakan terlebih dahulu.\n\nDi dalam perhitungan satuan, Anda akan sering menjumpai penulisan pecahan dan koma desimal. Simbol pecahan $\\frac{a}{b}$ dibaca \"a per b\" dan artinya angka atas ($a$) dibagi angka bawah ($b$). Sebagai contoh, $\\frac{30}{60}$ dibaca \"tiga puluh per enam puluh\" dan nilainya adalah setengah jam. Sementara itu, tanda koma ($,$) pada angka seperti $1{,}5$ dibaca \"satu koma lima\", artinya satu jam ditambah setengah jam.\n\nKarena $1\\text{ jam}$ berisi $60\\text{ menit}$, mengubah menit menjadi jam selalu dilakukan dengan membagi angka menit tersebut dengan $60$. Selain itu, apabila soal memakai satuan meter per detik (ditulis $\\text{m/s}$, huruf $s$ berasal dari kata *second* yang berarti detik), Anda dapat mengubahnya ke $\\text{km/jam}$ dengan mengali $3{,}6$, karena $1\\text{ km} = 1.000\\text{ m}$ dan $1\\text{ jam} = 3.600\\text{ detik}$ sehingga $\\frac{3.600}{1.000} = 3{,}6$.",
+    "keyPoints": [
+      "**Menit ke Jam:** Bagi angka menit dengan $60$. Hafalkan pecahan cepat: $15\\text{ menit} = \\frac{1}{4}\\text{ jam} = 0{,}25\\text{ jam}$; $20\\text{ menit} = \\frac{1}{3}\\text{ jam}$; $30\\text{ menit} = \\frac{1}{2}\\text{ jam} = 0{,}5\\text{ jam}$; dan $45\\text{ menit} = \\frac{3}{4}\\text{ jam} = 0{,}75\\text{ jam}$.",
+      "**Jam ke Menit:** Kalikan angka jam dengan $60$. Contohnya, $1{,}2\\text{ jam} = 1{,}2 \\times 60 = 72\\text{ menit}$.",
+      "**Mengubah $\\text{m/s}$ ke $\\text{km/jam}$:** Kalikan angka kecepatan dengan $3{,}6$ (atau $\\frac{18}{5}$). Contoh: $10\\text{ m/s} = 10 \\times 3{,}6 = 36\\text{ km/jam}$.",
+      "**Mengubah $\\text{km/jam}$ ke $\\text{m/s}$:** Bagi angka kecepatan dengan $3{,}6$ (atau kalikan $\\frac{5}{18}$). Contoh: $72\\text{ km/jam} = 72 \\times \\frac{5}{18} = 20\\text{ m/s}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Aturan Dasar Hubungan Jarak, Kecepatan, dan Waktu (J–K–W)",
+    "content": "Setelah seluruh satuan seragam, Anda hanya memerlukan satu aturan inti yang menghubungkan $J$, $K$, dan $W$. Bayangkan sebuah mobil melaju konstan $50\\text{ km/jam}$. Dalam $1$ jam mobil menempuh $50\\text{ km}$, dalam $2$ jam menempuh $100\\text{ km}$, dan dalam $3$ jam menempuh $150\\text{ km}$. Dari pola nyata ini terlihat bahwa **jarak** selalu diperoleh dengan mengalikan **kecepatan** dan **waktu**.\n\nDari satu persamaan dasar $J = K \\times W$ tersebut, dua rumus turunannya lahir secara langsung tanpa perlu dihafal terpisah. Jika Anda ingin mencari seberapa cepat sebuah kendaraan bergerak ($K$), bagi seluruh jarak tempuh ($J$) dengan lama waktunya ($W$). Sebaliknya, jika Anda ingin mencari berapa lama perjalanan berlangsung ($W$), bagi seluruh jarak tempuh ($J$) dengan kecepatannya ($K$).\n\nApabila soal memberikan waktu dalam bentuk campuran jam dan menit, misalnya $2\\text{ jam } 24\\text{ menit}$, ubah terlebih dahulu bagian menitnya menjadi pecahan atau desimal jam sebelum dikalikan atau dibagi. Mengubah $24\\text{ menit}$ menjadi $\\frac{24}{60} = 0{,}4\\text{ jam}$ membuat waktu utuhnya menjadi $2{,}4\\text{ jam}$, bukan $2{,}24\\text{ jam}$.",
+    "keyPoints": [
+      "**Mencari Jarak ($J$):** $J = K \\times W$ (dibaca \"jarak sama dengan kecepatan dikali waktu\").",
+      "**Mencari Kecepatan ($K$):** $K = \\frac{J}{W}$ atau $J \\div W$ (dibaca \"kecepatan sama dengan jarak dibagi waktu\").",
+      "**Mencari Waktu ($W$):** $W = \\frac{J}{K}$ atau $J \\div K$ (dibaca \"waktu sama dengan jarak dibagi kecepatan\").",
+      "**Tips pecahan pada pembagian:** Jika waktu berbentuk pecahan campuran seperti $3\\frac{3}{4}\\text{ jam}$, ubah ke pecahan biasa $\\frac{15}{4}\\text{ jam}$, lalu saat membagi ingat aturan membalik pecahan pengali: $J \\div \\frac{15}{4} = J \\times \\frac{4}{15}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Perjalanan dengan Waktu Istirahat dan Beberapa Tahap Kecepatan",
+    "content": "Dalam kehidupan sehari-hari, perjalanan jarak jauh jarang berlangsung lurus tanpa henti. Sopir truk atau bus antarkota sering berhenti sejenak untuk mengisi bahan bakar atau makan siang. Di sinilah peserta ujian wajib membedakan dua istilah penting, yaitu **waktu efektif** (lama kendaraan benar-benar melaju di jalan) dan **waktu total** (waktu melaju ditambah seluruh lama istirahat).\n\nAturan pentingnya sangat jelas: kendaraan hanya menambah jarak tempuh ketika rodanya berputar. Saat berhenti beristirahat, jarak yang ditempuh adalah nol kilometer. Oleh karena itu, rumus $J = K \\times W$ hanya boleh memakai **waktu efektif** ($W_{\\text{efektif}}$, dibaca \"waktu efektif\"). Jika Anda mencari jam tiba di tujuan, barulah lama istirahat dijumlahkan ke waktu efektif untuk mengetahui total waktu dari berangkat hingga tiba.\n\nSelain berhenti istirahat, soal sering membagi satu perjalanan menjadi dua tahap kecepatan yang berbeda, misalnya melaju pelan di dalam kota lalu cepat di jalan tol. Pada kasus seperti ini, hitung jarak masing-masing tahap terlebih dahulu ($J_1$ dan $J_2$), lalu gunakan selisihnya untuk mencari **sisa jarak** maupun **sisa waktu** pada tahap berikutnya.",
+    "keyPoints": [
+      "**Simbol indeks bawah ($1, 2, \\text{efektif}$):** Angka atau kata kecil di bawah kanan huruf (seperti $J_1$, $J_2$, $W_{\\text{efektif}}$) dibaca berurutan sebagai penanda bagian, misalnya $J_1$ dibaca \"jarak tahap satu\" dan $W_{\\text{efektif}}$ dibaca \"waktu efektif\".",
+      "**Menghitung jam tiba dengan istirahat:** Hitung dulu $W_{\\text{efektif}} = \\frac{J}{K}$, lalu hitung $\\text{Waktu total} = W_{\\text{efektif}} + W_{\\text{istirahat}}$, kemudian tambahkan ke jam berangkat.",
+      "**Menghitung jarak dari jam berangkat dan jam tiba:** Cari selisih jam tiba dikurangi jam berangkat, lalu **kurangi** dengan total waktu istirahat untuk mendapatkan $W_{\\text{efektif}}$, barulah kalikan dengan kecepatan.",
+      "**Perjalanan dua tahap:** Hitung jarak tahap awal ($J_1 = K_1 \\times W_1$), kurangkan dari jarak total untuk memperoleh $J_{\\text{sisa}} = J_{\\text{total}} - J_1$, lalu hitung kecepatan sisa dengan membagi $J_{\\text{sisa}}$ oleh $W_{\\text{sisa}}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Berpapasan dengan Waktu Berangkat yang Sama",
+    "content": "Bayangkan dua teman, Andi dari Kota A dan Budi dari Kota B yang berjarak $100\\text{ km}$, mulai berjalan pada pukul $08.00$ tepat menuju kota masing-masing. Jika Andi melaju $40\\text{ km/jam}$ dan Budi melaju $60\\text{ km/jam}$, dalam satu jam pertama Andi mendekat sejauh $40\\text{ km}$ dan Budi mendekat sejauh $60\\text{ km}$. Artinya, jarak di antara mereka berkurang sebesar $40 + 60 = 100\\text{ km}$ hanya dalam satu jam.\n\nContoh sederhana tersebut menunjukkan alasan mengapa kecepatan kedua pelaku **dijumlahkan** pada soal **berpapasan** (dua benda bergerak dari arah berlawanan untuk saling bertemu). Karena keduanya sama-sama memperpendek jarak pemisah di setiap jam, laju pengurangan jarak gabungannya sama dengan jumlah kecepatan keduanya ($K_1 + K_2$).\n\nUntuk membedakan kedua pelaju di dalam rumus, kita memakai tanda angka bawah $K_1$ (dibaca \"kecepatan orang pertama\") dan $K_2$ (dibaca \"kecepatan orang kedua\"). Syarat mutlak memakai rumus langsung ini adalah kedua pelaku harus berangkat pada **jam yang sama persis**.",
+    "keyPoints": [
+      "**Ciri soal:** Dua kendaraan bergerak dari dua titik yang berjauhan, arahnya **saling mendekat**, dan kalimat soal menyebut kata \"pada waktu yang sama\" atau \"bersamaan\".",
+      "**Rumus waktu berpapasan:** $W_{\\text{papas}} = \\frac{J_{\\text{total}}}{K_1 + K_2}$ (dibaca \"waktu berpapasan sama dengan jarak total dibagi jumlah kecepatan satu dan kecepatan dua\").",
+      "**Menentukan jam bertemu:** Tambahkan hasil $W_{\\text{papas}}$ ke jam berangkat keduanya.",
+      "**Menentukan lokasi bertemu:** Jika ditanya jarak titik temu dari kota asal orang pertama, kalikan saja kecepatannya dengan waktu temu ($J_{\\text{temu}} = K_1 \\times W_{\\text{papas}}$)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Berpapasan dengan Waktu Berangkat Berbeda (Beda Start)",
+    "content": "Pada soal SKD tingkat menengah, kedua pengendara sering kali tidak berangkat bersamaan. Misalnya, Pak Dedi berangkat dari Kota A pukul $08.00$, sedangkan Pak Eko baru berangkat dari Kota B setengah jam kemudian pada pukul $08.30$. Anda tidak boleh langsung membagi jarak total dengan $K_1 + K_2$, karena selama setengah jam pertama hanya Pak Dedi seorang diri yang memperpendek jarak.\n\nKunci menyelesaikan soal beda waktu berangkat adalah **menyamakan jam patokan** terlebih dahulu. Hitung dulu berapa kilometer jarak yang sudah ditempuh orang pertama sendirian selama selisih waktu awal tersebut. Selanjutnya, kurangkan jarak awal itu dari jarak total antarkota untuk mendapatkan **sisa jarak** pada tepat pukul $08.30$, yaitu saat orang kedua baru mulai berjalan.\n\nPada tahap ini kita mengenalkan simbol segitiga **$J_{\\text{awal}}$** dan **$J_{\\text{sisa}}$**, serta simbol **$\\Delta W$** (segitiga kecil bernama huruf Yunani **delta**, dibaca \"delta we\" atau \"selisih waktu\"). Contoh kalimat nyatanya: jika orang pertama berangkat pukul $08.00$ dan orang kedua pukul $08.30$, maka $\\Delta W = 08.30 - 08.00 = 0{,}5\\text{ jam}$ (dibaca \"selisih waktu berangkat adalah nol koma lima jam\"). Setelah mengetahui $J_{\\text{sisa}}$, barulah kedua orang dianggap mulai berpapasan bersama dari pukul $08.30$.",
+    "keyPoints": [
+      "**Langkah 1 (Hitung selisih waktu awal):** Cari $\\Delta W = \\text{Jam berangkat ke-2} - \\text{Jam berangkat ke-1}$.",
+      "**Langkah 2 (Hitung jarak awal & sisa jarak):** Hitung jarak tempuh sendirian orang pertama ($J_{\\text{awal}} = K_1 \\times \\Delta W$), lalu kurangkan dari jarak total: $J_{\\text{sisa}} = J_{\\text{total}} - J_{\\text{awal}}$.",
+      "**Langkah 3 (Hitung waktu berpapasan sisa):** $W_{\\text{papas}} = \\frac{J_{\\text{sisa}}}{K_1 + K_2}$.",
+      "**Langkah 4 (Patokan jam bertemu yang benar):** Selalu tambahkan $W_{\\text{papas}}$ ke **jam berangkat orang kedua**, bukan ke jam berangkat orang pertama!"
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Susul-Menyusul pada Lintasan Lurus (Arah Sama)",
+    "content": "Berbeda dengan berpapasan yang bergerak saling mendekat, pada kasus **susul-menyusul**, dua kendaraan berangkat dari titik awal yang sama dan menuju ke arah tujuan yang **sama**. Kendaraan pertama yang lebih lambat berangkat lebih dahulu, sehingga ia sudah unggul jarak di depan. Kendaraan kedua yang lebih cepat berangkat menyusul belakangan untuk mengejar ketertinggalan tersebut.\n\nBayangkan pembalap sepeda di depan melaju $20\\text{ km/jam}$ dan sudah unggul $10\\text{ km}$. Motor di belakang mengejar dengan kecepatan $30\\text{ km/jam}$. Dalam satu jam, sepeda maju $20\\text{ km}$ dan motor maju $30\\text{ km}$, sehingga jarak di antara mereka hanya berkurang $30 - 20 = 10\\text{ km}$. Inilah sebabnya pada soal susul-menyusul, kedua kecepatan **dikurangkan** ($K_{\\text{cepat}} - K_{\\text{lambat}}$), bukan dijumlahkan.\n\nAgar bisa menyusul, syarat mutlaknya adalah kendaraan yang berangkat belakangan wajib memiliki kecepatan lebih tinggi daripada kendaraan di depan. Jarak keunggulan awal orang pertama ($J_{\\text{selisih}}$) dihitung tepat sama seperti langkah sebelumnya, yaitu kecepatan kendaraan lambat dikalikan selisih waktu berangkatnya ($\\Delta W$).",
+    "keyPoints": [
+      "**Ciri soal:** Berangkat dari titik yang sama, bergerak ke arah yang **sama**, satu pelaju berangkat lebih dulu, dan pelaju kedua lebih cepat.",
+      "**Langkah 1 (Hitung jarak keunggulan awal):** $J_{\\text{selisih}} = K_{\\text{lambat}} \\times \\Delta W$ (dibaca \"jarak selisih sama dengan kecepatan lambat dikali selisih waktu berangkat\").",
+      "**Langkah 2 (Hitung waktu menyusul):** $W_{\\text{susul}} = \\frac{J_{\\text{selisih}}}{K_{\\text{cepat}} - K_{\\text{lambat}}}$ (dibaca \"waktu susul sama dengan jarak selisih dibagi selisih kecepatan cepat dan lambat\").",
+      "**Patokan jam menyusul:** Tambahkan $W_{\\text{susul}}$ ke **jam berangkat penyusul (orang kedua)**."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Susul-Menyusul dan Berpapasan pada Lintasan Melingkar",
+    "content": "Bagaimana jika dua pelari atau pesepeda tidak bergerak di jalan lurus, melainkan mengelilingi lintasan stadion yang berbentuk lingkaran tertutup? Jika keduanya mulai dari garis start yang sama dan pada waktu yang sama dalam arah putaran yang sama, pelari yang lebih cepat akan langsung meninggalkan pelari lambat. Kapan mereka berada tepat berdampingan kembali untuk pertama kalinya?\n\nPada lintasan melingkar, pelari cepat baru menyusul (menyalip) pelari lambat tepat ketika ia berhasil unggul **satu putaran penuh** di depan pelari lambat. Jadi, jarak keunggulan yang harus dikejar bukanlah selisih waktu start, melainkan panjang keliling lintasan tersebut ($J_{\\text{keliling}}$). Karena arah lari mereka sama, selisih kecepatannya tetap dikurangkan.\n\nDi sini kita memakai simbol garis tegak ganda **$|K_1 - K_2|$** yang disebut **nilai mutlak** (dibaca \"nilai mutlak dari ka satu dikurang ka dua\"). Artinya, hasil pengurangan kecepatan selalu diambil bilangan positifnya saja (angka besar dikurangi angka kecil). Sebaliknya, jika keduanya berlari di lintasan melingkar dari titik yang sama tetapi dengan **arah berlawanan**, mereka akan saling berpapasan setelah gabungan jarak keduanya mencapai satu keliling lintasan, sehingga kecepatannya dijumlahkan ($K_1 + K_2$).",
+    "keyPoints": [
+      "**Simbol nilai mutlak ($|a - b|$):** Dibaca \"nilai mutlak dari a dikurang b\", artinya selalu ambil hasil selisih positif (kecepatan lebih besar dikurangi kecepatan lebih kecil).",
+      "**Melingkar searah (susul-menyusul / overlap):** $W_{\\text{susul}} = \\frac{J_{\\text{keliling}}}{|K_1 - K_2|}$, yaitu keliling lintasan dibagi selisih kecepatan.",
+      "**Melingkar berlawanan arah (berpapasan):** $W_{\\text{papas}} = \\frac{J_{\\text{keliling}}}{K_1 + K_2}$, yaitu keliling lintasan dibagi jumlah kecepatan.",
+      "**Satuan wajib sama:** Pastikan satuan keliling lintasan (sering kali dalam **meter**) cocok dengan satuan kecepatan (sering kali **$\\text{m/s}$**)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Kecepatan Rata-Rata Umum vs Rata-Rata Harmonik (Jarak Sama)",
+    "content": "Kesalahan klasik yang paling sering menjebak peserta CPNS adalah menghitung kecepatan rata-rata dengan cara langsung menjumlahkan dua kecepatan lalu membaginya dua, yaitu $\\frac{K_1 + K_2}{2}$. Cara itu **hampir selalu salah**! Mengapa demikian? Misalnya Anda pergi sejauh $12\\text{ km}$ dengan kecepatan $12\\text{ km/jam}$ (butuh $1$ jam) dan pulang lewat jalan yang sama dengan kecepatan $6\\text{ km/jam}$ (butuh $2$ jam). Total jaraknya adalah $24\\text{ km}$ dan total waktunya $3$ jam, sehingga kecepatan rata-rata sebenarnya adalah $24 \\div 3 = 8\\text{ km/jam}$, bukan $\\frac{12 + 6}{2} = 9\\text{ km/jam}$.\n\nUntuk menghitung kecepatan rata-rata yang selalu benar pada kondisi apa pun, gunakan rumus **kecepatan rata-rata umum**, yaitu total seluruh jarak dibagi total seluruh waktu. Pada penulisan matematika, rata-rata kecepatan diberi garis atas **$\\\\bar{K}$** (dibaca \"ka bar\" atau \"kecepatan rata-rata\"), dan tanda jumlah total ditulis dengan simbol Yunani **$\\Sigma$** (dibaca \"sigma\", artinya \"jumlah keseluruhan\"). Contoh kalimatnya: $\\Sigma J$ dibaca \"sigma jarak\" yang berarti jumlah seluruh jarak.\n\nKhusus apabila soal memiliki **jarak pergi dan jarak pulang yang sama persis** (atau dua ruas jalan yang panjangnya sama), Anda dapat memakai jalan pintas bernama **rata-rata harmonik** (rata-rata khusus pembagian jarak yang sama) tanpa harus tahu berapa angka jaraknya.",
+    "keyPoints": [
+      "**Rumus umum (wajib jika jarak tiap tahap berbeda):** $\\bar{K} = \\frac{\\Sigma J}{\\Sigma W} = \\frac{J_1 + J_2 + \\dots}{W_1 + W_2 + \\dots}$ (dibaca \"kecepatan rata-rata sama dengan jumlah seluruh jarak dibagi jumlah seluruh waktu\").",
+      "**Rumus pintas rata-rata harmonik (khusus jika $J_1 = J_2$):** $\\bar{K}_{\\text{harmonis}} = \\frac{2 \\times K_1 \\times K_2}{K_1 + K_2}$ (dibaca \"dua dikali ka satu dikali ka dua, lalu dibagi ka satu ditambah ka dua\").",
+      "**Peringatan keras:** Jangan pernah memakai rumus $(K_1 + K_2) \\div 2$ kecuali soal secara eksplisit menyebut **waktu** tempuhnya sama ($W_1 = W_2$), bukan jaraknya yang sama."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Kecepatan Efektif Mengikuti dan Melawan Arus Sungai atau Angin",
+    "content": "Ketika sebuah perahu berlayar di danau yang airnya diam, kecepatan perahu hanya ditentukan oleh mesinnya saja. Namun, ketika perahu tersebut berlayar di sungai yang airnya mengalir, laju perahu terhadap tepi sungai akan terpengaruh oleh dorongan atau hambatan arus air. Hal yang sama persis berlaku untuk pesawat terbang yang didorong atau ditahan oleh hembusan angin.\n\nJika perahu berlayar **searah arus** (menghilir), dorongan arus air ikut membantu mempercepat perahu, sehingga kecepatan efektifnya menjadi **kecepatan perahu ditambah kecepatan arus**. Sebaliknya, jika perahu berlayar **melawan arus** (menghulu), aliran sungai menahan laju perahu, sehingga kecepatan efektifnya berkurang menjadi **kecepatan perahu dikurangi kecepatan arus**.\n\nApabila di soal diketahui kecepatan efektif saat searah arus dan saat melawan arus, Anda dapat mencari kecepatan asli mesin perahu dan kecepatan arus air menggunakan penjumlahan serta pengurangan sederhana dua bilangan tersebut.",
+    "keyPoints": [
+      "**Kecepatan efektif searah arus ($K_{\\text{searah}}$):** $K_{\\text{searah}} = K_{\\text{perahu}} + K_{\\text{arus}}$.",
+      "**Kecepatan efektif melawan arus ($K_{\\text{lawan}}$):** $K_{\\text{lawan}} = K_{\\text{perahu}} - K_{\\text{arus}}$.",
+      "**Mencari kecepatan asli perahu (mesin):** $K_{\\text{perahu}} = \\frac{K_{\\text{searah}} + K_{\\text{lawan}}}{2}$ (nilai tengah antara kecepatan searah dan kecepatan melawan).",
+      "**Mencari kecepatan arus sungai atau angin:** $K_{\\text{arus}} = \\frac{K_{\\text{searah}} - K_{\\text{lawan}}}{2}$ (setengah dari selisih kecepatan searah dan kecepatan melawan)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Soal Tingkat Lanjut (HOTS) — Selisih Waktu Tiba (Terlambat vs Lebih Awal)",
+    "content": "Pada soal SKD tingkat lanjut atau **HOTS** (*Higher Order Thinking Skills*, artinya soal penalaran tingkat lanjut yang menggabungkan beberapa aturan), Anda sering dihadapkan pada situasi membandingkan dua skenario kecepatan untuk jarak yang sama, tetapi jaraknya justru tidak disebutkan. Misalnya: jika Roni melaju $40\\text{ km/jam}$ ia terlambat $12\\text{ menit}$, sedangkan jika melaju $60\\text{ km/jam}$ ia tiba $8\\text{ menit}$ lebih awal. Berapa jarak rumah ke kantor?\n\nMari kita pahami logikanya terlebih dahulu. Selisih antara datang $12\\text{ menit}$ sesudah bel berbunyi dan $8\\text{ menit}$ sebelum bel berbunyi adalah $12 + 8 = 20\\text{ menit}$. Mengapa dijumlahkan? Karena posisi terlambat dan lebih awal berada di sisi yang **berlawanan** dari jam masuk yang seharusnya. Sebaliknya, jika dua kondisi berada di sisi yang sama (keduanya sama-sama terlambat, atau keduanya sama-sama lebih awal), maka selisih waktunya **dikurangkan**.\n\nDari persamaan selisih waktu $\\frac{J}{K_1} - \\frac{J}{K_2} = \\Delta W$, jika kita samakan penyebutnya diperoleh rumus pintas yang sangat cepat untuk menghitung jarak tempuh langsung dalam hitungan detik, dengan syarat $\\Delta W$ wajib diubah ke satuan **jam** terlebih dahulu.",
+    "keyPoints": [
+      "**Menentukan selisih waktu tiba ($\\Delta W$):** Jika **terlambat + lebih awal** (berlawanan sisi), $\\Delta W = t_1 + t_2$. Jika **sama-sama terlambat** atau **sama-sama lebih awal** (satu sisi), $\\Delta W = |t_1 - t_2|$.",
+      "**Satuan wajib jam:** Ubah $\\Delta W$ dari menit ke jam dengan membaginya dengan $60$.",
+      "**Rumus cepat mencari jarak ($J$):** $J = \\frac{K_1 \\times K_2}{|K_1 - K_2|} \\times \\Delta W$ (dibaca \"jarak sama dengan hasil kali kedua kecepatan dibagi selisih kedua kecepatan, lalu dikali selisih waktu dalam satuan jam\")."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Soal Tingkat Lanjut (HOTS) — Jarak Terpendek Arah Mata Angin dengan Tripel Pythagoras",
+    "content": "Di dalam soal perjalanan, ada dua istilah yang maknanya berbeda jauh: **jarak tempuh** (panjang seluruh belokan jalan yang dilewati) dan **jarak terpendek** (panjang garis lurus ditarik langsung dari titik start ke titik finis). Misalnya, seorang pendaki berjalan lurus ke arah utara sejauh $16\\text{ km}$, lalu berbelok tegak lurus $90^\\circ$ ke arah timur sejauh $30\\text{ km}$. Total jarak tempuhnya adalah $16 + 30 = 46\\text{ km}$, tetapi jarak terpendeknya bukanlah $46\\text{ km}$.\n\nLintasan ke utara lalu ke timur membentuk sudut siku-siku ($90^\\circ$, dibaca \"sembilan puluh derajat\"), sehingga garis lurus dari titik awal ke titik akhir merupakan sisi miring sebuah segitiga siku-siku. Menurut aturan **Teorema Pythagoras**, panjang sisi miring ($c$) memenuhi hubungan $c = \\sqrt{a^2 + b^2}$. Simbol pangkat dua $a^2$ dibaca \"a kuadrat\" dan artinya $a \\times a$, sedangkan simbol akar **$\\sqrt{\\dots}$** dibaca \"akar kuadrat dari\", yaitu mencari bilangan yang jika dikalikan dengan dirinya sendiri menghasilkan angka di dalam akar.\n\nAgar tidak membuang waktu menghitung kuadrat dan akar besar saat ujian, hafalkan **Tripel Pythagoras** (tiga serangkai bilangan bulat yang selalu membentuk sisi segitiga siku-siku) beserta kelipatannya. Jika Anda melihat dua sisi siku-siku sesuai pasangan hafalan, sisi miringnya langsung terbaca tanpa menghitung akar sama sekali.",
+    "keyPoints": [
+      "**Arah mata angin tegak lurus:** Pasangan Utara–Timur, Utara–Barat, Selatan–Timur, dan Selatan–Barat selalu membentuk sudut siku-siku $90^\\circ$. Jika bergerak bolak-balik pada sumbu sama (misal Utara lalu Selatan), kurangkan dulu untuk mendapatkan perpindahan bersih sumbu tersebut.",
+      "**4 Tripel Pythagoras Wajib Hafal:** $(3, 4, 5)$; $(5, 12, 13)$; $(7, 24, 25)$; dan $(8, 15, 17)$ — angka terbesar selalu merupakan sisi miring (jarak terpendek).",
+      "**Aturan kelipatan:** Semua kelipatan dari tripel dasar tetap berlaku. Contoh: $(3, 4, 5)$ dikali $5$ menjadi $(15, 20, 25)$; $(8, 15, 17)$ dikali $2$ menjadi $(16, 30, 34)$.",
+      "**Cara membaca hasil:** Jika sisi tegak $16\\text{ km}$ dan sisi datar $30\\text{ km}$, cukup bagi $2$ menjadi $8$ dan $15$, pasangan tripelnya adalah $17$, lalu kalikan $2$ lagi sehingga jarak terpendeknya langsung ketemu $34\\text{ km}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Daftar Jebakan yang Paling Sering Mengecoh Peserta SKD",
+    "content": "Setelah memahami seluruh aturan dari dasar hingga tingkat lanjut, langkah terakhir menuju nilai sempurna adalah mengenali jebakan yang sengaja dipasang pembuat soal di dalam pilihan jawaban. Hampir semua pilihan pengecoh pada soal J–K–W dibuat dari kesalahan hitung yang paling sering dilakukan peserta terburu-buru, bukan angka acak.\n\nJebakan pertama adalah **salah mengubah menit menjadi desimal jam**. Banyak peserta langsung menulis $2\\text{ jam } 15\\text{ menit}$ menjadi $2{,}15\\text{ jam}$, padahal satu jam hanya berisi $60\\text{ menit}$, bukan $100\\text{ menit}$. Nilai $15\\text{ menit}$ adalah $\\frac{15}{60} = 0{,}25\\text{ jam}$, sehingga $2\\text{ jam } 15\\text{ menit} = 2{,}25\\text{ jam}$.\n\nJebakan kedua adalah **salah titik patokan jam pada soal beda waktu berangkat** (menambahkan waktu bertemu ke jam orang pertama, bukan ke jam orang kedua saat keduanya mulai bergerak bersama), **lupa mengurangi waktu istirahat** sebelum mengalikan kecepatan dengan waktu, serta **menghitung rata-rata biasa $\\frac{K_1 + K_2}{2}$** saat jaraknya sama.",
+    "keyPoints": [
+      "**Jebakan 1 (Menit ke Desimal):** $2\\text{ jam } 15\\text{ menit} = 2{,}25\\text{ jam}$ (bukan $2{,}15$); $1\\text{ jam } 30\\text{ menit} = 1{,}5\\text{ jam}$ (bukan $1{,}3$).",
+      "**Jebakan 2 (Patokan Jam Beda Start):** Pada soal berpapasan beda start atau susul-menyusul, hasil $W_{\\text{papas}}$ atau $W_{\\text{susul}}$ selalu ditambahkan ke **jam berangkat orang kedua**.",
+      "**Jebakan 3 (Rata-Rata Kecepatan):** Jika jarak sama pergi-pulang, wajib pakai rumus harmonik $\\frac{2 K_1 K_2}{K_1 + K_2}$; hasilnya selalu sedikit lebih kecil daripada rata-rata biasa.",
+      "**Jebakan 4 (Yang Ditanya di Akhir Soal):** Periksa kembali kalimat tanya terakhir: apakah soal menanyakan **lama waktu**, **pukul berapa bertemu**, **jarak dari kota A**, atau **jarak dari kota B**."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Rangkuman Rumus dan Strategi Soal Jarak, Kecepatan & Waktu",
+    "headers": [
+      "Jenis Soal / Kondisi",
+      "Rumus Utama",
+      "Ciri Khas di Soal",
+      "Hal yang Wajib Diperhatikan"
+    ],
+    "rows": [
+      [
+        "Aturan Dasar (1 Pelaku)",
+        "$J = K \\times W$; $K = \\frac{J}{W}$; $W = \\frac{J}{K}$",
+        "Hanya 1 kendaraan melaju konstan tanpa gangguan",
+        "Samakan satuan waktu ke jam atau ubah $\\text{m/s} \\times 3{,}6 = \\text{km/jam}$"
       ],
-    },
-    {
-      type: 'summary',
-      title: '3. Cara Mengerjakan dan Kondisi Khusus di Soal',
-      content:
-        'Selain 4 jenis soal utama di atas, soal SKD sering menggabungkan beberapa kondisi sekaligus. Ikuti langkah berikut agar tidak keliru saat menghitung:',
-      keyPoints: [
-        '**Tulis data diketahui lebih dulu:** Tentukan dengan jelas nilai jarak ($J$), kecepatan ($K_1, K_2$), dan waktu ($W$) sebelum menyusun hitungan. Kesalahan hitung paling sering terjadi karena angka tertukar.',
-        '**Perjalanan pergi-pulang:** Jika seseorang pergi dengan kecepatan $v_1$ lalu pulang lewat jalan yang sama dengan kecepatan $v_2$, kecepatan rata-ratanya **bukan** $\\frac{v_1+v_2}{2}$. Pakai **rata-rata harmonik** (rata-rata khusus untuk jarak yang sama), yaitu $\\frac{2v_1 v_2}{v_1+v_2}$.',
-        '**Perjalanan dengan istirahat:** Jika kendaraan berhenti selama $t_{\\text{istirahat}}$ jam, kurangi total waktu dengan lama istirahat: $W_{\\text{efektif}} = W_{\\text{total}} - t_{\\text{istirahat}}$. Hanya **waktu efektif** (waktu saat benar-benar berjalan) yang dimasukkan ke rumus $J = K \\times W$.',
-        '**Kecepatan berubah di tengah jalan:** Jika perjalanan dibagi dua bagian dengan kecepatan berbeda, hitung jarak tiap bagian lalu jumlahkan: $J_{\\text{total}} = K_1 W_1 + K_2 W_2$. Rumus ini sering digabung dengan $W_1 + W_2 = W_{\\text{total}}$ untuk mencari nilai yang belum diketahui.',
-        '**Bertemu lalu berbalik arah:** Jika dua orang bertemu di tengah jalan lalu langsung berbalik pulang ke titik asal masing-masing, hitung dulu titik pertemuan pertama. Setelah itu, hitung waktu pulang dari titik temu tersebut sesuai kecepatan masing-masing.',
-        '**Ubah menit ke jam sebelum menghitung:** Jika kecepatan memakai satuan km/jam sedangkan waktu masih dalam menit, ubah dulu waktunya ke jam dengan rumus $W (\\text{jam}) = \\frac{W (\\text{menit})}{60}$ sebelum mengalikan dengan kecepatan.',
+      [
+        "Ada Waktu Istirahat",
+        "$W_{\\text{efektif}} = W_{\\text{total}} - W_{\\text{istirahat}}$; $J = K \\times W_{\\text{efektif}}$",
+        "Disebutkan berhenti makan, isi bensin, atau istirahat",
+        "Hanya kalikan kecepatan dengan waktu efektif saat melaju"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '4. Rumus Pintas TIU: Aljabar, SWO Pekerja, Pipa & Kinematika',
-      headers: ['Topik', 'Rumus Pintas / Identitas', 'Kondisi & Keterangan'],
-      rows: [
-        ['Selisih Kuadrat', '$a^2 - b^2 = (a + b)(a - b)$', 'Wajib dipakai pada pecahan besar, mis. $\\frac{2027^2 - 2025^2}{2}$'],
-        ['Kuadrat Jumlah & Selisih', '$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$', 'Dari sini: $a^2 + b^2 = (a+b)^2 - 2ab = (a-b)^2 + 2ab$'],
-        ['Identitas Kubik', '$a^3 \\pm b^3 = (a \\pm b)(a^2 \\mp ab + b^2)$', '$(a \\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3$'],
-        ['Sifat Eksponen & Akar', '$a^m \\cdot a^n = a^{m+n};\\ \\frac{a^m}{a^n} = a^{m-n};\\ a^{-n} = \\frac{1}{a^n}$', '$\\sqrt{a \\cdot b} = \\sqrt{a}\\sqrt{b}$; rasionalkan penyebut dengan sekawan'],
-        ['SWO Universal (Senilai vs Berbalik)', '$\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$', '$S$ = Subjek (pekerja/mesin), $W$ = Waktu, $O$ = Objek/hasil kerja'],
-        ['Proyek Terhenti (Tambahan Pekerja)', '$P_{\\text{tambahan}} = \\frac{P_{\\text{awal}} \\times t_{\\text{henti}}}{t_{\\text{sisa}}}$', '$t_{\\text{sisa}} = t_{\\text{target}} - t_{\\text{berjalan}} - t_{\\text{henti}}$; bulatkan ke atas jika desimal'],
-        ['Kolaborasi 2 Pelaku', '$t_{\\text{gab}} = \\frac{A \\times B}{A + B}$', 'Untuk $n$ pelaku/pipa pengisi: $\\frac{1}{t_{\\text{gab}}} = \\frac{1}{t_1} + \\frac{1}{t_2} + \\dots$'],
-        ['Pipa Pengisi + Pipa Penguras', '$\\frac{1}{t_{\\text{isi penuh}}} = \\frac{1}{t_{\\text{isi}}} - \\frac{1}{t_{\\text{kuras}}}$', 'Khusus 1 isi ($A$) & 1 kuras ($B$): $t = \\frac{A \\times B}{B - A}$ (syarat $A < B$)'],
-        ['Berpapasan (Waktu Berangkat Sama)', '$t_{\\text{papas}} = \\frac{S}{v_1 + v_2}$', 'Jarak total $S$; $t_{\\text{papas}}$ dihitung sejak berangkat'],
-        ['Berpapasan (Waktu Berangkat Beda)', '$t_{\\text{papas}} = \\frac{S - \\Delta S}{v_1 + v_2}$', '$\\Delta S = v_1 \\times \\Delta t$ (jarak tempuh orang pertama sebelum orang kedua jalan); $t$ dihitung sejak orang ke-2 berangkat'],
-        ['Susul-Menyusul (Arah Sama)', '$t_{\\text{susul}} = \\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}}$', '$\\Delta S = v_{\\text{lambat}} \\times \\Delta t$; syarat menyusul: $v_{\\text{cepat}} > v_{\\text{lambat}}$'],
-        ['Kecepatan Rata-Rata Harmonik', '$v_{\\text{rata}} = \\frac{2 v_1 v_2}{v_1 + v_2}$', 'Hanya berlaku jika jarak pergi = jarak pulang! Umum: $v_{\\text{rata}} = \\frac{\\sum S}{\\sum t}$'],
+      [
+        "Berpapasan (Waktu Sama)",
+        "$W_{\\text{papas}} = \\frac{J_{\\text{total}}}{K_1 + K_2}$",
+        "Dua arah berlawanan, berangkat pada jam yang sama",
+        "Tambahkan hasil waktu ke jam berangkat mereka"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Pangkat Basis 2 (2¹–2¹⁰), Basis 3 (3¹–3⁶) & Tripel Pythagoras',
-      headers: ['Kategori', 'Ekspresi / Pasangan', 'Nilai / Kelipatan Umum', 'Kegunaan di Soal SKD'],
-      rows: [
-        ['Basis $2$ ($1$–$5$)', '$2^1, 2^2, 2^3, 2^4, 2^5$', '$2, 4, 8, 16, 32$', 'Pola deret geometri & pembelahan sel'],
-        ['Basis $2$ ($6$–$10$)', '$2^6, 2^7, 2^8, 2^9, 2^{10}$', '$64, 128, 256, 512, 1024$', 'Persamaan eksponen $2^x = 1024 \\Rightarrow x=10$'],
-        ['Basis $3$ ($1$–$6$)', '$3^1, 3^2, 3^3, 3^4, 3^5, 3^6$', '$3, 9, 27, 81, 243, 729$', 'Perhatikan $729 = 3^6 = 9^3 = 27^2$'],
-        ['Pythagoras I', '$(3, 4, 5)$', '$(6, 8, 10); (9, 12, 15); (12, 16, 20); (15, 20, 25)$', 'Paling sering muncul di jarak arah mata angin (Utara-Timur)'],
-        ['Pythagoras II', '$(5, 12, 13)$', '$(10, 24, 26); (15, 36, 39)$', 'Jarak kapal/pesawat & tangga bersandar'],
-        ['Pythagoras III', '$(7, 24, 25)$', '$(14, 48, 50)$', 'Variasi segitiga tinggi dan diagonal'],
-        ['Pythagoras IV', '$(8, 15, 17)$', '$(16, 30, 34)$', 'Jebakan umum: selisih sisi miring & alas hanya 2'],
-        ['Pythagoras V', '$(9, 40, 41)$ & $(11, 60, 61)$', 'Pola ganjil: $a^2 = b + c$ ($9^2=40+41$)', 'Hitung cepat sisi miring tanpa akar manual'],
-        ['Pythagoras VI', '$(12, 35, 37)$ & $(20, 21, 29)$', 'Tripel primitif lanjutan', 'Soal HOTS geometri & perpindahan'],
-        ['Sudut Istimewa', '$45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ & $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$', 'Rasio sisi $1:1:\\sqrt{2}$ dan $1:\\sqrt{3}:2$', 'Diagonal persegi $= s\\sqrt{2}$; tinggi sama sisi $= \\frac{s}{2}\\sqrt{3}$'],
+      [
+        "Berpapasan (Beda Start)",
+        "$J_{\\text{sisa}} = J_{\\text{total}} - (K_1 \\times \\Delta W)$; $W_{\\text{papas}} = \\frac{J_{\\text{sisa}}}{K_1 + K_2}$",
+        "Dua arah berlawanan, orang pertama berangkat lebih dulu",
+        "Tambahkan $W_{\\text{papas}}$ ke jam berangkat orang **kedua**"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '6. Ringkasan Hafalan Cepat dan Daftar Jebakan Soal',
-      headers: [
-        'Topik / Kasus Khusus',
-        'Rumus Pintas & Aturan Kunci',
-        'Jebakan Hitungan & Cara Menghindarinya',
+      [
+        "Susul-Menyusul (Lurus)",
+        "$J_{\\text{selisih}} = K_{\\text{lambat}} \\times \\Delta W$; $W_{\\text{susul}} = \\frac{J_{\\text{selisih}}}{K_{\\text{cepat}} - K_{\\text{lambat}}}$",
+        "Arah sama, titik awal sama, penyusul lebih cepat",
+        "Kecepatan dikurangkan; tambahkan ke jam berangkat penyusul"
       ],
-      rows: [
-        [
-          'Konversi Satuan & Rumus Dasar J–K–W',
-          '$J = K \\times W$; $1\\text{ m/s} = 3{,}6\\text{ km/jam}$; $1\\text{ km/jam} = \\frac{5}{18}\\text{ m/s}$; $W(\\text{jam}) = \\frac{\\text{menit}}{60}$',
-          'Jangan langsung mengalikan $\\text{km/jam} \\times \\text{menit}$! Ubah menit ke jam (mis. $45\\text{ menit} = \\frac{3}{4}\\text{ jam}$) atau samakan ke $\\text{m/s}$.',
-        ],
-        [
-          'Berpapasan (Berangkat Sama vs Beda Start)',
-          'Sama: $t_{\\text{papas}} = \\frac{S}{v_1 + v_2}$; Beda Start: $t_{\\text{papas}} = \\frac{S - \\Delta S}{v_1 + v_2}$ dengan $\\Delta S = v_1 \\times \\Delta t$',
-          'Pada Beda Start, $t_{\\text{papas}}$ dihitung sejak orang ke-2 berangkat (bukan orang ke-1!). Untuk jarak titik temu dari kota A: $J_A = v_A (t_{\\text{papas}} + \\Delta t)$.',
-        ],
-        [
-          'Susul-Menyusul (Linear & Melingkar)',
-          '$t_{\\text{susul}} = \\frac{\\Delta S}{v_{\\text{cepat}} - v_{\\text{lambat}}}$ ($\\Delta S = v_{\\text{lambat}} \\cdot \\Delta t$); lintasan melingkar searah: $t = \\frac{K_{\\text{lingkaran}}}{|v_1 - v_2|}$',
-          'Syarat menyusul: $v_{\\text{cepat}} > v_{\\text{lambat}}$. Jika bergerak berlawanan arah di lintasan melingkar, kecepatan DIJUMLAHKAN ($\\frac{K_{\\text{lingkaran}}}{v_1 + v_2}$).',
-        ],
-        [
-          'Kecepatan Rata-Rata Harmonik vs Umum',
-          'Jarak sama $2$ segmen: $v_{\\text{rata}} = \\frac{2 v_1 v_2}{v_1 + v_2}$; $3$ segmen sama: $\\frac{3 v_1 v_2 v_3}{v_1 v_2 + v_1 v_3 + v_2 v_3}$; umum: $v_{\\text{rata}} = \\frac{\\sum S}{\\sum t}$',
-          'Jebakan klasik: pergi $40\\text{ km/jam}$ pulang $60\\text{ km/jam}$ jawabannya BUKAN $\\frac{40+60}{2}=50$, melainkan $\\frac{2(40)(60)}{40+60}=48\\text{ km/jam}$!',
-        ],
-        [
-          'Perjalanan dengan Istirahat (Rest Time)',
-          '$W_{\\text{efektif}} = W_{\\text{total}} - t_{\\text{istirahat}}$; $J = K \\times W_{\\text{efektif}}$; jam tiba $= t_{\\text{berangkat}} + W_{\\text{efektif}} + t_{\\text{istirahat}}$',
-          'Jangan memasukkan waktu istirahat ke rumus $J = K \\times W$, dan sebaliknya jangan lupa menambahkan kembali $t_{\\text{istirahat}}$ saat menghitung jam tiba.',
-        ],
-        [
-          'Perbedaan Waktu Tiba / Terlambat–Lebih Awal',
-          'Dua kecepatan di jarak sama: $S = \\frac{v_1 v_2}{|v_1 - v_2|} \\times \\Delta t$; jika $1$ terlambat $t_1$ dan $1$ lebih cepat $t_2$, maka $\\Delta t = t_1 + t_2$',
-          'Jebakan $\\Delta t$: terlambat $15$ menit vs lebih awal $10$ menit memiliki selisih waktu $15 + 10 = 25$ menit (bukan $15 - 10 = 5$ menit!).',
-        ],
-        [
-          'Kecepatan Efektif Arus Air / Angin',
-          'Searah arus: $v_{\\text{ef}} = v_{\\text{perahu}} + v_{\\text{arus}}$; melawan arus: $v_{\\text{ef}} = v_{\\text{perahu}} - v_{\\text{arus}}$; $v_{\\text{perahu}} = \\frac{v_{\\text{searah}} + v_{\\text{lawan}}}{2}$',
-          'Untuk perjalanan bolak-balik sungai dengan arus, gunakan kecepatan efektif masing-masing arah lalu terapkan rata-rata harmonik.',
-        ],
-        [
-          'Tripel Pythagoras untuk Jarak Arah Mata Angin',
-          '$(3,4,5)$; $(5,12,13)$; $(7,24,25)$; $(8,15,17)$; $(9,40,41)$; $(11,60,61)$; $(12,35,37)$; $(20,21,29)$; sudut $45^\\circ \\to 1:1:\\sqrt{2}$, $30^\\circ\\text{-}60^\\circ \\to 1:\\sqrt{3}:2$',
-          'Jika soal menanyakan "jarak terpendek/perpindahan" (Utara-Timur / Selatan-Barat), gunakan Pythagoras $\\sqrt{\\Delta x^2 + \\Delta y^2}$, bukan jumlah jarak tempuh!',
-        ],
+      [
+        "Lintasan Melingkar",
+        "Searah: $\\frac{J_{\\text{keliling}}}{|K_1 - K_2|}$; Berlawanan: $\\frac{J_{\\text{keliling}}}{K_1 + K_2}$",
+        "Berlari atau bersepeda mengelilingi lapangan/lintasan bulat",
+        "Jarak patokan adalah 1 keliling lingkaran ($J_{\\text{keliling}}$)"
       ],
-    },
-  ],
+      [
+        "Kecepatan Rata-Rata",
+        "Umum: $\\frac{\\Sigma J}{\\Sigma W}$; Jarak sama: $\\frac{2 K_1 K_2}{K_1 + K_2}$",
+        "Menempuh dua atau lebih ruas jalan dengan laju berbeda",
+        "Jangan pernah pakai $\\frac{K_1 + K_2}{2}$ bila jarak yang sama"
+      ],
+      [
+        "Arus Sungai / Angin",
+        "$K_{\\text{searah}} = K_{\\text{perahu}} + K_{\\text{arus}}$; $K_{\\text{lawan}} = K_{\\text{perahu}} - K_{\\text{arus}}$",
+        "Perahu di sungai (hilir vs hulu) atau pesawat dengan angin",
+        "$K_{\\text{arus}} = \\frac{K_{\\text{searah}} - K_{\\text{lawan}}}{2}$"
+      ],
+      [
+        "Terlambat vs Lebih Awal",
+        "$J = \\frac{K_1 \\times K_2}{|K_1 - K_2|} \\times \\Delta W$",
+        "Membandingkan dua kecepatan dengan selisih waktu tiba",
+        "Beda sisi (telat & awal) dijumlah; satu sisi dikurang; ubah ke jam"
+      ],
+      [
+        "Jarak Terpendek (Siku-Siku)",
+        "$c = \\sqrt{a^2 + b^2}$ atau pakai Tripel Pythagoras",
+        "Berjalan ke dua arah mata angin tegak lurus ($90^\\circ$)",
+        "Hafalkan $(3,4,5)$, $(5,12,13)$, $(7,24,25)$, $(8,15,17)$ dan kelipatannya"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-N05-MD-01',

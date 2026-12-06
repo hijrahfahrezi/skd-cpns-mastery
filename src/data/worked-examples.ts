@@ -6000,7 +6000,64 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-N05": {
     "0": [
       {
-        "question": "Sebuah kereta api melaju dengan kecepatan tetap $75$ km/jam. Berapa kilometer jarak yang ditempuh kereta tersebut selama $2$ jam $24$ menit?",
+        "pattern": "Jarak Dasar Bilangan Bulat",
+        "question": "Sebuah bus antarkota melaju stabil dengan kecepatan $60\\text{ km/jam}$ selama $3\\text{ jam}$ tanpa berhenti. Berapa kilometer jarak yang ditempuh bus tersebut?",
+        "options": [
+          "A. $120\\text{ km}$",
+          "B. $150\\text{ km}$",
+          "C. $180\\text{ km}$",
+          "D. $210\\text{ km}$",
+          "E. $240\\text{ km}$"
+        ],
+        "answer": "C",
+        "explanation": "Diketahui kecepatan $K = 60\\text{ km/jam}$ dan waktu $W = 3\\text{ jam}$. Karena satuan jam sudah sama, hitung **jarak** secara langsung: $J = K \\times W = 60 \\times 3 = 180\\text{ km}$."
+      },
+      {
+        "pattern": "Waktu Dasar Bilangan Bulat",
+        "question": "Jarak dari rumah Dina ke kantor kecamatan adalah $45\\text{ km}$. Jika Dina mengendarai sepeda motor dengan kecepatan rata-rata $15\\text{ km/jam}$, berapa jam waktu yang dibutuhkan Dina untuk sampai di kantor?",
+        "options": [
+          "A. $2\\text{ jam}$",
+          "B. $3\\text{ jam}$",
+          "C. $4\\text{ jam}$",
+          "D. $5\\text{ jam}$",
+          "E. $6\\text{ jam}$"
+        ],
+        "answer": "B",
+        "explanation": "Diketahui jarak $J = 45\\text{ km}$ dan kecepatan $K = 15\\text{ km/jam}$. Gunakan rumus **waktu**: $W = \\frac{J}{K} = \\frac{45}{15} = 3\\text{ jam}$."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Konversi Menit ke Jam",
+        "question": "Sebuah pesawat latih terbang dengan kecepatan tetap $120\\text{ km/jam}$ selama $40\\text{ menit}$. Berapa kilometer jarak yang ditempuh pesawat tersebut?",
+        "options": [
+          "A. $80\\text{ km}$",
+          "B. $90\\text{ km}$",
+          "C. $100\\text{ km}$",
+          "D. $110\\text{ km}$",
+          "E. $120\\text{ km}$"
+        ],
+        "answer": "A",
+        "explanation": "Satuan waktu masih dalam menit, jadi ubah dulu ke jam dengan membagi $60$: $W = \\frac{40}{60} = \\frac{2}{3}\\text{ jam}$. Barulah kalikan dengan kecepatan: $J = 120 \\times \\frac{2}{3} = 80\\text{ km}$."
+      },
+      {
+        "pattern": "Konversi m/s ke km/jam",
+        "question": "Sebuah mobil melaju di jalan tol dengan kecepatan $25\\text{ m/s}$. Kecepatan mobil tersebut jika dinyatakan dalam satuan $\\text{km/jam}$ adalah ....",
+        "options": [
+          "A. $65\\text{ km/jam}$",
+          "B. $72\\text{ km/jam}$",
+          "C. $80\\text{ km/jam}$",
+          "D. $90\\text{ km/jam}$",
+          "E. $108\\text{ km/jam}$"
+        ],
+        "answer": "D",
+        "explanation": "Gunakan aturan konversi $1\\text{ m/s} = 3{,}6\\text{ km/jam}$. Kalikan angka kecepatan dengan $3{,}6$: $25 \\times 3{,}6 = 90\\text{ km/jam}$."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Mencari Jarak dengan Jam dan Menit",
+        "question": "Sebuah kereta api melaju dengan kecepatan tetap $75\\text{ km/jam}$. Berapa kilometer jarak yang ditempuh kereta tersebut selama $2\\text{ jam } 24\\text{ menit}$?",
         "options": [
           "A. $150\\text{ km}$",
           "B. $165\\text{ km}$",
@@ -6009,22 +6066,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $210\\text{ km}$"
         ],
         "answer": "C",
-        "explanation": "Ubah waktu ke satuan jam: $2\\text{ jam } 24\\text{ menit} = 2 + \\frac{24}{60} = 2{,}4\\text{ jam}$. Gunakan rumus **jarak** $J = K \\times W = 75 \\times 2{,}4 = 180\\text{ km}$."
+        "explanation": "Ubah waktu ke satuan jam terlebih dahulu: $2\\text{ jam } 24\\text{ menit} = 2 + \\frac{24}{60} = 2 + 0{,}4 = 2{,}4\\text{ jam}$. Gunakan rumus dasar jarak $J = K \\times W = 75 \\times 2{,}4 = 180\\text{ km}$."
       },
       {
-        "question": "Jarak antara rumah dan sekolah adalah $18$ km. Jika Riko bersepeda dengan kecepatan rata-rata $15$ km/jam, berapa menit waktu yang dibutuhkannya untuk sampai di sekolah?",
-        "options": [
-          "A. $60\\text{ menit}$",
-          "B. $66\\text{ menit}$",
-          "C. $72\\text{ menit}$",
-          "D. $75\\text{ menit}$",
-          "E. $80\\text{ menit}$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung **waktu tempuh** dalam satuan jam: $W = \\frac{J}{K} = \\frac{18}{15} = 1{,}2\\text{ jam}$. Konversikan ke menit: $1{,}2 \\times 60 = 72\\text{ menit}$."
-      },
-      {
-        "question": "Sebuah bus menempuh jarak $225$ km dalam waktu $3$ jam $45$ menit. Berapakah kecepatan rata-rata bus tersebut?",
+        "pattern": "Mencari Kecepatan dengan Pecahan Jam",
+        "question": "Sebuah bus menempuh jarak $225\\text{ km}$ dalam waktu $3\\text{ jam } 45\\text{ menit}$. Berapakah kecepatan rata-rata bus tersebut?",
         "options": [
           "A. $50\\text{ km/jam}$",
           "B. $55\\text{ km/jam}$",
@@ -6033,66 +6079,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $70\\text{ km/jam}$"
         ],
         "answer": "C",
-        "explanation": "Ubah waktu ke pecahan jam: $3\\text{ jam } 45\\text{ menit} = 3 + \\frac{3}{4} = \\frac{15}{4}\\text{ jam}$. Maka **kecepatan** $K = \\frac{J}{W} = 225 \\div \\frac{15}{4} = 225 \\times \\frac{4}{15} = 60\\text{ km/jam}$."
+        "explanation": "Ubah waktu ke pecahan jam: $3\\text{ jam } 45\\text{ menit} = 3 + \\frac{45}{60} = 3 + \\frac{3}{4} = \\frac{15}{4}\\text{ jam}$. Hitung **kecepatan**: $K = \\frac{J}{W} = 225 \\div \\frac{15}{4} = 225 \\times \\frac{4}{15} = 15 \\times 4 = 60\\text{ km/jam}$."
       }
     ],
-    "1": [
+    "3": [
       {
-        "pattern": "Berpapasan (Waktu Sama)",
-        "question": "Jarak kota M dan kota N adalah $330$ km. Mobil A berangkat dari kota M menuju N dengan kecepatan $65$ km/jam, sedangkan mobil B berangkat pada waktu yang sama dari kota N menuju M dengan kecepatan $45$ km/jam. Setelah berapa jam kedua mobil berpapasan?",
-        "options": [
-          "A. $2{,}0\\text{ jam}$",
-          "B. $2{,}5\\text{ jam}$",
-          "C. $3{,}0\\text{ jam}$",
-          "D. $3{,}5\\text{ jam}$",
-          "E. $4{,}0\\text{ jam}$"
-        ],
-        "answer": "C",
-        "explanation": "Karena kedua mobil berangkat **bersamaan** dan saling mendekati, jumlahkan kecepatannya: $W_{\\text{temu}} = \\frac{J_{\\text{total}}}{K_1 + K_2} = \\frac{330}{65 + 45} = \\frac{330}{110} = 3{,}0\\text{ jam}$."
-      },
-      {
-        "pattern": "Berpapasan (Waktu Beda Start)",
-        "question": "Jarak kota A ke kota B adalah $310$ km. Pak Dedi berangkat dari A menuju B pukul $08.00$ dengan kecepatan $60$ km/jam. Setengah jam kemudian, Pak Eko berangkat dari B menuju A dengan kecepatan $80$ km/jam. Pada pukul berapa mereka berpapasan?",
-        "options": [
-          "A. $\\text{Pukul } 09.30$",
-          "B. $\\text{Pukul } 10.00$",
-          "C. $\\text{Pukul } 10.30$",
-          "D. $\\text{Pukul } 11.00$",
-          "E. $\\text{Pukul } 11.30$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung jarak awal Pak Dedi selama $0{,}5$ jam: $60 \\times 0{,}5 = 30\\text{ km}$. **Sisa jarak** saat Pak Eko mulai jalan pukul $08.30$ adalah $310 - 30 = 280\\text{ km}$. Waktu bertemu = $\\frac{280}{60 + 80} = 2\\text{ jam}$ setelah pukul $08.30$, yaitu pukul $10.30$."
-      },
-      {
-        "pattern": "Susul-Menyusul",
-        "question": "Fajar bersepeda dengan kecepatan $24$ km/jam. Satu jam kemudian, Gilang menyusul dari titik awal yang sama menggunakan sepeda motor berkecepatan $40$ km/jam. Berapa jam waktu yang dibutuhkan Gilang untuk menyusul Fajar?",
-        "options": [
-          "A. $1{,}0\\text{ jam}$",
-          "B. $1{,}2\\text{ jam}$",
-          "C. $1{,}5\\text{ jam}$",
-          "D. $2{,}0\\text{ jam}$",
-          "E. $2{,}5\\text{ jam}$"
-        ],
-        "answer": "C",
-        "explanation": "Jarak keunggulan Fajar selama $1$ jam adalah $24 \\times 1 = 24\\text{ km}$. Gunakan **selisih kecepatan**: $W_{\\text{kejar}} = \\frac{J_{\\text{keunggulan}}}{K_{\\text{cepat}} - K_{\\text{lambat}}} = \\frac{24}{40 - 24} = \\frac{24}{16} = 1{,}5\\text{ jam}$."
-      },
-      {
-        "pattern": "Kecepatan Rata-Rata Harmonik",
-        "question": "Lala berlari dari gerbang taman ke ujung jalur sepanjang $6$ km dengan kecepatan $12$ km/jam, lalu kembali lewat jalur yang sama dengan kecepatan $6$ km/jam. Berapakah kecepatan rata-rata Lala selama perjalanan pergi-pulang?",
-        "options": [
-          "A. $7{,}5\\text{ km/jam}$",
-          "B. $8{,}0\\text{ km/jam}$",
-          "C. $8{,}5\\text{ km/jam}$",
-          "D. $9{,}0\\text{ km/jam}$",
-          "E. $9{,}5\\text{ km/jam}$"
-        ],
-        "answer": "B",
-        "explanation": "Karena jarak pergi dan pulang **sama**, gunakan rumus **rata-rata harmonik**: $\\bar{K}_{\\text{harmonis}} = \\frac{2 v_1 v_2}{v_1 + v_2} = \\frac{2 \\times 12 \\times 6}{12 + 6} = \\frac{144}{18} = 8{,}0\\text{ km/jam}$."
-      }
-    ],
-    "2": [
-      {
-        "question": "Seorang pengemudi truk berangkat pukul $07.00$ menempuh jarak $360$ km dengan kecepatan rata-rata $60$ km/jam. Di tengah perjalanan, ia beristirahat dua kali masing-masing selama $20$ menit. Pada pukul berapa truk tersebut tiba di tujuan?",
+        "pattern": "Jam Tiba dengan Waktu Istirahat",
+        "question": "Seorang pengemudi truk berangkat pukul $07.00$ menempuh jarak $360\\text{ km}$ dengan kecepatan rata-rata $60\\text{ km/jam}$. Di tengah perjalanan, ia beristirahat dua kali masing-masing selama $20\\text{ menit}$. Pada pukul berapa truk tersebut tiba di tujuan?",
         "options": [
           "A. $\\text{Pukul } 13.00$",
           "B. $\\text{Pukul } 13.20$",
@@ -6101,353 +6094,110 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $\\text{Pukul } 14.20$"
         ],
         "answer": "C",
-        "explanation": "Hitung **waktu efektif** perjalanan: $W_{\\text{efektif}} = \\frac{360}{60} = 6\\text{ jam}$. Tambahkan total waktu istirahat $2 \\times 20 = 40\\text{ menit}$, sehingga total waktu tempuh adalah $6\\text{ jam } 40\\text{ menit}$. Truk tiba pukul $07.00 + 6\\text{ jam } 40\\text{ menit} = 13.40$."
+        "explanation": "Hitung **waktu efektif** saat truk berjalan: $W_{\\text{efektif}} = \\frac{360}{60} = 6\\text{ jam}$. Tambahkan total waktu istirahat $2 \\times 20 = 40\\text{ menit}$, sehingga waktu total perjalanan adalah $6\\text{ jam } 40\\text{ menit}$. Truk tiba pada pukul $07.00 + 6\\text{ jam } 40\\text{ menit} = 13.40$."
       },
       {
-        "question": "Pak Toni berkendara dari kota P ke kota Q yang berjarak $210$ km dalam waktu $3$ jam. Pada $1{,}5$ jam pertama kecepatannya $60$ km/jam. Berapa kecepatan mobil Pak Toni pada sisa waktu perjalanan agar tiba tepat waktu?",
+        "pattern": "Perjalanan Dua Tahap Kecepatan",
+        "question": "Pak Toni berkendara dari kota P ke kota Q yang berjarak $210\\text{ km}$ dalam waktu $3\\text{ jam}$ tanpa berhenti. Pada $1{,}5\\text{ jam}$ pertama kecepatannya $60\\text{ km/jam}$. Berapa kecepatan mobil Pak Toni pada sisa waktu perjalanan agar tiba tepat waktu?",
         "options": [
-          "A. $70\\text{ km/jam}$",
-          "B. $75\\text{ km/jam}$",
-          "C. $80\\text{ km/jam}$",
-          "D. $85\\text{ km/jam}$",
-          "E. $90\\text{ km/jam}$"
-        ],
-        "answer": "C",
-        "explanation": "Jarak pada bagian pertama adalah $J_1 = 60 \\times 1{,}5 = 90\\text{ km}$. **Sisa jarak** adalah $210 - 90 = 120\\text{ km}$ yang harus ditempuh dalam sisa waktu $3 - 1{,}5 = 1{,}5\\text{ jam}$. Maka kecepatannya $K_2 = \\frac{120}{1{,}5} = 80\\text{ km/jam}$."
-      },
-      {
-        "question": "Sebuah drone terbang dengan kecepatan $54$ km/jam selama $25$ menit. Berapa kilometer jarak yang berhasil ditempuh drone tersebut?",
-        "options": [
-          "A. $18{,}5\\text{ km}$",
-          "B. $20{,}0\\text{ km}$",
-          "C. $22{,}5\\text{ km}$",
-          "D. $24{,}0\\text{ km}$",
-          "E. $25{,}5\\text{ km}$"
-        ],
-        "answer": "C",
-        "explanation": "Ubah satuan menit ke jam terlebih dahulu: $W = \\frac{25}{60} = \\frac{5}{12}\\text{ jam}$. Kalikan dengan kecepatan: $J = 54 \\times \\frac{5}{12} = \\frac{270}{12} = 22{,}5\\text{ km}$."
-      }
-    ],
-    "3": [
-      {
-        "pattern": "Selisih Kuadrat",
-        "question": "Hasil dari $\\dfrac{85^2 - 75^2}{16}$ adalah ....",
-        "options": [
-          "A. $50$",
-          "B. $75$",
-          "C. $100$",
-          "D. $125$",
-          "E. $160$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus **selisih kuadrat** $a^2 - b^2 = (a + b)(a - b)$: $\\frac{(85 + 75)(85 - 75)}{16} = \\frac{160 \\times 10}{16} = 100$."
-      },
-      {
-        "pattern": "Kuadrat Jumlah & Selisih",
-        "question": "Jika diketahui $x - y = 8$ dan $xy = 18$, maka nilai dari $x^2 + y^2$ adalah ....",
-        "options": [
-          "A. $82$",
-          "B. $90$",
-          "C. $100$",
-          "D. $112$",
-          "E. $128$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan identitas $x^2 + y^2 = (x - y)^2 + 2xy$. Substitusikan nilainya: $8^2 + 2(18) = 64 + 36 = 100$."
-      },
-      {
-        "pattern": "Identitas Kubik",
-        "question": "Nilai dari $\\dfrac{14^3 + 6^3}{14^2 - 14 \\times 6 + 6^2}$ adalah ....",
-        "options": [
-          "A. $8$",
-          "B. $20$",
-          "C. $24$",
-          "D. $48$",
-          "E. $84$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan identitas $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. Faktor $(14^2 - 14 \\times 6 + 6^2)$ pada pembilang dan penyebut saling membagi habis, menyisakan $14 + 6 = 20$."
-      },
-      {
-        "pattern": "Sifat Eksponen & Akar",
-        "question": "Nilai dari $\\dfrac{3^8 \\times 3^4}{3^9}$ adalah ....",
-        "options": [
-          "A. $3$",
-          "B. $9$",
-          "C. $27$",
-          "D. $81$",
-          "E. $243$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan **sifat perkalian dan pembagian eksponen** berbasis sama: $3^{8 + 4 - 9} = 3^3 = 27$."
-      },
-      {
-        "pattern": "SWO Universal (Senilai vs Berbalik)",
-        "question": "Sebanyak $12$ penjahit dapat membuat $96$ kemeja dalam waktu $4$ hari. Berapa kemeja yang dapat dibuat oleh $15$ penjahit dalam waktu $5$ hari?",
-        "options": [
-          "A. $120\\text{ kemeja}$",
-          "B. $135\\text{ kemeja}$",
-          "C. $150\\text{ kemeja}$",
-          "D. $160\\text{ kemeja}$",
-          "E. $180\\text{ kemeja}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan **SWO universal** $\\frac{S_1 \\cdot W_1}{O_1} = \\frac{S_2 \\cdot W_2}{O_2}$: $\\frac{12 \\times 4}{96} = \\frac{15 \\times 5}{O_2} \\implies \\frac{1}{2} = \\frac{75}{O_2} \\implies O_2 = 150\\text{ kemeja}$."
-      },
-      {
-        "pattern": "Proyek Terhenti (Tambahan Pekerja)",
-        "question": "Pembangunan jalan direncanakan selesai dalam $36$ hari oleh $24$ pekerja. Setelah $12$ hari berjalan, pekerjaan terhenti selama $6$ hari. Berapa pekerja tambahan yang diperlukan agar jalan selesai tepat waktu?",
-        "options": [
-          "A. $6\\text{ pekerja}$",
-          "B. $7\\text{ pekerja}$",
-          "C. $8\\text{ pekerja}$",
-          "D. $9\\text{ pekerja}$",
-          "E. $10\\text{ pekerja}$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung **sisa waktu** $t_{\\text{sisa}} = 36 - 12 - 6 = 18\\text{ hari}$. Masukkan ke rumus pintas: $P_{\\text{tambahan}} = \\frac{24 \\times 6}{18} = \\frac{144}{18} = 8\\text{ pekerja}$."
-      },
-      {
-        "pattern": "Kolaborasi 2 Pelaku",
-        "question": "Mesin cetak A dapat menyelesaikan pesanan brosur dalam $12$ menit, sedangkan mesin B dalam $24$ menit. Jika kedua mesin dijalankan bersamaan, berapa menit pesanan itu selesai?",
-        "options": [
-          "A. $6\\text{ menit}$",
-          "B. $8\\text{ menit}$",
-          "C. $9\\text{ menit}$",
-          "D. $10\\text{ menit}$",
-          "E. $18\\text{ menit}$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan rumus **kolaborasi dua pelaku**: $t_{\\text{gab}} = \\frac{12 \\times 24}{12 + 24} = \\frac{288}{36} = 8\\text{ menit}$."
-      },
-      {
-        "pattern": "Pipa Pengisi + Pipa Penguras",
-        "question": "Sebuah tandon air dapat diisi penuh oleh pipa masuk dalam $10$ jam dan dikuras habis oleh pipa pembuangan dalam $15$ jam. Jika kedua pipa dibuka bersamaan saat tandon kosong, berapa jam tandon akan penuh?",
-        "options": [
-          "A. $20\\text{ jam}$",
-          "B. $24\\text{ jam}$",
-          "C. $25\\text{ jam}$",
-          "D. $30\\text{ jam}$",
-          "E. $35\\text{ jam}$"
+          "A. $65\\text{ km/jam}$",
+          "B. $70\\text{ km/jam}$",
+          "C. $75\\text{ km/jam}$",
+          "D. $80\\text{ km/jam}$",
+          "E. $85\\text{ km/jam}$"
         ],
         "answer": "D",
-        "explanation": "Gunakan rumus khusus **satu pengisi dan satu penguras**: $t = \\frac{10 \\times 15}{15 - 10} = \\frac{150}{5} = 30\\text{ jam}$."
-      },
-      {
-        "pattern": "Berpapasan (Waktu Berangkat Sama)",
-        "question": "Jarak kota K dan kota L adalah $275$ km. Mobil pertama berangkat dari K menuju L dengan kecepatan $60$ km/jam, pada saat yang sama mobil kedua berangkat dari L menuju K dengan kecepatan $50$ km/jam. Setelah berapa jam kedua mobil berpapasan?",
-        "options": [
-          "A. $2{,}0\\text{ jam}$",
-          "B. $2{,}2\\text{ jam}$",
-          "C. $2{,}5\\text{ jam}$",
-          "D. $2{,}8\\text{ jam}$",
-          "E. $3{,}0\\text{ jam}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus **berpapasan waktu berangkat sama**: $t_{\\text{papas}} = \\frac{275}{60 + 50} = \\frac{275}{110} = 2{,}5\\text{ jam}$."
-      },
-      {
-        "pattern": "Berpapasan (Waktu Berangkat Beda)",
-        "question": "Jarak kota R dan T adalah $320$ km. Kendaraan A berangkat dari R pukul $06.00$ dengan kecepatan $50$ km/jam. Satu jam kemudian, kendaraan B berangkat dari T menuju R dengan kecepatan $40$ km/jam. Pukul berapa kedua kendaraan berpapasan?",
-        "options": [
-          "A. $\\text{Pukul } 09.00$",
-          "B. $\\text{Pukul } 09.30$",
-          "C. $\\text{Pukul } 10.00$",
-          "D. $\\text{Pukul } 10.30$",
-          "E. $\\text{Pukul } 11.00$"
-        ],
-        "answer": "C",
-        "explanation": "Jarak tempuh A selama $1$ jam pertama adalah $\\Delta S = 50 \\times 1 = 50\\text{ km}$, sehingga sisa jarak $= 320 - 50 = 270\\text{ km}$. Waktu bertemu $= \\frac{270}{50 + 40} = 3\\text{ jam}$ setelah pukul $07.00$, yaitu pukul $10.00$."
-      },
-      {
-        "pattern": "Susul-Menyusul (Arah Sama)",
-        "question": "Sebuah truk berangkat pukul $09.00$ dengan kecepatan $40$ km/jam. Pada pukul $10.30$, sebuah minibus menyusul dari titik yang sama dengan kecepatan $70$ km/jam. Berapa jam waktu yang dibutuhkan minibus untuk menyusul truk?",
-        "options": [
-          "A. $1{,}5\\text{ jam}$",
-          "B. $2{,}0\\text{ jam}$",
-          "C. $2{,}5\\text{ jam}$",
-          "D. $3{,}0\\text{ jam}$",
-          "E. $3{,}5\\text{ jam}$"
-        ],
-        "answer": "B",
-        "explanation": "Selisih waktu berangkat adalah $1{,}5$ jam, sehingga keunggulan jarak truk $\\Delta S = 40 \\times 1{,}5 = 60\\text{ km}$. Waktu menyusul $= \\frac{60}{70 - 40} = \\frac{60}{30} = 2{,}0\\text{ jam}$."
-      },
-      {
-        "pattern": "Kecepatan Rata-Rata Harmonik",
-        "question": "Budi mengayuh sepeda mendaki bukit sejauh $12$ km dengan kecepatan $12$ km/jam, lalu menuruni jalur yang sama dengan kecepatan $24$ km/jam. Berapa km/jam kecepatan rata-rata Budi pergi-pulang?",
-        "options": [
-          "A. $14\\text{ km/jam}$",
-          "B. $15\\text{ km/jam}$",
-          "C. $16\\text{ km/jam}$",
-          "D. $18\\text{ km/jam}$",
-          "E. $20\\text{ km/jam}$"
-        ],
-        "answer": "C",
-        "explanation": "Karena jarak naik dan turun **sama**, gunakan rumus **rata-rata harmonik**: $v_{\\text{rata}} = \\frac{2 \\times 12 \\times 24}{12 + 24} = \\frac{576}{36} = 16\\text{ km/jam}$."
+        "explanation": "Hitung jarak tahap pertama: $J_1 = 60 \\times 1{,}5 = 90\\text{ km}$. **Sisa jarak** yang belum ditempuh adalah $J_{\\text{sisa}} = 210 - 90 = 120\\text{ km}$, dengan **sisa waktu** $W_{\\text{sisa}} = 3 - 1{,}5 = 1{,}5\\text{ jam}$. Maka kecepatan tahap kedua adalah $K_2 = \\frac{120}{1{,}5} = 80\\text{ km/jam}$."
       }
     ],
     "4": [
       {
-        "pattern": "Basis $2$ ($1$–$5$)",
-        "question": "Hasil penjumlahan dari $2^2 + 2^3 + 2^4 + 2^5$ adalah ....",
+        "pattern": "Berpapasan Waktu Sama (Durasi)",
+        "question": "Jarak kota M dan kota N adalah $330\\text{ km}$. Mobil A berangkat dari kota M menuju N dengan kecepatan $65\\text{ km/jam}$, sedangkan mobil B berangkat pada waktu yang sama dari kota N menuju M dengan kecepatan $45\\text{ km/jam}$. Setelah berapa jam kedua mobil berpapasan?",
         "options": [
-          "A. $48$",
-          "B. $56$",
-          "C. $60$",
-          "D. $62$",
-          "E. $64$"
+          "A. $2{,}0\\text{ jam}$",
+          "B. $2{,}5\\text{ jam}$",
+          "C. $3{,}0\\text{ jam}$",
+          "D. $3{,}5\\text{ jam}$",
+          "E. $4{,}0\\text{ jam}$"
         ],
         "answer": "C",
-        "explanation": "Substitusikan nilai pangkat basis $2$: $2^2 = 4$, $2^3 = 8$, $2^4 = 16$, dan $2^5 = 32$. Jumlahnya adalah $4 + 8 + 16 + 32 = 60$."
+        "explanation": "Karena kedua mobil berangkat **bersamaan** dari arah berlawanan, jumlahkan kedua kecepatannya: $W_{\\text{papas}} = \\frac{J_{\\text{total}}}{K_1 + K_2} = \\frac{330}{65 + 45} = \\frac{330}{110} = 3{,}0\\text{ jam}$."
       },
       {
-        "pattern": "Basis $2$ ($6$–$10$)",
-        "question": "Nilai dari $2^{10} - 2^8$ adalah ....",
+        "pattern": "Berpapasan Waktu Sama (Jam Bertemu)",
+        "question": "Jarak kota K dan kota L adalah $275\\text{ km}$. Mobil pertama berangkat dari K menuju L pukul $07.30$ dengan kecepatan $60\\text{ km/jam}$, dan pada saat yang sama mobil kedua berangkat dari L menuju K dengan kecepatan $50\\text{ km/jam}$. Pada pukul berapa kedua mobil tersebut berpapasan?",
         "options": [
-          "A. $512$",
-          "B. $640$",
-          "C. $768$",
-          "D. $896$",
-          "E. $960$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan hafalan pangkat basis $2$: $2^{10} = 1024$ dan $2^8 = 256$. Maka $1024 - 256 = 768$."
-      },
-      {
-        "pattern": "Basis $3$ ($1$–$6$)",
-        "question": "Hasil dari $3^6 \\div 3^2 + 3^3$ adalah ....",
-        "options": [
-          "A. $90$",
-          "B. $99$",
-          "C. $108$",
-          "D. $117$",
-          "E. $135$"
-        ],
-        "answer": "C",
-        "explanation": "Sederhanakan $3^6 \\div 3^2 = 3^4 = 81$, sedangkan $3^3 = 27$. Jumlah keduanya adalah $81 + 27 = 108$."
-      },
-      {
-        "pattern": "Pythagoras I",
-        "question": "Sebuah kapal berlayar lurus ke arah timur sejauh $15$ km, kemudian berbelok ke arah selatan sejauh $20$ km. Jarak terpendek kapal dari titik awal berlayar adalah ....",
-        "options": [
-          "A. $21\\text{ km}$",
-          "B. $23\\text{ km}$",
-          "C. $25\\text{ km}$",
-          "D. $30\\text{ km}$",
-          "E. $35\\text{ km}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan **tripel Pythagoras** $(3, 4, 5)$ yang dikalikan $5$, yaitu $(15, 20, 25)$. Jadi jarak terpendeknya adalah $25\\text{ km}$."
-      },
-      {
-        "pattern": "Pythagoras II",
-        "question": "Sebuah segitiga siku-siku memiliki panjang alas $15$ cm dan panjang sisi miring $39$ cm. Tinggi segitiga tersebut adalah ....",
-        "options": [
-          "A. $24\\text{ cm}$",
-          "B. $28\\text{ cm}$",
-          "C. $32\\text{ cm}$",
-          "D. $36\\text{ cm}$",
-          "E. $38\\text{ cm}$"
-        ],
-        "answer": "D",
-        "explanation": "Gunakan **tripel Pythagoras** $(5, 12, 13)$ yang dikalikan $3$, menghasilkan $(15, 36, 39)$. Dengan demikian, tinggi segitiga adalah $36\\text{ cm}$."
-      },
-      {
-        "pattern": "Pythagoras III",
-        "question": "Sebuah lapangan olahraga berbentuk persegi panjang berukuran $24$ meter $\\times$ $7$ meter. Panjang lintasan diagonal lapangan tersebut adalah ....",
-        "options": [
-          "A. $23\\text{ meter}$",
-          "B. $24\\text{ meter}$",
-          "C. $25\\text{ meter}$",
-          "D. $26\\text{ meter}$",
-          "E. $31\\text{ meter}$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan **tripel Pythagoras** $(7, 24, 25)$, panjang diagonal persegi panjang dengan sisi $7\\text{ meter}$ dan $24\\text{ meter}$ adalah $25\\text{ meter}$."
-      },
-      {
-        "pattern": "Pythagoras IV",
-        "question": "Sebuah tiang bendera setinggi $15$ meter ditopang oleh seutas kawat baja lurus yang ditambatkan di tanah sejauh $8$ meter dari pangkal tiang. Panjang kawat baja tersebut adalah ....",
-        "options": [
-          "A. $16\\text{ meter}$",
-          "B. $17\\text{ meter}$",
-          "C. $18\\text{ meter}$",
-          "D. $19\\text{ meter}$",
-          "E. $23\\text{ meter}$"
+          "A. $\\text{Pukul } 09.30$",
+          "B. $\\text{Pukul } 10.00$",
+          "C. $\\text{Pukul } 10.30$",
+          "D. $\\text{Pukul } 11.00$",
+          "E. $\\text{Pukul } 11.30$"
         ],
         "answer": "B",
-        "explanation": "Berdasarkan **tripel Pythagoras** $(8, 15, 17)$, sisi miring segitiga siku-siku dengan sisi penyiku $8\\text{ meter}$ dan $15\\text{ meter}$ adalah $17\\text{ meter}$."
-      },
-      {
-        "pattern": "Pythagoras V",
-        "question": "Sebuah layang-layang terbang pada ketinggian vertikal $60$ meter dengan jarak mendatar $11$ meter dari pemegang benang. Jika benang tegang lurus, panjang benang yang terulur adalah ....",
-        "options": [
-          "A. $59\\text{ meter}$",
-          "B. $60\\text{ meter}$",
-          "C. $61\\text{ meter}$",
-          "D. $65\\text{ meter}$",
-          "E. $71\\text{ meter}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan **tripel Pythagoras** pola ganjil $(11, 60, 61)$, di mana $11^2 = 121 = 60 + 61$. Maka panjang benang yang terulur adalah $61\\text{ meter}$."
-      },
-      {
-        "pattern": "Pythagoras VI",
-        "question": "Sebuah papan kayu berbentuk persegi panjang memiliki panjang $35$ cm dan panjang diagonal $37$ cm. Lebar papan kayu tersebut adalah ....",
-        "options": [
-          "A. $10\\text{ cm}$",
-          "B. $12\\text{ cm}$",
-          "C. $14\\text{ cm}$",
-          "D. $15\\text{ cm}$",
-          "E. $16\\text{ cm}$"
-        ],
-        "answer": "B",
-        "explanation": "Berdasarkan **tripel Pythagoras** $(12, 35, 37)$, jika panjang sisi $35\\text{ cm}$ dan sisi miring $37\\text{ cm}$, maka lebar papan adalah $12\\text{ cm}$."
-      },
-      {
-        "pattern": "Sudut Istimewa",
-        "question": "Sebuah segitiga sama sisi memiliki panjang setiap sisinya $12$ cm. Tinggi segitiga sama sisi tersebut adalah ....",
-        "options": [
-          "A. $4\\sqrt{3}\\text{ cm}$",
-          "B. $6\\sqrt{2}\\text{ cm}$",
-          "C. $6\\sqrt{3}\\text{ cm}$",
-          "D. $8\\sqrt{3}\\text{ cm}$",
-          "E. $12\\sqrt{3}\\text{ cm}$"
-        ],
-        "answer": "C",
-        "explanation": "Garis tinggi membagi segitiga sama sisi menjadi dua segitiga siku-siku bersudut istimewa $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$. Gunakan rumus tinggi sama sisi $t = \\frac{s}{2}\\sqrt{3} = \\frac{12}{2}\\sqrt{3} = 6\\sqrt{3}\\text{ cm}$."
+        "explanation": "Hitung lama waktu sampai berpapasan: $W_{\\text{papas}} = \\frac{275}{60 + 50} = \\frac{275}{110} = 2{,}5\\text{ jam} = 2\\text{ jam } 30\\text{ menit}$. Tambahkan ke jam berangkatnya: pukul $07.30 + 2\\text{ jam } 30\\text{ menit} = 10.00$."
       }
     ],
     "5": [
       {
-        "pattern": "Konversi Satuan & Rumus Dasar J–K–W",
-        "question": "Sebuah mobil melaju di jalan tol dengan kecepatan $25$ m/s. Kecepatan mobil tersebut jika dinyatakan dalam satuan km/jam adalah ....",
+        "pattern": "Berpapasan Beda Start (Jam Bertemu)",
+        "question": "Jarak kota A ke kota B adalah $310\\text{ km}$. Pak Dedi berangkat dari A menuju B pukul $08.00$ dengan kecepatan $60\\text{ km/jam}$. Setengah jam kemudian, Pak Eko berangkat dari B menuju A dengan kecepatan $80\\text{ km/jam}$. Pada pukul berapa mereka berpapasan?",
         "options": [
-          "A. $75\\text{ km/jam}$",
-          "B. $80\\text{ km/jam}$",
-          "C. $90\\text{ km/jam}$",
-          "D. $95\\text{ km/jam}$",
-          "E. $100\\text{ km/jam}$"
+          "A. $\\text{Pukul } 09.30$",
+          "B. $\\text{Pukul } 10.00$",
+          "C. $\\text{Pukul } 10.30$",
+          "D. $\\text{Pukul } 11.00$",
+          "E. $\\text{Pukul } 11.30$"
         ],
         "answer": "C",
-        "explanation": "Gunakan faktor konversi $1\\text{ m/s} = 3{,}6\\text{ km/jam}$. Maka $25\\text{ m/s} = 25 \\times 3{,}6 = 90\\text{ km/jam}$."
+        "explanation": "Selisih waktu berangkat $\\Delta W = 0{,}5\\text{ jam}$, sehingga jarak awal Pak Dedi sendirian adalah $J_{\\text{awal}} = 60 \\times 0{,}5 = 30\\text{ km}$. **Sisa jarak** saat Pak Eko mulai jalan pukul $08.30$ adalah $310 - 30 = 280\\text{ km}$. Waktu bertemu $= \\frac{280}{60 + 80} = 2\\text{ jam}$ setelah pukul $08.30$, yaitu pukul $10.30$."
       },
       {
-        "pattern": "Berpapasan (Berangkat Sama vs Beda Start)",
-        "question": "Jarak kota R dan kota S adalah $260$ km. Andi berangkat dari R menuju S pukul $07.00$ dengan kecepatan $50$ km/jam. Satu jam kemudian, Bima berangkat dari S menuju R dengan kecepatan $55$ km/jam. Pada jarak berapa kilometer dari kota R mereka berpapasan?",
+        "pattern": "Berpapasan Beda Start (Jarak dari Kota Asal)",
+        "question": "Jarak kota R dan kota S adalah $260\\text{ km}$. Andi berangkat dari R menuju S pukul $07.00$ dengan kecepatan $50\\text{ km/jam}$. Satu jam kemudian, Bima berangkat dari S menuju R dengan kecepatan $55\\text{ km/jam}$. Pada jarak berapa kilometer dari kota R mereka berpapasan?",
         "options": [
           "A. $100\\text{ km}$",
-          "B. $125\\text{ km}$",
-          "C. $150\\text{ km}$",
-          "D. $165\\text{ km}$",
-          "E. $180\\text{ km}$"
+          "B. $120\\text{ km}$",
+          "C. $135\\text{ km}$",
+          "D. $150\\text{ km}$",
+          "E. $165\\text{ km}$"
         ],
-        "answer": "C",
-        "explanation": "Jarak awal Andi selama $1$ jam adalah $50 \\times 1 = 50\\text{ km}$, sehingga sisa jarak $= 260 - 50 = 210\\text{ km}$. Waktu bertemu sejak Bima jalan $= \\frac{210}{50 + 55} = 2\\text{ jam}$. Total waktu jalan Andi $= 2 + 1 = 3\\text{ jam}$, sehingga jarak dari kota R adalah $50 \\times 3 = 150\\text{ km}$."
+        "answer": "D",
+        "explanation": "Jarak awal Andi selama $1\\text{ jam}$ adalah $50 \\times 1 = 50\\text{ km}$, sehingga sisa jarak $= 260 - 50 = 210\\text{ km}$. Waktu bertemu sejak Bima berangkat $= \\frac{210}{50 + 55} = 2\\text{ jam}$. Total waktu jalan Andi $= 1 + 2 = 3\\text{ jam}$, sehingga jarak titik temu dari kota R adalah $50 \\times 3 = 150\\text{ km}$."
+      }
+    ],
+    "6": [
+      {
+        "pattern": "Susul-Menyusul (Durasi Kejar)",
+        "question": "Fajar bersepeda dengan kecepatan $24\\text{ km/jam}$. Satu jam kemudian, Gilang menyusul dari titik awal yang sama menggunakan sepeda motor berkecepatan $40\\text{ km/jam}$. Berapa jam waktu yang dibutuhkan Gilang untuk menyusul Fajar?",
+        "options": [
+          "A. $1{,}0\\text{ jam}$",
+          "B. $1{,}5\\text{ jam}$",
+          "C. $2{,}0\\text{ jam}$",
+          "D. $2{,}5\\text{ jam}$",
+          "E. $3{,}0\\text{ jam}$"
+        ],
+        "answer": "B",
+        "explanation": "Jarak keunggulan Fajar selama $1\\text{ jam}$ pertama adalah $J_{\\text{selisih}} = 24 \\times 1 = 24\\text{ km}$. Karena arah gerak sama, gunakan **selisih kecepatan**: $W_{\\text{susul}} = \\frac{24}{40 - 24} = \\frac{24}{16} = 1{,}5\\text{ jam}$."
       },
       {
-        "pattern": "Susul-Menyusul (Linear & Melingkar)",
-        "question": "Dua pesepeda mengelilingi lintasan melingkar sepanjang $900$ meter dari titik yang sama secara bersamaan dan searah. Kecepatan masing-masing adalah $8$ m/s dan $5$ m/s. Setelah berapa detik pesepeda cepat pertama kali menyusul pesepeda lambat?",
+        "pattern": "Susul-Menyusul (Jam Menyusul)",
+        "question": "Sebuah truk berangkat dari terminal pukul $09.00$ dengan kecepatan $40\\text{ km/jam}$. Pada pukul $10.30$, sebuah minibus menyusul dari titik yang sama melalui jalur yang sama dengan kecepatan $70\\text{ km/jam}$. Pada pukul berapa minibus tersebut menyusul truk?",
+        "options": [
+          "A. $\\text{Pukul } 11.30$",
+          "B. $\\text{Pukul } 12.00$",
+          "C. $\\text{Pukul } 12.15$",
+          "D. $\\text{Pukul } 12.30$",
+          "E. $\\text{Pukul } 13.00$"
+        ],
+        "answer": "D",
+        "explanation": "Selisih waktu berangkat $\\Delta W = 10.30 - 09.00 = 1{,}5\\text{ jam}$, sehingga jarak keunggulan truk adalah $J_{\\text{selisih}} = 40 \\times 1{,}5 = 60\\text{ km}$. Waktu menyusul $= \\frac{60}{70 - 40} = \\frac{60}{30} = 2\\text{ jam}$ setelah pukul $10.30$, yaitu pukul $12.30$."
+      }
+    ],
+    "7": [
+      {
+        "pattern": "Susul-Menyusul Lintasan Melingkar",
+        "question": "Dua pesepeda mengelilingi lintasan melingkar sepanjang $900\\text{ meter}$ dari titik yang sama secara bersamaan dan searah. Kecepatan masing-masing adalah $8\\text{ m/s}$ dan $5\\text{ m/s}$. Setelah berapa detik pesepeda cepat pertama kali menyusul pesepeda lambat?",
         "options": [
           "A. $180\\text{ detik}$",
           "B. $240\\text{ detik}$",
@@ -6456,11 +6206,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $450\\text{ detik}$"
         ],
         "answer": "C",
-        "explanation": "Pada **lintasan melingkar searah**, pesepeda cepat menyusul saat unggul satu putaran penuh ($900\\text{ meter}$): $t = \\frac{K_{\\text{lingkaran}}}{|v_1 - v_2|} = \\frac{900}{8 - 5} = \\frac{900}{3} = 300\\text{ detik}$."
+        "explanation": "Pada **lintasan melingkar searah**, pesepeda cepat baru menyusul saat unggul tepat satu keliling penuh ($900\\text{ meter}$): $W_{\\text{susul}} = \\frac{J_{\\text{keliling}}}{|K_1 - K_2|} = \\frac{900}{|8 - 5|} = \\frac{900}{3} = 300\\text{ detik}$."
       },
       {
-        "pattern": "Kecepatan Rata-Rata Harmonik vs Umum",
-        "question": "Seseorang berkendara sejauh $80$ km pertama dengan kecepatan $40$ km/jam, lalu melanjutkan $120$ km berikutnya dengan kecepatan $60$ km/jam. Berapakah kecepatan rata-rata seluruh perjalanannya?",
+        "pattern": "Berpapasan Lintasan Melingkar",
+        "question": "Rina dan Sinta berlari mengelilingi lapangan berbentuk lingkaran sepanjang $600\\text{ meter}$ dari titik awal yang sama secara bersamaan, tetapi dengan arah berlawanan. Jika kecepatan Rina $3\\text{ m/s}$ dan kecepatan Sinta $2\\text{ m/s}$, setelah berapa menit mereka pertama kali berpapasan?",
+        "options": [
+          "A. $1\\text{ menit}$",
+          "B. $2\\text{ menit}$",
+          "C. $3\\text{ menit}$",
+          "D. $4\\text{ menit}$",
+          "E. $5\\text{ menit}$"
+        ],
+        "answer": "B",
+        "explanation": "Karena arah lari **berlawanan**, jumlahkan kedua kecepatannya: $W_{\\text{papas}} = \\frac{600}{3 + 2} = \\frac{600}{5} = 120\\text{ detik}$. Ubah ke satuan menit: $\\frac{120}{60} = 2\\text{ menit}$."
+      }
+    ],
+    "8": [
+      {
+        "pattern": "Kecepatan Rata-Rata Harmonik (Jarak Sama)",
+        "question": "Lala berlari dari gerbang taman ke ujung jalur sepanjang $6\\text{ km}$ dengan kecepatan $12\\text{ km/jam}$, lalu kembali lewat jalur yang sama dengan kecepatan $6\\text{ km/jam}$. Berapakah kecepatan rata-rata Lala selama perjalanan pergi-pulang?",
+        "options": [
+          "A. $7{,}5\\text{ km/jam}$",
+          "B. $8{,}0\\text{ km/jam}$",
+          "C. $8{,}5\\text{ km/jam}$",
+          "D. $9{,}0\\text{ km/jam}$",
+          "E. $9{,}5\\text{ km/jam}$"
+        ],
+        "answer": "B",
+        "explanation": "Karena jarak pergi dan jarak pulang **sama persis**, gunakan rumus **rata-rata harmonik**: $\\bar{K}_{\\text{harmonis}} = \\frac{2 \\times 12 \\times 6}{12 + 6} = \\frac{144}{18} = 8{,}0\\text{ km/jam}$."
+      },
+      {
+        "pattern": "Kecepatan Rata-Rata Umum (Jarak Berbeda)",
+        "question": "Seseorang berkendara sejauh $80\\text{ km}$ pertama dengan kecepatan $40\\text{ km/jam}$, lalu melanjutkan $120\\text{ km}$ berikutnya dengan kecepatan $60\\text{ km/jam}$. Berapakah kecepatan rata-rata seluruh perjalanannya?",
         "options": [
           "A. $45\\text{ km/jam}$",
           "B. $48\\text{ km/jam}$",
@@ -6469,37 +6247,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $54\\text{ km/jam}$"
         ],
         "answer": "C",
-        "explanation": "Karena jarak kedua segmen **tidak sama**, gunakan rumus umum $v_{\\text{rata}} = \\frac{\\sum S}{\\sum t}$. Total jarak $= 80 + 120 = 200\\text{ km}$ dan total waktu $= \\frac{80}{40} + \\frac{120}{60} = 2 + 2 = 4\\text{ jam}$. Maka $v_{\\text{rata}} = \\frac{200}{4} = 50\\text{ km/jam}$."
-      },
+        "explanation": "Karena jarak kedua tahap **tidak sama** ($80\\text{ km}$ vs $120\\text{ km}$), wajib gunakan rumus umum $\\bar{K} = \\frac{\\Sigma J}{\\Sigma W}$. Total jarak $= 80 + 120 = 200\\text{ km}$ dan total waktu $= \\frac{80}{40} + \\frac{120}{60} = 2 + 2 = 4\\text{ jam}$. Jadi $\\bar{K} = \\frac{200}{4} = 50\\text{ km/jam}$."
+      }
+    ],
+    "9": [
       {
-        "pattern": "Perjalanan dengan Istirahat (Rest Time)",
-        "question": "Sebuah bus berangkat dari terminal pukul $06.30$ dan tiba di kota tujuan pukul $12.00$ dengan total waktu istirahat selama $30$ menit. Jika kecepatan rata-rata bus saat melaju adalah $64$ km/jam, berapa jarak kedua kota tersebut?",
-        "options": [
-          "A. $288\\text{ km}$",
-          "B. $304\\text{ km}$",
-          "C. $320\\text{ km}$",
-          "D. $336\\text{ km}$",
-          "E. $352\\text{ km}$"
-        ],
-        "answer": "C",
-        "explanation": "Total durasi perjalanan dari pukul $06.30$ ke $12.00$ adalah $5{,}5\\text{ jam}$. Kurangi waktu istirahat $0{,}5\\text{ jam}$, didapat $W_{\\text{efektif}} = 5\\text{ jam}$. Maka jaraknya adalah $J = 64 \\times 5 = 320\\text{ km}$."
-      },
-      {
-        "pattern": "Perbedaan Waktu Tiba / Terlambat–Lebih Awal",
-        "question": "Jika Roni berkendara ke kantor dengan kecepatan $40$ km/jam, ia terlambat $12$ menit. Jika ia berkendara dengan kecepatan $60$ km/jam, ia tiba $8$ menit lebih awal. Berapa jarak rumah Roni ke kantor?",
-        "options": [
-          "A. $30\\text{ km}$",
-          "B. $35\\text{ km}$",
-          "C. $40\\text{ km}$",
-          "D. $45\\text{ km}$",
-          "E. $50\\text{ km}$"
-        ],
-        "answer": "C",
-        "explanation": "Selisih waktu tiba antara terlambat $12$ menit dan lebih awal $8$ menit adalah $\\Delta t = 12 + 8 = 20\\text{ menit} = \\frac{1}{3}\\text{ jam}$. Masukkan ke rumus pintas: $S = \\frac{40 \\times 60}{60 - 40} \\times \\frac{1}{3} = 120 \\times \\frac{1}{3} = 40\\text{ km}$."
-      },
-      {
-        "pattern": "Kecepatan Efektif Arus Air / Angin",
-        "question": "Sebuah perahu bermotor menempuh jarak $36$ km searah arus sungai dalam waktu $2$ jam, dan kembali melawan arus untuk jarak yang sama dalam waktu $3$ jam. Berapakah kecepatan arus sungai tersebut?",
+        "pattern": "Mencari Kecepatan Arus Sungai",
+        "question": "Sebuah perahu bermotor menempuh jarak $36\\text{ km}$ searah arus sungai dalam waktu $2\\text{ jam}$, dan kembali melawan arus untuk jarak yang sama dalam waktu $3\\text{ jam}$. Berapakah kecepatan arus sungai tersebut?",
         "options": [
           "A. $2\\text{ km/jam}$",
           "B. $3\\text{ km/jam}$",
@@ -6508,20 +6262,132 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $6\\text{ km/jam}$"
         ],
         "answer": "B",
-        "explanation": "Hitung kecepatan efektif masing-masing arah: $v_{\\text{searah}} = \\frac{36}{2} = 18\\text{ km/jam}$ dan $v_{\\text{lawan}} = \\frac{36}{3} = 12\\text{ km/jam}$. Kecepatan perahu $= \\frac{18 + 12}{2} = 15\\text{ km/jam}$, sehingga kecepatan arus sungai $= 18 - 15 = 3\\text{ km/jam}$."
+        "explanation": "Hitung kecepatan efektif masing-masing arah: $K_{\\text{searah}} = \\frac{36}{2} = 18\\text{ km/jam}$ dan $K_{\\text{lawan}} = \\frac{36}{3} = 12\\text{ km/jam}$. Gunakan rumus kecepatan arus: $K_{\\text{arus}} = \\frac{18 - 12}{2} = \\frac{6}{2} = 3\\text{ km/jam}$."
       },
       {
-        "pattern": "Tripel Pythagoras untuk Jarak Arah Mata Angin",
-        "question": "Seorang pendaki berjalan ke arah utara sejauh $16$ km, lalu berbelok ke arah timur sejauh $30$ km. Berapa kilometer jarak terpendek pendaki tersebut dari titik keberangkatan?",
+        "pattern": "Waktu Tempuh Pergi-Pulang dengan Arus",
+        "question": "Sebuah perahu memiliki kecepatan mesin $10\\text{ km/jam}$ di air tenang dan berlayar di sungai yang berarus $2\\text{ km/jam}$. Berapa total waktu yang dibutuhkan perahu untuk berlayar ke dermaga sejauh $24\\text{ km}$ searah arus lalu langsung kembali melawan arus ke titik awal?",
         "options": [
-          "A. $32\\text{ km}$",
-          "B. $33\\text{ km}$",
+          "A. $4{,}0\\text{ jam}$",
+          "B. $4{,}5\\text{ jam}$",
+          "C. $4{,}8\\text{ jam}$",
+          "D. $5{,}0\\text{ jam}$",
+          "E. $5{,}5\\text{ jam}$"
+        ],
+        "answer": "D",
+        "explanation": "Saat **searah arus**, kecepatan efektif $= 10 + 2 = 12\\text{ km/jam}$, sehingga waktu berangkat $W_1 = \\frac{24}{12} = 2\\text{ jam}$. Saat **melawan arus**, kecepatan efektif $= 10 - 2 = 8\\text{ km/jam}$, sehingga waktu pulang $W_2 = \\frac{24}{8} = 3\\text{ jam}$. Total waktu $= 2 + 3 = 5{,}0\\text{ jam}$."
+      }
+    ],
+    "10": [
+      {
+        "pattern": "Selisih Waktu Tiba (Terlambat vs Lebih Awal)",
+        "question": "Jika Roni berkendara ke kantor dengan kecepatan $40\\text{ km/jam}$, ia terlambat $12\\text{ menit}$. Jika ia berkendara dengan kecepatan $60\\text{ km/jam}$, ia tiba $8\\text{ menit}$ lebih awal. Berapa jarak rumah Roni ke kantor?",
+        "options": [
+          "A. $30\\text{ km}$",
+          "B. $35\\text{ km}$",
+          "C. $40\\text{ km}$",
+          "D. $45\\text{ km}$",
+          "E. $50\\text{ km}$"
+        ],
+        "answer": "C",
+        "explanation": "Karena satu kondisi terlambat dan satunya lebih awal (berlawanan sisi), jumlahkan selisih waktunya: $\\Delta W = 12 + 8 = 20\\text{ menit} = \\frac{20}{60} = \\frac{1}{3}\\text{ jam}$. Masukkan ke rumus cepat: $J = \\frac{40 \\times 60}{60 - 40} \\times \\frac{1}{3} = \\frac{2.400}{20} \\times \\frac{1}{3} = 120 \\times \\frac{1}{3} = 40\\text{ km}$."
+      },
+      {
+        "pattern": "Selisih Waktu Tiba (Sama-Sama Terlambat)",
+        "question": "Jika seorang kurir melaju dengan kecepatan $30\\text{ km/jam}$, ia tiba terlambat $20\\text{ menit}$. Jika ia melaju $45\\text{ km/jam}$, ia masih terlambat $5\\text{ menit}$. Berapa kilometer jarak tempuh kurir tersebut?",
+        "options": [
+          "A. $22{,}5\\text{ km}$",
+          "B. $25{,}0\\text{ km}$",
+          "C. $27{,}5\\text{ km}$",
+          "D. $30{,}0\\text{ km}$",
+          "E. $32{,}5\\text{ km}$"
+        ],
+        "answer": "A",
+        "explanation": "Karena kedua kondisi **sama-sama terlambat** (satu sisi), kurangkan selisih waktunya: $\\Delta W = 20 - 5 = 15\\text{ menit} = \\frac{15}{60} = \\frac{1}{4}\\text{ jam}$. Masukkan ke rumus cepat: $J = \\frac{30 \\times 45}{45 - 30} \\times \\frac{1}{4} = \\frac{1.350}{15} \\times \\frac{1}{4} = 90 \\times \\frac{1}{4} = 22{,}5\\text{ km}$."
+      }
+    ],
+    "11": [
+      {
+        "pattern": "Jarak Terpendek Tripel (8, 15, 17)",
+        "question": "Seorang pendaki berjalan lurus ke arah utara sejauh $16\\text{ km}$, lalu berbelok tegak lurus ke arah timur sejauh $30\\text{ km}$. Berapa kilometer jarak terpendek pendaki tersebut dari titik keberangkatan?",
+        "options": [
+          "A. $30\\text{ km}$",
+          "B. $32\\text{ km}$",
           "C. $34\\text{ km}$",
           "D. $36\\text{ km}$",
           "E. $46\\text{ km}$"
         ],
         "answer": "C",
-        "explanation": "Perpindahan ke utara dan timur membentuk segitiga siku-siku. Gunakan **tripel Pythagoras** $(8, 15, 17)$ yang dikalikan $2$, menjadi $(16, 30, 34)$. Jadi jarak terpendeknya adalah $34\\text{ km}$."
+        "explanation": "Arah utara dan timur saling tegak lurus membentuk segitiga siku-siku. Gunakan **Tripel Pythagoras** $(8, 15, 17)$ yang dikalikan $2$, menjadi $(16, 30, 34)$. Jadi jarak terpendek pendaki dari titik awal adalah $34\\text{ km}$."
+      },
+      {
+        "pattern": "Jarak Terpendek Tripel (3, 4, 5)",
+        "question": "Sebuah kapal berlayar lurus ke arah timur sejauh $15\\text{ km}$, kemudian berbelok tegak lurus ke arah selatan sejauh $20\\text{ km}$. Jarak terpendek kapal dari titik awal berlayar adalah ....",
+        "options": [
+          "A. $21\\text{ km}$",
+          "B. $23\\text{ km}$",
+          "C. $24\\text{ km}$",
+          "D. $25\\text{ km}$",
+          "E. $35\\text{ km}$"
+        ],
+        "answer": "D",
+        "explanation": "Lintasan ke timur dan selatan membentuk sudut siku-siku. Gunakan **Tripel Pythagoras** $(3, 4, 5)$ yang dikalikan $5$, menghasilkan $(15, 20, 25)$. Jadi jarak terpendek kapal dari titik awal adalah $25\\text{ km}$."
+      }
+    ],
+    "12": [
+      {
+        "pattern": "Jebakan Desimal Jam dan Menit",
+        "question": "Sebuah mobil melaju dengan kecepatan tetap $80\\text{ km/jam}$ selama $2\\text{ jam } 15\\text{ menit}$. Berapakah jarak tempuh sebenarnya yang berhasil dilalui mobil tersebut?",
+        "options": [
+          "A. $172\\text{ km}$",
+          "B. $180\\text{ km}$",
+          "C. $184\\text{ km}$",
+          "D. $188\\text{ km}$",
+          "E. $192\\text{ km}$"
+        ],
+        "answer": "B",
+        "explanation": "Waspadai jebakan langsung menulis $2{,}15\\text{ jam}$ ($80 \\times 2{,}15 = 172\\text{ km}$ adalah salah). Ubah $15\\text{ menit}$ menjadi $\\frac{15}{60} = 0{,}25\\text{ jam}$, sehingga waktu benarnya adalah $2{,}25\\text{ jam}$. Maka $J = 80 \\times 2{,}25 = 180\\text{ km}$."
+      },
+      {
+        "pattern": "Jebakan Jam Patokan Beda Start",
+        "question": "Jarak kota X ke kota Y adalah $220\\text{ km}$. Bagas berangkat dari X pukul $06.00$ dengan kecepatan $40\\text{ km/jam}$. Satu jam kemudian, Chandra berangkat dari Y menuju X dengan kecepatan $50\\text{ km/jam}$. Pada pukul berapa mereka berpapasan?",
+        "options": [
+          "A. $\\text{Pukul } 08.00$",
+          "B. $\\text{Pukul } 08.30$",
+          "C. $\\text{Pukul } 09.00$",
+          "D. $\\text{Pukul } 09.30$",
+          "E. $\\text{Pukul } 10.00$"
+        ],
+        "answer": "C",
+        "explanation": "Jarak awal Bagas selama $1\\text{ jam}$ adalah $40\\text{ km}$, sehingga sisa jarak saat Chandra mulai jalan pukul $07.00$ adalah $220 - 40 = 180\\text{ km}$. Waktu berpapasan $= \\frac{180}{40 + 50} = 2\\text{ jam}$. Jangan tambahkan $2\\text{ jam}$ ke pukul $06.00$ (itu jebakan!), melainkan tambahkan ke pukul $07.00$, sehingga mereka bertemu pukul $09.00$."
+      }
+    ],
+    "13": [
+      {
+        "pattern": "Strategi Waktu Istirahat Tersembunyi",
+        "question": "Sebuah bus berangkat dari terminal pukul $06.30$ dan tiba di kota tujuan pukul $12.00$ dengan total waktu istirahat selama $30\\text{ menit}$. Jika kecepatan rata-rata bus saat melaju adalah $64\\text{ km/jam}$, berapa jarak kedua kota tersebut?",
+        "options": [
+          "A. $288\\text{ km}$",
+          "B. $304\\text{ km}$",
+          "C. $312\\text{ km}$",
+          "D. $320\\text{ km}$",
+          "E. $352\\text{ km}$"
+        ],
+        "answer": "D",
+        "explanation": "Berdasarkan peta strategi soal istirahat: hitung total durasi dari pukul $06.30$ ke $12.00$, yaitu $5\\text{ jam } 30\\text{ menit}$ ($5{,}5\\text{ jam}$). Kurangi dengan waktu istirahat $0{,}5\\text{ jam}$, didapat waktu efektif melaju $W_{\\text{efektif}} = 5\\text{ jam}$. Maka jarak kedua kota adalah $J = 64 \\times 5 = 320\\text{ km}$."
+      },
+      {
+        "pattern": "Strategi Kecepatan Rata-Rata Pergi-Pulang",
+        "question": "Budi mengayuh sepeda mendaki bukit sejauh $12\\text{ km}$ dengan kecepatan $12\\text{ km/jam}$, lalu menuruni jalur yang sama dengan kecepatan $24\\text{ km/jam}$. Berapa $\\text{km/jam}$ kecepatan rata-rata Budi pergi-pulang?",
+        "options": [
+          "A. $14\\text{ km/jam}$",
+          "B. $15\\text{ km/jam}$",
+          "C. $16\\text{ km/jam}$",
+          "D. $18\\text{ km/jam}$",
+          "E. $20\\text{ km/jam}$"
+        ],
+        "answer": "C",
+        "explanation": "Sesuai peta strategi, karena jarak pergi dan pulang **sama** ($12\\text{ km}$), gunakan rumus rata-rata harmonik (bukan $\\frac{12 + 24}{2} = 18$): $\\bar{K} = \\frac{2 \\times 12 \\times 24}{12 + 24} = \\frac{576}{36} = 16\\text{ km/jam}$."
       }
     ]
   },
