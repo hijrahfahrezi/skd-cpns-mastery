@@ -4452,556 +4452,119 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-N01": {
     "0": [
       {
-        "question": "Hasil dari $37{,}5\\% \\times 240 + 16{,}67\\% \\times 180$ adalah ....",
+        "pattern": "Penyederhanaan Diskon",
+        "question": "Harga sebuah jaket di toko adalah Rp240.000 dan sedang mendapat potongan harga sebesar $25\\%$. Besar potongan harga jaket tersebut adalah ....",
         "options": [
-          "A. 110",
-          "B. 115",
-          "C. 120",
-          "D. 125",
-          "E. 130"
+          "A. Rp48.000",
+          "B. Rp60.000",
+          "C. Rp64.000",
+          "D. Rp72.000",
+          "E. Rp80.000"
         ],
-        "answer": "C",
-        "explanation": "Ubah ke pecahan istimewa: $\\frac{3}{8} \\times 240 + \\frac{1}{6} \\times 180 = 90 + 30 = \\mathbf{120}$."
+        "answer": "B",
+        "explanation": "Nilai $25\\%$ berarti $\\frac{25}{100} = \\frac{1}{4}$ bagian. Jadi besar potongan harganya adalah $\\frac{1}{4} \\times 240.000 = 240.000 \\div 4 = \\mathbf{Rp60.000}$."
       },
       {
-        "question": "Nilai dari $14{,}28\\% \\times 350 + 12{,}5\\% \\times 160$ adalah ....",
+        "pattern": "Gabungan Persen Dasar",
+        "question": "Hasil dari $50\\% \\times 180 + 20\\% \\times 150$ adalah ....",
         "options": [
-          "A. 60",
-          "B. 65",
-          "C. 75",
-          "D. 70",
-          "E. 80"
+          "A. 105",
+          "B. 110",
+          "C. 120",
+          "D. 125",
+          "E. 135"
         ],
-        "answer": "D",
-        "explanation": "Gunakan pecahan unit: $\\frac{1}{7} \\times 350 + \\frac{1}{8} \\times 160 = 50 + 20 = \\mathbf{70}$."
+        "answer": "C",
+        "explanation": "Ubah persen ke pembagian sederhana: $50\\% = \\frac{1}{2}$ dan $20\\% = \\frac{1}{5}$. Maka $\\frac{1}{2} \\times 180 + \\frac{1}{5} \\times 150 = 90 + 30 = \\mathbf{120}$."
       }
     ],
     "1": [
       {
-        "pattern": "$\\frac{1}{2}$",
-        "question": "Sebanyak $50\\%$ dari $460$ peserta ujian dinyatakan lolos ambang batas. Jumlah peserta yang lolos adalah ....",
+        "pattern": "Pecahan Unit Dasar",
+        "question": "Nilai dari $12{,}5\\% \\times 640 + 33{,}33\\% \\times 270$ adalah ....",
         "options": [
-          "A. 220",
-          "B. 225",
-          "C. 235",
-          "D. 240",
-          "E. 230"
-        ],
-        "answer": "E",
-        "explanation": "Karena $50\\% = \\frac{1}{2}$, maka $\\frac{1}{2} \\times 460 = \\mathbf{230}$."
-      },
-      {
-        "pattern": "$\\frac{1}{3}$",
-        "question": "Nilai dari $33{,}33\\% \\times 270$ adalah ....",
-        "options": [
-          "A. 90",
-          "B. 81",
-          "C. 93",
-          "D. 99",
-          "E. 108"
-        ],
-        "answer": "A",
-        "explanation": "Persentase $33{,}33\\% = \\frac{1}{3}$, sehingga $\\frac{1}{3} \\times 270 = \\mathbf{90}$."
-      },
-      {
-        "pattern": "$\\frac{1}{4}$",
-        "question": "Sebuah toko memberikan potongan harga $25\\%$ untuk tas seharga Rp320.000. Besar potongan harga tersebut adalah ....",
-        "options": [
-          "A. Rp75.000",
-          "B. Rp80.000",
-          "C. Rp85.000",
-          "D. Rp90.000",
-          "E. Rp96.000"
-        ],
-        "answer": "B",
-        "explanation": "Nilai $25\\% = \\frac{1}{4}$, sehingga $\\frac{1}{4} \\times 320.000 = \\mathbf{Rp80.000}$."
-      },
-      {
-        "pattern": "$\\frac{1}{5}$",
-        "question": "Nilai dari $0{,}2 \\times 455$ adalah ....",
-        "options": [
-          "A. 85",
-          "B. 89",
-          "C. 91",
-          "D. 95",
-          "E. 99"
-        ],
-        "answer": "C",
-        "explanation": "Desimal $0{,}2 = \\frac{1}{5}$, maka $\\frac{1}{5} \\times 455 = \\mathbf{91}$."
-      },
-      {
-        "pattern": "$\\frac{1}{6}$",
-        "question": "Nilai dari $16{,}67\\% \\times 420$ adalah ....",
-        "options": [
-          "A. 60",
-          "B. 65",
-          "C. 75",
-          "D. 70",
-          "E. 84"
+          "A. 150",
+          "B. 160",
+          "C. 165",
+          "D. 170",
+          "E. 180"
         ],
         "answer": "D",
-        "explanation": "Persentase $16{,}67\\% = \\frac{1}{6}$, sehingga $\\frac{1}{6} \\times 420 = \\mathbf{70}$."
+        "explanation": "Gunakan pecahan unit: $12{,}5\\% = \\frac{1}{8}$ dan $33{,}33\\% = \\frac{1}{3}$. Sehingga $\\frac{1}{8} \\times 640 + \\frac{1}{3} \\times 270 = 80 + 90 = \\mathbf{170}$."
       },
       {
-        "pattern": "$\\frac{1}{7}$",
-        "question": "Nilai dari $14{,}28\\% \\times 490$ adalah ....",
+        "pattern": "Desimal & Persen Unit",
+        "question": "Hasil dari $0{,}2 \\times 455 + 16{,}67\\% \\times 420$ adalah ....",
         "options": [
-          "A. 63",
-          "B. 68",
-          "C. 72",
-          "D. 77",
-          "E. 70"
-        ],
-        "answer": "E",
-        "explanation": "Nilai $14{,}28\\% = \\frac{1}{7}$, sehingga $\\frac{1}{7} \\times 490 = \\mathbf{70}$."
-      },
-      {
-        "pattern": "$\\frac{1}{8}$",
-        "question": "Nilai dari $12{,}5\\% \\times 640$ adalah ....",
-        "options": [
-          "A. 80",
-          "B. 72",
-          "C. 75",
-          "D. 85",
-          "E. 88"
+          "A. 161",
+          "B. 151",
+          "C. 156",
+          "D. 166",
+          "E. 171"
         ],
         "answer": "A",
-        "explanation": "Persentase $12{,}5\\% = \\frac{1}{8}$, maka $\\frac{1}{8} \\times 640 = \\mathbf{80}$."
-      },
-      {
-        "pattern": "$\\frac{1}{9}$",
-        "question": "Nilai dari $11{,}11\\% \\times 540$ adalah ....",
-        "options": [
-          "A. 54",
-          "B. 60",
-          "C. 63",
-          "D. 66",
-          "E. 72"
-        ],
-        "answer": "B",
-        "explanation": "Persentase $11{,}11\\% = \\frac{1}{9}$, sehingga $\\frac{1}{9} \\times 540 = \\mathbf{60}$."
-      },
-      {
-        "pattern": "$\\frac{1}{10}$",
-        "question": "Pajak pertambahan nilai sebesar $10\\%$ dari transaksi senilai Rp850.000 adalah ....",
-        "options": [
-          "A. Rp8.500",
-          "B. Rp80.000",
-          "C. Rp85.000",
-          "D. Rp90.000",
-          "E. Rp95.000"
-        ],
-        "answer": "C",
-        "explanation": "Karena $10\\% = \\frac{1}{10}$, maka $\\frac{1}{10} \\times 850.000 = \\mathbf{Rp85.000}$."
-      },
-      {
-        "pattern": "$\\frac{1}{11}$",
-        "question": "Nilai dari $9{,}09\\% \\times 660$ adalah ....",
-        "options": [
-          "A. 54",
-          "B. 55",
-          "C. 66",
-          "D. 60",
-          "E. 72"
-        ],
-        "answer": "D",
-        "explanation": "Persentase $9{,}09\\% = \\frac{1}{11}$, maka $\\frac{1}{11} \\times 660 = \\mathbf{60}$."
-      },
-      {
-        "pattern": "$\\frac{1}{12}$",
-        "question": "Nilai dari $8{,}33\\% \\times 720$ adalah ....",
-        "options": [
-          "A. 50",
-          "B. 54",
-          "C. 64",
-          "D. 72",
-          "E. 60"
-        ],
-        "answer": "E",
-        "explanation": "Persentase $8{,}33\\% = \\frac{1}{12}$, sehingga $\\frac{1}{12} \\times 720 = \\mathbf{60}$."
-      },
-      {
-        "pattern": "$\\frac{1}{13}$",
-        "question": "Nilai dari $7{,}69\\% \\times 650$ adalah ....",
-        "options": [
-          "A. 50",
-          "B. 45",
-          "C. 52",
-          "D. 55",
-          "E. 65"
-        ],
-        "answer": "A",
-        "explanation": "Nilai $7{,}69\\% = \\frac{1}{13}$, sehingga $\\frac{1}{13} \\times 650 = \\mathbf{50}$."
-      },
-      {
-        "pattern": "$\\frac{1}{14}$",
-        "question": "Nilai dari $7{,}14\\% \\times 560$ adalah ....",
-        "options": [
-          "A. 35",
-          "B. 40",
-          "C. 42",
-          "D. 45",
-          "E. 48"
-        ],
-        "answer": "B",
-        "explanation": "Nilai $7{,}14\\% = \\frac{1}{14}$, maka $\\frac{1}{14} \\times 560 = \\mathbf{40}$."
-      },
-      {
-        "pattern": "$\\frac{1}{15}$",
-        "question": "Nilai dari $6{,}67\\% \\times 450$ adalah ....",
-        "options": [
-          "A. 25",
-          "B. 28",
-          "C. 30",
-          "D. 33",
-          "E. 35"
-        ],
-        "answer": "C",
-        "explanation": "Persentase $6{,}67\\% = \\frac{1}{15}$, sehingga $\\frac{1}{15} \\times 450 = \\mathbf{30}$."
-      },
-      {
-        "pattern": "$\\frac{1}{16}$",
-        "question": "Nilai dari $6{,}25\\% \\times 640$ adalah ....",
-        "options": [
-          "A. 32",
-          "B. 36",
-          "C. 44",
-          "D. 40",
-          "E. 48"
-        ],
-        "answer": "D",
-        "explanation": "Nilai $6{,}25\\% = \\frac{1}{16}$, maka $\\frac{1}{16} \\times 640 = \\mathbf{40}$."
-      },
-      {
-        "pattern": "$\\frac{1}{17}$",
-        "question": "Nilai dari $5{,}88\\% \\times 680$ adalah ....",
-        "options": [
-          "A. 34",
-          "B. 36",
-          "C. 42",
-          "D. 45",
-          "E. 40"
-        ],
-        "answer": "E",
-        "explanation": "Persentase $5{,}88\\% = \\frac{1}{17}$, sehingga $\\frac{1}{17} \\times 680 = \\mathbf{40}$."
-      },
-      {
-        "pattern": "$\\frac{1}{18}$",
-        "question": "Nilai dari $5{,}56\\% \\times 540$ adalah ....",
-        "options": [
-          "A. 30",
-          "B. 27",
-          "C. 32",
-          "D. 36",
-          "E. 45"
-        ],
-        "answer": "A",
-        "explanation": "Nilai $5{,}56\\% = \\frac{1}{18}$, maka $\\frac{1}{18} \\times 540 = \\mathbf{30}$."
-      },
-      {
-        "pattern": "$\\frac{1}{19}$",
-        "question": "Nilai dari $5{,}26\\% \\times 570$ adalah ....",
-        "options": [
-          "A. 28",
-          "B. 30",
-          "C. 32",
-          "D. 35",
-          "E. 38"
-        ],
-        "answer": "B",
-        "explanation": "Persentase $5{,}26\\% = \\frac{1}{19}$, sehingga $\\frac{1}{19} \\times 570 = \\mathbf{30}$."
-      },
-      {
-        "pattern": "$\\frac{1}{20}$",
-        "question": "Biaya administrasi sebesar $5\\%$ dari tagihan senilai Rp480.000 adalah ....",
-        "options": [
-          "A. Rp20.000",
-          "B. Rp22.000",
-          "C. Rp24.000",
-          "D. Rp25.000",
-          "E. Rp28.000"
-        ],
-        "answer": "C",
-        "explanation": "Karena $5\\% = \\frac{1}{20}$, maka $\\frac{1}{20} \\times 480.000 = \\mathbf{Rp24.000}$."
-      },
-      {
-        "pattern": "$\\frac{1}{21}$",
-        "question": "Nilai dari $4{,}76\\% \\times 630$ adalah ....",
-        "options": [
-          "A. 21",
-          "B. 27",
-          "C. 32",
-          "D. 30",
-          "E. 33"
-        ],
-        "answer": "D",
-        "explanation": "Nilai $4{,}76\\% = \\frac{1}{21}$, maka $\\frac{1}{21} \\times 630 = \\mathbf{30}$."
-      },
-      {
-        "pattern": "$\\frac{1}{22}$",
-        "question": "Nilai dari $4{,}55\\% \\times 660$ adalah ....",
-        "options": [
-          "A. 22",
-          "B. 24",
-          "C. 28",
-          "D. 33",
-          "E. 30"
-        ],
-        "answer": "E",
-        "explanation": "Persentase $4{,}55\\% = \\frac{1}{22}$, sehingga $\\frac{1}{22} \\times 660 = \\mathbf{30}$."
-      },
-      {
-        "pattern": "$\\frac{1}{23}$",
-        "question": "Nilai dari $4{,}35\\% \\times 690$ adalah ....",
-        "options": [
-          "A. 30",
-          "B. 23",
-          "C. 27",
-          "D. 32",
-          "E. 35"
-        ],
-        "answer": "A",
-        "explanation": "Nilai $4{,}35\\% = \\frac{1}{23}$, sehingga $\\frac{1}{23} \\times 690 = \\mathbf{30}$."
-      },
-      {
-        "pattern": "$\\frac{1}{24}$",
-        "question": "Nilai dari $4{,}17\\% \\times 720$ adalah ....",
-        "options": [
-          "A. 24",
-          "B. 30",
-          "C. 32",
-          "D. 36",
-          "E. 40"
-        ],
-        "answer": "B",
-        "explanation": "Persentase $4{,}17\\% = \\frac{1}{24}$, maka $\\frac{1}{24} \\times 720 = \\mathbf{30}$."
-      },
-      {
-        "pattern": "$\\frac{1}{25}$",
-        "question": "Nilai dari $4\\% \\times 850$ adalah ....",
-        "options": [
-          "A. 30",
-          "B. 32",
-          "C. 34",
-          "D. 36",
-          "E. 38"
-        ],
-        "answer": "C",
-        "explanation": "Karena $4\\% = \\frac{1}{25}$, maka $\\frac{1}{25} \\times 850 = \\mathbf{34}$."
+        "explanation": "Karena $0{,}2 = \\frac{1}{5}$ dan $16{,}67\\% = \\frac{1}{6}$, maka $\\frac{1}{5} \\times 455 + \\frac{1}{6} \\times 420 = 91 + 70 = \\mathbf{161}$."
       }
     ],
     "2": [
       {
-        "pattern": "Per-3 & Per-4",
-        "question": "Nilai dari $66{,}67\\% \\times 150 + 75\\% \\times 120$ adalah ....",
+        "pattern": "Pecahan Kembar & Per-12",
+        "question": "Nilai dari $9{,}09\\% \\times 660 + 8{,}33\\% \\times 720$ adalah ....",
+        "options": [
+          "A. 108",
+          "B. 114",
+          "C. 126",
+          "D. 132",
+          "E. 120"
+        ],
+        "answer": "E",
+        "explanation": "Konversi ke pecahan unit lanjutan: $9{,}09\\% = \\frac{1}{11}$ dan $8{,}33\\% = \\frac{1}{12}$. Maka $\\frac{1}{11} \\times 660 + \\frac{1}{12} \\times 720 = 60 + 60 = \\mathbf{120}$."
+      },
+      {
+        "pattern": "Pecahan Per-16 & Per-20",
+        "question": "Nilai dari $6{,}25\\% \\times 640 + 5\\% \\times 480$ adalah ....",
+        "options": [
+          "A. 58",
+          "B. 64",
+          "C. 68",
+          "D. 72",
+          "E. 76"
+        ],
+        "answer": "B",
+        "explanation": "Karena $6{,}25 \\times 16 = 100$ maka $6{,}25\\% = \\frac{1}{16}$, sedangkan $5\\% = \\frac{1}{20}$. Jadi $\\frac{1}{16} \\times 640 + \\frac{1}{20} \\times 480 = 40 + 24 = \\mathbf{64}$."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "Kelipatan Per-8 & Per-6",
+        "question": "Hasil dari $37{,}5\\% \\times 240 + 83{,}33\\% \\times 180$ adalah ....",
+        "options": [
+          "A. 210",
+          "B. 225",
+          "C. 240",
+          "D. 250",
+          "E. 265"
+        ],
+        "answer": "C",
+        "explanation": "Ubah ke pecahan kelipatan: $37{,}5\\% = \\frac{3}{8}$ (tiga kali $12{,}5\\%$) dan $83{,}33\\% = \\frac{5}{6}$ (lima kali $16{,}67\\%$). Sehingga $\\frac{3}{8} \\times 240 + \\frac{5}{6} \\times 180 = 90 + 150 = \\mathbf{240}$."
+      },
+      {
+        "pattern": "Siklus Angka Per-7",
+        "question": "Nilai dari $42{,}86\\% \\times 210 + 28{,}57\\% \\times 350$ adalah ....",
         "options": [
           "A. 170",
           "B. 180",
           "C. 185",
           "D. 190",
-          "E. 195"
+          "E. 200"
         ],
         "answer": "D",
-        "explanation": "Konversi ke pecahan: $\\frac{2}{3} \\times 150 + \\frac{3}{4} \\times 120 = 100 + 90 = \\mathbf{190}$."
-      },
-      {
-        "pattern": "Per-5",
-        "question": "Nilai dari $0{,}6 \\times 250 + 80\\% \\times 150$ adalah ....",
-        "options": [
-          "A. 240",
-          "B. 250",
-          "C. 260",
-          "D. 280",
-          "E. 270"
-        ],
-        "answer": "E",
-        "explanation": "Gunakan kelipatan per-$5$: $\\frac{3}{5} \\times 250 + \\frac{4}{5} \\times 150 = 150 + 120 = \\mathbf{270}$."
-      },
-      {
-        "pattern": "Per-6",
-        "question": "Nilai dari $83{,}33\\% \\times 360$ adalah ....",
-        "options": [
-          "A. 300",
-          "B. 280",
-          "C. 290",
-          "D. 310",
-          "E. 320"
-        ],
-        "answer": "A",
-        "explanation": "Persentase $83{,}33\\% = \\frac{5}{6}$, sehingga $\\frac{5}{6} \\times 360 = 5 \\times 60 = \\mathbf{300}$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $14{,}28\\% \\times 280$ adalah ....",
-        "options": [
-          "A. 35",
-          "B. 40",
-          "C. 42",
-          "D. 45",
-          "E. 49"
-        ],
-        "answer": "B",
-        "explanation": "Angka $14{,}28\\%$ dimulai dari digit ke-$1$ siklus $142857$, yakni $\\frac{1}{7}$, sehingga $\\frac{1}{7} \\times 280 = \\mathbf{40}$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $28{,}57\\% \\times 350$ adalah ....",
-        "options": [
-          "A. 90",
-          "B. 95",
-          "C. 100",
-          "D. 105",
-          "E. 110"
-        ],
-        "answer": "C",
-        "explanation": "Angka $28{,}57\\%$ dimulai dari digit ke-$2$ siklus $142857$, yakni $\\frac{2}{7}$, sehingga $\\frac{2}{7} \\times 350 = \\mathbf{100}$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $42{,}86\\% \\times 210$ adalah ....",
-        "options": [
-          "A. 80",
-          "B. 84",
-          "C. 85",
-          "D. 90",
-          "E. 96"
-        ],
-        "answer": "D",
-        "explanation": "Angka $42{,}86\\%$ dimulai dari digit ke-$3$ siklus $142857$, yakni $\\frac{3}{7}$, sehingga $\\frac{3}{7} \\times 210 = \\mathbf{90}$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $57{,}14\\% \\times 280$ adalah ....",
-        "options": [
-          "A. 140",
-          "B. 150",
-          "C. 155",
-          "D. 165",
-          "E. 160"
-        ],
-        "answer": "E",
-        "explanation": "Angka $57{,}14\\%$ dimulai dari digit ke-$4$ siklus $142857$, yakni $\\frac{4}{7}$, sehingga $\\frac{4}{7} \\times 280 = \\mathbf{160}$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $71{,}43\\% \\times 420$ adalah ....",
-        "options": [
-          "A. 300",
-          "B. 280",
-          "C. 290",
-          "D. 310",
-          "E. 350"
-        ],
-        "answer": "A",
-        "explanation": "Angka $71{,}43\\%$ dimulai dari digit ke-$5$ siklus $142857$, yakni $\\frac{5}{7}$, sehingga $\\frac{5}{7} \\times 420 = \\mathbf{300}$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $85{,}71\\% \\times 490$ adalah ....",
-        "options": [
-          "A. 400",
-          "B. 420",
-          "C. 430",
-          "D. 440",
-          "E. 450"
-        ],
-        "answer": "B",
-        "explanation": "Angka $85{,}71\\%$ dimulai dari digit ke-$6$ siklus $142857$, yakni $\\frac{6}{7}$, sehingga $\\frac{6}{7} \\times 490 = \\mathbf{420}$."
-      },
-      {
-        "pattern": "Per-8 (Ganjil)",
-        "question": "Nilai dari $37{,}5\\% \\times 160 + 87{,}5\\% \\times 80$ adalah ....",
-        "options": [
-          "A. 110",
-          "B. 120",
-          "C. 130",
-          "D. 140",
-          "E. 150"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan pecahan per-$8$: $\\frac{3}{8} \\times 160 + \\frac{7}{8} \\times 80 = 60 + 70 = \\mathbf{130}$."
-      },
-      {
-        "pattern": "Per-9 (1–4)",
-        "question": "Nilai dari $22{,}22\\% \\times 270 + 44{,}44\\% \\times 90$ adalah ....",
-        "options": [
-          "A. 80",
-          "B. 90",
-          "C. 95",
-          "D. 100",
-          "E. 110"
-        ],
-        "answer": "D",
-        "explanation": "Gunakan digit kembar per-$9$: $\\frac{2}{9} \\times 270 + \\frac{4}{9} \\times 90 = 60 + 40 = \\mathbf{100}$."
-      },
-      {
-        "pattern": "Per-9 (5–8)",
-        "question": "Nilai dari $55{,}56\\% \\times 180 + 77{,}78\\% \\times 90$ adalah ....",
-        "options": [
-          "A. 150",
-          "B. 160",
-          "C. 165",
-          "D. 175",
-          "E. 170"
-        ],
-        "answer": "E",
-        "explanation": "Ubah ke pecahan per-$9$: $\\frac{5}{9} \\times 180 + \\frac{7}{9} \\times 90 = 100 + 70 = \\mathbf{170}$."
-      },
-      {
-        "pattern": "Per-11 (1–5)",
-        "question": "Nilai dari $27{,}27\\% \\times 220 + 45{,}45\\% \\times 110$ adalah ....",
-        "options": [
-          "A. 110",
-          "B. 99",
-          "C. 100",
-          "D. 120",
-          "E. 121"
-        ],
-        "answer": "A",
-        "explanation": "Pola kelipatan $9$ untuk per-$11$: $\\frac{3}{11} \\times 220 + \\frac{5}{11} \\times 110 = 60 + 50 = \\mathbf{110}$."
-      },
-      {
-        "pattern": "Per-11 (6–10)",
-        "question": "Nilai dari $63{,}64\\% \\times 220 - 81{,}82\\% \\times 110$ adalah ....",
-        "options": [
-          "A. 40",
-          "B. 50",
-          "C. 55",
-          "D. 60",
-          "E. 65"
-        ],
-        "answer": "B",
-        "explanation": "Konversi pecahan per-$11$: $\\frac{7}{11} \\times 220 - \\frac{9}{11} \\times 110 = 140 - 90 = \\mathbf{50}$."
-      },
-      {
-        "pattern": "Per-12 (Kunci)",
-        "question": "Nilai dari $41{,}67\\% \\times 240 + 58{,}33\\% \\times 120$ adalah ....",
-        "options": [
-          "A. 150",
-          "B. 160",
-          "C. 170",
-          "D. 180",
-          "E. 190"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan pecahan per-$12$: $\\frac{5}{12} \\times 240 + \\frac{7}{12} \\times 120 = 100 + 70 = \\mathbf{170}$."
-      },
-      {
-        "pattern": "Per-15 & Per-16",
-        "question": "Nilai dari $13{,}33\\% \\times 300 + 31{,}25\\% \\times 160$ adalah ....",
-        "options": [
-          "A. 75",
-          "B. 80",
-          "C. 85",
-          "D. 90",
-          "E. 95"
-        ],
-        "answer": "D",
-        "explanation": "Konversi pecahan kunci: $\\frac{2}{15} \\times 300 + \\frac{5}{16} \\times 160 = 40 + 50 = \\mathbf{90}$."
+        "explanation": "Gunakan siklus per-7 ($142857$): $42{,}86\\% = \\frac{3}{7}$ dan $28{,}57\\% = \\frac{2}{7}$. Maka $\\frac{3}{7} \\times 210 + \\frac{2}{7} \\times 350 = 90 + 100 = \\mathbf{190}$."
       }
     ],
-    "3": [
+    "4": [
       {
+        "pattern": "Samakan Bilangan Pokok",
         "question": "Nilai dari $\\dfrac{5^7 \\times 25^2}{125^3}$ adalah ....",
         "options": [
           "A. 5",
@@ -5011,325 +4574,135 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. 25"
         ],
         "answer": "E",
-        "explanation": "Samakan basis menjadi $5$: $\\frac{5^7 \\times (5^2)^2}{(5^3)^3} = \\frac{5^{7+4}}{5^9} = 5^{11-9} = 5^2 = \\mathbf{25}$."
+        "explanation": "Samakan semua bilangan pokok menjadi $5$: $\\frac{5^7 \\times (5^2)^2}{(5^3)^3} = \\frac{5^7 \\times 5^4}{5^9} = \\frac{5^{11}}{5^9} = 5^{11-9} = 5^2 = \\mathbf{25}$."
       },
       {
-        "question": "Bentuk sederhana dari $\\sqrt{48} + \\sqrt{75} - \\sqrt{27}$ adalah ....",
+        "pattern": "Sifat Pangkat Pembagian",
+        "question": "Nilai dari $\\dfrac{2^8 \\times 4^3}{8^4}$ adalah ....",
         "options": [
-          "A. $6\\sqrt{3}$",
-          "B. $5\\sqrt{3}$",
-          "C. $7\\sqrt{3}$",
-          "D. $8\\sqrt{3}$",
-          "E. $9\\sqrt{3}$"
+          "A. 4",
+          "B. 2",
+          "C. 8",
+          "D. 16",
+          "E. 32"
         ],
         "answer": "A",
-        "explanation": "Sederhanakan akar: $4\\sqrt{3} + 5\\sqrt{3} - 3\\sqrt{3} = (4 + 5 - 3)\\sqrt{3} = \\mathbf{6\\sqrt{3}}$."
-      }
-    ],
-    "4": [
-      {
-        "pattern": "$1$ / $11$",
-        "question": "Nilai dari $\\sqrt{121} + 11^2$ adalah ....",
-        "options": [
-          "A. 122",
-          "B. 132",
-          "C. 142",
-          "D. 131",
-          "E. 144"
-        ],
-        "answer": "B",
-        "explanation": "Karena $11^2 = 121$, maka $\\sqrt{121} + 11^2 = 11 + 121 = \\mathbf{132}$."
-      },
-      {
-        "pattern": "$2$ / $12$",
-        "question": "Nilai dari $12^2 - \\sqrt{144} + 2^2$ adalah ....",
-        "options": [
-          "A. 128",
-          "B. 132",
-          "C. 136",
-          "D. 140",
-          "E. 148"
-        ],
-        "answer": "C",
-        "explanation": "Hitung nilai kuadratnya: $144 - 12 + 4 = \\mathbf{136}$."
-      },
-      {
-        "pattern": "$3$ / $13$",
-        "question": "Nilai dari $13^2 - 3^2$ adalah ....",
-        "options": [
-          "A. 150",
-          "B. 156",
-          "C. 166",
-          "D. 160",
-          "E. 178"
-        ],
-        "answer": "D",
-        "explanation": "Substitusi nilai kuadrat: $169 - 9 = \\mathbf{160}$."
-      },
-      {
-        "pattern": "$4$ / $14$",
-        "question": "Nilai dari $\\sqrt{196} + 4^2$ adalah ....",
-        "options": [
-          "A. 26",
-          "B. 28",
-          "C. 32",
-          "D. 34",
-          "E. 30"
-        ],
-        "answer": "E",
-        "explanation": "Karena $14^2 = 196$, maka $14 + 16 = \\mathbf{30}$."
-      },
-      {
-        "pattern": "$5$ / $15$",
-        "question": "Nilai dari $15^2 - 5^2$ adalah ....",
-        "options": [
-          "A. 200",
-          "B. 180",
-          "C. 190",
-          "D. 210",
-          "E. 250"
-        ],
-        "answer": "A",
-        "explanation": "Hitung langsung: $225 - 25 = \\mathbf{200}$."
-      },
-      {
-        "pattern": "$6$ / $16$",
-        "question": "Nilai dari $\\sqrt{256} + 6^2$ adalah ....",
-        "options": [
-          "A. 48",
-          "B. 52",
-          "C. 54",
-          "D. 56",
-          "E. 60"
-        ],
-        "answer": "B",
-        "explanation": "Karena $16^2 = 256$, maka $16 + 36 = \\mathbf{52}$."
-      },
-      {
-        "pattern": "$7$ / $17$",
-        "question": "Nilai dari $17^2 - 7^2$ adalah ....",
-        "options": [
-          "A. 220",
-          "B. 230",
-          "C. 240",
-          "D. 250",
-          "E. 260"
-        ],
-        "answer": "C",
-        "explanation": "Substitusi nilai kuadrat: $289 - 49 = \\mathbf{240}$."
-      },
-      {
-        "pattern": "$8$ / $18$",
-        "question": "Nilai dari $\\sqrt{324} + 8^2$ adalah ....",
-        "options": [
-          "A. 76",
-          "B. 78",
-          "C. 80",
-          "D. 82",
-          "E. 84"
-        ],
-        "answer": "D",
-        "explanation": "Karena $18^2 = 324$, maka $18 + 64 = \\mathbf{82}$."
-      },
-      {
-        "pattern": "$9$ / $19$",
-        "question": "Nilai dari $19^2 - 9^2$ adalah ....",
-        "options": [
-          "A. 260",
-          "B. 270",
-          "C. 290",
-          "D. 300",
-          "E. 280"
-        ],
-        "answer": "E",
-        "explanation": "Hitung langsung: $361 - 81 = \\mathbf{280}$."
-      },
-      {
-        "pattern": "$10$ / $20$",
-        "question": "Nilai dari $20^2 + 10^2$ adalah ....",
-        "options": [
-          "A. 500",
-          "B. 300",
-          "C. 410",
-          "D. 450",
-          "E. 600"
-        ],
-        "answer": "A",
-        "explanation": "Jumlahkan kedua bilangan kuadrat: $400 + 100 = \\mathbf{500}$."
-      },
-      {
-        "pattern": "$11^3$",
-        "question": "Nilai dari $\\sqrt[3]{1331} + \\sqrt[3]{1728}$ adalah ....",
-        "options": [
-          "A. 21",
-          "B. 23",
-          "C. 25",
-          "D. 27",
-          "E. 29"
-        ],
-        "answer": "B",
-        "explanation": "Karena $11^3 = 1331$ dan $12^3 = 1728$, maka $11 + 12 = \\mathbf{23}$."
+        "explanation": "Samakan bilangan pokok menjadi $2$: $\\frac{2^8 \\times (2^2)^3}{(2^3)^4} = \\frac{2^8 \\times 2^6}{2^{12}} = \\frac{2^{14}}{2^{12}} = 2^{14-12} = 2^2 = \\mathbf{4}$."
       }
     ],
     "5": [
       {
-        "pattern": "Basis $2$ ($1$–$5$)",
-        "question": "Nilai dari $2^5 + 2^4 - 2^3$ adalah ....",
+        "pattern": "Sederhanakan Akar Sejenis",
+        "question": "Bentuk sederhana dari $\\sqrt{48} + \\sqrt{75} - \\sqrt{27}$ adalah ....",
         "options": [
-          "A. 32",
-          "B. 36",
-          "C. 40",
-          "D. 44",
-          "E. 48"
-        ],
-        "answer": "C",
-        "explanation": "Substitusi pangkat basis $2$: $32 + 16 - 8 = \\mathbf{40}$."
-      },
-      {
-        "pattern": "Basis $2$ ($6$–$10$)",
-        "question": "Jika $2^{x+2} = 512$, maka nilai $x$ yang memenuhi adalah ....",
-        "options": [
-          "A. 5",
-          "B. 6",
-          "C. 8",
-          "D. 7",
-          "E. 9"
-        ],
-        "answer": "D",
-        "explanation": "Ubah $512 = 2^9$, sehingga $x + 2 = 9 \\implies x = \\mathbf{7}$."
-      },
-      {
-        "pattern": "Basis $3$ ($1$–$6$)",
-        "question": "Nilai $x$ yang memenuhi persamaan $3^{2x-1} = 243$ adalah ....",
-        "options": [
-          "A. 2",
-          "B. 4",
-          "C. 5",
-          "D. 6",
-          "E. 3"
-        ],
-        "answer": "E",
-        "explanation": "Karena $243 = 3^5$, maka $2x - 1 = 5 \\implies 2x = 6 \\implies x = \\mathbf{3}$."
-      },
-      {
-        "pattern": "Pythagoras I",
-        "question": "Sebuah kapal berlayar ke arah Utara sejauh $9\\text{ km}$, lalu berbelok ke arah Timur sejauh $12\\text{ km}$. Jarak terpendek kapal dari titik awal adalah ....",
-        "options": [
-          "A. $15\\text{ km}$",
-          "B. $14\\text{ km}$",
-          "C. $16\\text{ km}$",
-          "D. $18\\text{ km}$",
-          "E. $21\\text{ km}$"
-        ],
-        "answer": "A",
-        "explanation": "Gunakan kelipatan $3\\times$ tripel $(3, 4, 5)$, yaitu $(9, 12, \\mathbf{15})$, sehingga jaraknya **$15\\text{ km}$**."
-      },
-      {
-        "pattern": "Pythagoras II",
-        "question": "Sebuah tangga sepanjang $13\\text{ meter}$ disandarkan pada dinding vertikal dengan jarak ujung bawah tangga ke dinding sejauh $5\\text{ meter}$. Tinggi ujung atas tangga dari tanah adalah ....",
-        "options": [
-          "A. $10\\text{ meter}$",
-          "B. $12\\text{ meter}$",
-          "C. $11\\text{ meter}$",
-          "D. $8\\text{ meter}$",
-          "E. $9\\text{ meter}$"
+          "A. $5\\sqrt{3}$",
+          "B. $6\\sqrt{3}$",
+          "C. $7\\sqrt{3}$",
+          "D. $8\\sqrt{3}$",
+          "E. $9\\sqrt{3}$"
         ],
         "answer": "B",
-        "explanation": "Berdasarkan tripel Pythagoras $(5, 12, 13)$, tinggi ujung tangga adalah **$12\\text{ meter}$**."
+        "explanation": "Pecah dengan bilangan kuadrat: $\\sqrt{16 \\times 3} + \\sqrt{25 \\times 3} - \\sqrt{9 \\times 3} = 4\\sqrt{3} + 5\\sqrt{3} - 3\\sqrt{3} = (4 + 5 - 3)\\sqrt{3} = \\mathbf{6\\sqrt{3}}$."
       },
       {
-        "pattern": "Pythagoras III",
-        "question": "Sebuah segitiga siku-siku memiliki panjang sisi miring $25\\text{ cm}$ dan panjang alas $7\\text{ cm}$. Tinggi segitiga siku-siku tersebut adalah ....",
+        "pattern": "Akar Kelipatan 2",
+        "question": "Hasil dari $\\sqrt{50} + \\sqrt{18} - \\sqrt{8}$ adalah ....",
         "options": [
-          "A. $18\\text{ cm}$",
-          "B. $20\\text{ cm}$",
-          "C. $24\\text{ cm}$",
-          "D. $21\\text{ cm}$",
-          "E. $23\\text{ cm}$"
+          "A. $4\\sqrt{2}$",
+          "B. $5\\sqrt{2}$",
+          "C. $6\\sqrt{2}$",
+          "D. $7\\sqrt{2}$",
+          "E. $8\\sqrt{2}$"
         ],
         "answer": "C",
-        "explanation": "Berdasarkan tripel Pythagoras $(7, 24, 25)$, tinggi segitiga adalah **$24\\text{ cm}$**."
-      },
-      {
-        "pattern": "Pythagoras IV",
-        "question": "Sebuah persegi panjang memiliki panjang $15\\text{ cm}$ dan lebar $8\\text{ cm}$. Panjang diagonal persegi panjang tersebut adalah ....",
-        "options": [
-          "A. $16\\text{ cm}$",
-          "B. $18\\text{ cm}$",
-          "C. $19\\text{ cm}$",
-          "D. $17\\text{ cm}$",
-          "E. $23\\text{ cm}$"
-        ],
-        "answer": "D",
-        "explanation": "Berdasarkan tripel Pythagoras $(8, 15, 17)$, panjang diagonalnya adalah **$17\\text{ cm}$**."
-      },
-      {
-        "pattern": "Pythagoras V",
-        "question": "Sebuah segitiga siku-siku memiliki sisi siku-siku sepanjang $9\\text{ cm}$ dan $40\\text{ cm}$. Panjang sisi miring segitiga tersebut adalah ....",
-        "options": [
-          "A. $42\\text{ cm}$",
-          "B. $43\\text{ cm}$",
-          "C. $45\\text{ cm}$",
-          "D. $49\\text{ cm}$",
-          "E. $41\\text{ cm}$"
-        ],
-        "answer": "E",
-        "explanation": "Berdasarkan tripel Pythagoras $(9, 40, 41)$, sisi miring segitiga adalah **$41\\text{ cm}$**."
-      },
-      {
-        "pattern": "Pythagoras VI",
-        "question": "Seorang kurir bergerak ke Barat sejauh $20\\text{ km}$ kemudian berbelok ke Selatan sejauh $21\\text{ km}$. Jarak lurus kurir dari titik keberangkatan adalah ....",
-        "options": [
-          "A. $29\\text{ km}$",
-          "B. $28\\text{ km}$",
-          "C. $30\\text{ km}$",
-          "D. $31\\text{ km}$",
-          "E. $41\\text{ km}$"
-        ],
-        "answer": "A",
-        "explanation": "Berdasarkan tripel Pythagoras $(20, 21, 29)$, jarak lurusnya adalah **$29\\text{ km}$**."
-      },
-      {
-        "pattern": "Sudut Istimewa",
-        "question": "Sebuah taman berbentuk persegi memiliki panjang sisi $10\\text{ meter}$. Panjang lintasan diagonal taman tersebut adalah ....",
-        "options": [
-          "A. $10\\sqrt{3}\\text{ meter}$",
-          "B. $10\\sqrt{2}\\text{ meter}$",
-          "C. $20\\sqrt{2}\\text{ meter}$",
-          "D. $5\\sqrt{2}\\text{ meter}$",
-          "E. $10\\text{ meter}$"
-        ],
-        "answer": "B",
-        "explanation": "Diagonal persegi membentuk segitiga $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ sehingga panjangnya $s\\sqrt{2} = \\mathbf{10\\sqrt{2}\\text{ meter}}$."
+        "explanation": "Keluarkan bilangan kuadratnya: $\\sqrt{25 \\times 2} + \\sqrt{9 \\times 2} - \\sqrt{4 \\times 2} = 5\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} = \\mathbf{6\\sqrt{2}}$."
       }
     ],
     "6": [
       {
-        "pattern": "Kuadrat Jumlah",
-        "question": "Diketahui $p + q = 9$ dan $pq = 14$. Nilai dari $p^2 + q^2$ adalah ....",
+        "pattern": "Kuadrat Akhiran 5",
+        "question": "Nilai dari $35^2 - \\sqrt{225}$ adalah ....",
         "options": [
-          "A. 49",
-          "B. 51",
-          "C. 53",
-          "D. 55",
-          "E. 67"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan identitas $(p+q)^2 = p^2 + 2pq + q^2$, sehingga $p^2 + q^2 = 9^2 - 2(14) = 81 - 28 = \\mathbf{53}$."
-      },
-      {
-        "pattern": "Kuadrat Selisih",
-        "question": "Nilai dari $98^2$ yang dihitung menggunakan pola $(100 - 2)^2$ adalah ....",
-        "options": [
-          "A. 9600",
-          "B. 9804",
-          "C. 9404",
-          "D. 9604",
-          "E. 9996"
+          "A. 1190",
+          "B. 1200",
+          "C. 1205",
+          "D. 1210",
+          "E. 1215"
         ],
         "answer": "D",
-        "explanation": "Jabarkan $(100 - 2)^2 = 100^2 - 2(100)(2) + 2^2 = 10000 - 400 + 4 = \\mathbf{9604}$."
+        "explanation": "Gunakan trik akhiran $5$: $35^2 = (3 \\times 4)25 = 1225$. Karena $15^2 = 225$, maka $\\sqrt{225} = 15$, sehingga $1225 - 15 = \\mathbf{1210}$."
       },
+      {
+        "pattern": "Akar Pangkat Tiga",
+        "question": "Nilai dari $\\sqrt[3]{1331} + \\sqrt[3]{1728}$ adalah ....",
+        "options": [
+          "A. 21",
+          "B. 22",
+          "C. 24",
+          "D. 25",
+          "E. 23"
+        ],
+        "answer": "E",
+        "explanation": "Dari pola kubik: $1331$ (satuan $1$, ribuan $1$) berasal dari $11^3$, dan $1728$ (satuan $8$, ribuan $1$) berasal dari $12^3$. Jadi $11 + 12 = \\mathbf{23}$."
+      }
+    ],
+    "7": [
+      {
+        "pattern": "Persamaan Basis 2",
+        "question": "Jika $2^{x+2} = 512$, maka nilai $x$ yang memenuhi persamaan tersebut adalah ....",
+        "options": [
+          "A. 7",
+          "B. 5",
+          "C. 6",
+          "D. 8",
+          "E. 9"
+        ],
+        "answer": "A",
+        "explanation": "Ubah $512$ ke bentuk pangkat basis $2$, yaitu $512 = 2^9$. Karena $2^{x+2} = 2^9$, maka $x + 2 = 9 \\implies x = \\mathbf{7}$."
+      },
+      {
+        "pattern": "Persamaan Basis 3",
+        "question": "Nilai $x$ yang memenuhi persamaan $3^{2x-1} = 243$ adalah ....",
+        "options": [
+          "A. 2",
+          "B. 3",
+          "C. 4",
+          "D. 5",
+          "E. 6"
+        ],
+        "answer": "B",
+        "explanation": "Ubah $243$ menjadi $3^5$. Karena bilangan pokok sudah sama ($3$), samakan pangkatnya: $2x - 1 = 5 \\implies 2x = 6 \\implies x = \\mathbf{3}$."
+      }
+    ],
+    "8": [
+      {
+        "pattern": "Kelipatan Tripel Pythagoras",
+        "question": "Sebuah kapal berlayar ke arah Utara sejauh $9\\text{ km}$, lalu berbelok ke arah Timur sejauh $12\\text{ km}$. Jarak terpendek kapal dari titik awal adalah ....",
+        "options": [
+          "A. $14\\text{ km}$",
+          "B. $16\\text{ km}$",
+          "C. $15\\text{ km}$",
+          "D. $18\\text{ km}$",
+          "E. $21\\text{ km}$"
+        ],
+        "answer": "C",
+        "explanation": "Lintasan Utara-Timur membentuk sudut siku-siku $90^\\circ$. Gunakan kelipatan $3\\times$ dari tripel dasar $(3, 4, 5)$, yaitu $(9, 12, \\mathbf{15})$, sehingga jarak terpendeknya adalah **$15\\text{ km}$**."
+      },
+      {
+        "pattern": "Segitiga Istimewa 45°",
+        "question": "Sebuah taman berbentuk persegi memiliki panjang sisi $10\\text{ meter}$. Panjang lintasan diagonal taman tersebut adalah ....",
+        "options": [
+          "A. $10\\sqrt{3}\\text{ meter}$",
+          "B. $20\\sqrt{2}\\text{ meter}$",
+          "C. $5\\sqrt{2}\\text{ meter}$",
+          "D. $10\\sqrt{2}\\text{ meter}$",
+          "E. $10\\text{ meter}$"
+        ],
+        "answer": "D",
+        "explanation": "Diagonal persegi membagi persegi menjadi segitiga siku-siku sama kaki ($45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$), sehingga panjangnya langsung $s\\sqrt{2} = \\mathbf{10\\sqrt{2}\\text{ meter}}$."
+      }
+    ],
+    "9": [
       {
         "pattern": "Selisih Kuadrat",
         "question": "Nilai dari $\\dfrac{64^2 - 36^2}{64 - 36}$ adalah ....",
@@ -5341,72 +4714,104 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. 100"
         ],
         "answer": "E",
-        "explanation": "Faktorkan pembilang: $\\frac{(64+36)(64-36)}{64-36} = 64 + 36 = \\mathbf{100}$."
+        "explanation": "Gunakan pola selisih kuadrat $a^2 - b^2 = (a+b)(a-b)$: $\\frac{(64+36)(64-36)}{64-36}$. Coret $(64-36)$, tersisa $64 + 36 = \\mathbf{100}$."
       },
+      {
+        "pattern": "Kuadrat Jumlah",
+        "question": "Diketahui $p + q = 9$ dan $pq = 14$. Nilai dari $p^2 + q^2$ adalah ....",
+        "options": [
+          "A. 53",
+          "B. 49",
+          "C. 51",
+          "D. 55",
+          "E. 67"
+        ],
+        "answer": "A",
+        "explanation": "Gunakan pola kuadrat jumlah $(p+q)^2 = p^2 + 2pq + q^2$, sehingga $p^2 + q^2 = (p+q)^2 - 2pq = 9^2 - 2(14) = 81 - 28 = \\mathbf{53}$."
+      }
+    ],
+    "10": [
       {
         "pattern": "Kubik Jumlah",
         "question": "Nilai dari $\\dfrac{7^3 + 3^3}{7^2 - 7 \\times 3 + 3^2}$ adalah ....",
         "options": [
-          "A. 10",
-          "B. 4",
+          "A. 4",
+          "B. 10",
           "C. 14",
           "D. 21",
           "E. 37"
         ],
-        "answer": "A",
-        "explanation": "Gunakan $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$, sehingga hasilnya $7 + 3 = \\mathbf{10}$."
-      },
-      {
-        "pattern": "Kubik Selisih",
-        "question": "Nilai dari $\\dfrac{9^3 - 4^3}{9 - 4}$ adalah ....",
-        "options": [
-          "A. 117",
-          "B. 133",
-          "C. 125",
-          "D. 141",
-          "E. 97"
-        ],
         "answer": "B",
-        "explanation": "Gunakan $\\frac{a^3 - b^3}{a - b} = a^2 + ab + b^2 = 9^2 + (9 \\times 4) + 4^2 = 81 + 36 + 16 = \\mathbf{133}$."
+        "explanation": "Faktorkan pembilang memakai pola $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$, lalu coret bagian $(7^2 - 7 \\times 3 + 3^2)$ dengan penyebutnya, sehingga tersisa $7 + 3 = \\mathbf{10}$."
       },
       {
-        "pattern": "Hubungan $(a+b)$ & $(a-b)$",
+        "pattern": "Gabungan Desimal & Kuadrat",
+        "question": "Hasil dari $0{,}3636\\dots \\times 121 + (31^2 - 30^2)$ adalah ....",
+        "options": [
+          "A. 97",
+          "B. 101",
+          "C. 105",
+          "D. 109",
+          "E. 113"
+        ],
+        "answer": "C",
+        "explanation": "Ubah desimal berulang $0{,}\\overline{36} = \\frac{36}{99} = \\frac{4}{11}$, sehingga $\\frac{4}{11} \\times 121 = 44$. Untuk selisih kuadrat berurutan, $31^2 - 30^2 = 31 + 30 = 61$. Totalnya $44 + 61 = \\mathbf{105}$."
+      }
+    ],
+    "11": [
+      {
+        "pattern": "Jebakan Akar Kuadrat",
+        "question": "Hasil dari $\\sqrt{13^2 - 12^2}$ adalah ....",
+        "options": [
+          "A. 1",
+          "B. 2",
+          "C. 3",
+          "D. 5",
+          "E. 25"
+        ],
+        "answer": "D",
+        "explanation": "Waspada jebakan $\\sqrt{13^2 - 12^2} \\neq 13 - 12$. Selesaikan operasi di dalam akar lebih dulu menggunakan selisih kuadrat: $13^2 - 12^2 = (13+12)(13-12) = 25 \\times 1 = 25$, sehingga $\\sqrt{25} = \\mathbf{5}$."
+      },
+      {
+        "pattern": "Hubungan (a+b) & (a-b)",
         "question": "Diketahui $a + b = 10$ dan $a - b = 6$. Nilai dari $ab$ adalah ....",
         "options": [
           "A. 12",
           "B. 14",
-          "C. 16",
-          "D. 18",
-          "E. 20"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan $4ab = (a+b)^2 - (a-b)^2 = 100 - 36 = 64$, sehingga $ab = \\frac{64}{4} = \\mathbf{16}$."
-      }
-    ],
-    "7": [
-      {
-        "question": "Nilai dari $45^2 + (31^2 - 30^2)$ adalah ....",
-        "options": [
-          "A. 2061",
-          "B. 2076",
-          "C. 2081",
-          "D. 2086",
-          "E. 2096"
-        ],
-        "answer": "D",
-        "explanation": "Trik akhiran $5$: $45^2 = (4\\times 5)25 = 2025$, sedangkan $31^2 - 30^2 = 30 + 31 = 61$, sehingga $2025 + 61 = \\mathbf{2086}$."
-      },
-      {
-        "question": "Hasil dari $0{,}3636\\dots \\times 121$ adalah ....",
-        "options": [
-          "A. 36",
-          "B. 40",
-          "C. 42",
-          "D. 48",
-          "E. 44"
+          "C. 18",
+          "D. 20",
+          "E. 16"
         ],
         "answer": "E",
-        "explanation": "Ubah desimal berulang menjadi pecahan: $0{,}\\overline{36} = \\frac{36}{99} = \\frac{4}{11}$, sehingga $\\frac{4}{11} \\times 121 = 4 \\times 11 = \\mathbf{44}$."
+        "explanation": "Jangan salah memakai pembagi $2$. Gunakan hubungan $4ab = (a+b)^2 - (a-b)^2 = 10^2 - 6^2 = 100 - 36 = 64$, maka $ab = \\frac{64}{4} = \\mathbf{16}$."
+      }
+    ],
+    "12": [
+      {
+        "pattern": "Gabungan 10 Detik I",
+        "question": "Nilai dari $45^2 + (31^2 - 30^2)$ adalah ....",
+        "options": [
+          "A. 2086",
+          "B. 2061",
+          "C. 2076",
+          "D. 2081",
+          "E. 2096"
+        ],
+        "answer": "A",
+        "explanation": "Pakai peta rangkuman: trik akhiran $5$ menghasilkan $45^2 = (4 \\times 5)25 = 2025$, sedangkan selisih kuadrat berurutan $31^2 - 30^2 = 31 + 30 = 61$. Jumlahkan: $2025 + 61 = \\mathbf{2086}$."
+      },
+      {
+        "pattern": "Gabungan 10 Detik II",
+        "question": "Nilai dari $14{,}28\\% \\times 350 + \\sqrt{196} + 2^4$ adalah ....",
+        "options": [
+          "A. 74",
+          "B. 80",
+          "C. 82",
+          "D. 84",
+          "E. 86"
+        ],
+        "answer": "B",
+        "explanation": "Gabungkan tiga pola sekaligus: $14{,}28\\% = \\frac{1}{7}$ sehingga $\\frac{1}{7} \\times 350 = 50$; nilai $\\sqrt{196} = 14$; dan $2^4 = 16$. Totalnya $50 + 14 + 16 = \\mathbf{80}$."
       }
     ]
   },

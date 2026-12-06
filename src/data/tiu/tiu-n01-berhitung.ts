@@ -9,174 +9,199 @@ export const tiuN01Berhitung: StudyModule = {
     'Konversi pecahan istimewa, eksponen, bentuk akar, dan identitas aljabar untuk penyederhanaan tanpa hitung kasar.',
   estimatedMinutes: 55,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Pecahan Istimewa & Persen — Hafal Tanpa Hitung',
-      fundamentalConcept:
-        'Setiap pecahan bisa diubah menjadi bilangan **desimal** dan **persen**. Aturan dasarnya adalah $\\frac{p}{q} = p \\div q$. Untuk pecahan **istimewa** yang sering keluar di soal SKD, membagi bersusun memakan waktu terlalu lama. Lebih cepat hafal nilai dasarnya. Contohnya, daripada menghitung $3 \\div 8$, cukup ingat $\\frac{1}{8} = 0{,}125$. Jadi $\\frac{3}{8} = 3 \\times 0{,}125 = 0{,}375$. Pecahan dengan penyebut yang hanya tersusun dari faktor prima $2$ dan/atau $5$ selalu menghasilkan desimal yang **berhenti** (angkanya tidak bersambung terus). Untuk mengubah pecahan ke persen, gunakan rumus $\\% = \\frac{p}{q} \\times 100$. Jika bilangan $A$ naik $x\\%$, hasil akhirnya $= A \\times \\left(1 + \\frac{x}{100}\\right)$. Jika turun $x\\%$, hasil akhirnya $= A \\times \\left(1 - \\frac{x}{100}\\right)$.',
-      fastTrick:
-        'Hafalkan tabel pecahan istimewa ($\\frac{1}{2}$ sampai $\\frac{1}{25}$) di bawah ini supaya tidak perlu membagi ulang saat ujian:\n- **Trik Tukar Posisi Persen (sifat komutatif)**: $a\\% \\text{ dari } b = b\\% \\text{ dari } a$. Contoh: $16\\% \\times 25 = 25\\% \\times 16 = \\frac{1}{4} \\times 16 = 4$.\n- **Trik Ubah Persen ke Pecahan**: $37{,}5\\% \\times 64 = \\frac{3}{8} \\times 64 = 24$; $14{,}28\\% \\times 49 = \\frac{1}{7} \\times 49 = 7$; $83{,}33\\% \\times 36 = \\frac{5}{6} \\times 36 = 30$.\n- **Trik Persen di atas** $100\\%$: $112{,}5\\% = 1 + \\frac{1}{8} = \\frac{9}{8}$; $133{,}33\\% = 1 + \\frac{1}{3} = \\frac{4}{3}$; $166{,}67\\% = \\frac{5}{3}$.',
-      commonTrap:
-        '**Jebakan yang sering terjadi**: salah menentukan angka pembagi saat ditanya persentase perbandingan. Contoh: soal menanyakan berapa persen $\\frac{3}{7}$ dari $\\frac{6}{7}$. Hitungan yang benar adalah $\\frac{3}{7} \\div \\frac{6}{7} = \\frac{3}{6} = \\frac{1}{2} = 50\\%$. Cek lagi kalimat soalnya: jika ditanya "berapa persen A dari B", hitung $\\frac{A}{B} \\times 100\\%$. Jika ditanya "berapa persen B dari A", hitung $\\frac{B}{A} \\times 100\\%$. Jangan langsung menjawab sebelum memastikan urutannya.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Pecahan Istimewa Unit (1/2 s.d. 1/25) & Trik Persen Cepat',
-      headers: ['Pecahan', 'Desimal', 'Persentase', 'Catatan / Pola Pengingat'],
-      rows: [
-        ['$\\frac{1}{2}$', '$0{,}5$', '$50\\%$', 'Setengah; acuan pembagian 2'],
-        ['$\\frac{1}{3}$', '$0{,}333\\dots$', '$33{,}33\\%$', 'Persis $\\frac{100}{3}\\%$; perhatikan akhiran $\\dots,33$'],
-        ['$\\frac{1}{4}$', '$0{,}25$', '$25\\%$', 'Seperempat; $\\frac{1}{2}$ dari $\\frac{1}{2}$'],
-        ['$\\frac{1}{5}$', '$0{,}2$', '$20\\%$', 'Setiap kelipatan $\\frac{1}{5}$ naik $20\\%$'],
-        ['$\\frac{1}{6}$', '$0{,}1667$', '$16{,}67\\%$', 'Setengah dari $\\frac{1}{3}$ ($33{,}33\\% \\div 2$)'],
-        ['$\\frac{1}{7}$', '$0{,}142857\\dots$', '$14{,}29\\%$', 'Siklus abadi $142857$ (sering keluar: $14{,}28\\% = \\frac{1}{7}$)'],
-        ['$\\frac{1}{8}$', '$0{,}125$', '$12{,}5\\%$', 'Setengah dari $\\frac{1}{4}$ ($25\\% \\div 2$)'],
-        ['$\\frac{1}{9}$', '$0{,}1111\\dots$', '$11{,}11\\%$', 'Digit kembar: $\\frac{n}{9} \\approx (11n){,}(11n)\\%$'],
-        ['$\\frac{1}{10}$', '$0{,}1$', '$10\\%$', 'Geser koma 1 digit ke kiri'],
-        ['$\\frac{1}{11}$', '$0{,}0909\\dots$', '$9{,}09\\%$', 'Kelipatan $9$: $\\frac{n}{11} = (9n){,}(9n)\\%$'],
-        ['$\\frac{1}{12}$', '$0{,}0833\\dots$', '$8{,}33\\%$', 'Setengah dari $\\frac{1}{6}$ ($16{,}67\\% \\div 2$)'],
-        ['$\\frac{1}{13}$', '$0{,}0769$', '$7{,}69\\%$', 'Mendekati $7{,}7\\%$; cek $13 \\times 77 = 1001$'],
-        ['$\\frac{1}{14}$', '$0{,}0714$', '$7{,}14\\%$', 'Setengah dari $\\frac{1}{7}$ ($14{,}28\\% \\div 2$)'],
-        ['$\\frac{1}{15}$', '$0{,}0667$', '$6{,}67\\%$', 'Sepertiga dari $20\\%$ ($\\frac{1}{3} \\times \\frac{1}{5}$)'],
-        ['$\\frac{1}{16}$', '$0{,}0625$', '$6{,}25\\%$', 'Setengah dari $\\frac{1}{8}$ ($12{,}5\\% \\div 2$)'],
-        ['$\\frac{1}{17}$', '$0{,}0588$', '$5{,}88\\%$', 'Sedikit di bawah $6\\%$ ($17 \\times 5{,}88 \\approx 100$)'],
-        ['$\\frac{1}{18}$', '$0{,}0556$', '$5{,}56\\%$', 'Setengah dari $\\frac{1}{9}$ ($11{,}11\\% \\div 2$)'],
-        ['$\\frac{1}{19}$', '$0{,}0526$', '$5{,}26\\%$', 'Sedikit di atas $5\\%$ ($19 \\times 5{,}26 \\approx 100$)'],
-        ['$\\frac{1}{20}$', '$0{,}05$', '$5\\%$', 'Seperdua puluh; $5\\% \\times 20 = 100\\%$'],
-        ['$\\frac{1}{21}$', '$0{,}0476$', '$4{,}76\\%$', 'Sepertiga dari $\\frac{1}{7}$ ($14{,}28\\% \\div 3$)'],
-        ['$\\frac{1}{22}$', '$0{,}0455$', '$4{,}55\\%$', 'Setengah dari $\\frac{1}{11}$ ($9{,}09\\% \\div 2$)'],
-        ['$\\frac{1}{23}$', '$0{,}0435$', '$4{,}35\\%$', 'Antara $4{,}5\\%$ dan $4{,}17\\%$ ($23 \\times 4{,}35 \\approx 100$)'],
-        ['$\\frac{1}{24}$', '$0{,}0417$', '$4{,}17\\%$', 'Setengah dari $\\frac{1}{12}$ ($8{,}33\\% \\div 2$)'],
-        ['$\\frac{1}{25}$', '$0{,}04$', '$4\\%$', 'Pas $4\\%$ karena $25 \\times 4 = 100$'],
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Berhitung Cepat & Aljabar Dasar dari Nol",
+    "content": "Dalam kehidupan sehari-hari, kita sering berhadapan dengan hitungan cepat tanpa alat bantu. Contohnya saat melihat label potongan harga **25%** di toko untuk barang seharga **Rp240.000**, atau saat membagi tagihan makan malam secara merata bersama teman. Orang yang terbiasa mengubah angka persen menjadi bagian pecahan sederhana tidak perlu menghitung perkalian bersusun yang panjang, karena **25%** sama artinya dengan membagi harga menjadi **4 bagian sama besar**.\n\nPada ujian Seleksi Kompetensi Dasar Calon Pegawai Negeri Sipil (SKD CPNS), subtes Tes Intelegensia Umum (TIU) bagian numerik berhitung cepat sebenarnya tidak menguji seberapa kuat Anda menghitung perkalian angka ratusan atau ribuan secara manual. Soal-soal ini dirancang untuk menguji **kejelian mata dalam mengenali pola angka yang bisa disederhanakan** agar selesai dalam waktu kurang dari satu menit tanpa kalkulator.\n\nUntuk menguasai modul ini dari nol, kita akan memakai lima komponen dasar secara bertahap: **pecahan dan persentase**, **bilangan berpangkat** (perkalian berulang), **bentuk akar** (kebalikan dari pangkat), **bilangan kuadrat dan kubik**, serta **pola persamaan huruf dan angka (aljabar)**. Sebelum masuk ke aturan pertama, mari kenali dua simbol paling dasar yang selalu muncul:\n\n1) Simbol **$=$** dibaca **\"sama dengan\"**, artinya nilai di sisi kiri dan sisi kanan setara, misalnya $2 + 3 = 5$ (dua ditambah tiga sama dengan lima).\n2) Simbol **$\\times$** dibaca **\"dikali\"**, dan simbol **$\\%$** dibaca **\"persen\"** yang berarti **per seratus**, misalnya **$50\\%$** dibaca **\"lima puluh persen\"** yang artinya lima puluh bagian dari seratus bagian keseluruhan.",
+    "keyPoints": [
+      "Soal berhitung SKD bukan lomba hitung kasar bersusun, melainkan lomba mengenali pola penyederhanaan angka.",
+      "Setiap persen atau desimal yang tampak rumit di soal hampir selalu merupakan penyamaran dari pecahan sederhana.",
+      "Menguasai arti simbol dasar ($=$, $\\times$, $\\%$) memastikan Anda tidak salah membaca maksud kalimat matematika di soal."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Cara Mengubah Persen & Desimal menjadi Pecahan Unit Dasar (1/2 sampai 1/10)",
+    "content": "Aturan pertama yang wajib Anda kuasai adalah mengubah angka **persen** atau **desimal** menjadi **pecahan unit** (pecahan yang angka atasnya bernilai **1**, berbentuk $\\frac{1}{n}$). Mari kenali simbolnya terlebih dahulu: bentuk **$\\frac{a}{b}$** dibaca **\"a per b\"**, artinya bilangan $a$ (pembilang, angka di atas) dibagi oleh bilangan $b$ (penyebut, angka di bawah). Sementara tanda koma pada desimal seperti **$0{,}25$** dibaca **\"nol koma dua lima\"**, dan simbol **$\\approx$** dibaca **\"kira-kira sama dengan\"** untuk angka pembulatan.\n\nMengapa aturan mengubah persen ke pecahan ini sangat membantu? Karena tanda **$\\%$** berarti membagi dengan **100**. Sebagai contoh nyata, jika Anda membagi uang **Rp400.000** kepada **4 orang** secara merata, setiap orang mendapat seperempat bagian (**$\\frac{1}{4}$**), yang nilainya sama dengan **$25\\%$** karena $\\frac{25}{100}$ jika sama-sama dibagi 25 menghasilkan **$\\frac{1}{4}$**. Jadi, menghitung **$25\\% \\times 400.000$** jauh lebih cepat jika langsung dihitung sebagai **$\\frac{1}{4} \\times 400.000$** atau cukup membagi $400.000$ dengan $4$, yaitu **Rp100.000**.\n\nPada bagian ini, fokuslah pada pecahan unit dasar dari **$\\frac{1}{2}$** hingga **$\\frac{1}{10}$**. Perhatikan bahwa beberapa pembagian $100$ menghasilkan angka koma berulang sehingga di soal sering ditulis dalam bentuk pembulatan dua angka di belakang koma, seperti $\\frac{1}{3} \\approx 33{,}33\\%$, $\\frac{1}{6} \\approx 16{,}67\\%$, dan $\\frac{1}{7} \\approx 14{,}28\\%$.",
+    "keyPoints": [
+      "$\\frac{1}{2} = 50\\% = 0{,}5$ (cukup bagi 2) dan $\\frac{1}{4} = 25\\% = 0{,}25$ (cukup bagi 4).",
+      "$\\frac{1}{5} = 20\\% = 0{,}2$ (cukup bagi 5) dan $\\frac{1}{10} = 10\\% = 0{,}1$ (cukup geser koma ke kiri satu angka).",
+      "$\\frac{1}{3} \\approx 33{,}33\\%$, $\\frac{1}{6} \\approx 16{,}67\\%$, $\\frac{1}{7} \\approx 14{,}28\\%$, $\\frac{1}{8} = 12{,}5\\%$, dan $\\frac{1}{9} \\approx 11{,}11\\%$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Trik Mengenali Pecahan Unit Lanjutan (1/11 sampai 1/25) Tanpa Hafalan Kaku",
+    "content": "Setelah menguasai pecahan hingga $\\frac{1}{10}$, soal SKD sering memunculkan angka persen yang lebih kecil, seperti **$9{,}09\\%$**, **$8{,}33\\%$**, atau **$6{,}25\\%$**. Jika Anda mencoba menghitung $6{,}25 \\div 100 \\times 640$ secara bersusun, waktu Anda akan habis untuk mengurus tanda koma. Sebaliknya, jika Anda tahu pecahan pasangannya, hitungan selesai dalam tiga detik.\n\nAnda tidak perlu menghafal seluruh daftar secara kaku karena ada **aturan pembagian terbalik** yang berlaku: karena $100\\%$ adalah satu kesatuan penuh, maka untuk menebak pecahan unit $\\frac{1}{n}$ dari angka persen $p\\%$, cukup tanyakan: **\"100 dibagi angka berapa yang hasilnya mendekati $p$?\"** Contohnya, jika muncul **$8{,}33\\%$**, kita tahu $8 \\times 12 = 96$ (paling dekat dengan $100$), sehingga **$8{,}33\\%$** pasti sama dengan **$\\frac{1}{12}$**. Contoh lain, saat melihat biaya administrasi bank sebesar **$5\\%$** dari tagihan **Rp480.000**, karena $100 \\div 5 = 20$, maka **$5\\%$** sama dengan **$\\frac{1}{20}$**, sehingga biayanya adalah $480.000 \\div 20 = \\mathbf{Rp24.000}$.\n\nAda pula pasangan kembar yang sangat mudah diingat antara **per-9** dan **per-11**. Untuk $\\frac{1}{9}$, nilai persennya adalah angka kembar sebelas (**$11{,}11\\%$**), sedangkan untuk $\\frac{1}{11}$, nilai persennya adalah kelipatan sembilan (**$9{,}09\\%$**). Keduanya saling bertukar tempat sehingga mudah dikenali seketika.",
+    "keyPoints": [
+      "Gunakan uji kali mendekati $100$: $8{,}33\\% \\rightarrow 8 \\times 12 = 96$ (jadi $\\frac{1}{12}$), $6{,}25\\% \\rightarrow 6{,}25 \\times 16 = 100$ (jadi $\\frac{1}{16}$).",
+      "Pasangan tukar tempat: $\\frac{1}{9} \\approx 11{,}11\\%$ dan $\\frac{1}{11} \\approx 9{,}09\\%$.",
+      "Pecahan unit lain yang sering keluar: $\\frac{1}{15} \\approx 6{,}67\\%$, $\\frac{1}{20} = 5\\%$, $\\frac{1}{24} \\approx 4{,}17\\%$, dan $\\frac{1}{25} = 4\\%$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Kelipatan Pecahan Kunci & Siklus Angka Berulang Per-7 (142857)",
+    "content": "Jika pada bagian sebelumnya angka pembilang (angka atas pecahan) selalu bernilai **1**, maka pada tahap ini kita mengembangkannya menjadi **pecahan kelipatan**, di mana angka pembilang lebih dari 1, seperti $\\frac{2}{3}$, $\\frac{3}{4}$, $\\frac{3}{8}$, atau $\\frac{5}{6}$. Prinsip kerjanya sangat sederhana: **kalikan saja nilai persen pecahan unitnya dengan pembilang baru**. Sebagai contoh sehari-hari, jika 1 potong pizza dari 8 potong bernilai $12{,}5\\%$, maka mengambil 3 potong ($\\frac{3}{8}$) berarti $3 \\times 12{,}5\\% = \\mathbf{37{,}5\\%}$.\n\nPola yang paling menarik dan sering keluar di soal SKD adalah **keluarga pecahan per-7**. Jika kita membagi $100$ dengan $7$, hasilnya membentuk rangkaian enam angka berulang yang urutannya tidak pernah berubah, yaitu **1-4-2-8-5-7**. Untuk $\\frac{1}{7}$, persennya dimulai dari angka terkecil pertama ($1$), menjadi **$14{,}28\\%$**. Untuk $\\frac{2}{7}$, urutan dimulai dari angka terkecil kedua ($2$), menjadi **$28{,}57\\%$**. Untuk $\\frac{3}{7}$, dimulai dari angka terkecil ketiga ($4$), menjadi **$42{,}86\\%$**, dan seterusnya hingga $\\frac{6}{7} \\approx 85{,}71\\%$.\n\nPola berulang juga berlaku rapi pada keluarga **per-9** dan **per-11**. Setiap kelipatan per-9 selalu menghasilkan angka kembar (misalnya $\\frac{2}{9} \\approx 22{,}22\\%$, $\\frac{4}{9} \\approx 44{,}44\\%$, $\\frac{7}{9} \\approx 77{,}78\\%$). Sementara setiap kelipatan per-11 selalu berupa perkalian angka **9** yang berulang (misalnya $\\frac{3}{11} \\approx 27{,}27\\%$, $\\frac{5}{11} \\approx 45{,}45\\%$, $\\frac{7}{11} \\approx 63{,}64\\%$).",
+    "keyPoints": [
+      "Keluarga per-8 ganjil: $\\frac{1}{8} = 12{,}5\\%$, $\\frac{3}{8} = 37{,}5\\%$, $\\frac{5}{8} = 62{,}5\\%$, dan $\\frac{7}{8} = 87{,}5\\%$.",
+      "Keluarga per-3, per-4, per-6: $\\frac{2}{3} \\approx 66{,}67\\%$, $\\frac{3}{4} = 75\\%$, dan $\\frac{5}{6} \\approx 83{,}33\\%$.",
+      "Siklus per-7 selalu memakai angka 142857: $\\frac{1}{7} \\approx 14{,}28\\%$, $\\frac{2}{7} \\approx 28{,}57\\%$, $\\frac{3}{7} \\approx 42{,}86\\%$, $\\frac{4}{7} \\approx 57{,}14\\%$, $\\frac{5}{7} \\approx 71{,}43\\%$, $\\frac{6}{7} \\approx 85{,}71\\%$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Bilangan Berpangkat (Eksponen) & Aturan Menyamakan Bilangan Pokok",
+    "content": "Sekarang kita beralih ke aturan hitung **bilangan berpangkat** (sering disebut **eksponen**). Mari kenali simbolnya: penulisan **$a^n$** dibaca **\"a pangkat n\"**. Huruf **$a$** disebut **bilangan pokok** (angka utama yang berada di bawah), dan huruf **$n$** yang ditulis kecil di kanan atas disebut **pangkat**. Artinya adalah angka $a$ dikalikan dengan dirinya sendiri secara berulang sebanyak $n$ kali. Contoh kalimat nyatanya: $2^3$ dibaca **\"dua pangkat tiga\"**, yang artinya $2 \\times 2 \\times 2 = 8$.\n\nDalam soal SKD, angka berpangkat sering muncul sebagai pecahan besar seperti $\\frac{5^7 \\times 25^2}{125^3}$. Mengapa aturan pangkat berlaku dan bisa dikerjakan tanpa mengalikan angka jutaan? Karena perkalian bilangan berpangkat yang bilangan pokoknya sama cukup **menjumlahkan pangkatnya**. Misalnya $5^2 \\times 5^3$ berarti $(5 \\times 5) \\times (5 \\times 5 \\times 5)$, sehingga ada 5 buah angka 5 yang dikalikan, hasilnya $5^{2+3} = 5^5$. Sebaliknya, pada pembagian, angka yang sama di atas dan di bawah saling mencoret sehingga **pangkatnya dikurangi** ($5^7 \\div 5^4 = 5^{7-4} = 5^3$). Jika ada pangkat di dalam kurung lalu dipangkatkan lagi di luar kurung seperti $(5^2)^3$, maka **pangkatnya dikalikan** ($5^{2 \\times 3} = 5^6$).\n\nBayangkan contoh sehari-hari berupa lipatan kertas atau pembelahan sel yang selalu menjadi dua kali lipat setiap tahap: tahap ke-1 ada $2^1 = 2$, tahap ke-2 ada $2^2 = 4$, tahap ke-3 ada $2^3 = 8$. Kunci utama mengerjakan soal pangkat adalah **menyamakan semua bilangan pokok terlebih dahulu** (misalnya ubah $25$ menjadi $5^2$ dan $125$ menjadi $5^3$) sebelum menggabungkan pangkatnya.",
+    "keyPoints": [
+      "Langkah pertama selalu samakan bilangan pokoknya (contoh: $4 = 2^2$, $8 = 2^3$, $25 = 5^2$, $125 = 5^3$).",
+      "Aturan kali: $a^m \\times a^n = a^{m+n}$ (bilangan pokok sama, pangkat dijumlahkan).",
+      "Aturan bagi dan pangkat ganda: $\\frac{a^m}{a^n} = a^{m-n}$ dan $(a^m)^n = a^{m \\times n}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Bentuk Akar & Cara Menyederhanakan Akar Tak Bulat",
+    "content": "Jika pangkat adalah perkalian berulang, maka **bentuk akar** adalah kebalikannya, yaitu mencari angka asal sebelum dipangkatkan. Mari kenali dua simbol akar yang wajib Anda ketahui: pertama, simbol **$\\sqrt{x}$** dibaca **\"akar kuadrat dari x\"** atau cukup **\"akar dari x\"**, artinya mencari bilangan positif yang jika dikalikan dengan dirinya sendiri menghasilkan $x$ (contoh: $\\sqrt{36} = 6$ karena $6 \\times 6 = 36$). Kedua, simbol **$\\sqrt[3]{x}$** dibaca **\"akar pangkat tiga dari x\"**, artinya mencari bilangan yang jika dikalikan sebanyak tiga kali berturut-turut menghasilkan $x$ (contoh: $\\sqrt[3]{8} = 2$ karena $2 \\times 2 \\times 2 = 8$).\n\nBagaimana jika di soal muncul angka yang tidak bulat akarnya, seperti $\\sqrt{48} + \\sqrt{75} - \\sqrt{27}$? Ingat aturan tunggal ini: **pecah angka di dalam akar menjadi perkalian dua angka, di mana salah satunya adalah bilangan kuadrat sempurna** ($4, 9, 16, 25, 36, 49, \\dots$) agar bisa ditarik keluar dari tanda akar. Mengapa? Karena secara matematis $\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b}$. Jadi $\\sqrt{48}$ dipecah menjadi $\\sqrt{16 \\times 3} = \\sqrt{16} \\times \\sqrt{3} = 4\\sqrt{3}$.\n\nBayangkan contoh sehari-hari ketika Anda menjumlahkan barang sejenis: 4 buah apel ditambah 5 buah apel dikurangi 3 buah apel sama dengan 6 buah apel. Prinsip yang sama persis berlaku pada penjumlahan dan pengurangan bentuk akar: selama angka di dalam tanda akar sudah sama (misalnya sama-sama $\\sqrt{3}$), Anda cukup menjumlahkan dan mengurangkan angka di depannya saja.",
+    "keyPoints": [
+      "Pecah bilangan di dalam akar menggunakan bilangan kuadrat sempurna ($4, 9, 16, 25, 36, 49, \\dots$).",
+      "Keluarkan akar bilangan kuadrat tersebut ke depan tanda akar, sedangkan angka sisanya tetap di dalam akar.",
+      "Penjumlahan dan pengurangan akar hanya bisa dilakukan jika angka di dalam akarnya sudah sama persis: $a\\sqrt{c} + b\\sqrt{c} = (a+b)\\sqrt{c}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Pola Bilangan Kuadrat (1²–30²) & Kubik (1³–12³)",
+    "content": "Untuk mempercepat proses penarikan akar maupun perkalian angka kembar, Anda perlu akrab dengan **bilangan kuadrat** (pangkat dua, simbol **$a^2$** dibaca **\"a kuadrat\"**) dan **bilangan kubik** (pangkat tiga, simbol **$a^3$** dibaca **\"a kubik\"** atau **\"a pangkat tiga\"**). Contoh sehari-hari bilangan kuadrat adalah menghitung luas lantai berbentuk persegi berukuran $15\\text{ meter} \\times 15\\text{ meter} = 15^2 = 225\\text{ m}^2$, sedangkan contoh bilangan kubik adalah menghitung isi wadah kotak kubus berukuran $10\\text{ cm} \\times 10\\text{ cm} \\times 10\\text{ cm} = 10^3 = 1000\\text{ cm}^3$.\n\nKabar baiknya, Anda bisa menghitung cepat bilangan kuadrat yang berakhiran angka **5** (seperti $15^2, 25^2, 35^2, 45^2$) tanpa menghafal: **kalikan angka depannya dengan satu angka di atasnya, lalu tempelkan angka $25$ di belakangnya**. Contohnya, untuk $35^2$, angka depannya adalah $3$, satu angka di atasnya adalah $4$; kalikan $3 \\times 4 = 12$, lalu tempelkan $25$, hasilnya langsung **$1225$**. Aturan ini berlaku karena sifat pengelompokan puluhan dalam perkalian angka berakhiran 5 selalu menyisakan nilai satuan $5 \\times 5 = 25$.\n\nSementara untuk mengenali akar pangkat tiga (kubik) dari angka ribuan seperti $\\sqrt[3]{1331}$ atau $\\sqrt[3]{1728}$, cukup perhatikan **angka paling belakang (satuan)** dan **angka ribuan di depannya**. Untuk $1331$, angka belakangnya $1$ (pasti dari $1^3 = 1$) dan ribuannya $1$, sehingga hasilnya **$11$**. Untuk $1728$, angka belakangnya $8$ (berasal dari $2^3 = 8$) dan ribuannya $1$, sehingga hasilnya **$12$**.",
+    "keyPoints": [
+      "Kuadrat penting $11^2$–$20^2$: $11^2=121$, $12^2=144$, $13^2=169$, $14^2=196$, $15^2=225$, $16^2=256$, $17^2=289$, $18^2=324$, $19^2=361$, $20^2=400$.",
+      "Trik kuadrat akhiran 5: kalikan angka depan ($n$) dengan $(n+1)$, lalu tulis $25$ di belakangnya (contoh: $45^2 \\rightarrow 4 \\times 5 = 20 \\rightarrow 2025$).",
+      "Kubik penting: $1^3=1$, $2^3=8$, $3^3=27$, $4^3=64$, $5^3=125$, $6^3=216$, $7^3=343$, $8^3=512$, $9^3=729$, $10^3=1000$, $11^3=1331$, $12^3=1728$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Pangkat Basis 2 (2¹–2¹⁰) & Basis 3 (3¹–3⁶) dalam Persamaan",
+    "content": "Dalam soal persamaan aljabar berpangkat, peserta sering diminta mencari nilai huruf yang belum diketahui (biasanya huruf **$x$** atau **$n$**), misalnya $2^{x+2} = 512$ atau $3^{2x-1} = 243$. Aturan tunggal yang berlaku pada persamaan ini adalah: **jika sisi kiri dan sisi kanan tanda sama dengan ($=$) sudah memiliki bilangan pokok yang persis sama, maka pangkat di kiri pasti sama dengan pangkat di kanan**.\n\nMengapa demikian? Karena hasil pangkat dari satu bilangan pokok positif (selain $1$) bersifat unik dan tidak pernah bertukar nilai. Dalam dunia nyata, pangkat basis 2 sangat akrab dengan ukuran penyimpanan data komputer dan telepon genggam: kita mengenal angka $64$, $128$, $256$, $512$, hingga $1024$ (1 kilobyte). Angka-angka tersebut tidak muncul sembarangan, melainkan hasil pangkat dari angka **2**, yaitu $2^6 = 64$, $2^7 = 128$, $2^8 = 256$, $2^9 = 512$, dan $2^{10} = 1024$.\n\nBegitu pula dengan keluarga pangkat basis **3** yang sangat sering muncul di soal deret maupun persamaan SKD, yaitu $3^1 = 3$, $3^2 = 9$, $3^3 = 27$, $3^4 = 81$, $3^5 = 243$, dan $3^6 = 729$. Saat melihat angka $243$ di ruas kanan persamaan $3^{2x-1} = 243$, Anda langsung mengubah $243$ menjadi $3^5$, mencoret bilangan pokok $3$ di kedua sisi, lalu menyelesaikan hitungan sederhana $2x - 1 = 5$.",
+    "keyPoints": [
+      "Daftar wajib basis 2: $2^1=2$, $2^2=4$, $2^3=8$, $2^4=16$, $2^5=32$, $2^6=64$, $2^7=128$, $2^8=256$, $2^9=512$, $2^{10}=1024$.",
+      "Daftar wajib basis 3: $3^1=3$, $3^2=9$, $3^3=27$, $3^4=81$, $3^5=243$, $3^6=729$.",
+      "Jika $a^{f(x)} = a^k$ dengan bilangan pokok $a > 1$, langsung samakan pangkatnya: $f(x) = k$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Tripel Pythagoras & Segitiga Siku-Siku Istimewa",
+    "content": "Dalam soal cerita berhitung cepat, Anda sering diminta mencari jarak terpendek seseorang yang berjalan ke Utara lalu berbelok ke Timur, atau tinggi tangga yang bersandar pada dinding tegak. Lintasan tersebut membentuk **segitiga siku-siku** (segitiga yang salah satu sudutnya tegak lurus bernilai **$90^\\circ$**). Mari kenali simbol sudutnya: tanda lingkaran kecil di kanan atas angka seperti **$90^\\circ$** dibaca **\"sembilan puluh derajat\"**, yaitu satuan ukuran besar sudut.\n\nSecara aturan dasar (Teorema Pythagoras), kuadrat sisi miring (sisi terpanjang di depan sudut $90^\\circ$) sama dengan jumlah kuadrat kedua sisi tegaknya ($a^2 + b^2 = c^2$). Namun, jika Anda selalu menghitung kuadrat lalu menarik akar secara manual, waktu ujian akan terbuang. Sebagai jalan pintas, gunakan **Tripel Pythagoras** (enam pasangan tiga bilangan bulat yang selalu cocok untuk segitiga siku-siku) beserta **kelipatannya**. Misalnya, jika pasangan dasarnya adalah **$(3, 4, 5)$**, maka jika semua dikali $3$ menjadi **$(9, 12, 15)$**, atau dikali $5$ menjadi **$(15, 20, 25)$**, pasangannya tetap berlaku.\n\nSelain tripel bilangan bulat, ada satu segitiga istimewa yang sangat sering dipakai untuk menghitung panjang garis diagonal lapangan atau taman berbentuk persegi, yaitu segitiga dengan sudut **$45^\\circ - 45^\\circ - 90^\\circ$**. Jika panjang sisi persegi adalah $s$, maka panjang diagonalnya langsung **$s\\sqrt{2}$** tanpa perlu menghitung rumus Pythagoras lagi.",
+    "keyPoints": [
+      "Enam Tripel Pythagoras wajib: $(3, 4, 5)$, $(5, 12, 13)$, $(7, 24, 25)$, $(8, 15, 17)$, $(9, 40, 41)$, dan $(20, 21, 29)$.",
+      "Seluruh kelipatan dari tripel dasar (misalnya $2\\times$, $3\\times$, $4\\times$) tetap merupakan segitiga siku-siku yang sah.",
+      "Diagonal persegi bersisi $s$ (segitiga siku-siku sama kaki sudut $45^\\circ$) selalu bernilai $s\\sqrt{2}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Pola Persamaan Aljabar Kuadrat — Selisih Kuadrat, Kuadrat Jumlah & Kuadrat Selisih",
+    "content": "Sekarang kita masuk ke inti aljabar berhitung cepat. Dalam aljabar, huruf seperti **$a$**, **$b$**, **$p$**, atau **$q$** dipakai sebagai wadah pengganti angka agar satu aturan hitung bisa dipakai untuk angka berapa pun. Perhatikan simbol tanda kurung pada **$(a + b)^2$**: penulisan ini dibaca **\"kuadrat dari hasil penjumlahan a dan b\"**, yang berarti $(a + b) \\times (a + b)$. Ini berbeda jauh dengan $a^2 + b^2$ karena ada suku tengah berupa $2ab$.\n\nAda tiga pola kuadrat aljabar yang selalu bernilai sama (sering disebut **identitas aljabar**):\n1) **Selisih Kuadrat**: $a^2 - b^2 = (a + b)(a - b)$. Aturan ini adalah penyelamat terbesar di soal SKD. Saat melihat soal $\\frac{64^2 - 36^2}{64 - 36}$, Anda dilarang keras mengkuadratkan $64$ dan $36$. Ubah pembilangnya menjadi $(64 + 36)(64 - 36)$, lalu coret $(64 - 36)$ dengan angka di bawahnya sehingga tersisa $64 + 36 = \\mathbf{100}$.\n2) **Kuadrat Jumlah**: $(a + b)^2 = a^2 + 2ab + b^2$. Pola ini berguna saat soal memberikan nilai $(p + q)$ dan hasil kali $pq$, lalu menanyakan nilai $p^2 + q^2$.\n3) **Kuadrat Selisih**: $(a - b)^2 = a^2 - 2ab + b^2$. Dalam kehidupan sehari-hari atau hitungan cepat, pola ini membuat kita bisa menghitung $98^2$ dengan cara memecahnya menjadi $(100 - 2)^2 = 100^2 - 2(100)(2) + 2^2 = 10.000 - 400 + 4 = \\mathbf{9604}$.",
+    "keyPoints": [
+      "Selisih kuadrat: $a^2 - b^2 = (a + b)(a - b)$. Khusus dua angka berurutan, $(n+1)^2 - n^2$ langsung sama dengan $(n+1) + n$.",
+      "Kuadrat jumlah: $(a + b)^2 = a^2 + 2ab + b^2$, sehingga $a^2 + b^2 = (a + b)^2 - 2ab$.",
+      "Kuadrat selisih: $(a - b)^2 = a^2 - 2ab + b^2$, sangat efektif untuk menghitung kuadrat angka dekat $100$ atau $1000$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Pola Aljabar Lanjutan (Kubik & Hubungan 4ab) serta Soal Gabungan Multi-Konsep",
+    "content": "Pada soal SKD tingkat lanjut atau soal penalaran tingkat tinggi (sering disebut **HOTS**, yaitu soal yang menuntut penggabungan beberapa langkah konsep sekaligus), pola kuadrat berkembang menjadi **pola pangkat tiga (kubik)** dan **desimal berulang**. Mari kenali simbol baru terlebih dahulu: penulisan **$0{,}\\overline{36}$** (memiliki garis mendatar di atas angka $36$, sama dengan $0{,}363636\\dots$) dibaca **\"nol koma tiga enam berulang terus-menerus\"**. Aturannya, setiap desimal berulang yang dimulai tepat di belakang koma dapat langsung diubah menjadi pecahan dengan penyebut angka **9** sebanyak angka yang berulang: 1 angka berulang per **$9$**, 2 angka berulang per **$99$** (jadi $0{,}\\overline{36} = \\frac{36}{99} = \\frac{4}{11}$).\n\nUntuk pola aljabar lanjutan, kenali tiga bentuk wajib berikut:\n1) **Kubik Jumlah**: $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. Jika di soal muncul pecahan $\\frac{a^3 + b^3}{a^2 - ab + b^2}$, Anda tidak perlu menghitung pangkat tiga karena hasil pembagiannya langsung **$a + b$**.\n2) **Kubik Selisih**: $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$. Jika muncul $\\frac{a^3 - b^3}{a - b}$, hasilnya langsung **$a^2 + ab + b^2$**.\n3) **Hubungan $(a + b)$ dengan $(a - b)$**: jika kita kurangkan kuadrat jumlah dengan kuadrat selisih, diperoleh rumus **$(a + b)^2 - (a - b)^2 = 4ab$**, yang memudahkan kita mencari nilai $ab$ tanpa perlu mencari nilai $a$ dan $b$ satu per satu.\n\nSaat menghadapi soal gabungan yang terlihat panjang, tetap tenang dan pecah per bagian: selesaikan pecahan/desimal berulangnya lebih dulu, lalu terapkan pola kuadrat atau kubiknya.",
+    "keyPoints": [
+      "Desimal berulang dua digit di belakang koma: $0{,}\\overline{ab} = \\frac{ab}{99}$ (contoh: $0{,}\\overline{36} = \\frac{36}{99} = \\frac{4}{11}$).",
+      "Kubik jumlah dan selisih: $\\frac{a^3 + b^3}{a^2 - ab + b^2} = a + b$ dan $\\frac{a^3 - b^3}{a - b} = a^2 + ab + b^2$.",
+      "Hubungan penjumlahan dan pengurangan: $4ab = (a + b)^2 - (a - b)^2$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Jebakan Klasik Peserta SKD & Protokol Langkah Cepat 10 Detik",
+    "content": "Meskipun sudah hafal rumus, banyak peserta tetap kehilangan poin karena terjebak pada kesalahan hitung kecil yang memang sengaja dipasang pembuat soal. Jebakan pertama dan paling sering terjadi adalah **mengabaikan tanda kurung dan suku tengah pada kuadrat maupun akar**. Banyak peserta mengira $(a + b)^2$ sama dengan $a^2 + b^2$, atau mengira $\\sqrt{13^2 - 12^2}$ sama dengan $13 - 12 = 1$. Padahal, tanda akar mengikat seluruh operasi di dalamnya: Anda wajib menyelesaikan $13^2 - 12^2 = 25$ terlebih dahulu sebelum menarik akarnya menjadi $\\sqrt{25} = 5$.\n\nJebakan kedua adalah **tertukar pasangan persen mirip** seperti mengira $9{,}09\\%$ adalah $\\frac{1}{9}$ (padahal $\\frac{1}{11}$) dan $11{,}11\\%$ adalah $\\frac{1}{11}$ (padahal $\\frac{1}{9}$), serta salah menghitung $\\frac{1}{6} \\approx 16{,}67\\%$ dengan $\\frac{1}{16} = 6{,}25\\%$. Jebakan ketiga adalah **terjebak menghitung kasar** ketika melihat angka berulang atau kuadrat selisih angka besar, padahal waktunya hanya 50 detik per soal.\n\nAgar aman dan cepat, biasakan **Protokol Langkah Cepat 10 Detik** setiap membaca soal numerik: (1) **Pindai bentuk angka**—apakah ada persen istimewa, pangkat dengan bilangan pokok sama, atau pola $a^2 - b^2$; (2) **Ubah ke bentuk paling mudah**—tukar persen ke pecahan, samakan basis pangkat, atau faktorkan selisih kuadrat; (3) **Coret pembilang dan penyebut** atau angka sejenis; (4) **Periksa kembali tanda tambah/kurang** dan cek angka satuannya sebelum memilih opsi jawaban.",
+    "keyPoints": [
+      "Jebakan fatal 1: $\\sqrt{a^2 - b^2} \\neq a - b$ dan $(a + b)^2 \\neq a^2 + b^2$ (selalu selesaikan operasi di dalam tanda akar atau kurung lebih dulu).",
+      "Jebakan fatal 2: Jangan tertukar $\\frac{1}{9} \\approx 11{,}11\\%$ dengan $\\frac{1}{11} \\approx 9{,}09\\%$, serta $\\frac{1}{6} \\approx 16{,}67\\%$ dengan $\\frac{1}{16} = 6{,}25\\%$.",
+      "Protokol 10 Detik: Pindai pola angka $\\rightarrow$ Ubah ke pecahan/basis/faktor aljabar $\\rightarrow$ Coret yang sama $\\rightarrow$ Cek satuan akhir."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 13: Peta Rangkuman Cepat Berhitung & Aljabar SKD",
+    "headers": [
+      "Kategori Pola",
+      "Bentuk yang Muncul di Soal",
+      "Ubah Seketika Menjadi",
+      "Contoh Penerapan Cepat"
+    ],
+    "rows": [
+      [
+        "Pecahan Unit Dasar",
+        "$50\\%$, $33{,}33\\%$, $25\\%$, $20\\%$, $16{,}67\\%$, $12{,}5\\%$",
+        "$\\frac{1}{2}, \\frac{1}{3}, \\frac{1}{4}, \\frac{1}{5}, \\frac{1}{6}, \\frac{1}{8}$",
+        "$12{,}5\\% \\times 640 = \\frac{1}{8} \\times 640 = 80$"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '3. Kelipatan Pecahan Kunci & Pola Berulang (2/3, 3/4, Per-7, 8, 9, 11, 12)',
-      headers: ['Kelompok', 'Pecahan', 'Desimal & Persen', 'Rumus Pola Cepat'],
-      rows: [
-        ['Per-3 & Per-4', '$\\frac{2}{3},\\ \\frac{3}{4}$', '$66{,}67\\%\\ (0{,}667);\\ 75\\%\\ (0{,}75)$', '$\\frac{2}{3} = 2 \\times 33{,}33\\%$; $\\frac{3}{4} = 3 \\times 25\\%$'],
-        ['Per-5', '$\\frac{2}{5},\\ \\frac{3}{5},\\ \\frac{4}{5}$', '$40\\%\\ (0{,}4);\\ 60\\%\\ (0{,}6);\\ 80\\%\\ (0{,}8)$', 'Kalikan pembilang dengan $20\\%$'],
-        ['Per-6', '$\\frac{5}{6}$', '$83{,}33\\%\\ (0{,}8333)$', '$100\\% - 16{,}67\\% = 83{,}33\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{1}{7}$', '$14{,}2857\\%\\ (0{,}\\overline{142857})$', 'Mulai dari digit terkecil ke-1: $1 \\to 14{,}28\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{2}{7}$', '$28{,}5714\\%\\ (0{,}\\overline{285714})$', 'Mulai dari digit terkecil ke-2: $2 \\to 28{,}57\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{3}{7}$', '$42{,}8571\\%\\ (0{,}\\overline{428571})$', 'Mulai dari digit terkecil ke-3: $4 \\to 42{,}86\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{4}{7}$', '$57{,}1428\\%\\ (0{,}\\overline{571428})$', 'Mulai dari digit terkecil ke-4: $5 \\to 57{,}14\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{5}{7}$', '$71{,}4285\\%\\ (0{,}\\overline{714285})$', 'Mulai dari digit terkecil ke-5: $7 \\to 71{,}43\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{6}{7}$', '$85{,}7142\\%\\ (0{,}\\overline{857142})$', 'Mulai dari digit terkecil ke-6: $8 \\to 85{,}71\\%$'],
-        ['Per-8 (Ganjil)', '$\\frac{1}{8},\\ \\frac{3}{8},\\ \\frac{5}{8},\\ \\frac{7}{8}$', '$12{,}5\\%;\\ 37{,}5\\%;\\ 62{,}5\\%;\\ 87{,}5\\%$', 'Genapnya: $\\frac{2}{8}=25\\%$, $\\frac{4}{8}=50\\%$, $\\frac{6}{8}=75\\%$'],
-        ['Per-9 (1–4)', '$\\frac{1}{9},\\ \\frac{2}{9},\\ \\frac{3}{9},\\ \\frac{4}{9}$', '$11{,}11\\%;\\ 22{,}22\\%;\\ 33{,}33\\%;\\ 44{,}44\\%$', 'Digit kembar $n \\times 11{,}11\\%$ ($\\frac{3}{9}=\\frac{1}{3}$)'],
-        ['Per-9 (5–8)', '$\\frac{5}{9},\\ \\frac{6}{9},\\ \\frac{7}{9},\\ \\frac{8}{9}$', '$55{,}56\\%;\\ 66{,}67\\%;\\ 77{,}78\\%;\\ 88{,}89\\%$', '$\\frac{6}{9}=\\frac{2}{3}$; pembulatan naik mulai $\\frac{5}{9}$'],
-        ['Per-11 (1–5)', '$\\frac{1}{11},\\ \\frac{2}{11},\\ \\frac{3}{11},\\ \\frac{4}{11},\\ \\frac{5}{11}$', '$9{,}09\\%;\\ 18{,}18\\%;\\ 27{,}27\\%;\\ 36{,}36\\%;\\ 45{,}45\\%$', 'Pola $9n{,}09n\\%$ ($0{,}\\overline{09}, 0{,}\\overline{18}, \\dots$)'],
-        ['Per-11 (6–10)', '$\\frac{6}{11},\\ \\frac{7}{11},\\ \\frac{8}{11},\\ \\frac{9}{11},\\ \\frac{10}{11}$', '$54{,}55\\%;\\ 63{,}64\\%;\\ 72{,}73\\%;\\ 81{,}82\\%;\\ 90{,}91\\%$', 'Pola $9n{,}09n\\%$ ($0{,}\\overline{54}, \\dots, 0{,}\\overline{90}$)'],
-        ['Per-12 (Kunci)', '$\\frac{1}{12},\\ \\frac{5}{12},\\ \\frac{7}{12},\\ \\frac{11}{12}$', '$8{,}33\\%;\\ 41{,}67\\%;\\ 58{,}33\\%;\\ 91{,}67\\%$', 'Lainnya disederhanakan: $\\frac{2}{12}=\\frac{1}{6}, \\frac{3}{12}=\\frac{1}{4}, \\frac{4}{12}=\\frac{1}{3}, \\frac{8}{12}=\\frac{2}{3}, \\frac{9}{12}=\\frac{3}{4}, \\frac{10}{12}=\\frac{5}{6}$'],
-        ['Per-15 & Per-16', '$\\frac{2}{15},\\ \\frac{3}{16},\\ \\frac{5}{16},\\ \\frac{7}{16}$', '$13{,}33\\%;\\ 18{,}75\\%;\\ 31{,}25\\%;\\ 43{,}75\\%$', 'Per-16 ganjil kelipatan $6{,}25\\%$; $\\frac{1}{20}=5\\%$, $\\frac{1}{25}=4\\%$'],
+      [
+        "Pecahan Kembar & Kecil",
+        "$11{,}11\\%$, $9{,}09\\%$, $8{,}33\\%$, $6{,}25\\%$, $5\\%$, $4\\%$",
+        "$\\frac{1}{9}, \\frac{1}{11}, \\frac{1}{12}, \\frac{1}{16}, \\frac{1}{20}, \\frac{1}{25}$",
+        "$8{,}33\\% \\times 720 = \\frac{1}{12} \\times 720 = 60$"
       ],
-    },
-    {
-      type: 'formula_derivation',
-      title: '4. Bilangan Berpangkat (Eksponen) & Bentuk Akar — Cara Menyederhanakan',
-      fundamentalConcept:
-        '**Eksponen** (bilangan berpangkat) berasal dari perkalian berulang: $a^n = \\underbrace{a \\times a \\times \\cdots \\times a}_{n \\text{ kali}}$. Bilangan $a$ disebut **bilangan pokok (basis)** dan $n$ disebut **pangkat**. Dari arti ini, berlaku enam aturan dasar:\n1. $a^m \\times a^n = a^{m+n}$ (bilangan pokok sama, pangkatnya dijumlah)\n2. $\\frac{a^m}{a^n} = a^{m-n}$ (bilangan pokok sama, pangkatnya dikurang)\n3. $(a^m)^n = a^{mn}$ (pangkat dipangkatkan lagi, pangkatnya dikali)\n4. $a^0 = 1$ untuk $a \\ne 0$ (berasal dari $a^n \\div a^n = a^0 = 1$)\n5. $a^{-n} = \\frac{1}{a^n}$ (pangkat negatif berarti kebalikannya atau satu per)\n6. $a^{\\frac{1}{n}} = \\sqrt[n]{a}$ (pangkat pecahan berubah menjadi bentuk akar)\n\nUntuk bentuk akar di bagian bawah pecahan (penyebut), gunakan cara **rasionalisasi** (menghilangkan tanda akar di penyebut). Caranya, kalikan $\\frac{p}{\\sqrt{a} - \\sqrt{b}}$ dengan **pasangan sekawan (konjugat)**, yaitu $\\frac{\\sqrt{a} + \\sqrt{b}}{\\sqrt{a} + \\sqrt{b}}$ (tanda kurang diubah menjadi tambah), sehingga hasilnya menjadi $\\frac{p(\\sqrt{a} + \\sqrt{b})}{a - b}$.',
-      fastTrick:
-        'Cara cepat soal pangkat dan akar:\n- **Samakan bilangan pokoknya**: jika bilangan pokok berbeda tetapi punya faktor prima yang sama, ubah dulu. Contoh: $8^x = (2^3)^x = 2^{3x}$.\n- **Patokan taksiran angka besar**: ingat $2^{10} = 1024 \\approx 10^3$. Nilai ini membantu menaksir hasil pangkat besar dengan cepat.\n- **Menyederhanakan akar di dalam akar**: bentuk $\\sqrt{a + b\\sqrt{c}}$ sering bisa disederhanakan karena bagian dalamnya sama dengan $(\\sqrt{p} + \\sqrt{q})^2$, asalkan ketemu dua bilangan $p$ dan $q$ dengan syarat $p + q = a$ dan $pq = \\frac{b^2 c}{4}$.',
-      commonTrap:
-        '**Jebakan yang sering membuat salah**: $(a + b)^2 \\ne a^2 + b^2$. Rumus yang benar adalah $(a + b)^2 = a^2 + 2ab + b^2$. Begitu juga $\\sqrt{a^2 + b^2} \\ne a + b$. Selalu **uji dulu dengan angka kecil** sebelum memakai cara cepat yang belum Anda ingat dengan pasti.',
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Tabel Bilangan Kuadrat (1²–30²) & Kubik (1³–12³)',
-      headers: ['Basis ($n$)', 'Kuadrat ($n^2$)', 'Basis ($n$)', 'Kuadrat ($n^2$) & Kubik ($n^3$)'],
-      rows: [
-        ['$1$ / $11$', '$1^2 = 1$ ; $11^2 = 121$', '$21$ / $1^3$', '$21^2 = 441$ ; $1^3 = 1$'],
-        ['$2$ / $12$', '$2^2 = 4$ ; $12^2 = 144$', '$22$ / $2^3$', '$22^2 = 484$ ; $2^3 = 8$'],
-        ['$3$ / $13$', '$3^2 = 9$ ; $13^2 = 169$', '$23$ / $3^3$', '$23^2 = 529$ ; $3^3 = 27$'],
-        ['$4$ / $14$', '$4^2 = 16$ ; $14^2 = 196$', '$24$ / $4^3$', '$24^2 = 576$ ; $4^3 = 64$'],
-        ['$5$ / $15$', '$5^2 = 25$ ; $15^2 = 225$', '$25$ / $5^3$', '$25^2 = 625$ ; $5^3 = 125$'],
-        ['$6$ / $16$', '$6^2 = 36$ ; $16^2 = 256$', '$26$ / $6^3$', '$26^2 = 676$ ; $6^3 = 216$'],
-        ['$7$ / $17$', '$7^2 = 49$ ; $17^2 = 289$', '$27$ / $7^3$', '$27^2 = 729$ ; $7^3 = 343$'],
-        ['$8$ / $18$', '$8^2 = 64$ ; $18^2 = 324$', '$28$ / $8^3$', '$28^2 = 784$ ; $8^3 = 512$'],
-        ['$9$ / $19$', '$9^2 = 81$ ; $19^2 = 361$', '$29$ / $9^3$', '$29^2 = 841$ ; $9^3 = 729$'],
-        ['$10$ / $20$', '$10^2 = 100$ ; $20^2 = 400$', '$30$ / $10^3$', '$30^2 = 900$ ; $10^3 = 1000$'],
-        ['$11^3$', '$11^3 = 1331$ (simetris Pascal)', '$12^3$', '$12^3 = 1728$ (1 lusin kubik)'],
+      [
+        "Siklus Per-7 & Kelipatan",
+        "$14{,}28\\%, 28{,}57\\%, 42{,}86\\%, 37{,}5\\%, 83{,}33\\%$",
+        "$\\frac{1}{7}, \\frac{2}{7}, \\frac{3}{7}, \\frac{3}{8}, \\frac{5}{6}$",
+        "$37{,}5\\% \\times 240 = \\frac{3}{8} \\times 240 = 90$"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '6. Pangkat Basis 2 (2¹–2¹⁰), Basis 3 (3¹–3⁶) & Tripel Pythagoras',
-      headers: ['Kategori', 'Ekspresi / Pasangan', 'Nilai / Kelipatan Umum', 'Kegunaan di Soal SKD'],
-      rows: [
-        ['Basis $2$ ($1$–$5$)', '$2^1, 2^2, 2^3, 2^4, 2^5$', '$2, 4, 8, 16, 32$', 'Pola deret geometri & pembelahan sel'],
-        ['Basis $2$ ($6$–$10$)', '$2^6, 2^7, 2^8, 2^9, 2^{10}$', '$64, 128, 256, 512, 1024$', 'Persamaan eksponen $2^x = 1024 \\Rightarrow x=10$'],
-        ['Basis $3$ ($1$–$6$)', '$3^1, 3^2, 3^3, 3^4, 3^5, 3^6$', '$3, 9, 27, 81, 243, 729$', 'Perhatikan $729 = 3^6 = 9^3 = 27^2$'],
-        ['Pythagoras I', '$(3, 4, 5)$', '$(6, 8, 10); (9, 12, 15); (12, 16, 20); (15, 20, 25)$', 'Paling sering muncul di jarak arah mata angin (Utara-Timur)'],
-        ['Pythagoras II', '$(5, 12, 13)$', '$(10, 24, 26); (15, 36, 39)$', 'Jarak kapal/pesawat & tangga bersandar'],
-        ['Pythagoras III', '$(7, 24, 25)$', '$(14, 48, 50)$', 'Variasi segitiga tinggi dan diagonal'],
-        ['Pythagoras IV', '$(8, 15, 17)$', '$(16, 30, 34)$', 'Jebakan umum: selisih sisi miring & alas hanya 2'],
-        ['Pythagoras V', '$(9, 40, 41)$ & $(11, 60, 61)$', 'Pola ganjil: $a^2 = b + c$ ($9^2=40+41$)', 'Hitung cepat sisi miring tanpa akar manual'],
-        ['Pythagoras VI', '$(12, 35, 37)$ & $(20, 21, 29)$', 'Tripel primitif lanjutan', 'Soal HOTS geometri & perpindahan'],
-        ['Sudut Istimewa', '$45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ & $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$', 'Rasio sisi $1:1:\\sqrt{2}$ dan $1:\\sqrt{3}:2$', 'Diagonal persegi $= s\\sqrt{2}$; tinggi sama sisi $= \\frac{s}{2}\\sqrt{3}$'],
+      [
+        "Desimal Berulang",
+        "$0{,}\\overline{a}$ atau $0{,}\\overline{ab}$ (misal $0{,}3636\\dots$)",
+        "$\\frac{a}{9}$ atau $\\frac{ab}{99}$",
+        "$0{,}\\overline{36} \\times 121 = \\frac{4}{11} \\times 121 = 44$"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '7. Identitas Aljabar Wajib — Daftar Pola yang Harus Dikenali Seketika',
-      headers: [
-        'Identitas / Pola',
-        'Rumus Ekspansi',
-        'Kapan Digunakan di Soal SKD',
+      [
+        "Bilangan Berpangkat",
+        "$a^m \\times a^n$, $\\frac{a^m}{a^n}$, $(a^m)^n$",
+        "$a^{m+n}$, $a^{m-n}$, $a^{m \\times n}$",
+        "$\\frac{5^7 \\times 25^2}{125^3} = \\frac{5^{11}}{5^9} = 5^2 = 25$"
       ],
-      rows: [
-        [
-          'Kuadrat Jumlah',
-          '$(a + b)^2 = a^2 + 2ab + b^2$',
-          'Menyederhanakan ekspresi seperti $(x + 3)^2$ atau mencari nilai $a^2 + b^2$ bila $a + b$ dan $ab$ diketahui.',
-        ],
-        [
-          'Kuadrat Selisih',
-          '$(a - b)^2 = a^2 - 2ab + b^2$',
-          'Menghitung $(99)^2 = (100 - 1)^2 = 10000 - 200 + 1 = 9801$ tanpa kalkulator.',
-        ],
-        [
-          'Selisih Kuadrat',
-          '$a^2 - b^2 = (a+b)(a-b)$',
-          'Menyederhanakan $\\frac{a^2 - b^2}{a - b} = a + b$ atau menghitung $103 \\times 97 = (100+3)(100-3) = 10000 - 9 = 9991$.',
-        ],
-        [
-          'Kubik Jumlah',
-          '$a^3 + b^3 = (a+b)(a^2 - ab + b^2)$',
-          'Memfaktorkan atau menyederhanakan pecahan dengan pembilang/penyebut bentuk kubik.',
-        ],
-        [
-          'Kubik Selisih',
-          '$a^3 - b^3 = (a-b)(a^2 + ab + b^2)$',
-          'Sama seperti kubik jumlah, sering muncul dalam bentuk $\\frac{a^3 - 8}{a - 2} = a^2 + 2a + 4$.',
-        ],
-        [
-          'Hubungan $(a+b)$ & $(a-b)$',
-          '$(a+b)^2 - (a-b)^2 = 4ab$',
-          'Mencari nilai $ab$ jika diketahui $a+b$ dan $a-b$, lalu digunakan untuk mencari $a^2 + b^2 = (a+b)^2 - 2ab$.',
-        ],
+      [
+        "Bentuk Akar & Kubik",
+        "$\\sqrt{k \\times c}$ atau $\\sqrt[3]{n^3}$",
+        "$\\sqrt{k} \\cdot \\sqrt{c}$ dan cek digit belakang kubik",
+        "$\\sqrt{48} = \\sqrt{16 \\times 3} = 4\\sqrt{3}$"
       ],
-    },
-    {
-      type: 'summary',
-      title: '8. Langkah Cepat 10 Detik untuk Soal Berhitung SKD',
-      content:
-        'Sebelum mulai menghitung panjang, lakukan tiga langkah berikut secara berurutan. Cara ini menghemat waktu minimal 60 detik untuk setiap soal:',
-      keyPoints: [
-        '**Langkah 1 — Kenali Pola**: cek apakah soal memuat selisih kuadrat $(a^2 - b^2)$, bilangan yang dekat dengan ratusan atau ribuan bulat ($99, 101, 999$), atau pangkat dengan bilangan pokok yang sama. Jika ada, langsung pakai rumus pasangan aljabar (**identitas aljabar**).',
-        '**Langkah 2 — Sederhanakan Dulu, Baru Hitung**: jangan langsung mengalikan dua bilangan besar sebelum disederhanakan. Contoh: $\\frac{15^2 - 10^2}{5} = \\frac{(15+10)(15-10)}{5} = \\frac{25 \\times 5}{5} = 25$.',
-        '**Langkah 3 — Taksir dan Coret Pilihan**: untuk soal pilihan ganda, perkirakan dulu kisaran jawabannya (misalnya sekitar $400$), lalu coret pilihan yang nilainya terlalu jauh. Cara ini sering langsung membuang 2–3 pilihan salah tanpa menghitung sampai selesai.',
-        '**Perkalian Silang Cepat**: untuk membandingkan dua pecahan $\\frac{a}{b}$ dan $\\frac{c}{d}$, cukup bandingkan hasil $a \\times d$ dengan $b \\times c$ tanpa mengubahnya ke desimal.',
-        '**Cara Hafal Pola Angka 142857 (pecahan per-7)**: urutkan angkanya dari kecil ke besar: `1, 2, 4, 5, 7, 8`. Pembilang $1 \\to$ mulai dari `1` (`14,28%`), pembilang $2 \\to$ mulai dari `2` (`28,57%`), pembilang $3 \\to$ mulai dari `4` (`42,85%`), pembilang $4 \\to$ mulai dari `5` (`57,14%`), pembilang $5 \\to$ mulai dari `7` (`71,42%`), pembilang $6 \\to$ mulai dari `8` (`85,71%`).',
-        '**Ubah Desimal Berulang ke Pecahan**: angka yang berulang terus tinggal dibagi $9$ atau $99$. Rumusnya $0{,}\\overline{ab} = \\frac{ab}{99}$ (contoh: $0{,}2727\\dots = \\frac{27}{99} = \\frac{3}{11}$) dan $0{,}\\overline{a} = \\frac{a}{9}$.',
-        '**Trik Kuadrat Angka Berakhiran 5**: gunakan pola $(a5)^2 = [a(a+1)]25$ (kalikan angka depan dengan angka setelahnya, lalu tulis `25` di belakangnya). Contoh: $25^2 = (2\\times 3)25 = 625$; $65^2 = (6\\times 7)25 = 4225$; $115^2 = (11\\times 12)25 = 13225$.',
-        '**Ciri Bilangan Kuadrat**: angka paling belakang dari hasil kuadrat bilangan bulat **tidak pernah** berakhir dengan `2, 3, 7, 8`. Jika angka satuannya `2, 3, 7, 8`, bilangan itu pasti bukan hasil kuadrat bilangan bulat.',
-        '**Selisih Dua Kuadrat Berurutan**: berlaku $(n+1)^2 - n^2 = 2n + 1$ (jumlahkan kedua bilangan dasarnya). Contoh: $26^2 - 25^2 = 25 + 26 = 51$, jadi $26^2 = 625 + 51 = 676$.',
+      [
+        "Kuadrat Akhiran 5",
+        "$15^2, 25^2, 35^2, 45^2, \\dots$",
+        "$(n \\times (n+1))$ diikuti angka $25$",
+        "$45^2 \\rightarrow (4 \\times 5)25 = 2025$"
       ],
-    },
-  ],
+      [
+        "Tripel Pythagoras",
+        "$(3,4,5), (5,12,13), (7,24,25), (8,15,17)$",
+        "Gunakan langsung atau kelipatannya",
+        "Sisi $9$ dan $12$ ($3\\times$ tripel $3$-$4$-$5$) $\\rightarrow 15$"
+      ],
+      [
+        "Identitas Kuadrat",
+        "$a^2 - b^2$ dan $(a \\pm b)^2$",
+        "$(a+b)(a-b)$ dan $a^2 \\pm 2ab + b^2$",
+        "$31^2 - 30^2 = 31 + 30 = 61$"
+      ],
+      [
+        "Identitas Kubik & 4ab",
+        "$a^3 \\pm b^3$ dan $(a+b)^2 - (a-b)^2$",
+        "$(a \\pm b)(a^2 \\mp ab + b^2)$ dan $4ab$",
+        "$\\frac{7^3+3^3}{7^2-21+3^2} = 7 + 3 = 10$"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-N01-MD-01',
