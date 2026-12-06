@@ -9,156 +9,172 @@ export const tiuV03Analitis: StudyModule = {
     'Strategi matriks eliminasi untuk urutan posisi duduk sejajar/melingkar, jadwal, dan kombinasi syarat.',
   estimatedMinutes: 60,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Dasar Penalaran Analitis: Mengurangi Kemungkinan & Tabel Coret',
-      fundamentalConcept:
-        'Soal penalaran analitis meminta kita mencari susunan yang memenuhi semua syarat. Jika ada $n$ orang atau benda untuk $n$ tempat, jumlah awal susunannya ada $n!$ **permutasi** (susunan berurutan). Misalnya untuk $n = 6$, ada $6! = 720$ kemungkinan. Untuk susunan melingkar (**permutasi siklis**), rumusnya adalah $(n - 1)!$. Setiap syarat di soal langsung mengurangi banyak kemungkinan lewat dua cara: (1) **Urutan sebagian** ($A \\prec B$, artinya $A$ harus sebelum $B$), yang langsung membuang semua susunan dengan $B$ di depan $A$; dan (2) **Syarat jika-maka** atau **implikasi** ($p \\Rightarrow q$), yang harus langsung dipasangkan dengan **kontraposisi** ($\\neg q \\Rightarrow \\neg p$, artinya jika bukan $q$, maka bukan $p$) agar tidak ada kesimpulan yang terlewat.',
-      fastTrick:
-        'Gunakan aturan **Isi Posisi Pasti Lebih Dulu**. Selalu gambar bagan sederhana sebelum membaca pilihan jawaban: buat garis kosong ($\\_ \\ \\_ \\ \\_ \\ \\_ \\ \\_$) untuk urutan sebaris, lingkaran bernomor jam untuk meja bundar, atau tabel baris-kolom jika ada $\\ge 2$ jenis keterangan. Masukkan syarat mulai dari yang pilihannya paling sedikit: (1) **posisi pasti** seperti "di ujung" atau "di kursi 4", (2) **pasangan bersebelahan** seperti "tepat di sebelah", lalu (3) **syarat larangan** seperti "tidak bersebelahan".',
-      commonTrap:
-        'Ada dua kesalahan yang paling sering mengecoh peserta: (1) **Arah kiri dan kanan berubah** pada dua baris yang berhadapan atau meja bundar. Saat orang menghadap ke tengah meja atau saling berhadapan, arah "kanan" dan "kiri" mereka berlawanan dengan arah pandangan kita di kertas; (2) **Menambah syarat sendiri**, misalnya menganggap "$A$ lebih tinggi daripada $B$" berarti "$A$ tepat di atas $B$", padahal masih boleh ada orang atau benda lain di antara keduanya.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. 5 Jenis Soal Penalaran Analitis dan Cara Menggambarnya',
-      headers: [
-        'Arketipe Soal',
-        'Ciri Struktur & Ruang Solusi',
-        'Instrumen Visual & Kunci Eksekusi',
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Penalaran Analitis dari Nol",
+    "content": "Penalaran analitis adalah cara berpikir untuk menyusun keterangan yang masih terpisah-pisah menjadi satu susunan yang pasti benar. Dalam kehidupan sehari-hari, kita sebenarnya sudah sering melakukan hal ini, misalnya saat mengatur jadwal piket anggota keluarga agar tidak bentrok atau menyusun tempat duduk tamu undangan sesuai permintaan masing-masing orang.\n\nPada soal SKD CPNS, hal yang diuji bukanlah kemampuan menghafal rumus atau berhitung angka rumit, melainkan ketelitian membaca syarat yang saling terikat tanpa menebak-nebak. Prinsip utama yang dipakai adalah **mengurangi kemungkinan** sedikit demi sedikit. Setiap satu syarat yang kita baca berfungsi membuang pilihan yang tidak mungkin, sampai akhirnya hanya tersisa satu susunan atau satu jawaban yang sah.\n\nSetiap soal penalaran analitis selalu terdiri atas empat bagian dasar yang perlu dikenali sejak awal: pertama adalah **objek atau pelaku** (orang, barang, gedung, atau kegiatan), kedua adalah **wadah atau posisi** (nomor antrean, hari, kursi, atau warna map), ketiga adalah **syarat atau aturan** yang mengikat mereka, dan keempat adalah **pertanyaan target** yang harus dijawab.",
+    "keyPoints": [
+      "Penalaran analitis bekerja dengan cara membuang kemungkinan yang salah satu per satu, bukan menebak dari perasaan.",
+      "Empat komponen wajib dikenali pada setiap soal: objek, wadah, syarat hubungan, dan pertanyaan target.",
+      "Selalu mulai dari petunjuk yang posisinya paling pasti (petunjuk jangkar) sebelum membaca petunjuk yang masih mengambang."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Tabel Coret untuk Mencatat Kemungkinan",
+    "content": "Saat soal menyebutkan empat hingga enam orang dengan pasangan barang, warna, atau kota masing-masing, ingatan kepala saja sangat mudah tertukar. Untuk mencegah lupa, kita perlu menggambar **tabel coret** (matriks eliminasi), yaitu kotak sederhana yang memadukan daftar objek di bagian baris mendatar dan daftar pilihan pasangan di bagian kolom tegak.\n\nAturan kerja tabel coret sangat sederhana karena setiap orang pada soal dasar hanya boleh memiliki tepat satu pasangan. Apabila satu kotak sudah kita beri tanda **centang (✓)** karena pasti benar, maka seluruh kotak lain pada baris yang sama dan kolom yang sama otomatis harus diberi tanda **silang (×)**. Sebaliknya, jika satu baris hanya menyisakan satu kotak kosong karena kotak lainnya sudah disilang, maka kotak terakhir tersebut pasti mendapat tanda centang.\n\nBayangkan ada tiga siswa (Adi, Budi, Cici) yang masing-masing membawa satu buah berbeda (apel, jeruk, mangga). Jika Adi tidak membawa apel dan tidak membawa jeruk, kita langsung memberi tanda silang di kotak apel dan jeruk milik Adi. Satu-satunya kotak yang tersisa di baris Adi adalah mangga, sehingga Adi pasti membawa mangga dan siswa lain tidak mungkin membawa mangga lagi.",
+    "keyPoints": [
+      "Tulis nama orang atau objek ke bawah (baris), lalu tulis pilihan atribut atau lokasi ke samping (kolom).",
+      "Gunakan tanda centang (✓) untuk pasangan yang pasti benar dan tanda silang (×) untuk pasangan yang mustahil.",
+      "Begitu satu kotak mendapat tanda centang, segera silang semua kotak lain di baris dan kolom yang sama."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Kamus Simbol Logika untuk Menyingkat Syarat",
+    "content": "Soal penalaran analitis sering ditulis dalam paragraf panjang agar waktu peserta habis hanya untuk membaca ulang kalimat. Agar catatan coretan menjadi singkat dan mudah dilihat sekilas, kita dapat mengubah kalimat syarat menjadi simbol sederhana. Pembaca pemula tidak perlu menghafal simbol matematika yang rumit; cukup pahami tujuh tanda dasar yang artinya sangat dekat dengan bahasa Indonesia sehari-hari.\n\nKelompok pertama adalah simbol perbandingan dan posisi: tanda **>** dibaca \"lebih dari\" (misalnya A > B artinya nilai A lebih tinggi dari B, atau A lebih cepat dari B), tanda **<** dibaca \"kurang dari\" (misalnya A < B artinya nilai A lebih rendah dari B), tanda **≠** dibaca \"tidak sama dengan\" atau \"bukan di\" (misalnya C ≠ 1 artinya C tidak berada di urutan 1), dan tanda kurung siku **[A, B]** dibaca \"A dan B menempel berurutan\" tanpa disela objek lain.\n\nKelompok kedua adalah simbol syarat sebab-akibat: tanda panah **⇒** dibaca \"jika ... maka ...\" (misalnya A ⇒ B artinya jika A dipilih, maka B wajib dipilih), tanda **¬** di depan huruf dibaca \"tidak\" atau \"bukan\" (misalnya ¬A artinya A tidak dipilih), dan tanda **∧** dibaca \"dan\" atau \"bersamaan\" (misalnya ¬(A ∧ B) artinya A dan B tidak boleh dipilih secara bersamaan).",
+    "keyPoints": [
+      "Simbol A > B dibaca \"A lebih tinggi/cepat/awal daripada B\", sedangkan A < B dibaca \"A lebih rendah/lambat/akhir daripada B\".",
+      "Simbol A ≠ 3 dibaca \"A tidak menempati posisi 3\", dan [A, B] dibaca \"A diikuti langsung oleh B tanpa jarak\".",
+      "Simbol A ⇒ B dibaca \"jika A terjadi maka B pasti terjadi\", sedangkan ¬A dibaca \"A tidak terjadi\"."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Pola Urutan Garis Lurus dan Peringkat",
+    "content": "Pola urutan garis lurus adalah bentuk soal yang paling sering muncul di SKD CPNS. Pada pola ini, objek disusun dalam satu baris lurus dari kiri ke kanan, dari bawah ke atas, dari Barat ke Timur, atau dari peringkat pertama hingga peringkat terakhir. Cara paling aman menggambarnya adalah membuat deretan garis kosong bernomor, misalnya 1, 2, 3, 4, dan 5, sesuai jumlah objek.\n\nAturan penting pada urutan garis lurus adalah membedakan kata **di sebelah** dengan **tepat di sebelah**, serta **di antara** dengan **tepat di antara**. Kata \"P di sebelah kiri Q\" berarti posisi P lebih kecil daripada Q tetapi boleh berjarak jauh, sedangkan \"P tepat di sebelah kiri Q\" berarti mereka wajib menempel tanpa ada objek lain di tengahnya. Begitu pula, \"Q di antara P dan S\" berarti Q berada di tengah mereka meskipun ada jarak, sedangkan \"tepat di antara\" berarti P, Q, dan S berderet rapat.\n\nContoh sehari-harinya adalah antrean di loket bank yang memiliki lima nomor berdiri. Jika Budi berdiri di antara Andi dan Candra, Budi tidak harus menempel di sebelah Andi selama posisi Budi berada setelah Andi dan sebelum Candra (atau sebaliknya).",
+    "keyPoints": [
+      "Gambar garis nomor berurutan terlebih dahulu sebelum menempatkan satu huruf pun.",
+      "Kata \"tepat di sebelah\" atau \"tepat di atas\" artinya kedua objek menempel sebagai satu blok dan tidak boleh disisipi objek lain.",
+      "Kata \"di antara P dan S\" hanya mengunci posisi Q di tengah P dan S, tetapi posisi P dan S masih boleh bertukar sisi."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Pola Duduk Berhadapan Dua Baris",
+    "content": "Pada pola duduk berhadapan dua baris, peserta dibagi ke dalam dua deret kursi yang saling menatap, misalnya Baris Utara menghadap ke Selatan dan Baris Selatan menghadap ke Utara. Kesalahan paling umum terjadi ketika peserta langsung menganggap sisi kanan pada kertas sebagai sisi kanan semua orang di soal.\n\nAturan emas pada pola dua baris adalah **arah kanan dan kiri selalu mengikuti arah hadap orang yang duduk, bukan arah hadap pembaca kertas**. Jika seseorang duduk di Baris Selatan dan menghadap ke Utara (menatap ke atas kertas), sisi kanannya berada di arah Timur dan sisi kirinya di arah Barat. Sebaliknya, jika seseorang duduk di Baris Utara dan menghadap ke Selatan (menatap ke bawah kertas), sisi kanannya justru berada di arah Barat dan sisi kirinya di arah Timur.\n\nBayangkan dua orang teman berdiri saling berhadapan saat bersalaman. Tangan kanan teman yang menghadap ke arah Anda berada di sebelah kiri pandangan mata Anda. Karena itulah, selalu tuliskan panah arah hadap pada gambar dua baris sebelum menentukan siapa di kanan atau di kiri siapa.",
+    "keyPoints": [
+      "Buat dua baris kotak sejajar lengkap dengan penomoran posisi dari Barat ke Timur (kiri ke kanan di kertas).",
+      "Orang menghadap Utara memiliki sisi kanan ke arah Timur (nomor membesar), sedangkan sisi kiri ke arah Barat.",
+      "Orang menghadap Selatan memiliki sisi kanan ke arah Barat (nomor mengecil), sedangkan sisi kiri ke arah Timur."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Pola Meja Bundar dan Arah Jarum Jam",
+    "content": "Pada pola meja bundar, peserta duduk melingkar menghadap ke titik tengah meja sehingga tidak ada posisi ujung kiri atau ujung kanan. Agar gambar tidak berantakan, gambarlah sebuah lingkaran lalu beri tanda posisi seperti angka pada jam dinding (misalnya pukul 12, 3, 6, 9) atau beri nomor kursi 1 sampai jumlah peserta secara berurutan.\n\nAturan pertama pada meja bundar yang menghadap ke pusat meja adalah arah tangan: **sebelah kanan bergerak berlawanan arah jarum jam**, sedangkan **sebelah kiri bergerak searah jarum jam**. Cara paling mudah mengeceknya adalah membayangkan diri sendiri duduk di kursi paling bawah (pukul 6) menghadap ke atas menuju pusat meja; tangan kanan kita menunjuk ke pukul 3 (berlawanan jarum jam), sedangkan tangan kiri menunjuk ke pukul 9 (searah jarum jam).\n\nAturan kedua berlaku jika jumlah kursi genap, misalnya 4, 6, atau 8 kursi berjarak sama. Dua orang yang **duduk tepat berhadapan** selalu memiliki selisih posisi tepat setengah dari jumlah total kursi. Pada meja 6 kursi, pasangan berhadapan berjarak 3 langkah (kursi 1 berhadapan dengan kursi 4); pada meja 8 kursi, berjarak 4 langkah (kursi 2 berhadapan dengan kursi 6).",
+    "keyPoints": [
+      "Gunakan patokan angka jam dinding atau nomor kursi berurutan pada lingkaran agar jarak antarpeserta selalu terukur.",
+      "Saat menghadap ke pusat meja, arah kanan sama dengan berlawanan arah jarum jam, dan arah kiri sama dengan searah jarum jam.",
+      "Untuk meja bundar dengan jumlah kursi genap (n), posisi yang tepat berhadapan selalu berselisih n dibagi 2 langkah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Pola Penjadwalan Hari dan Pembagian Ruang",
+    "content": "Soal penjadwalan menguji kemampuan mengatur kegiatan atau petugas ke dalam slot waktu (seperti Senin hingga Jumat) atau pembagian ruang rapat. Prinsip penyelesainya mirip dengan urutan garis lurus, yaitu menggambar kolom hari secara berurutan dari hari paling awal ke hari paling akhir, lalu mengisi hari yang sudah pasti terlebih dahulu.\n\nPerbedaan penting pada penjadwalan terletak pada aturan jarak hari. Kalimat \"Pelatihan dilaksanakan **tepat satu hari setelah** Audit\" berarti Pelatihan langsung menyusul keesokan harinya membentuk blok rapat [Audit, Pelatihan]. Sedangkan kalimat \"B piket **tepat dua hari setelah** A\" berarti jika A di hari ke-1 (Senin), maka B berada di hari ke-(1 + 2), yaitu hari ke-3 (Rabu), sehingga di antara mereka terdapat jeda satu hari.\n\nSementara itu, kalimat \"Sosialisasi dilaksanakan **lebih awal daripada** Audit\" hanya mewajibkan Sosialisasi berada di kolom hari sebelum Audit, tanpa harus menempel langsung dengannya. Memasang blok yang menempel atau berjarak tetap ke slot kosong yang tersisa akan langsung mempersempit kemungkinan jawaban.",
+    "keyPoints": [
+      "Buat kolom hari berurutan (Senin, Selasa, Rabu, Kamis, Jumat) sebagai kerangka gambar utama.",
+      "Kata \"tepat k hari setelah\" artinya nomor hari A ditambah k menghasilkan nomor hari B.",
+      "Pasangkan syarat blok menempel ke sisa hari yang kosong setelah hari jangkar terisi."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Pola Seleksi Tim dan Aturan Syarat Bersyarat",
+    "content": "Pada soal seleksi tim, kita diminta memilih sejumlah orang (misalnya 3 dari 6 pegawai) dengan mengikuti serangkaian aturan sebab-akibat. Kesalahan paling sering terjadi saat peserta membalik kalimat syarat secara sembarangan atau salah memahami arti kata \"hanya jika\" dan \"tidak bersamaan\".\n\nAda tiga aturan utama yang wajib dipegang. Pertama, pada kalimat **\"Jika A dipilih, maka B harus dipilih\" (A ⇒ B)**, berlaku kebalikan terbalik (kontraposisi): jika B tidak dipilih, maka A pasti tidak boleh dipilih (**¬B ⇒ ¬A**). Namun hati-hati: jika B terpilih, A tidak wajib terpilih (boleh masuk, boleh tidak). Kedua, kalimat **\"A dipilih hanya jika B dipilih\"** memiliki arti yang sama persis dengan **A ⇒ B**; aturan ini hanya dilanggar apabila A terpilih tetapi B tidak terpilih.\n\nKetiga, kalimat **\"D dan F tidak boleh ditugaskan bersamaan\" (¬(D ∧ F))** berarti paling banyak hanya satu orang di antara D atau F yang boleh terpilih. Artinya, jika hanya D yang berangkat itu sah, hanya F yang berangkat itu sah, dan **keduanya sama-sama tidak berangkat juga tetap sah**.",
+    "keyPoints": [
+      "Dari syarat A ⇒ B, kesimpulan pasti yang bisa ditarik saat B gugur adalah A juga pasti gugur (¬B ⇒ ¬A).",
+      "Kalimat \"A hanya jika B\" sama artinya dengan \"Jika A dipilih maka B wajib dipilih\" (A ⇒ B).",
+      "Larangan \"A dan B tidak bersamaan\" membolehkan hanya A, hanya B, atau tidak keduanya sama sekali."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Analisis Aturan Perubahan Gambar (Rotasi, Pencerminan, dan XOR)",
+    "content": "Penalaran analitis juga sangat berguna untuk membaca pola perubahan gambar secara runtut tanpa mengandalkan tebakan visual. Ada tiga aturan perubahan bentuk yang sering diuji secara logis: **perputaran (rotasi)**, **pencerminan (refleksi)**, dan **aturan beda-saja (XOR)** pada kotak matriks 3 × 3.\n\nPertama, cara membedakan perputaran dengan pencerminan adalah dengan mengamati **urutan melingkar komponen** di dalam gambar. Jika suatu bangun hanya diputar (misalnya diputar 90°, 180°, atau 270° searah jarum jam), urutan bagian-bagiannya saat dibaca melingkar searah jarum jam **tidak pernah berubah**. Sebaliknya, jika bangun tersebut dicerminkan (dibalik kiri-kanan atau atas-bawah), urutan melingkar komponennya pasti berbalik arah.\n\nKedua, pada pola berurutan atau serial, perubahan sudut sering naik secara teratur (misalnya +45°, +90°, +135°, lalu +180°). Ketiga, pada kotak matriks 3 × 3 yang memakai **aturan beda-saja (XOR)**, bandingkan kotak pertama dan kotak kedua dalam satu baris: bagian gambar yang sama-sama muncul di kedua kotak akan **hilang** di kotak ketiga, sedangkan bagian yang hanya ada di salah satu kotak tetap **muncul** di kotak ketiga.",
+    "keyPoints": [
+      "Perputaran (rotasi) mempertahankan urutan melingkar bagian gambar, sedangkan pencerminan membalik urutannya.",
+      "Pada pola sudut bertingkat, hitung jumlah total sudut putaran lalu kurangi kelipatan 360° untuk menemukan arah akhir.",
+      "Pada aturan beda-saja (XOR), elemen gambar yang kembar di kotak 1 dan 2 saling menghapus di kotak 3."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Strategi 4 Langkah Menaklukkan Soal Gabungan",
+    "content": "Ketika sebuah soal SKD menggabungkan urutan posisi, syarat blok menempel, syarat jarak, dan syarat larangan sekaligus, membaca dari atas ke bawah berulang kali akan membuang banyak waktu. Gunakan satu alur kerja empat langkah agar setiap soal gabungan dapat diselesaikan secara teratur.\n\n**Langkah 1: Gambar wadah dan daftar objek.** Segera buat kotak atau garis nomor sesuai jumlah tempat dan tulis huruf inisial objeknya agar tidak perlu menoleh ke soal lagi. **Langkah 2: Kunci syarat pasti (jangkar).** Cari kalimat yang langsung menyebut posisi tetap, misalnya \"D piket hari Rabu\" atau \"N di slot nomor 3\", lalu tulis langsung ke dalam gambar.\n\n**Langkah 3: Pasang blok menempel dan eliminasi cabang.** Masukkan syarat yang mengikat dua objek sekaligus (seperti blok [A, C] atau jarak tetap +2) ke ruang kosong yang masih muat, lalu pakai syarat \"bukan di ujung\" atau \"tidak di hari Senin\" untuk menutup sisa kotak. **Langkah 4: Uji pilihan jawaban.** Pastikan jawaban yang dipilih tidak melanggar satu pun syarat dari kalimat pertama hingga kalimat terakhir.",
+    "keyPoints": [
+      "Langkah 1: Siapkan gambar wadah bernomor dan singkatan huruf semua objek dalam 10 detik pertama.",
+      "Langkah 2: Masukkan lebih dulu seluruh keterangan yang posisinya sudah pasti (jangkar).",
+      "Langkah 3: Tempatkan blok berurutan atau berjarak tetap ke sisa slot, lalu eliminasi posisi terlarang.",
+      "Langkah 4: Periksa kecocokan susunan akhir terhadap seluruh syarat soal sebelum memilih opsi."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Jebakan Kalimat Tanya dan Kata Kunci Pengecoh",
+    "content": "Banyak peserta sudah berhasil menyusun posisi dengan benar, tetapi tetap salah memilih jawaban karena terjebak pada kalimat tanya di akhir soal. Ada perbedaan mendasar antara kalimat tanya yang menanyakan kondisi **PASTI BENAR**, **PASTI SALAH**, dan **MUNGKIN BENAR**.\n\nApabila seluruh syarat soal ternyata masih menyisakan dua atau tiga variasi susunan yang sama-sama sah (misalnya posisi P dan S masih bisa bertukar tempat antara nomor 1 dan nomor 4), maka pernyataan berlabel **PASTI BENAR** haruslah pernyataan yang selalu terbukti benar pada **semua variasi susunan tersebut**. Jika suatu pilihan hanya benar pada satu variasi tetapi salah pada variasi lain, pilihan itu baru berstatus *mungkin benar* dan bukan jawaban yang diminta.\n\nSebaliknya, pernyataan **PASTI SALAH** adalah pernyataan yang mustahil terjadi pada seluruh variasi susunan yang sah. Selain itu, waspadai juga jebakan kata batas seperti \"tidak di ujung mana pun\" (artinya slot pertama dan slot terakhir tertutup) serta \"berada lebih rendah\" yang tidak otomatis berarti \"tepat satu tingkat di bawahnya\".",
+    "keyPoints": [
+      "Syarat berstatus PASTI BENAR wajib berlaku pada setiap cabang kemungkinan yang masih sah, bukan hanya satu cabang.",
+      "Syarat berstatus PASTI SALAH adalah kondisi yang melanggar aturan di semua cabang kemungkinan.",
+      "Selalu periksa apakah dua objek masih bisa bertukar tempat sebelum mengunci posisi salah satunya sebagai kepastian."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 12: Peta Rangkuman Jenis Soal, Alat Gambar, dan Trik Coret 15 Detik",
+    "headers": [
+      "Jenis Soal Analitis",
+      "Bentuk Gambar Coretan",
+      "Aturan Emas Wajib Ingat",
+      "Trik Coret Cepat 15 Detik"
+    ],
+    "rows": [
+      [
+        "Urutan Garis Lurus (Antrean, Rak, Skor)",
+        "Garis slot bernomor 1 sampai n (kiri-kanan atau bawah-atas)",
+        "\"Tepat di sebelah\" = blok menempel; \"di antara\" = di tengah tetapi boleh berjarak",
+        "Tulis rantai tanda > dan < untuk skor/peringkat, lalu masukkan blok menempel terlebih dulu"
       ],
-      rows: [
-        [
-          'Urutan Linear & Peringkat',
-          'Relasi transitif ($A > B > C$), antrean, atau posisi kursi 1 baris bernomor $1 \\dots n$.',
-          'Gunakan garis bilangan atau tanda ketidaksamaan bertingkat ($<$ / $>$). Pisahkan blok terikat ($[AB]$) sebelum disisipkan ke slot kosong.',
-        ],
-        [
-          'Duduk Berhadapan (2 Baris / Meja Persegi Panjang)',
-          'Dua baris saling berhadapan ($2 \\times k$) atau meja persegi panjang dengan ujung kepala meja.',
-          'Gambar 2 baris paralel dengan panah arah hadap! Ingat: menghadap Selatan berarti kanan = Barat, sedangkan menghadap Utara berarti kanan = Timur.',
-        ],
-        [
-          'Meja Bundar (Permutasi Siklis)',
-          'Posisi melingkar tanpa ujung dengan jumlah kursi genap/ganjil ($n = 6$ atau $n = 8$).',
-          'Gambar lingkaran dengan $n$ titik jam. Kunci orang pertama di posisi jam 6 (menghadap pusat): **kanan = berlawanan jarum jam**, **kiri = searah jarum jam**.',
-        ],
-        [
-          'Penjadwalan & Alokasi Ruang',
-          'Pemetaan aktivitas ke slot hari/jam atau orang ke kamar berkapasitas terbatas.',
-          'Gunakan tabel slot waktu/kamar. Cek prasyarat DAG ($A \\prec B$), jarak antar-slot ($B = A + k$), dan aturan *cooldown* (tidak berturut-turut).',
-        ],
-        [
-          'Matriks Atribut & Seleksi Tim Bersyarat',
-          'Pencocokan $\\ge 3$ atribut (orang–divisi–kota) atau pemilihan sub-tim dengan syarat jika-maka.',
-          'Buat tabel eliminasi tanda centang ($\\checkmark$) dan silang ($\\times$). Untuk seleksi tim, simbolkan semua syarat ke panah $\\Rightarrow$ beserta kontraposisinya.',
-        ],
+      [
+        "Duduk Berhadapan Dua Baris",
+        "Dua baris kotak sejajar lengkap dengan panah arah hadap",
+        "Kanan-kiri mengikuti arah hadap orang: hadap Utara kanan ke Timur, hadap Selatan kanan ke Barat",
+        "Tandai arah kanan-kiri masing-masing baris di pinggir kertas sebelum membaca posisi"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '3. Arti Kata Kunci Penting agar Tidak Salah Baca',
-      headers: [
-        'Frasa pada Soal',
-        'Makna Logis yang Benar',
-        'Jebakan Penafsiran yang Harus Dihindari',
+      [
+        "Meja Bundar (Siklis)",
+        "Lingkaran dengan angka jam (12, 3, 6, 9) atau nomor 1 sampai n",
+        "Hadap pusat: kanan = berlawanan jarum jam; berhadapan = jarak n dibagi 2 kursi",
+        "Taruh objek jangkar di pukul 6 agar tangan kanan dan kiri Anda sama persis dengan soal"
       ],
-      rows: [
-        [
-          '"$A$ di antara $B$ dan $C$"',
-          'Urutan bisa $B - \\dots - A - \\dots - C$ atau $C - \\dots - A - \\dots - B$ (tidak harus bersebelahan).',
-          'Menganggap $A, B, C$ wajib menempel bertiga (itu hanya berlaku jika ada kata **"tepat di antara"**).',
-        ],
-        [
-          '"$A$ tepat di sebelah kanan $B$" (meja bundar menghadap pusat)',
-          'Jika $B$ duduk di jam 6 menghadap ke tengah, $A$ berada di jam 4/5 (berlawanan arah jarum jam).',
-          'Menggunakan perspektif pengamat dari atas kertas (menyamakan kanan dengan arah Timur terus-menerus).',
-        ],
-        [
-          '"$A$ dan $B$ duduk berhadapan" (meja bundar $n$ kursi genap)',
-          'Jarak indeks keduanya tepat $\\frac{n}{2}$ kursi ($+3$ untuk 6 kursi, $+4$ untuk 8 kursi).',
-          'Menempatkan pasangan berhadapan pada jarak $2$ kursi di meja 6 kursi (hanya berlaku jika $n=4$).',
-        ],
-        [
-          '"$A$ dipilih hanya jika $B$ dipilih"',
-          'Implikasi $A \\Rightarrow B$ ($B$ syarat perlu; jika $B$ tidak dipilih, $A$ pasti tidak dipilih).',
-          'Membalik arah panah menjadi $B \\Rightarrow A$ (jika $B$ dipilih, $A$ belum tentu wajib dipilih).',
-        ],
-        [
-          '"Maksimal $k$ orang" / "Tidak bersamaan"',
-          '$\\neg(A \\land B)$ mengizinkan **keduanya tidak dipilih** ($0$), atau hanya salah satu ($1$).',
-          'Menganggap harus memilih tepat satu di antara keduanya ($A \\oplus B$).',
-        ],
+      [
+        "Pencocokan Objek dan Atribut",
+        "Tabel kotak 2 dimensi (baris = objek, kolom = atribut)",
+        "Satu kotak mendapat centang (✓), seluruh baris dan kolomnya otomatis mendapat silang (×)",
+        "Mulai dari baris atau kolom yang memiliki paling banyak larangan (kata \"bukan\" atau \"tidak\")"
       ],
-    },
-    {
-      type: 'summary',
-      title: '4. 4 Langkah Cepat dan Jelas Mengerjakan Soal',
-      content:
-        'Saat mengerjakan soal analitis yang punya 5–6 syarat berurutan dengan waktu sekitar 50 detik per soal, ikuti urutan langkah berikut:',
-      keyPoints: [
-        '**Langkah 1 — Isi posisi pasti lebih dulu:** Tulis syarat yang tempatnya sudah jelas lebih dulu (misalnya: U di urutan ke-4, D di lantai 5, atau A berhadapan dengan C).',
-        '**Langkah 2 — Gabungkan pasangan yang bersebelahan:** Satukan pasangan yang harus duduk atau antre bersebelahan atau punya selisih urutan tetap (misalnya: M2 = M1 + 2 atau pasangan berurutan [VW]).',
-        '**Langkah 3 — Tulis kemungkinan secukupnya (paling banyak 2–3 pilihan):** Jika posisi belum pasti semua, tulis semua kemungkinan susunan secara singkat, lalu coret yang melanggar syarat larangan ("tidak boleh di ujung" atau "tidak bersebelahan").',
-        '**Langkah 4 — Cek kebalikan syarat dan jenis pertanyaan:** Pastikan pilihan jawabanmu tidak melanggar **kontraposisi** (kebalikan syarat jika-maka: $\\neg q \\Rightarrow \\neg p$). Periksa juga apakah soal menanyakan pernyataan yang **PASTI BENAR**, **MUNGKIN BENAR**, atau **PASTI SALAH**.',
+      [
+        "Penjadwalan Hari dan Ruang",
+        "Kolom hari berurutan (Senin sampai Jumat/Sabtu)",
+        "\"Tepat k hari setelah\" berarti hari A + k = hari B; bedakan dengan \"lebih awal daripada\"",
+        "Kunci hari jangkar dulu, lalu geser blok berurutan [A, B] ke satu-satunya celah kosong yang muat"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Matriks Penalaran Analitis & Transformasi Figural',
-      headers: ['Tipe Soal', 'Aturan / Strategi Inti', 'Ciri & Jebakan Umum'],
-      rows: [
-        ['Urutan Linear (Antrean/Ranking)', 'Gunakan tanda `>` atau slot bernomor $1\\dots n$; kunci dulu syarat mutlak (ujung/tengah/berjarak tepat).', 'Jangan mengasumsikan "A di depan B" berarti tepat di sebelahnya kecuali ada kata "tepat/langsung".'],
-        ['Meja Bundar (Siklis)', 'Gambar lingkaran dengan slot bernomor searah jam; "berhadapan" pada $n$ kursi genap = selisih posisi $n/2$.', 'Kiri/kanan dilihat dari perspektif orang yang **menghadap ke pusat meja**, bukan dari mata pembaca!'],
-        ['Jadwal & Penugasan Kombinasi', 'Buat matriks baris $\\times$ kolom; beri tanda $\\checkmark$ untuk pasti dan $\\times$ untuk larangan.', 'Mulai dari premis negatif ("tidak boleh bersama", "bukan hari Senin") untuk mencoret kandidat cepat.'],
-        ['Figural: Analogi ($A : B = C : D$)', 'Audit 4 parameter: (1) Rotasi sudut, (2) Refleksi cermin, (3) Perubahan jumlah sisi/titik, (4) Inversi warna/arsiran.', 'Sering ada aturan gabungan: rotasi $90^\\circ$ CW + inversi arsiran (hitam $\\leftrightarrow$ putih).'],
-        ['Figural: Ketidaksamaan (Rotasi vs Refleksi)', 'Bangun hasil **rotasi** murni tetap kongruen orientasinya (urutan jarum jam elemen sama); hasil **refleksi** membalik orientasi kiri-kanan.', 'Gunakan metode "jalan searah jarum jam" dari ujung panah/titik: jika urutan titik-arsiran berbalik, itulah cerminan (anomali)!'],
-        ['Figural: Serial (Lanjutan Gambar)', 'Lacak tiap elemen secara terpisah (elemen 1 gerak $+45^\\circ$ CW, elemen 2 gerak $+90^\\circ$ CCW atau lompat sudut).', 'Waspadai pola rotasi bertambah bertingkat: $+45^\\circ, +90^\\circ, +135^\\circ, +180^\\circ$.'],
-        ['Figural: Matriks $3 \\times 3$', 'Cek baris demi baris atau kolom demi kolom untuk 3 hukum: (1) Penjumlahan elemen, (2) Pengurangan, (3) **XOR** (sama hilang, beda tetap).', 'Hukum XOR paling sering muncul di HOTS: garis/titik yang muncul di sel 1 dan sel 2 akan **hilang** di sel 3!'],
+      [
+        "Seleksi Tim dan Syarat Implikasi",
+        "Daftar inisial dengan panah syarat (A ⇒ B) dan larangan (¬)",
+        "\"A hanya jika B\" sama dengan A ⇒ B (berlaku ¬B ⇒ ¬A); \"tidak bersamaan\" boleh keduanya tidak dipilih",
+        "Mulai dari orang yang sudah pasti terpilih atau pasti gugur untuk memicu efek domino syarat lain"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '6. Ringkasan Hafalan Cepat dan Cara Coret 15 Detik',
-      headers: [
-        'Tipe Kendala Analitis',
-        'Aturan Matriks & Posisi Kunci',
-        'Protokol Eliminasi Cepat & Anti-Jebakan',
-      ],
-      rows: [
-        [
-          'Urutan Linear ($1 \\dots n$ & Ranking)',
-          'Gunakan tanda `>` atau slot bernomor; kunci **jangkar absolut** (ujung/tengah/nomor pasti) lalu ikat blok menempel ($[AB]$).',
-          'Frasa "$A$ di antara $B$ dan $C$" atau "$A$ di depan $B$" TIDAK wajib menempel kecuali ada kata **"tepat/langsung"**.',
-        ],
-        [
-          'Meja Bundar (Permutasi Siklis)',
-          'Gambar lingkaran berindeks jam; posisi **berhadapan** pada $n$ kursi genap berselisih tepat $\\frac{n}{2}$ ($+3$ untuk 6 kursi, $+4$ untuk 8 kursi).',
-          'Kiri/kanan dihitung dari **perspektif orang yang menghadap pusat meja** (dari jam 6: kanan = berlawanan jarum jam, kiri = searah jarum jam).',
-        ],
-        [
-          'Duduk Berhadapan ($2 \\times k$ Baris)',
-          'Gambar 2 baris paralel lengkap dengan panah arah hadap (Utara vs Selatan) sebelum menempatkan satu pun nama.',
-          'Penghuni yang menghadap Selatan memiliki arah kanan = Barat (berlawanan dengan baris yang menghadap Utara).',
-        ],
-        [
-          'Jadwal & Penugasan Kombinasi',
-          'Buat matriks baris $\\times$ kolom; beri tanda $\\checkmark$ untuk pasti dan $\\times$ untuk larangan mutlak.',
-          'Eksekusi **premis negatif** lebih dulu ("bukan Senin", "tidak boleh satu tim") untuk mencoret kandidat terbanyak dalam $<10$ detik.',
-        ],
-        [
-          'Syarat Implikasi & Pengecualian Tim',
-          'Ubah "$A$ hanya jika $B$" $\\equiv A \\Rightarrow B$ dan langsung tulis kontraposisinya ($\\neg B \\Rightarrow \\neg A$); "tidak bersamaan" $\\equiv \\neg(A \\land B)$.',
-          '"Tidak bersamaan" mengizinkan **keduanya tidak dipilih** ($0$); coret opsi yang memaksa salah satu wajib hadir tanpa premis pendukung.',
-        ],
-        [
-          'Verifikasi Kalimat Tanya HOTS',
-          'Pisahkan target pertanyaan: **PASTI BENAR** (wajib di semua cabang) vs **MUNGKIN BENAR** (cukup 1 cabang sah) vs **PASTI SALAH**.',
-          'Jangan berhenti di cabang pertama! Jika pertanyaan menanyakan kondisi PASTI BENAR, uji apakah ada konfigurasi sah lain yang menggugurkan opsi.',
-        ],
-      ],
-    },
-  ],
+      [
+        "Transformasi Gambar (Analitis Figural)",
+        "Daftar urutan melingkar komponen dan tanda sudut (+45°, +90°)",
+        "Rotasi menjaga urutan melingkar komponen; pencerminan membalik urutan; XOR menghapus bagian kembar",
+        "Cukup lacak 1 titik penanda untuk sudut rotasi dan arah urutan 3 elemen untuk membedakan pencerminan"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-V03-MD-01',

@@ -4114,7 +4114,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-V03": {
     "0": [
       {
-        "question": "Lima gedung kantor—P, Q, R, S, dan T—berderet dari Barat ke Timur dengan nomor $1$ sampai $5$. Gedung R berada di nomor $3$. Gedung P berada tepat di sebelah Barat gedung R. Gedung T berada di salah satu ujung deretan dan lebih ke Timur daripada gedung Q, sedangkan gedung Q berada di sebelah Timur gedung R. Gedung yang menempati nomor $1$ dan nomor $4$ berturut-turut adalah ....",
+        "pattern": "Mengurangi Kemungkinan dari Patokan Pasti",
+        "question": "Lima gedung kantor—P, Q, R, S, dan T—berderet lurus dari Barat ke Timur dengan nomor 1 sampai 5. Gedung R berada di nomor 3. Gedung P berada tepat di sebelah Barat gedung R. Gedung T berada di salah satu ujung deretan dan lebih ke Timur daripada gedung Q, sedangkan gedung Q berada di sebelah Timur gedung R. Gedung yang menempati nomor 1 dan nomor 4 berturut-turut adalah ....",
         "options": [
           "A. Gedung T dan gedung Q",
           "B. Gedung S dan gedung Q",
@@ -4123,24 +4124,81 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Gedung P dan gedung Q"
         ],
         "answer": "B",
-        "explanation": "Posisi pasti: $\\text{R} = 3$ dan $\\text{P} = 2$. Karena $\\text{Q}$ di Timur $\\text{R}$ ($4$ atau $5$) dan $\\text{T}$ di ujung serta lebih ke Timur dari $\\text{Q}$, maka $\\text{Q} = 4$ dan $\\text{T} = 5$, menyisakan $\\text{S} = 1$ (urutan: **S, P, R, Q, T**)."
+        "explanation": "Kunci posisi pasti terlebih dahulu: R = 3 dan P tepat di Barat R sehingga P = 2. Karena Q di sebelah Timur R (nomor 4 atau 5) dan T berada di ujung sekaligus lebih ke Timur daripada Q, maka T pasti di nomor 5 dan Q di nomor 4. Sisa satu-satunya posisi yaitu nomor 1 diisi oleh S, membentuk urutan S, P, R, Q, T. Jadi nomor 1 dan 4 adalah **Gedung S dan gedung Q**."
       },
       {
-        "question": "Empat staf—Dina, Eko, Fani, dan Gilang—masing-masing memegang satu map berwarna berbeda: Merah, Biru, Hijau, dan Kuning. Dina tidak memegang map Merah maupun Biru. Map milik Eko bukan Biru dan bukan Hijau. Jika Fani memegang map Merah, map yang dipegang Gilang berwarna ....",
+        "pattern": "Menghubungkan Petunjuk Langsung",
+        "question": "Empat pelamar kerja—Adi, Beni, Cici, dan Dodi—datang ke ruang wawancara pada empat jam berbeda: pukul 08.00, 09.00, 10.00, dan 11.00. Adi datang paling akhir. Beni datang tepat sebelum Dodi, tetapi tidak datang paling awal. Siapakah yang datang pada pukul 08.00 dan pukul 10.00 berturut-turut?",
+        "options": [
+          "A. Beni dan Adi",
+          "B. Cici dan Beni",
+          "C. Dodi dan Adi",
+          "D. Cici dan Dodi",
+          "E. Beni dan Dodi"
+        ],
+        "answer": "D",
+        "explanation": "Adi datang paling akhir sehingga Adi menempati pukul 11.00. Pasangan berurutan [Beni, Dodi] tidak boleh dimulai pukul 08.00 karena Beni tidak datang paling awal, sehingga [Beni, Dodi] harus menempati pukul 09.00 dan 10.00. Sisa pukul 08.00 diisi oleh Cici, sehingga yang datang pukul 08.00 dan 10.00 adalah **Cici dan Dodi**."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Tabel Coret Objek dan Warna",
+        "question": "Empat staf—Dina, Eko, Fani, dan Gilang—masing-masing memegang satu map berwarna berbeda: Merah, Biru, Hijau, dan Kuning. Dina tidak memegang map Merah maupun Biru. Map milik Eko bukan Biru dan bukan Hijau. Jika Fani memegang map Merah, map yang dipegang oleh Gilang berwarna ....",
         "options": [
           "A. Map berwarna Merah",
           "B. Map berwarna Hijau",
           "C. Map berwarna Biru",
           "D. Map berwarna Kuning",
-          "E. Map berwarna Putih"
+          "E. Map berwarna Ungu"
         ],
         "answer": "C",
-        "explanation": "Fani = **Merah**. Eko bukan Biru, bukan Hijau, dan bukan Merah sehingga Eko = **Kuning**. Dina bukan Merah, Biru, maupun Kuning sehingga Dina = **Hijau**, menyisakan Gilang = **Biru**."
+        "explanation": "Pada tabel coret, Fani = Merah mendapat tanda centang sehingga warna Merah disilang untuk staf lain. Eko bukan Biru, bukan Hijau, dan bukan Merah sehingga baris Eko menyisakan Kuning (centang). Dina bukan Merah, bukan Biru, dan bukan Kuning sehingga Dina = Hijau, menyisakan satu kotak kosong untuk Gilang yaitu **Map berwarna Biru**."
+      },
+      {
+        "pattern": "Tabel Coret Pencocokan Kota",
+        "question": "Tiga pegawai—Raka, Sinta, dan Tono—ditempatkan di tiga kota berbeda: Bandung, Surabaya, dan Medan. Sinta tidak bertugas di Bandung maupun Medan. Tono tidak bertugas di Bandung. Di kota manakah Raka dan Tono bertugas berturut-turut?",
+        "options": [
+          "A. Surabaya dan Medan",
+          "B. Bandung dan Medan",
+          "C. Medan dan Bandung",
+          "D. Bandung dan Surabaya",
+          "E. Medan dan Surabaya"
+        ],
+        "answer": "B",
+        "explanation": "Sinta disilang pada kolom Bandung dan Medan sehingga Sinta pasti mendapat tanda centang di Surabaya (dan kolom Surabaya disilang untuk pegawai lain). Tono disilang pada Bandung dan Surabaya sehingga Tono = Medan, menyisakan Raka = Bandung. Jadi Raka dan Tono bertugas di **Bandung dan Medan**."
       }
     ],
-    "1": [
+    "2": [
       {
-        "pattern": "Urutan Linear & Peringkat",
+        "pattern": "Menerjemahkan Simbol Perbandingan",
+        "question": "Dalam catatan cepat soal peringkat nilai ujian lima siswa (A, B, C, D, dan E), tertulis ringkasan syarat: A > C, B < D, C > D, dan E > A. Jika setiap simbol > dibaca sebagai \"nilainya lebih tinggi daripada\" dan < dibaca sebagai \"nilainya lebih rendah daripada\", siswa manakah yang meraih nilai tertinggi ketiga?",
+        "options": [
+          "A. Siswa A",
+          "B. Siswa B",
+          "C. Siswa C",
+          "D. Siswa D",
+          "E. Siswa E"
+        ],
+        "answer": "C",
+        "explanation": "Syarat B < D sama artinya dengan D > B. Jika semua relasi disambungkan dari yang tertinggi ke terendah diperoleh rantai E > A > C > D > B. Dengan demikian, urutan tertinggi ke-1 adalah E, ke-2 adalah A, dan ke-3 adalah **Siswa C**."
+      },
+      {
+        "pattern": "Membaca Simbol Implikasi dan Negasi",
+        "question": "Seorang peserta mencatat aturan panitia menggunakan simbol: R ⇒ B dan ¬(B ∧ K), dengan arti R = Rani masuk tim, B = Bima masuk tim, K = Kiki masuk tim, tanda ⇒ dibaca \"jika ... maka ...\", tanda ¬ dibaca \"tidak\", dan tanda ∧ dibaca \"dan\". Apabila diketahui Rani masuk tim, manakah kondisi yang PASTI BENAR?",
+        "options": [
+          "A. Bima masuk tim dan Kiki masuk tim",
+          "B. Bima tidak masuk tim dan Kiki masuk tim",
+          "C. Bima masuk tim dan Kiki tidak masuk tim",
+          "D. Bima dan Kiki keduanya tidak masuk tim",
+          "E. Rani dan Kiki keduanya masuk tim"
+        ],
+        "answer": "C",
+        "explanation": "Karena R terjadi (Rani masuk tim), aturan R ⇒ B mewajibkan B juga terjadi (Bima masuk tim). Selanjutnya, aturan ¬(B ∧ K) melarang B dan K terjadi bersamaan; karena B sudah pasti masuk, maka K pasti gugur (Kiki tidak masuk tim). Jadi kondisi yang pasti benar adalah **Bima masuk tim dan Kiki tidak masuk tim**."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "Urutan Linear dan Peringkat",
         "question": "Lima pelari—K, L, M, N, dan O—mencapai garis finis pada waktu berbeda. K finis lebih cepat daripada L, tetapi lebih lambat daripada M. N finis lebih cepat daripada M, sedangkan O finis tepat di antara K dan L. Pelari yang finis pada urutan kedua dan keempat berturut-turut adalah ....",
         "options": [
           "A. Pelari K dan pelari O",
@@ -4150,11 +4208,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Pelari K dan pelari L"
         ],
         "answer": "D",
-        "explanation": "Dari relasi ketidaksamaan diperoleh urutan tercepat ke terlambat: $\\text{N} > \\text{M} > \\text{K} > \\text{O} > \\text{L}$, sehingga peringkat ke-$2$ dan ke-$4$ adalah **M dan O**."
+        "explanation": "Dari hubungan lebih cepat (>) diperoleh M > K > L dan N > M. Karena O berada tepat di antara K dan L, maka susunan dari tercepat ke terlambat adalah N > M > K > O > L. Jadi pelari pada urutan kedua dan keempat adalah **Pelari M dan pelari O**."
       },
       {
-        "pattern": "Duduk Berhadapan (2 Baris / Meja Persegi Panjang)",
-        "question": "Enam peserta rapat duduk saling berhadapan pada dua baris kursi (posisi $1$ hingga $3$ dari Barat ke Timur). Baris Utara (menghadap Selatan) ditempati A, B, dan C. Baris Selatan (menghadap Utara) ditempati X, Y, dan Z. A duduk di posisi $1$ dan berhadapan dengan X. Y duduk di posisi $2$, sedangkan Z duduk tepat di sebelah kanan Y. Jika B duduk tepat di sebelah kanan C, siapakah yang duduk tepat berhadapan dengan Z?",
+        "pattern": "Makna Kata Kunci \"Di Antara\"",
+        "question": "Lima berkas—P, Q, R, S, dan T—disusun berurutan dari nomor 1 sampai 5. Berkas R berada di urutan ke-2. Berkas Q berada di antara berkas P dan berkas S. Jika berkas T berada di urutan ke-5, pernyataan manakah yang PASTI SALAH?",
+        "options": [
+          "A. Berkas P berada di urutan pertama",
+          "B. Berkas S berada di urutan keempat",
+          "C. Berkas Q berada di urutan ketiga",
+          "D. Berkas Q berada di urutan pertama",
+          "E. Berkas P berada di urutan keempat"
+        ],
+        "answer": "D",
+        "explanation": "Setelah R = 2 dan T = 5 dikunci, slot yang tersisa bagi P, Q, dan S hanya nomor 1, 3, dan 4. Karena Q berada di antara P dan S, posisi Q wajib berada di tengah ketiga slot tersebut yaitu nomor 3 (sementara P dan S boleh di 1 dan 4 atau sebaliknya). Jadi pernyataan **Berkas Q berada di urutan pertama** pasti salah."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Duduk Berhadapan Dua Baris",
+        "question": "Enam peserta rapat duduk saling berhadapan pada dua baris kursi (posisi 1 hingga 3 dari Barat ke Timur). Baris Utara (menghadap Selatan) ditempati A, B, dan C. Baris Selatan (menghadap Utara) ditempati X, Y, dan Z. A duduk di posisi 1 dan berhadapan dengan X. Y duduk di posisi 2, sedangkan Z duduk tepat di sebelah kanan Y. Jika B duduk tepat di sebelah kanan C, siapakah yang duduk tepat berhadapan dengan Z?",
         "options": [
           "A. Peserta A di ujung Barat",
           "B. Peserta B di posisi tengah",
@@ -4163,11 +4236,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Peserta C di ujung Timur"
         ],
         "answer": "E",
-        "explanation": "Pada Baris Selatan (menghadap Utara), kanan Y (posisi $2$) adalah Timur (posisi $3$), sehingga $\\text{Z} = 3$. Pada Baris Utara (menghadap Selatan), $\\text{A} = 1$, $\\text{B} = 2$, dan $\\text{C} = 3$, sehingga yang berhadapan dengan Z adalah **C**."
+        "explanation": "Pada Baris Selatan (menghadap Utara), arah kanan bergerak ke Timur sehingga Z yang duduk di kanan Y (posisi 2) menempati posisi 3, dan X berhadapan dengan A (posisi 1). Pada Baris Utara (menghadap Selatan), arah kanan justru bergerak ke Barat sehingga B yang di kanan C harus lebih Barat dari C, menghasilkan B = 2 dan C = 3. Jadi yang berhadapan dengan Z di posisi 3 adalah **Peserta C di ujung Timur**."
       },
       {
-        "pattern": "Meja Bundar (Permutasi Siklis)",
-        "question": "Enam anggota panitia—P, Q, R, S, T, dan U—duduk mengelilingi meja bundar $6$ kursi berjarak sama menghadap ke pusat meja. P duduk tepat berhadapan dengan S. Q duduk tepat di sebelah kanan P, sedangkan R duduk tepat di sebelah kiri S. Jika U duduk tepat di sebelah kiri P, siapakah yang duduk tepat berhadapan dengan T?",
+        "pattern": "Menentukan Arah Kanan Baris Utara",
+        "question": "Enam peserta wawancara duduk saling berhadapan pada dua baris kursi (posisi 1 hingga 3 dari Barat ke Timur). Baris Utara (menghadap Selatan) ditempati P, Q, dan R. Baris Selatan (menghadap Utara) ditempati S, T, dan U. Jika Q duduk di posisi 2 (tengah) dan P duduk tepat di sebelah kanan Q, di posisi manakah P dan R duduk berturut-turut?",
+        "options": [
+          "A. Posisi 3 dan posisi 1",
+          "B. Posisi 2 dan posisi 3",
+          "C. Posisi 1 dan posisi 3",
+          "D. Posisi 1 dan posisi 2",
+          "E. Posisi 3 dan posisi 2"
+        ],
+        "answer": "C",
+        "explanation": "Penghuni Baris Utara menghadap ke Selatan sehingga sisi kanannya mengarah ke Barat (nomor mengecil menuju posisi 1). Karena Q di posisi 2 dan P tepat di kanan Q, maka P = posisi 1 dan sisa kursi Baris Utara yaitu R = posisi 3. Jadi P dan R duduk di **Posisi 1 dan posisi 3**."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Arah Kanan-Kiri pada Meja Bundar",
+        "question": "Empat peserta—A, B, C, dan D—duduk mengelilingi meja bundar menghadap ke pusat meja. B duduk di posisi arah pukul 6. Jika A duduk tepat di sebelah kanan B, dan C duduk tepat berhadapan dengan B, di posisi arah pukul berapakah A dan D duduk berturut-turut?",
+        "options": [
+          "A. Pukul 9 dan pukul 3",
+          "B. Pukul 12 dan pukul 3",
+          "C. Pukul 3 dan pukul 12",
+          "D. Pukul 9 dan pukul 12",
+          "E. Pukul 3 dan pukul 9"
+        ],
+        "answer": "E",
+        "explanation": "Dari pukul 6 menghadap ke pusat meja, arah kanan bergerak berlawanan jarum jam menuju posisi pukul 3 (tempat A duduk). C duduk tepat berhadapan dengan B sehingga C di pukul 12, menyisakan D di pukul 9. Jadi A dan D duduk berturut-turut di **Pukul 3 dan pukul 9**."
+      },
+      {
+        "pattern": "Rumus Kursi Berhadapan Meja Bundar",
+        "question": "Enam anggota panitia—P, Q, R, S, T, dan U—duduk mengelilingi meja bundar 6 kursi berjarak sama menghadap ke pusat meja. P duduk tepat berhadapan dengan S. Q duduk tepat di sebelah kanan P, sedangkan R duduk tepat di sebelah kiri S. Jika U duduk tepat di sebelah kiri P, siapakah yang duduk tepat berhadapan dengan T?",
         "options": [
           "A. Anggota Q",
           "B. Anggota R",
@@ -4176,10 +4277,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Anggota S"
         ],
         "answer": "A",
-        "explanation": "Dengan penomoran berlawanan arah jarum jam ($1$ s.d. $6$): $\\text{P} = 1$, $\\text{S} = 4$ (selisih $3$), $\\text{Q} = 2$ (kanan P), $\\text{R} = 3$ (kiri S), dan $\\text{U} = 6$ (kiri P), menyisakan $\\text{T} = 5$ yang berhadapan dengan kursi $2$ (**Q**)."
-      },
+        "explanation": "Beri nomor kursi 1 sampai 6 berlawanan arah jarum jam (sehingga arah kanan = +1 dan kiri = -1). Pasang P = 1, maka S berhadapan dengan P (jarak 6 ÷ 2 = 3 kursi) di kursi 4. Q di kanan P = kursi 2, R di kiri S = kursi 3, dan U di kiri P = kursi 6, menyisakan T di kursi 5 yang berhadapan dengan kursi 2 (5 - 3 = 2), yaitu **Anggota Q**."
+      }
+    ],
+    "6": [
       {
-        "pattern": "Penjadwalan & Alokasi Ruang",
+        "pattern": "Jadwal dengan Blok Hari Berurutan",
         "question": "Lima kegiatan—Audit, Rapat, Pelatihan, Evaluasi, dan Sosialisasi—dijadwalkan satu kegiatan per hari dari Senin hingga Jumat. Evaluasi dilaksanakan pada hari Kamis. Pelatihan dilaksanakan tepat satu hari setelah Audit. Jika Sosialisasi dilaksanakan lebih awal daripada Audit, kegiatan apa yang dilaksanakan pada hari Senin dan Rabu berturut-turut?",
         "options": [
           "A. Audit dan Pelatihan",
@@ -4189,104 +4292,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Pelatihan dan Rapat"
         ],
         "answer": "B",
-        "explanation": "Karena Kamis = Evaluasi dan Sosialisasi mendahului blok berurutan [Audit, Pelatihan], susunan tunggalnya adalah Senin: **Sosialisasi**, Selasa: **Audit**, Rabu: **Pelatihan**, Kamis: **Evaluasi**, Jumat: **Rapat**."
+        "explanation": "Kamis sudah terkunci oleh Evaluasi sehingga blok dua hari berurutan [Audit, Pelatihan] hanya mungkin menempati celah Senin–Rabu (karena Jumat hanya tersisa satu hari). Karena Sosialisasi harus lebih awal daripada Audit, maka Senin = Sosialisasi, Selasa = Audit, Rabu = Pelatihan, dan Jumat = Rapat. Jadi Senin dan Rabu diisi oleh **Sosialisasi dan Pelatihan**."
       },
       {
-        "pattern": "Matriks Atribut & Seleksi Tim Bersyarat",
-        "question": "Dari enam pegawai—A, B, C, D, E, dan F—akan dipilih tepat $3$ orang untuk tim verifikasi dengan syarat: (1) Jika A dipilih, maka B harus dipilih; (2) Jika B dipilih, maka C tidak boleh dipilih; (3) Jika C dipilih, maka E tidak boleh dipilih; (4) Jika F tidak dipilih, maka D tidak boleh dipilih. Jika C dipastikan masuk dalam tim, siapa sajakah anggota tim yang terbentuk?",
-        "options": [
-          "A. Pegawai C, D, dan E",
-          "B. Pegawai B, C, dan F",
-          "C. Pegawai C, D, dan F",
-          "D. Pegawai A, C, dan D",
-          "E. Pegawai C, E, dan F"
-        ],
-        "answer": "C",
-        "explanation": "C terpilih menggugurkan B (syarat 2), A (kontraposisi syarat 1), dan E (syarat 3), sehingga tersisa tepat tiga kandidat yang memenuhi seluruh syarat, yaitu **C, D, dan F**."
-      }
-    ],
-    "2": [
-      {
-        "pattern": "\"$A$ di antara $B$ dan $C$\"",
-        "question": "Lima berkas—P, Q, R, S, dan T—disusun berurutan dari nomor $1$ sampai $5$. Berkas R berada di urutan ke-$2$. Berkas Q berada di antara berkas P dan berkas S. Jika berkas T berada di urutan ke-$5$, pernyataan manakah yang PASTI SALAH?",
-        "options": [
-          "A. Berkas P berada di urutan pertama",
-          "B. Berkas S berada di urutan keempat",
-          "C. Berkas Q berada di urutan ketiga",
-          "D. Berkas Q berada di urutan pertama",
-          "E. Berkas P berada di urutan keempat"
-        ],
-        "answer": "D",
-        "explanation": "Slot tersisa bagi P, Q, dan S adalah $1, 3,$ dan $4$. Karena Q berada di antara P dan S, posisi Q terkunci di nomor $3$, sehingga pernyataan **berkas Q berada di urutan pertama** pasti salah."
-      },
-      {
-        "pattern": "\"$A$ tepat di sebelah kanan $B$\" (meja bundar menghadap pusat)",
-        "question": "Empat peserta—A, B, C, dan D—duduk mengelilingi meja bundar menghadap ke pusat meja. B duduk di posisi arah pukul $6$. Jika A duduk tepat di sebelah kanan B, dan C duduk tepat berhadapan dengan B, di posisi arah pukul berapakah A dan D duduk berturut-turut?",
-        "options": [
-          "A. Pukul 9 dan pukul 3",
-          "B. Pukul 12 dan pukul 3",
-          "C. Pukul 3 dan pukul 12",
-          "D. Pukul 9 dan pukul 12",
-          "E. Pukul 3 dan pukul 9"
-        ],
-        "answer": "E",
-        "explanation": "Dari pukul $6$ menghadap ke pusat meja, arah kanan bergerak berlawanan jarum jam menuju **pukul 3** (posisi A), C di pukul $12$, dan D di **pukul 9**."
-      },
-      {
-        "pattern": "\"$A$ dan $B$ duduk berhadapan\" (meja bundar $n$ kursi genap)",
-        "question": "Delapan peserta rapat duduk mengelilingi meja bundar dengan kursi bernomor $1$ sampai $8$ secara berurutan searah jarum jam menghadap pusat meja. Jika Rina duduk di kursi nomor $2$ dan duduk tepat berhadapan dengan Tono, di kursi nomor berapakah Tono duduk?",
-        "options": [
-          "A. Kursi nomor 6",
-          "B. Kursi nomor 5",
-          "C. Kursi nomor 7",
-          "D. Kursi nomor 4",
-          "E. Kursi nomor 8"
-        ],
-        "answer": "A",
-        "explanation": "Pada meja bundar $8$ kursi, pasangan yang duduk berhadapan berjarak $\\frac{8}{2} = 4$ kursi, sehingga Tono duduk di kursi $2 + 4 = 6$ (**kursi nomor 6**)."
-      },
-      {
-        "pattern": "\"$A$ dipilih hanya jika $B$ dipilih\"",
-        "question": "Dalam pembentukan panitia kegiatan, berlaku ketentuan bahwa \"Rani dipilih menjadi koordinator **hanya jika** Bima juga dipilih menjadi anggota panitia.\" Manakah kondisi berikut yang PASTI MELANGGAR ketentuan tersebut?",
-        "options": [
-          "A. Bima dipilih menjadi anggota panitia, sedangkan Rani tidak dipilih",
-          "B. Rani dipilih menjadi koordinator, sedangkan Bima tidak dipilih",
-          "C. Rani dan Bima keduanya tidak dipilih dalam susunan panitia",
-          "D. Rani dan Bima keduanya dipilih dalam susunan panitia",
-          "E. Bima dipilih menjadi anggota panitia bersama peserta lainnya"
-        ],
-        "answer": "B",
-        "explanation": "Pernyataan \"Rani dipilih hanya jika Bima dipilih\" ekuivalen dengan $\\text{Rani} \\Rightarrow \\text{Bima}$, yang hanya bernilai salah apabila **Rani dipilih sedangkan Bima tidak dipilih**."
-      },
-      {
-        "pattern": "\"Maksimal $k$ orang\" / \"Tidak bersamaan\"",
-        "question": "Aturan penugasan dinas luar kota menyatakan bahwa \"Dedi dan Fajar tidak boleh ditugaskan secara bersamaan pada pekan yang sama.\" Konfigurasi penugasan manakah yang TETAP MEMENUHI aturan tersebut?",
-        "options": [
-          "A. Dedi dan Fajar berangkat bersama pada pekan pertama",
-          "B. Dedi bertugas di Bandung dan Fajar di Surabaya pekan ini",
-          "C. Dedi maupun Fajar keduanya tidak ditugaskan pada pekan ini",
-          "D. Fajar dan Dedi masuk daftar petugas dinas luar pekan ini",
-          "E. Dedi berangkat lebih awal lalu disusul Fajar pekan ini"
-        ],
-        "answer": "C",
-        "explanation": "Larangan **tidak bersamaan** $\\neg(D \\land F)$ mengizinkan maksimal $1$ orang atau $0$ orang yang dipilih, sehingga kondisi **keduanya tidak ditugaskan** tetap sah."
-      }
-    ],
-    "3": [
-      {
-        "question": "Empat kendaraan—M, N, O, dan P—parkir berurutan di slot nomor $1$ sampai $4$ dari kiri ke kanan. Kendaraan N parkir di slot nomor $3$. Kendaraan M parkir di sebelah kiri N, sedangkan kendaraan O tidak parkir di slot ujung mana pun. Berdasarkan informasi tersebut, pernyataan manakah yang PASTI BENAR?",
-        "options": [
-          "A. Kendaraan P parkir di slot nomor 1",
-          "B. Kendaraan M parkir di slot nomor 2",
-          "C. Kendaraan O parkir di slot nomor 4",
-          "D. Kendaraan P parkir di slot nomor 4",
-          "E. Kendaraan M parkir di slot nomor 4"
-        ],
-        "answer": "D",
-        "explanation": "Slot pasti: $\\text{N} = 3$ dan $\\text{O} = 2$ (bukan ujung), sehingga $\\text{M}$ di kiri $\\text{N}$ menempati slot $1$, menyisakan **kendaraan P parkir di slot nomor 4**."
-      },
-      {
-        "question": "Lima petugas—A, B, C, D, dan E—mendapat jadwal piket masing-masing satu hari dari Senin hingga Jumat. Petugas D piket pada hari Rabu. Petugas B piket tepat $2$ hari setelah A. Jika E tidak piket pada hari Senin, siapakah yang piket pada hari Senin dan Jumat berturut-turut?",
+        "pattern": "Jadwal dengan Jarak Hari Tertentu",
+        "question": "Lima petugas—A, B, C, D, dan E—mendapat jadwal piket masing-masing satu hari dari Senin hingga Jumat. Petugas D piket pada hari Rabu. Petugas B piket tepat 2 hari setelah A. Jika E tidak piket pada hari Senin, siapakah yang piket pada hari Senin dan Jumat berturut-turut?",
         "options": [
           "A. Petugas E dan petugas C",
           "B. Petugas A dan petugas B",
@@ -4295,38 +4305,81 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Petugas C dan petugas E"
         ],
         "answer": "E",
-        "explanation": "Karena Rabu diisi D, pasangan $\\text{B} = \\text{A} + 2$ hanya dapat menempati Selasa (A) dan Kamis (B); karena E bukan Senin, maka Senin = **C** dan Jumat = **E**."
+        "explanation": "Hari ke-3 (Rabu) sudah diisi oleh D. Syarat B = A + 2 hanya mungkin dipasang pada hari ke-2 dan ke-4 (Selasa = A, Kamis = B), karena pasangan (1, 3) atau (3, 5) menabrak Rabu. Tersisa hari Senin dan Jumat untuk C dan E; karena E bukan Senin, maka Senin = C dan Jumat = E (**Petugas C dan petugas E**)."
       }
     ],
-    "4": [
+    "7": [
       {
-        "pattern": "Urutan Linear (Antrean/Ranking)",
-        "question": "Lima peserta seleksi—R, S, T, U, dan V—memperoleh skor berbeda. Skor T lebih tinggi daripada S, tetapi lebih rendah daripada R. Skor U berada tepat di urutan paling bawah, sedangkan skor V lebih tinggi daripada R. Peserta dengan skor tertinggi ketiga adalah ....",
+        "pattern": "Seleksi Tim dengan Rantai Syarat",
+        "question": "Dari enam pegawai—A, B, C, D, E, dan F—akan dipilih tepat 3 orang untuk tim verifikasi dengan syarat: (1) Jika A dipilih, maka B harus dipilih; (2) Jika B dipilih, maka C tidak boleh dipilih; (3) Jika C dipilih, maka E tidak boleh dipilih; (4) Jika F tidak dipilih, maka D tidak boleh dipilih. Jika C dipastikan masuk dalam tim, siapa sajakah anggota tim yang terbentuk?",
         "options": [
-          "A. Peserta T",
-          "B. Peserta R",
-          "C. Peserta S",
-          "D. Peserta V",
-          "E. Peserta U"
+          "A. Pegawai C, D, dan E",
+          "B. Pegawai B, C, dan F",
+          "C. Pegawai C, D, dan F",
+          "D. Pegawai A, C, dan D",
+          "E. Pegawai C, E, dan F"
         ],
-        "answer": "A",
-        "explanation": "Urutan skor dari tertinggi ke terendah adalah $\\text{V} > \\text{R} > \\text{T} > \\text{S} > \\text{U}$, sehingga peringkat tertinggi ketiga ditempati oleh **Peserta T**."
+        "answer": "C",
+        "explanation": "Karena C masuk tim: syarat (2) memaksa B gugur, lalu kebalikan terbalik syarat (1) memaksa A gugur (karena jika A masuk, B wajib masuk), dan syarat (3) memaksa E gugur. Dari 6 pegawai, A, B, dan E sudah gugur sehingga hanya tersisa 3 orang yaitu C, D, dan F; karena F masuk maka syarat (4) membolehkan D masuk. Jadi tim yang terbentuk adalah **Pegawai C, D, dan F**."
       },
       {
-        "pattern": "Meja Bundar (Siklis)",
-        "question": "Enam peserta diskusi duduk mengelilingi meja bundar $6$ kursi menghadap pusat meja. Jika Ayu duduk di kursi nomor $1$ (urut searah jarum jam $1$ sampai $6$), kursi nomor berapakah yang duduk tepat berhadapan dengan Ayu?",
+        "pattern": "Syarat \"Hanya Jika\" dalam Tim",
+        "question": "Dalam pembentukan panitia kegiatan, berlaku ketentuan bahwa \"Rani dipilih menjadi koordinator hanya jika Bima juga dipilih menjadi anggota panitia.\" Manakah kondisi berikut yang PASTI MELANGGAR ketentuan tersebut?",
         "options": [
-          "A. Kursi nomor 3",
-          "B. Kursi nomor 4",
-          "C. Kursi nomor 5",
-          "D. Kursi nomor 2",
-          "E. Kursi nomor 6"
+          "A. Bima dipilih menjadi anggota, sedangkan Rani tidak dipilih",
+          "B. Rani dipilih menjadi koordinator, sedangkan Bima tidak dipilih",
+          "C. Rani dan Bima keduanya tidak dipilih dalam susunan panitia",
+          "D. Rani dan Bima keduanya dipilih dalam susunan panitia",
+          "E. Bima dipilih menjadi anggota bersama peserta lain di tim"
         ],
         "answer": "B",
-        "explanation": "Pada susunan melingkar $6$ kursi, posisi yang berhadapan berselisih $\\frac{6}{2} = 3$ kursi, sehingga berhadapan dengan nomor $1$ adalah $1 + 3 = 4$ (**kursi nomor 4**)."
+        "explanation": "Kalimat \"Rani dipilih hanya jika Bima dipilih\" berarti Rani ⇒ Bima (Bima adalah syarat mutlak agar Rani bisa terpilih). Satu-satunya kondisi yang melanggar aturan implikasi tersebut adalah apabila Rani terpilih tetapi syaratnya gagal, yaitu **Rani dipilih menjadi koordinator, sedangkan Bima tidak dipilih**."
+      }
+    ],
+    "8": [
+      {
+        "pattern": "Membedakan Rotasi dan Pencerminan",
+        "question": "Sebuah bangun huruf L memiliki lingkaran kecil di ujung atas dan persegi kecil di sudut siku-sikunya. Jika diamati searah jarum jam dari lingkaran kecil, urutan bagiannya adalah lingkaran kecil, sudut siku-siku, lalu persegi kecil. Manakah deskripsi gambar berikut yang merupakan hasil pencerminan dan bukan hasil perputaran (rotasi)?",
+        "options": [
+          "A. Bangun diputar 90° dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
+          "B. Bangun diputar 180° dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
+          "C. Bangun diputar 270° dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
+          "D. Bangun digeser sejajar dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
+          "E. Bangun dibalik dengan urutan searah jarum jam: lingkaran, persegi, siku-siku"
+        ],
+        "answer": "E",
+        "explanation": "Perputaran (rotasi) maupun pergeseran hanya mengubah arah hadap tanpa membalik sisi bangun, sehingga urutan melingkarnya tetap lingkaran, siku-siku, lalu persegi. Pencerminan membalik sisi bangun sehingga urutan searah jarum jamnya ikut berbalik menjadi **Bangun dibalik dengan urutan searah jarum jam: lingkaran, persegi, siku-siku**."
       },
       {
-        "pattern": "Jadwal & Penugasan Kombinasi",
+        "pattern": "Aturan Beda-Saja (XOR) Matriks 3×3",
+        "question": "Pada matriks gambar 3 × 3 yang menerapkan aturan beda-saja atau XOR (bagian gambar yang sama-sama muncul di kotak pertama dan kotak kedua akan hilang di kotak ketiga, sedangkan bagian yang berbeda tetap muncul), kotak pertama memuat garis tegak dan garis mendatar, sedangkan kotak kedua memuat garis mendatar dan garis miring. Bagian apa sajakah yang muncul pada kotak ketiga?",
+        "options": [
+          "A. Garis tegak dan garis mendatar",
+          "B. Garis tegak dan garis miring",
+          "C. Garis mendatar dan garis miring",
+          "D. Garis tegak, mendatar, dan miring",
+          "E. Hanya garis mendatar di bagian tengah"
+        ],
+        "answer": "B",
+        "explanation": "Garis mendatar muncul baik di kotak pertama maupun kotak kedua sehingga saling menghapus pada kotak ketiga. Sementara itu, garis tegak hanya ada di kotak pertama dan garis miring hanya ada di kotak kedua, sehingga keduanya bertahan di kotak ketiga menjadi **Garis tegak dan garis miring**."
+      }
+    ],
+    "9": [
+      {
+        "pattern": "Strategi 4 Langkah Posisi Parkir",
+        "question": "Empat kendaraan—M, N, O, dan P—parkir berurutan di slot nomor 1 sampai 4 dari kiri ke kanan. Kendaraan N parkir di slot nomor 3. Kendaraan M parkir di sebelah kiri N, sedangkan kendaraan O tidak parkir di slot ujung mana pun. Berdasarkan informasi tersebut, pernyataan manakah yang PASTI BENAR?",
+        "options": [
+          "A. Kendaraan P parkir di slot nomor 1",
+          "B. Kendaraan M parkir di slot nomor 2",
+          "C. Kendaraan O parkir di slot nomor 4",
+          "D. Kendaraan P parkir di slot nomor 4",
+          "E. Kendaraan M parkir di slot nomor 4"
+        ],
+        "answer": "D",
+        "explanation": "Langkah 1–2: buat 4 slot dan kunci jangkar N = 3. Langkah 3: karena O bukan di ujung (bukan 1 dan bukan 4) sementara 3 sudah terisi N, maka O = 2; lalu M di kiri N harus mengisi slot kiri yang tersisa yaitu M = 1, menyisakan P = 4. Langkah 4: seluruh syarat terpenuhi, sehingga pernyataan pasti benar adalah **Kendaraan P parkir di slot nomor 4**."
+      },
+      {
+        "pattern": "Strategi 4 Langkah Jadwal Kombinasi",
         "question": "Empat analis—K, L, M, dan N—ditugaskan pada hari Senin hingga Kamis (satu orang per hari). K tidak bertugas pada hari Senin maupun Selasa. L bertugas pada hari Rabu. Jika M bertugas lebih awal daripada N, siapakah yang bertugas pada hari Senin dan Kamis berturut-turut?",
         "options": [
           "A. Analis N dan analis K",
@@ -4336,130 +4389,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Analis K dan analis M"
         ],
         "answer": "C",
-        "explanation": "Rabu = L dan K bukan Senin/Selasa sehingga Kamis = **K**; sisa Senin dan Selasa diisi berurutan oleh Senin = **M** dan Selasa = **N**."
-      },
-      {
-        "pattern": "Figural: Analogi ($A : B = C : D$)",
-        "question": "Pada soal analogi gambar, Gambar A berupa segitiga putih dengan satu titik hitam di sudut atas. Gambar B adalah hasil rotasi Gambar A sebesar $90^\\circ$ searah jarum jam disertai inversi warna (segitiga menjadi hitam dan titik menjadi putih). Jika Gambar C berupa persegi putih dengan satu titik hitam di sudut kiri atas, bagaimanakah tampilan Gambar D yang tepat?",
-        "options": [
-          "A. Persegi putih dengan satu titik hitam di sudut kanan atas",
-          "B. Persegi hitam dengan satu titik putih di sudut kiri bawah",
-          "C. Persegi hitam dengan satu titik hitam di sudut kanan bawah",
-          "D. Persegi hitam dengan satu titik putih di sudut kanan atas",
-          "E. Persegi putih dengan satu titik putih di sudut kiri atas"
-        ],
-        "answer": "D",
-        "explanation": "Rotasi $90^\\circ$ searah jarum jam memindahkan sudut kiri atas ke **sudut kanan atas**, sedangkan inversi warna mengubah warna menjadi **persegi hitam dengan titik putih**."
-      },
-      {
-        "pattern": "Figural: Ketidaksamaan (Rotasi vs Refleksi)",
-        "question": "Sebuah bangun huruf L memiliki lingkaran kecil di ujung atas dan persegi kecil di sudut siku-sikunya. Jika diamati searah jarum jam dari lingkaran kecil, urutan elemennya adalah lingkaran kecil, sudut siku-siku, lalu persegi kecil. Manakah deskripsi gambar berikut yang merupakan hasil pencerminan (anomali ketidaksamaan) dan bukan hasil rotasi?",
-        "options": [
-          "A. Bangun diputar $90^\\circ$ dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
-          "B. Bangun diputar $180^\\circ$ dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
-          "C. Bangun diputar $270^\\circ$ dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
-          "D. Bangun digeser sejajar dengan urutan searah jarum jam: lingkaran, siku-siku, persegi",
-          "E. Bangun dibalik dengan urutan searah jarum jam: lingkaran, persegi, siku-siku"
-        ],
-        "answer": "E",
-        "explanation": "Rotasi murni selalu mempertahankan urutan siklis elemen searah jarum jam, sedangkan **pencerminan** membalik arah orientasi menjadi **lingkaran, persegi, siku-siku**."
-      },
-      {
-        "pattern": "Figural: Serial (Lanjutan Gambar)",
-        "question": "Sebuah jarum penunjuk di dalam lingkaran bergerak searah jarum jam dengan pola sudut bertambah bertingkat: dari Gambar 1 ke Gambar 2 berputar $+45^\\circ$, dari Gambar 2 ke Gambar 3 berputar $+90^\\circ$, dan dari Gambar 3 ke Gambar 4 berputar $+135^\\circ$. Jika pada Gambar 1 jarum menunjuk tepat ke arah Utara ($0^\\circ$), ke arah manakah jarum menunjuk pada Gambar 5?",
-        "options": [
-          "A. Arah Timur ($90^\\circ$)",
-          "B. Arah Selatan ($180^\\circ$)",
-          "C. Arah Barat ($270^\\circ$)",
-          "D. Arah Utara ($0^\\circ$)",
-          "E. Arah Tenggara ($135^\\circ$)"
-        ],
-        "answer": "A",
-        "explanation": "Total putaran hingga Gambar 5 adalah $45^\\circ + 90^\\circ + 135^\\circ + 180^\\circ = 450^\\circ \\equiv 90^\\circ$ searah jarum jam dari Utara, yaitu **arah Timur ($90^\\circ$)**."
-      },
-      {
-        "pattern": "Figural: Matriks $3 \\times 3$",
-        "question": "Pada matriks gambar $3 \\times 3$ yang menerapkan aturan XOR (elemen yang sama di sel pertama dan sel kedua akan hilang di sel ketiga, sedangkan elemen yang berbeda tetap muncul), sel pertama memuat garis vertikal dan garis horizontal, sedangkan sel kedua memuat garis horizontal dan garis diagonal. Elemen apa saja yang muncul pada sel ketiga?",
-        "options": [
-          "A. Garis vertikal dan garis horizontal",
-          "B. Garis vertikal dan garis diagonal",
-          "C. Garis horizontal dan garis diagonal",
-          "D. Garis vertikal, horizontal, dan diagonal",
-          "E. Hanya garis horizontal di bagian tengah"
-        ],
-        "answer": "B",
-        "explanation": "Dengan operasi **XOR**, garis horizontal yang muncul di kedua sel akan hilang, menyisakan elemen yang berbeda yaitu **garis vertikal dan garis diagonal**."
+        "explanation": "Langkah 1–2: buat kolom Senin–Kamis dan kunci jangkar Rabu = L. Langkah 3: K tidak boleh Senin atau Selasa (dan Rabu sudah terisi L), maka K = Kamis; sisa Senin dan Selasa diisi berurutan oleh M (lebih awal) dan N. Jadi petugas hari Senin dan Kamis adalah **Analis M dan analis K**."
       }
     ],
-    "5": [
+    "10": [
       {
-        "pattern": "Urutan Linear ($1 \\dots n$ & Ranking)",
-        "question": "Lima kotak arsip—A, B, C, D, dan E—disusun dari rak $1$ (bawah) sampai rak $5$ (atas). Kotak C berada tepat di atas kotak A. Kotak E berada di rak nomor $5$, sedangkan kotak B berada di rak nomor $1$. Jika kotak D berada lebih rendah daripada kotak A, di rak nomor berapakah kotak D berada?",
-        "options": [
-          "A. Rak nomor 3",
-          "B. Rak nomor 4",
-          "C. Rak nomor 2",
-          "D. Rak nomor 1",
-          "E. Rak nomor 5"
-        ],
-        "answer": "C",
-        "explanation": "Dengan $\\text{B} = 1$ dan $\\text{E} = 5$, blok menempel $[\\text{A}, \\text{C}]$ harus berada di rak $(3, 4)$ agar $\\text{D}$ berada di bawah $\\text{A}$, yaitu di **rak nomor 2**."
-      },
-      {
-        "pattern": "Meja Bundar (Permutasi Siklis)",
-        "question": "Enam peserta rapat duduk mengelilingi meja bundar berjarak sama menghadap ke pusat meja. Andi duduk di posisi arah pukul $6$. Jika Budi duduk tepat di sebelah kiri Andi, di posisi arah pukul berapakah Budi duduk?",
-        "options": [
-          "A. Posisi arah pukul 4",
-          "B. Posisi arah pukul 10",
-          "C. Posisi arah pukul 2",
-          "D. Posisi arah pukul 8",
-          "E. Posisi arah pukul 12"
-        ],
-        "answer": "D",
-        "explanation": "Dari posisi pukul $6$ menghadap ke pusat meja, arah kiri bergerak searah jarum jam menuju posisi berikutnya pada lingkaran $6$ kursi, yaitu **posisi arah pukul 8**."
-      },
-      {
-        "pattern": "Duduk Berhadapan ($2 \\times k$ Baris)",
-        "question": "Enam peserta wawancara duduk saling berhadapan pada dua baris kursi (posisi $1$ hingga $3$ dari Barat ke Timur). Baris Utara (menghadap Selatan) ditempati P, Q, dan R. Baris Selatan (menghadap Utara) ditempati S, T, dan U. Jika Q duduk di posisi $2$ (tengah) dan P duduk tepat di sebelah kanan Q, di posisi manakah P duduk?",
-        "options": [
-          "A. Posisi 3 di ujung Timur",
-          "B. Posisi 2 di bagian tengah",
-          "C. Posisi 1 di baris Selatan",
-          "D. Posisi 3 di baris Selatan",
-          "E. Posisi 1 di ujung Barat"
-        ],
-        "answer": "E",
-        "explanation": "Penghuni Baris Utara menghadap ke arah Selatan sehingga sisi kanannya mengarah ke Barat, menempatkan P pada **posisi 1 di ujung Barat**."
-      },
-      {
-        "pattern": "Jadwal & Penugasan Kombinasi",
-        "question": "Empat auditor—W, X, Y, dan Z—dijadwalkan bertugas pada hari Senin hingga Kamis (satu orang per hari). W tidak bertugas pada hari Senin, Selasa, maupun Rabu. X tidak bertugas pada hari Senin maupun Selasa. Jika Y bertugas pada hari Senin, siapakah yang bertugas pada hari Selasa?",
-        "options": [
-          "A. Auditor Z",
-          "B. Auditor X",
-          "C. Auditor W",
-          "D. Auditor Y",
-          "E. Auditor V"
-        ],
-        "answer": "A",
-        "explanation": "Eliminasi hari menetapkan Kamis = W, Rabu = X, dan Senin = Y, sehingga hari Selasa diisi oleh **Auditor Z**."
-      },
-      {
-        "pattern": "Syarat Implikasi & Pengecualian Tim",
-        "question": "Dalam seleksi tim tugas khusus berlaku aturan: \"Nia masuk tim **hanya jika** Reza masuk tim.\" Jika pada pengumuman akhir diketahui bahwa Reza tidak masuk tim, manakah pernyataan yang PASTI BENAR?",
-        "options": [
-          "A. Nia tetap masuk tim sebagai ketua pelaksana",
-          "B. Nia dipastikan tidak masuk dalam susunan tim",
-          "C. Nia menggantikan posisi Reza di dalam tim",
-          "D. Nia masuk tim apabila jumlah anggota kurang",
-          "E. Tim tugas khusus dibatalkan pembentukannya"
-        ],
-        "answer": "B",
-        "explanation": "Implikasi $\\text{Nia} \\Rightarrow \\text{Reza}$ memiliki kontraposisi $\\neg\\text{Reza} \\Rightarrow \\neg\\text{Nia}$, sehingga **Nia dipastikan tidak masuk dalam susunan tim**."
-      },
-      {
-        "pattern": "Verifikasi Kalimat Tanya HOTS",
-        "question": "Tiga berkas—K, L, dan M—diletakkan di tiga laci bernomor $1, 2, 3$. Berkas K tidak berada di laci nomor $1$. Berkas L berada di laci yang nomornya lebih kecil daripada berkas K. Pernyataan manakah yang PASTI BENAR?",
+        "pattern": "Verifikasi Cabang \"Pasti Benar\"",
+        "question": "Tiga berkas—K, L, dan M—diletakkan di tiga laci bernomor 1, 2, dan 3. Berkas K tidak berada di laci nomor 1. Berkas L berada di laci yang nomornya lebih kecil daripada berkas K. Pernyataan manakah yang PASTI BENAR?",
         "options": [
           "A. Berkas K berada di laci nomor 3",
           "B. Berkas M berada di laci nomor 3",
@@ -4468,7 +4404,48 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Berkas M berada di laci nomor 1"
         ],
         "answer": "C",
-        "explanation": "Tiga susunan sah untuk $(\\text{L}, \\text{K}, \\text{M})$ adalah $(1, 2, 3)$, $(1, 3, 2)$, dan $(2, 3, 1)$; pada seluruh cabang tersebut **berkas L tidak berada di laci nomor 3**."
+        "explanation": "Terdapat tiga cabang susunan yang memenuhi syarat untuk urutan (L, K, M): cabang 1 adalah (1, 2, 3), cabang 2 adalah (1, 3, 2), dan cabang 3 adalah (2, 3, 1). Pada cabang 1, K ≠ 3; pada cabang 2 dan 3, M ≠ 3; pada cabang 3, L ≠ 1; dan pada cabang 1 dan 2, M ≠ 1. Satu-satunya fakta yang selalu benar di ketiga cabang adalah L hanya berada di laci 1 atau 2, sehingga **Berkas L tidak berada di laci nomor 3**."
+      },
+      {
+        "pattern": "Jebakan Batas dan Blok Menempel",
+        "question": "Lima kotak arsip—A, B, C, D, dan E—disusun dari rak 1 (bawah) sampai rak 5 (atas). Kotak C berada tepat di atas kotak A. Kotak E berada di rak nomor 5, sedangkan kotak B berada di rak nomor 1. Jika kotak D berada lebih rendah daripada kotak A, di rak nomor berapakah kotak D berada?",
+        "options": [
+          "A. Rak nomor 3",
+          "B. Rak nomor 4",
+          "C. Rak nomor 2",
+          "D. Rak nomor 1",
+          "E. Rak nomor 5"
+        ],
+        "answer": "C",
+        "explanation": "Setelah B = 1 dan E = 5 terkunci, tersisa rak 2, 3, dan 4. Syarat C tepat di atas A membentuk blok menempel [A, C] dari bawah ke atas, sementara D harus berada lebih rendah daripada A. Satu-satunya penempatan yang memenuhi D < A dan blok [A, C] pada rak 2, 3, 4 adalah D = 2, A = 3, dan C = 4, sehingga kotak D berada di **Rak nomor 2**."
+      }
+    ],
+    "11": [
+      {
+        "pattern": "Coret Cepat Rantai Peringkat",
+        "question": "Lima peserta seleksi—R, S, T, U, dan V—memperoleh skor berbeda. Skor T lebih tinggi daripada S, tetapi lebih rendah daripada R. Skor U berada tepat di urutan paling bawah, sedangkan skor V lebih tinggi daripada R. Peserta dengan skor tertinggi ketiga adalah ....",
+        "options": [
+          "A. Peserta T",
+          "B. Peserta R",
+          "C. Peserta S",
+          "D. Peserta V",
+          "E. Peserta U"
+        ],
+        "answer": "A",
+        "explanation": "Langsung rangkai simbol > dari keterangan soal: R > T > S, lalu V > R di depan, dan U di paling akhir sehingga terbentuk V > R > T > S > U. Dalam hitungan detik langsung terbaca peringkat ketiga dari atas adalah **Peserta T**."
+      },
+      {
+        "pattern": "Coret Cepat Jadwal 6 Hari HOTS",
+        "question": "Enam pegawai—P, Q, R, S, T, dan U—dijadwalkan presentasi satu orang per hari dari Senin hingga Sabtu. P tampil pada hari Rabu, sedangkan S tampil tepat dua hari setelah P. Q tampil tepat satu hari sebelum R. Jika T tidak tampil pada hari Kamis, pada hari apakah U dan T tampil berturut-turut?",
+        "options": [
+          "A. Hari Senin dan hari Selasa",
+          "B. Hari Selasa dan hari Kamis",
+          "C. Hari Kamis dan hari Sabtu",
+          "D. Hari Sabtu dan hari Kamis",
+          "E. Hari Senin dan hari Sabtu"
+        ],
+        "answer": "C",
+        "explanation": "Kunci Rabu = P, lalu S = Rabu + 2 hari = Jumat. Dari sisa hari (Senin, Selasa, Kamis, Sabtu), satu-satunya pasangan dua hari berurutan untuk blok [Q, R] adalah Senin dan Selasa (Senin = Q, Selasa = R). Tersisa hari Kamis dan Sabtu untuk T dan U; karena T bukan Kamis, maka U = Kamis dan T = Sabtu (**Hari Kamis dan hari Sabtu**)."
       }
     ]
   },
