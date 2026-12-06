@@ -5212,6 +5212,63 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-N03": {
     "0": [
       {
+        "pattern": "Pengenalan Perbandingan Kuantitatif",
+        "question": "Diketahui $a = 4$. Bandingkan nilai berikut:\n\n$X: 3a + 5$\n\n$Y: 2a + 5$",
+        "options": [
+          "A. Nilai $X$ lebih besar dari $Y$",
+          "B. Nilai $X$ lebih kecil dari $Y$",
+          "C. Nilai $X$ sama dengan $Y$",
+          "D. Nilai $X$ dua kali nilai $Y$",
+          "E. Hubungan $X$ dan $Y$ tidak pasti"
+        ],
+        "answer": "A",
+        "explanation": "Ganti huruf peubah $a$ dengan nilai $4$ sesuai syarat soal. Maka $X = 3(4) + 5 = 12 + 5 = 17$, sedangkan $Y = 2(4) + 5 = 8 + 5 = 13$. Karena $17$ lebih besar dari $13$, maka nilai $X$ lebih besar dari $Y$."
+      },
+      {
+        "pattern": "Penerapan Konteks Sehari-hari",
+        "question": "Diketahui harga $1$ buku tulis adalah $\\text{Rp}6.000$ dan harga $1$ pensil adalah $\\text{Rp}3.500$. Bandingkan nilai berikut:\n\n$X$: Harga $2$ buku tulis\n\n$Y$: Harga $3$ pensil",
+        "options": [
+          "A. Nilai $X$ lebih besar dari $Y$",
+          "B. Nilai $X$ lebih kecil dari $Y$",
+          "C. Nilai $X$ sama dengan $Y$",
+          "D. Nilai $X$ dua kali nilai $Y$",
+          "E. Hubungan $X$ dan $Y$ tidak pasti"
+        ],
+        "answer": "A",
+        "explanation": "Hitung masing-masing besaran: $X = 2 \\times 6.000 = 12.000$ dan $Y = 3 \\times 3.500 = 10.500$. Karena $12.000$ lebih besar dari $10.500$, maka nilai $X$ lebih besar dari $Y$."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Membaca Simbol Pertidaksamaan",
+        "question": "Diketahui syarat $x \\leq -3$ dan $y > 2$. Bandingkan nilai berikut:\n\n$X: y$\n\n$Y: x$",
+        "options": [
+          "A. Nilai $X$ lebih besar dari $Y$",
+          "B. Nilai $X$ lebih kecil dari $Y$",
+          "C. Nilai $X$ sama dengan $Y$",
+          "D. Nilai $X$ dua kali nilai $Y$",
+          "E. Hubungan $X$ dan $Y$ tidak pasti"
+        ],
+        "answer": "A",
+        "explanation": "Baca syarat dalam kalimat biasa: $y > 2$ artinya nilai $y$ lebih dari $2$ (pasti positif), sedangkan $x \\leq -3$ artinya nilai $x$ paling besar $-3$ (pasti negatif). Karena bilangan positif selalu lebih besar daripada bilangan negatif, maka nilai $X$ pasti lebih besar dari $Y$."
+      },
+      {
+        "pattern": "Simbol Nilai Mutlak & Akar Kuadrat",
+        "question": "Diketahui $a = -6$. Bandingkan nilai berikut:\n\n$X: |a|$\n\n$Y: \\sqrt{36}$",
+        "options": [
+          "A. Nilai $X$ lebih besar dari $Y$",
+          "B. Nilai $X$ lebih kecil dari $Y$",
+          "C. Nilai $X$ sama dengan $Y$",
+          "D. Nilai $X$ dua kali nilai $Y$",
+          "E. Hubungan $X$ dan $Y$ tidak pasti"
+        ],
+        "answer": "C",
+        "explanation": "Simbol $|a|$ adalah nilai mutlak yang mengubah angka negatif menjadi positif, sehingga $X = |-6| = 6$. Simbol $\\sqrt{36}$ mencari angka non-negatif yang jika dikuadratkan hasilnya $36$, yaitu $Y = 6$. Maka nilai $X$ sama dengan $Y$."
+      }
+    ],
+    "2": [
+      {
+        "pattern": "Metode Selisih (X - Y)",
         "question": "Diketahui $m > 2$. Bandingkan nilai berikut:\n\n$X: 4m - 3$\n\n$Y: 3m - 1$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -5224,6 +5281,7 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Hitung **selisih $X - Y$**: $(4m - 3) - (3m - 1) = m - 2$. Karena syarat soal menyatakan $m > 2$, maka $m - 2 > 0$, sehingga $X - Y > 0$ yang berarti nilai $X$ lebih besar dari $Y$."
       },
       {
+        "pattern": "Pengalian Bilangan Negatif Membalik Tanda",
         "question": "Diketahui $p < q$ dan $r < 0$. Bandingkan nilai berikut:\n\n$X: pr + 5$\n\n$Y: qr + 5$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -5236,9 +5294,9 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Karena $p < q$ dikalikan dengan bilangan negatif $r < 0$, **tanda pertidaksamaan berbalik** menjadi $pr > qr$. Menambah angka $+5$ di kedua ruas tidak mengubah tanda, sehingga $pr + 5 > qr + 5$ ($X > Y$)."
       }
     ],
-    "1": [
+    "3": [
       {
-        "pattern": "Tidak ada batasan (semua bilangan real)",
+        "pattern": "Tidak Ada Batasan (Semua Bilangan Nyata)",
         "question": "Tidak ada batasan nilai untuk $x$. Bandingkan nilai berikut:\n\n$X: x^3$\n\n$Y: x^2$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -5248,10 +5306,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Hubungan $X$ dan $Y$ tidak pasti"
         ],
         "answer": "E",
-        "explanation": "Uji beberapa titik dari **semua zona bilangan real**: saat $x = 2$, didapat $X = 8$ dan $Y = 4$ ($X > Y$). Saat $x = 0{,}5$, didapat $X = 0{,}125$ dan $Y = 0{,}25$ ($X < Y$). Karena hasilnya berubah, hubungan $X$ dan $Y$ tidak pasti."
+        "explanation": "Uji beberapa titik dari wilayah bilangan nyata: saat $x = 2$, didapat $X = 8$ dan $Y = 4$ ($X > Y$). Saat $x = 0{,}5$, didapat $X = 0{,}125$ dan $Y = 0{,}25$ ($X < Y$). Karena hasilnya berubah-ubah, hubungan $X$ dan $Y$ tidak pasti."
       },
       {
-        "pattern": "Dinyatakan $x > 0$ (positif)",
+        "pattern": "Syarat Positif (x > 0) Perlu Uji Pecahan",
         "question": "Diketahui $x > 0$. Bandingkan nilai berikut:\n\n$X: 2x^2$\n\n$Y: 2x$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -5261,23 +5319,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Hubungan $X$ dan $Y$ tidak pasti"
         ],
         "answer": "E",
-        "explanation": "Uji **titik positif** $x = 0{,}1$, $x = 1$, dan $x = 100$. Saat $x = 0{,}1$: $X = 0{,}02 < Y = 0{,}2$. Saat $x = 1$: $X = 2 = Y$. Saat $x = 100$: $X = 20.000 > Y = 200$. Karena tidak konsisten, hubungan keduanya tidak pasti."
-      },
+        "explanation": "Uji titik positif $x = 0{,}1$, $x = 1$, dan $x = 10$. Saat $x = 0{,}1$: $X = 0{,}02 < Y = 0{,}2$. Saat $x = 1$: $X = 2 = Y$. Saat $x = 10$: $X = 200 > Y = 20$. Karena hasilnya tidak konsisten, hubungan keduanya tidak pasti."
+      }
+    ],
+    "4": [
       {
-        "pattern": "Dinyatakan $x$ bilangan bulat",
-        "question": "Diketahui $x$ adalah bilangan bulat. Bandingkan nilai berikut:\n\n$X: x^2 + 1$\n\n$Y: x + 1$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "E",
-        "explanation": "Uji **titik kritis bilangan bulat** $x = 0$, $x = 1$, dan $x = 2$. Saat $x = 0$ atau $x = 1$, nilai $X$ dan $Y$ sama besar ($1 = 1$ dan $2 = 2$). Namun saat $x = 2$, $X = 5 > Y = 3$. Karena tidak tunggal, hubungannya tidak pasti."
-      },
-      {
-        "pattern": "Dinyatakan $0 < x < 1$",
+        "pattern": "Zona Pecahan (0 < x < 1)",
         "question": "Diketahui $0 < x < 1$. Bandingkan nilai berikut:\n\n$X: \\sqrt{x}$\n\n$Y: x^2$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -5290,8 +5337,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Di **zona pecahan** $0 < x < 1$, berlaku urutan $x^2 < x < \\sqrt{x} < 1$. Contoh uji $x = 0{,}25$: $X = \\sqrt{0{,}25} = 0{,}5$, sedangkan $Y = (0{,}25)^2 = 0{,}0625$. Jadi nilai $X$ selalu lebih besar dari $Y$."
       },
       {
-        "pattern": "Dinyatakan $x > 1$",
-        "question": "Diketahui $x > 1$. Bandingkan nilai berikut:\n\n$X: \\sqrt{x} + 2$\n\n$Y: x^2 + 2$",
+        "pattern": "Zona Negatif (x < 0) dan Akar Kuadrat",
+        "question": "Diketahui $x < 0$. Bandingkan nilai berikut:\n\n$X: \\sqrt{x^2}$\n\n$Y: x$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
           "B. Nilai $X$ lebih kecil dari $Y$",
@@ -5299,36 +5346,13 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "D. Nilai $X$ dua kali nilai $Y$",
           "E. Hubungan $X$ dan $Y$ tidak pasti"
         ],
-        "answer": "B",
-        "explanation": "Untuk semua **bilangan di atas satu** ($x > 1$), berlaku $\\sqrt{x} < x < x^2$. Contoh uji $x = 4$: $X = 2 + 2 = 4$, sedangkan $Y = 16 + 2 = 18$. Maka nilai $X$ selalu lebih kecil dari $Y$."
+        "answer": "A",
+        "explanation": "Ingat bahwa $\\sqrt{x^2} = |x|$ selalu bernilai non-negatif. Karena $x < 0$ (negatif), maka $X = -x > 0$ (positif), sedangkan $Y = x < 0$ (negatif). Jadi nilai $X$ selalu lebih besar dari $Y$."
       }
     ],
-    "2": [
+    "5": [
       {
-        "question": "Berapa nilai bilangan bulat positif $p$?\n\n(1) $p^2 - 7p + 12 = 0$\n(2) $p$ adalah bilangan ganjil",
-        "options": [
-          "A. Pernyataan (1) saja cukup untuk menjawab",
-          "B. Pernyataan (2) saja cukup untuk menjawab",
-          "C. Dua pernyataan bersama-sama cukup menjawab",
-          "D. Masing-masing pernyataan saja sudah cukup",
-          "E. Kedua pernyataan tidak cukup menjawab"
-        ],
-        "answer": "C",
-        "explanation": "Uji **(1) saja**: $(p - 3)(p - 4) = 0$ menghasilkan dua nilai ($p = 3$ atau $p = 4$), sehingga belum cukup. Uji **(2) saja**: banyak bilangan ganjil positif, tidak cukup. Jika **digabung**, satu-satunya bilangan ganjil dari $\\{3, 4\\}$ adalah $p = 3$ (tepat satu nilai)."
-      },
-      {
-        "question": "Apakah bilangan bulat $m$ merupakan bilangan genap?\n\n(1) $3m$ adalah bilangan genap\n(2) $m + 5$ adalah bilangan ganjil",
-        "options": [
-          "A. Pernyataan (1) saja cukup untuk menjawab",
-          "B. Pernyataan (2) saja cukup untuk menjawab",
-          "C. Dua pernyataan bersama-sama cukup menjawab",
-          "D. Masing-masing pernyataan saja sudah cukup",
-          "E. Kedua pernyataan tidak cukup menjawab"
-        ],
-        "answer": "D",
-        "explanation": "Uji **(1) saja**: karena $3$ ganjil dan hasil kali $3m$ genap, maka $m$ pasti genap (jawaban pasti \"Ya\", cukup). Uji **(2) saja**: agar $m + 5$ ganjil sementara $5$ ganjil, maka $m$ juga pasti genap (jawaban pasti \"Ya\", cukup). Jadi **masing-masing pernyataan saja sudah cukup**."
-      },
-      {
+        "pattern": "Pernyataan (1) Saja Cukup (Opsi A)",
         "question": "Berapa nilai $2a + b$?\n\n(1) $4a + 2b = 26$\n(2) $a - b = 4$",
         "options": [
           "A. Pernyataan (1) saja cukup untuk menjawab",
@@ -5338,39 +5362,67 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Kedua pernyataan tidak cukup menjawab"
         ],
         "answer": "A",
-        "explanation": "Uji **(1) saja**: bagi kedua ruas persamaan $4a + 2b = 26$ dengan $2$, langsung diperoleh $2a + b = 13$ (tepat satu nilai tanpa harus mencari $a$ dan $b$ secara terpisah). Uji **(2) saja**: tidak dapat menentukan nilai $2a + b$. Jadi pernyataan (1) saja cukup."
+        "explanation": "Uji **(1) saja**: bagi kedua ruas persamaan $4a + 2b = 26$ dengan $2$, langsung diperoleh $2a + b = 13$ (tepat satu nilai tanpa harus mencari $a$ dan $b$ terpisah). Uji **(2) saja**: $a - b = 4$ tidak dapat menentukan nilai $2a + b$ (misal $a=5, b=1$ memberi $11$, sedangkan $a=6, b=2$ memberi $14$). Jadi pernyataan (1) saja cukup."
+      },
+      {
+        "pattern": "Harus Digabung Baru Cukup (Opsi C)",
+        "question": "Berapakah nilai $x$?\n\n(1) $x + y = 10$\n(2) $x - y = 2$",
+        "options": [
+          "A. Pernyataan (1) saja cukup untuk menjawab",
+          "B. Pernyataan (2) saja cukup untuk menjawab",
+          "C. Dua pernyataan bersama-sama cukup menjawab",
+          "D. Masing-masing pernyataan saja sudah cukup",
+          "E. Kedua pernyataan tidak cukup menjawab"
+        ],
+        "answer": "C",
+        "explanation": "Uji **(1) saja**: banyak pasangan $(x, y)$ yang jumlahnya $10$, belum cukup. Uji **(2) saja**: banyak pasangan yang selisihnya $2$, belum cukup. Jika **digabung**, jumlahkan kedua persamaan: $(x + y) + (x - y) = 10 + 2$, didapat $2x = 12$ sehingga $x = 6$ (tepat satu nilai)."
       }
     ],
-    "3": [
+    "6": [
       {
-        "pattern": "$\\frac{1}{2}$",
-        "question": "Hasil dari $50\\% \\times 84 + \\frac{1}{2} \\times 36$ adalah ....",
+        "pattern": "Pertanyaan Ya/Tidak (Opsi D)",
+        "question": "Apakah bilangan bulat $m$ merupakan bilangan genap?\n\n(1) $3m$ adalah bilangan genap\n(2) $m + 5$ adalah bilangan ganjil",
         "options": [
-          "A. $56$",
-          "B. $58$",
-          "C. $60$",
-          "D. $62$",
-          "E. $64$"
+          "A. Pernyataan (1) saja cukup untuk menjawab",
+          "B. Pernyataan (2) saja cukup untuk menjawab",
+          "C. Dua pernyataan bersama-sama cukup menjawab",
+          "D. Masing-masing pernyataan saja sudah cukup",
+          "E. Kedua pernyataan tidak cukup menjawab"
         ],
-        "answer": "C",
-        "explanation": "Ubah $50\\%$ menjadi $\\frac{1}{2}$. Maka $\\frac{1}{2} \\times 84 + \\frac{1}{2} \\times 36 = 42 + 18 = 60$."
+        "answer": "D",
+        "explanation": "Uji **(1) saja**: karena $3$ ganjil dan hasil kali $3m$ genap, maka $m$ pasti genap (jawaban pasti \"Ya\", cukup). Uji **(2) saja**: agar $m + 5$ ganjil sementara $5$ ganjil, maka $m$ juga pasti genap (jawaban pasti \"Ya\", cukup). Jadi masing-masing pernyataan saja sudah cukup."
       },
       {
-        "pattern": "$\\frac{1}{3}$",
-        "question": "Nilai dari $33{,}33\\% \\times 144$ adalah ....",
+        "pattern": "Persamaan Kelipatan Identik (Opsi E)",
+        "question": "Berapakah nilai $x - y$?\n\n(1) $2x + 3y = 19$\n(2) $4x + 6y = 38$",
         "options": [
-          "A. $44$",
-          "B. $46$",
-          "C. $48$",
-          "D. $50$",
-          "E. $52$"
+          "A. Pernyataan (1) saja cukup untuk menjawab",
+          "B. Pernyataan (2) saja cukup untuk menjawab",
+          "C. Dua pernyataan bersama-sama cukup menjawab",
+          "D. Masing-masing pernyataan saja sudah cukup",
+          "E. Kedua pernyataan tidak cukup menjawab"
+        ],
+        "answer": "E",
+        "explanation": "Perhatikan perbandingan koefisien kedua persamaan: $\\frac{2}{4} = \\frac{3}{6} = \\frac{19}{38}$. Persamaan (2) hanyalah kelipatan $2$ dari persamaan (1), sehingga keduanya **identik** dan tidak menghasilkan satu nilai pasti untuk $x - y$."
+      }
+    ],
+    "7": [
+      {
+        "pattern": "Pecahan Dasar Unit (1/7 dan 1/24)",
+        "question": "Hasil dari $14{,}28\\% \\times 147 + 4{,}17\\% \\times 192$ adalah ....",
+        "options": [
+          "A. $25$",
+          "B. $27$",
+          "C. $29$",
+          "D. $31$",
+          "E. $33$"
         ],
         "answer": "C",
-        "explanation": "Konversikan $33{,}33\\%$ menjadi pecahan istimewa $\\frac{1}{3}$. Maka $\\frac{1}{3} \\times 144 = 48$."
+        "explanation": "Ubah masing-masing persen ke pecahan dasar: $14{,}28\\% = \\frac{1}{7}$ dan $4{,}17\\% = \\frac{1}{24}$ (setengah dari $\\frac{1}{12} = 8{,}33\\%$). Maka $\\frac{1}{7} \\times 147 + \\frac{1}{24} \\times 192 = 21 + 8 = 29$."
       },
       {
-        "pattern": "$\\frac{1}{4}$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 25\\% \\times 128$\n\n$Y: \\frac{1}{4} \\times 120$",
+        "pattern": "Trik Tukar Posisi Persen (Komutatif)",
+        "question": "Bandingkan nilai berikut:\n\n$X: 28\\% \\text{ dari } 75$\n\n$Y: 32\\% \\text{ dari } 50$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
           "B. Nilai $X$ lebih kecil dari $Y$",
@@ -5379,364 +5431,41 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Hubungan $X$ dan $Y$ tidak pasti"
         ],
         "answer": "A",
-        "explanation": "Ubah $25\\%$ menjadi $\\frac{1}{4}$. Nilai $X = \\frac{1}{4} \\times 128 = 32$, sedangkan $Y = \\frac{1}{4} \\times 120 = 30$. Jadi nilai $X$ lebih besar dari $Y$."
-      },
-      {
-        "pattern": "$\\frac{1}{5}$",
-        "question": "Hasil dari $20\\% \\times 235 + 13$ adalah ....",
-        "options": [
-          "A. $56$",
-          "B. $58$",
-          "C. $60$",
-          "D. $62$",
-          "E. $64$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $20\\%$ ke bentuk pecahan $\\frac{1}{5}$. Maka $\\frac{1}{5} \\times 235 + 13 = 47 + 13 = 60$."
-      },
-      {
-        "pattern": "$\\frac{1}{6}$",
-        "question": "Nilai dari $16{,}67\\% \\times 150$ adalah ....",
-        "options": [
-          "A. $21$",
-          "B. $23$",
-          "C. $25$",
-          "D. $27$",
-          "E. $29$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $16{,}67\\%$ merupakan setengah dari $33{,}33\\%$, yaitu $\\frac{1}{6}$. Maka $\\frac{1}{6} \\times 150 = 25$."
-      },
-      {
-        "pattern": "$\\frac{1}{7}$",
-        "question": "Hasil dari $14{,}28\\% \\times 147$ adalah ....",
-        "options": [
-          "A. $19$",
-          "B. $20$",
-          "C. $21$",
-          "D. $22$",
-          "E. $23$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $14{,}28\\%$ ke pecahan unit $\\frac{1}{7}$. Maka $\\frac{1}{7} \\times 147 = 21$."
-      },
-      {
-        "pattern": "$\\frac{1}{8}$",
-        "question": "Nilai dari $12{,}5\\% \\times 168$ adalah ....",
-        "options": [
-          "A. $19$",
-          "B. $21$",
-          "C. $23$",
-          "D. $24$",
-          "E. $26$"
-        ],
-        "answer": "B",
-        "explanation": "Konversikan $12{,}5\\%$ menjadi pecahan $\\frac{1}{8}$. Maka $\\frac{1}{8} \\times 168 = 21$."
-      },
-      {
-        "pattern": "$\\frac{1}{9}$",
-        "question": "Hasil dari $11{,}11\\% \\times 189$ adalah ....",
-        "options": [
-          "A. $19$",
-          "B. $21$",
-          "C. $23$",
-          "D. $25$",
-          "E. $27$"
-        ],
-        "answer": "B",
-        "explanation": "Konversikan digit kembar $11{,}11\\%$ menjadi $\\frac{1}{9}$. Maka $\\frac{1}{9} \\times 189 = 21$."
-      },
-      {
-        "pattern": "$\\frac{1}{10}$",
-        "question": "Nilai dari $10\\% \\times 470 - 19$ adalah ....",
-        "options": [
-          "A. $24$",
-          "B. $26$",
-          "C. $28$",
-          "D. $30$",
-          "E. $32$"
-        ],
-        "answer": "C",
-        "explanation": "Ubah $10\\%$ menjadi $\\frac{1}{10}$ dengan menggeser koma satu digit ke kiri: $\\frac{1}{10} \\times 470 - 19 = 47 - 19 = 28$."
-      },
-      {
-        "pattern": "$\\frac{1}{11}$",
-        "question": "Hasil dari $9{,}09\\% \\times 132$ adalah ....",
-        "options": [
-          "A. $10$",
-          "B. $11$",
-          "C. $12$",
-          "D. $13$",
-          "E. $14$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $9{,}09\\%$ ke pecahan $\\frac{1}{11}$. Maka $\\frac{1}{11} \\times 132 = 12$."
-      },
-      {
-        "pattern": "$\\frac{1}{12}$",
-        "question": "Nilai dari $8{,}33\\% \\times 156$ adalah ....",
-        "options": [
-          "A. $11$",
-          "B. $12$",
-          "C. $13$",
-          "D. $14$",
-          "E. $15$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $8{,}33\\%$ adalah setengah dari $16{,}67\\%$, yaitu $\\frac{1}{12}$. Maka $\\frac{1}{12} \\times 156 = 13$."
-      },
-      {
-        "pattern": "$\\frac{1}{13}$",
-        "question": "Hasil dari $7{,}69\\% \\times 143$ adalah ....",
-        "options": [
-          "A. $9$",
-          "B. $10$",
-          "C. $11$",
-          "D. $12$",
-          "E. $13$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $7{,}69\\%$ menjadi pecahan unit $\\frac{1}{13}$. Maka $\\frac{1}{13} \\times 143 = 11$."
-      },
-      {
-        "pattern": "$\\frac{1}{14}$",
-        "question": "Nilai dari $7{,}14\\% \\times 168$ adalah ....",
-        "options": [
-          "A. $10$",
-          "B. $11$",
-          "C. $12$",
-          "D. $13$",
-          "E. $14$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $7{,}14\\%$ adalah setengah dari $14{,}28\\%$, yaitu $\\frac{1}{14}$. Maka $\\frac{1}{14} \\times 168 = 12$."
-      },
-      {
-        "pattern": "$\\frac{1}{15}$",
-        "question": "Hasil dari $6{,}67\\% \\times 195$ adalah ....",
-        "options": [
-          "A. $11$",
-          "B. $12$",
-          "C. $13$",
-          "D. $14$",
-          "E. $15$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $6{,}67\\%$ ke bentuk pecahan $\\frac{1}{15}$. Maka $\\frac{1}{15} \\times 195 = 13$."
-      },
-      {
-        "pattern": "$\\frac{1}{16}$",
-        "question": "Nilai dari $6{,}25\\% \\times 176$ adalah ....",
-        "options": [
-          "A. $9$",
-          "B. $10$",
-          "C. $11$",
-          "D. $12$",
-          "E. $13$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $6{,}25\\%$ adalah setengah dari $12{,}5\\%$, yaitu $\\frac{1}{16}$. Maka $\\frac{1}{16} \\times 176 = 11$."
-      },
-      {
-        "pattern": "$\\frac{1}{17}$",
-        "question": "Hasil dari $5{,}88\\% \\times 153$ adalah ....",
-        "options": [
-          "A. $7$",
-          "B. $8$",
-          "C. $9$",
-          "D. $10$",
-          "E. $11$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $5{,}88\\%$ menjadi pecahan unit $\\frac{1}{17}$. Maka $\\frac{1}{17} \\times 153 = 9$."
-      },
-      {
-        "pattern": "$\\frac{1}{18}$",
-        "question": "Nilai dari $5{,}56\\% \\times 198$ adalah ....",
-        "options": [
-          "A. $9$",
-          "B. $10$",
-          "C. $11$",
-          "D. $12$",
-          "E. $13$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $5{,}56\\%$ adalah setengah dari $11{,}11\\%$, yaitu $\\frac{1}{18}$. Maka $\\frac{1}{18} \\times 198 = 11$."
-      },
-      {
-        "pattern": "$\\frac{1}{19}$",
-        "question": "Hasil dari $5{,}26\\% \\times 171$ adalah ....",
-        "options": [
-          "A. $7$",
-          "B. $8$",
-          "C. $9$",
-          "D. $10$",
-          "E. $11$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $5{,}26\\%$ menjadi pecahan unit $\\frac{1}{19}$. Maka $\\frac{1}{19} \\times 171 = 9$."
-      },
-      {
-        "pattern": "$\\frac{1}{20}$",
-        "question": "Nilai dari $5\\% \\times 340 + 8$ adalah ....",
-        "options": [
-          "A. $21$",
-          "B. $23$",
-          "C. $25$",
-          "D. $27$",
-          "E. $29$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $5\\%$ menjadi pecahan $\\frac{1}{20}$. Maka $\\frac{1}{20} \\times 340 + 8 = 17 + 8 = 25$."
-      },
-      {
-        "pattern": "$\\frac{1}{21}$",
-        "question": "Hasil dari $4{,}76\\% \\times 189$ adalah ....",
-        "options": [
-          "A. $7$",
-          "B. $8$",
-          "C. $9$",
-          "D. $10$",
-          "E. $11$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $4{,}76\\%$ adalah sepertiga dari $14{,}28\\%$, yaitu $\\frac{1}{21}$. Maka $\\frac{1}{21} \\times 189 = 9$."
-      },
-      {
-        "pattern": "$\\frac{1}{22}$",
-        "question": "Nilai dari $4{,}55\\% \\times 198$ adalah ....",
-        "options": [
-          "A. $7$",
-          "B. $8$",
-          "C. $9$",
-          "D. $10$",
-          "E. $11$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $4{,}55\\%$ adalah setengah dari $9{,}09\\%$, yaitu $\\frac{1}{22}$. Maka $\\frac{1}{22} \\times 198 = 9$."
-      },
-      {
-        "pattern": "$\\frac{1}{23}$",
-        "question": "Hasil dari $4{,}35\\% \\times 161$ adalah ....",
-        "options": [
-          "A. $5$",
-          "B. $6$",
-          "C. $7$",
-          "D. $8$",
-          "E. $9$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $4{,}35\\%$ menjadi pecahan unit $\\frac{1}{23}$. Maka $\\frac{1}{23} \\times 161 = 7$."
-      },
-      {
-        "pattern": "$\\frac{1}{24}$",
-        "question": "Nilai dari $4{,}17\\% \\times 192$ adalah ....",
-        "options": [
-          "A. $6$",
-          "B. $7$",
-          "C. $8$",
-          "D. $9$",
-          "E. $10$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $4{,}17\\%$ adalah setengah dari $8{,}33\\%$, yaitu $\\frac{1}{24}$. Maka $\\frac{1}{24} \\times 192 = 8$."
-      },
-      {
-        "pattern": "$\\frac{1}{25}$",
-        "question": "Hasil dari $4\\% \\times 375 + 15$ adalah ....",
-        "options": [
-          "A. $26$",
-          "B. $28$",
-          "C. $30$",
-          "D. $32$",
-          "E. $34$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $4\\%$ menjadi pecahan $\\frac{1}{25}$. Maka $\\frac{1}{25} \\times 375 + 15 = 15 + 15 = 30$."
+        "explanation": "Gunakan **sifat pertukaran posisi persen** ($a\\% \\text{ dari } b = b\\% \\text{ dari } a$): $X = 75\\% \\text{ dari } 28 = \\frac{3}{4} \\times 28 = 21$, sedangkan $Y = 50\\% \\text{ dari } 32 = \\frac{1}{2} \\times 32 = 16$. Jadi $X > Y$."
       }
     ],
-    "4": [
+    "8": [
       {
-        "pattern": "Per-3 & Per-4",
-        "question": "Nilai dari $66{,}67\\% \\times 90 + 75\\% \\times 40$ adalah ....",
+        "pattern": "Kelipatan Per-3 & Per-6",
+        "question": "Hasil dari $66{,}67\\% \\times 90 + 83{,}33\\% \\times 96$ adalah ....",
         "options": [
-          "A. $80$",
-          "B. $85$",
-          "C. $90$",
-          "D. $95$",
-          "E. $100$"
+          "A. $132$",
+          "B. $136$",
+          "C. $140$",
+          "D. $144$",
+          "E. $148$"
         ],
         "answer": "C",
-        "explanation": "Ubah $66{,}67\\% = \\frac{2}{3}$ dan $75\\% = \\frac{3}{4}$. Hitung masing-masing: $\\frac{2}{3} \\times 90 + \\frac{3}{4} \\times 40 = 60 + 30 = 90$."
+        "explanation": "Ubah $66{,}67\\% = \\frac{2}{3}$ dan $83{,}33\\% = \\frac{5}{6}$ (karena $100\\% - 16{,}67\\%$). Hitung masing-masing: $\\frac{2}{3} \\times 90 + \\frac{5}{6} \\times 96 = 60 + 80 = 140$."
       },
       {
-        "pattern": "Per-5",
-        "question": "Hasil dari $60\\% \\times 75 + 80\\% \\times 35$ adalah ....",
+        "pattern": "Siklus 142857 (Per-7)",
+        "question": "Nilai dari $42{,}8571\\% \\times 105 + 57{,}1428\\% \\times 91$ adalah ....",
         "options": [
-          "A. $69$",
-          "B. $71$",
-          "C. $73$",
-          "D. $75$",
-          "E. $77$"
+          "A. $93$",
+          "B. $95$",
+          "C. $97$",
+          "D. $99$",
+          "E. $101$"
         ],
         "answer": "C",
-        "explanation": "Ubah $60\\% = \\frac{3}{5}$ dan $80\\% = \\frac{4}{5}$. Maka $\\frac{3}{5} \\times 75 + \\frac{4}{5} \\times 35 = 45 + 28 = 73$."
-      },
+        "explanation": "Berdasarkan siklus $142857$, digit awal $42{,}8571\\%$ adalah digit terkecil ke-3 ($\\frac{3}{7}$) dan $57{,}1428\\%$ adalah digit terkecil ke-4 ($\\frac{4}{7}$). Maka $\\frac{3}{7} \\times 105 + \\frac{4}{7} \\times 91 = 45 + 52 = 97$."
+      }
+    ],
+    "9": [
       {
-        "pattern": "Per-6",
-        "question": "Nilai dari $83{,}33\\% \\times 96$ adalah ....",
-        "options": [
-          "A. $76$",
-          "B. $78$",
-          "C. $80$",
-          "D. $82$",
-          "E. $84$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $83{,}33\\%$ menjadi $\\frac{5}{6}$ (karena $100\\% - 16{,}67\\%$). Maka $\\frac{5}{6} \\times 96 = 80$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Hasil dari $14{,}2857\\% \\times 112$ adalah ....",
-        "options": [
-          "A. $14$",
-          "B. $15$",
-          "C. $16$",
-          "D. $17$",
-          "E. $18$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen yang dimulai dari digit terkecil ke-1 ($14{,}2857\\%$) sama dengan $\\frac{1}{7}$. Maka $\\frac{1}{7} \\times 112 = 16$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $28{,}5714\\% \\times 98$ adalah ....",
-        "options": [
-          "A. $24$",
-          "B. $26$",
-          "C. $28$",
-          "D. $30$",
-          "E. $32$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen yang dimulai dari digit terkecil ke-2 ($28{,}5714\\%$) sama dengan $\\frac{2}{7}$. Maka $\\frac{2}{7} \\times 98 = 28$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Hasil dari $42{,}8571\\% \\times 105$ adalah ....",
-        "options": [
-          "A. $40$",
-          "B. $42$",
-          "C. $45$",
-          "D. $48$",
-          "E. $50$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen yang dimulai dari digit terkecil ke-3 ($42{,}8571\\%$) sama dengan $\\frac{3}{7}$. Maka $\\frac{3}{7} \\times 105 = 45$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $57{,}1428\\% \\times 91$ adalah ....",
+        "pattern": "Kelipatan Per-8 & Per-9",
+        "question": "Hasil dari $37{,}5\\% \\times 64 + 77{,}78\\% \\times 36$ adalah ....",
         "options": [
           "A. $48$",
           "B. $50$",
@@ -5745,181 +5474,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $56$"
         ],
         "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen yang dimulai dari digit terkecil ke-4 ($57{,}1428\\%$) sama dengan $\\frac{4}{7}$. Maka $\\frac{4}{7} \\times 91 = 52$."
+        "explanation": "Konversikan $37{,}5\\% = \\frac{3}{8}$ dan digit kembar $77{,}78\\% = \\frac{7}{9}$. Maka $\\frac{3}{8} \\times 64 + \\frac{7}{9} \\times 36 = 24 + 28 = 52$."
       },
       {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Hasil dari $71{,}4285\\% \\times 84$ adalah ....",
+        "pattern": "Kelipatan Per-11 & Per-12",
+        "question": "Nilai dari $45{,}45\\% \\times 44 + 41{,}67\\% \\times 72$ adalah ....",
         "options": [
-          "A. $56$",
-          "B. $58$",
-          "C. $60$",
-          "D. $62$",
-          "E. $64$"
+          "A. $46$",
+          "B. $48$",
+          "C. $50$",
+          "D. $52$",
+          "E. $54$"
         ],
         "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen yang dimulai dari digit terkecil ke-5 ($71{,}4285\\%$) sama dengan $\\frac{5}{7}$. Maka $\\frac{5}{7} \\times 84 = 60$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $85{,}7142\\% \\times 77$ adalah ....",
-        "options": [
-          "A. $62$",
-          "B. $64$",
-          "C. $66$",
-          "D. $68$",
-          "E. $70$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen yang dimulai dari digit terkecil ke-6 ($85{,}7142\\%$) sama dengan $\\frac{6}{7}$. Maka $\\frac{6}{7} \\times 77 = 66$."
-      },
-      {
-        "pattern": "Per-8 (Ganjil)",
-        "question": "Hasil dari $37{,}5\\% \\times 64 + 62{,}5\\% \\times 48$ adalah ....",
-        "options": [
-          "A. $50$",
-          "B. $52$",
-          "C. $54$",
-          "D. $56$",
-          "E. $58$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $37{,}5\\% = \\frac{3}{8}$ dan $62{,}5\\% = \\frac{5}{8}$. Maka $\\frac{3}{8} \\times 64 + \\frac{5}{8} \\times 48 = 24 + 30 = 54$."
-      },
-      {
-        "pattern": "Per-9 (1–4)",
-        "question": "Nilai dari $22{,}22\\% \\times 63 + 44{,}44\\% \\times 45$ adalah ....",
-        "options": [
-          "A. $30$",
-          "B. $32$",
-          "C. $34$",
-          "D. $36$",
-          "E. $38$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan pola digit kembar per-9: $22{,}22\\% = \\frac{2}{9}$ dan $44{,}44\\% = \\frac{4}{9}$. Maka $\\frac{2}{9} \\times 63 + \\frac{4}{9} \\times 45 = 14 + 20 = 34$."
-      },
-      {
-        "pattern": "Per-9 (5–8)",
-        "question": "Hasil dari $55{,}56\\% \\times 72 + 77{,}78\\% \\times 36$ adalah ....",
-        "options": [
-          "A. $64$",
-          "B. $66$",
-          "C. $68$",
-          "D. $70$",
-          "E. $72$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $55{,}56\\% = \\frac{5}{9}$ dan $77{,}78\\% = \\frac{7}{9}$. Maka $\\frac{5}{9} \\times 72 + \\frac{7}{9} \\times 36 = 40 + 28 = 68$."
-      },
-      {
-        "pattern": "Per-11 (1–5)",
-        "question": "Nilai dari $27{,}27\\% \\times 66 + 45{,}45\\% \\times 44$ adalah ....",
-        "options": [
-          "A. $34$",
-          "B. $36$",
-          "C. $38$",
-          "D. $40$",
-          "E. $42$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan pola kelipatan $9$ per-11: $27{,}27\\% = \\frac{3}{11}$ dan $45{,}45\\% = \\frac{5}{11}$. Maka $\\frac{3}{11} \\times 66 + \\frac{5}{11} \\times 44 = 18 + 20 = 38$."
-      },
-      {
-        "pattern": "Per-11 (6–10)",
-        "question": "Hasil dari $63{,}64\\% \\times 55 + 81{,}82\\% \\times 33$ adalah ....",
-        "options": [
-          "A. $58$",
-          "B. $60$",
-          "C. $62$",
-          "D. $64$",
-          "E. $66$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $63{,}64\\% = \\frac{7}{11}$ dan $81{,}82\\% = \\frac{9}{11}$. Maka $\\frac{7}{11} \\times 55 + \\frac{9}{11} \\times 33 = 35 + 27 = 62$."
-      },
-      {
-        "pattern": "Per-12 (Kunci)",
-        "question": "Nilai dari $41{,}67\\% \\times 72 + 58{,}33\\% \\times 48$ adalah ....",
-        "options": [
-          "A. $54$",
-          "B. $56$",
-          "C. $58$",
-          "D. $60$",
-          "E. $62$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan pecahan kunci per-12: $41{,}67\\% = \\frac{5}{12}$ dan $58{,}33\\% = \\frac{7}{12}$. Maka $\\frac{5}{12} \\times 72 + \\frac{7}{12} \\times 48 = 30 + 28 = 58$."
-      },
-      {
-        "pattern": "Per-15 & Per-16",
-        "question": "Hasil dari $18{,}75\\% \\times 80 + 31{,}25\\% \\times 64$ adalah ....",
-        "options": [
-          "A. $31$",
-          "B. $33$",
-          "C. $35$",
-          "D. $37$",
-          "E. $39$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan kelipatan $6{,}25\\%$ pada per-16: $18{,}75\\% = \\frac{3}{16}$ dan $31{,}25\\% = \\frac{5}{16}$. Maka $\\frac{3}{16} \\times 80 + \\frac{5}{16} \\times 64 = 15 + 20 = 35$."
+        "explanation": "Gunakan pola kelipatan $9$ per-11 ($45 \\div 9 = 5 \\rightarrow 45{,}45\\% = \\frac{5}{11}$) dan pecahan kunci per-12 ($41{,}67\\% = \\frac{5}{12}$). Maka $\\frac{5}{11} \\times 44 + \\frac{5}{12} \\times 72 = 20 + 30 = 50$."
       }
     ],
-    "5": [
+    "10": [
       {
-        "pattern": "$1$ / $11$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 11^2 + 1^3$\n\n$Y: 21^2 - 320$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "A",
-        "explanation": "Hitung menggunakan hafalan kuadrat dan kubik: $X = 11^2 + 1^3 = 121 + 1 = 122$, sedangkan $Y = 21^2 - 320 = 441 - 320 = 121$. Maka nilai $X$ lebih besar dari $Y$."
-      },
-      {
-        "pattern": "$2$ / $12$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 22^2 - 12^2$\n\n$Y: 2^3 \\times 42$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "A",
-        "explanation": "Hitung nilainya: $X = 22^2 - 12^2 = 484 - 144 = 340$, sedangkan $Y = 2^3 \\times 42 = 8 \\times 42 = 336$. Jadi nilai $X$ lebih besar dari $Y$."
-      },
-      {
-        "pattern": "$3$ / $13$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 23^2 - 13^2$\n\n$Y: 3^3 \\times 14$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "B",
-        "explanation": "Diketahui $23^2 = 529$, $13^2 = 169$, dan $3^3 = 27$. Maka $X = 529 - 169 = 360$, sedangkan $Y = 27 \\times 14 = 378$. Jadi nilai $X$ lebih kecil dari $Y$."
-      },
-      {
-        "pattern": "$4$ / $14$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 24^2 - 14^2$\n\n$Y: 4^3 \\times 6$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "B",
-        "explanation": "Diketahui $24^2 = 576$, $14^2 = 196$, dan $4^3 = 64$. Maka $X = 576 - 196 = 380$, sedangkan $Y = 64 \\times 6 = 384$. Jadi nilai $X$ lebih kecil dari $Y$."
-      },
-      {
-        "pattern": "$5$ / $15$",
+        "pattern": "Hafalan Kuadrat 15²–25² & Kubik 5³",
         "question": "Bandingkan nilai berikut:\n\n$X: 25^2 - 15^2$\n\n$Y: 5^3 \\times 3 + 25$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -5932,72 +5505,7 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Diketahui $25^2 = 625$, $15^2 = 225$, dan $5^3 = 125$. Maka $X = 625 - 225 = 400$ dan $Y = 125 \\times 3 + 25 = 375 + 25 = 400$. Nilai $X$ sama dengan $Y$."
       },
       {
-        "pattern": "$6$ / $16$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 26^2 - 16^2$\n\n$Y: 6^3 \\times 2$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "B",
-        "explanation": "Diketahui $26^2 = 676$, $16^2 = 256$, dan $6^3 = 216$. Maka $X = 676 - 256 = 420$, sedangkan $Y = 216 \\times 2 = 432$. Jadi nilai $X$ lebih kecil dari $Y$."
-      },
-      {
-        "pattern": "$7$ / $17$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 27^2 - 17^2$\n\n$Y: 7^3 + 97$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "C",
-        "explanation": "Diketahui $27^2 = 729$, $17^2 = 289$, dan $7^3 = 343$. Maka $X = 729 - 289 = 440$ dan $Y = 343 + 97 = 440$. Nilai $X$ sama dengan $Y$."
-      },
-      {
-        "pattern": "$8$ / $18$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 28^2 - 18^2$\n\n$Y: 8^3 - 50$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "B",
-        "explanation": "Diketahui $28^2 = 784$, $18^2 = 324$, dan $8^3 = 512$. Maka $X = 784 - 324 = 460$, sedangkan $Y = 512 - 50 = 462$. Jadi nilai $X$ lebih kecil dari $Y$."
-      },
-      {
-        "pattern": "$9$ / $19$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 29^2 - 19^2$\n\n$Y: 9^3 - 250$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "A",
-        "explanation": "Diketahui $29^2 = 841$, $19^2 = 361$, dan $9^3 = 729$. Maka $X = 841 - 361 = 480$, sedangkan $Y = 729 - 250 = 479$. Jadi nilai $X$ lebih besar dari $Y$."
-      },
-      {
-        "pattern": "$10$ / $20$",
-        "question": "Bandingkan nilai berikut:\n\n$X: 30^2 - 20^2$\n\n$Y: 10^3 \\div 2$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "C",
-        "explanation": "Diketahui $30^2 = 900$, $20^2 = 400$, dan $10^3 = 1000$. Maka $X = 900 - 400 = 500$ dan $Y = 1000 \\div 2 = 500$. Nilai $X$ sama dengan $Y$."
-      },
-      {
-        "pattern": "$11^3$",
+        "pattern": "Hafalan Kubik 11³ dan 12³",
         "question": "Bandingkan nilai berikut:\n\n$X: 12^3 - 11^3$\n\n$Y: 400$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -6007,38 +5515,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Hubungan $X$ dan $Y$ tidak pasti"
         ],
         "answer": "B",
-        "explanation": "Hitung $X = 12^3 - 11^3 = 1728 - 1331 = 397$. Karena $397 < 400$, maka nilai $X$ lebih kecil dari $Y$."
+        "explanation": "Gunakan hafalan kubik: $12^3 = 1728$ dan $11^3 = 1331$. Maka $X = 1728 - 1331 = 397$. Karena $397 < 400$, maka nilai $X$ lebih kecil dari $Y$."
       }
     ],
-    "6": [
+    "11": [
       {
-        "pattern": "Pecahan Istimewa Unit ($\\frac{1}{2}$ s.d. $\\frac{1}{25}$)",
-        "question": "Bandingkan nilai berikut:\n\n$X: 112{,}5\\% \\times 64$\n\n$Y: 83{,}33\\% \\times 84$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "A",
-        "explanation": "Konversikan persen ke pecahan kelipatan unit: $112{,}5\\% = \\frac{9}{8}$ dan $83{,}33\\% = \\frac{5}{6}$. Maka $X = \\frac{9}{8} \\times 64 = 72$, sedangkan $Y = \\frac{5}{6} \\times 84 = 70$. Nilai $X$ lebih besar dari $Y$."
-      },
-      {
-        "pattern": "Trik Komutatif & Dekomposisi Persen",
-        "question": "Bandingkan nilai berikut:\n\n$X: 28\\% \\text{ dari } 75$\n\n$Y: 32\\% \\text{ dari } 50$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "A",
-        "explanation": "Gunakan **sifat komutatif persen** ($a\\% \\text{ dari } b = b\\% \\text{ dari } a$): $X = 75\\% \\text{ dari } 28 = \\frac{3}{4} \\times 28 = 21$, sedangkan $Y = 50\\% \\text{ dari } 32 = \\frac{1}{2} \\times 32 = 16$. Jadi $X > Y$."
-      },
-      {
-        "pattern": "Identitas Aljabar untuk X vs Y",
+        "pattern": "Selisih Kuadrat Angka Tahun Besar",
         "question": "Bandingkan nilai berikut:\n\n$X: \\dfrac{2028^2 - 2024^2}{4}$\n\n$Y: 4050$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -6051,8 +5533,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
         "explanation": "Gunakan identitas **selisih kuadrat** $a^2 - b^2 = (a + b)(a - b)$: $X = \\frac{(2028 + 2024)(2028 - 2024)}{4} = \\frac{4052 \\times 4}{4} = 4052$. Karena $4052 > 4050$, maka nilai $X$ lebih besar dari $Y$."
       },
       {
-        "pattern": "Bilangan Kuadrat ($1^2$–$30^2$), Kubik ($1^3$–$12^3$) & Akar",
-        "question": "Diketahui $x < 0$. Bandingkan nilai berikut:\n\n$X: \\sqrt{x^2}$\n\n$Y: x$",
+        "pattern": "Selisih Kuadrat Dekat Kelipatan 100",
+        "question": "Bandingkan nilai berikut:\n\n$X: 105^2 - 95^2$\n\n$Y: 1950$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
           "B. Nilai $X$ lebih kecil dari $Y$",
@@ -6061,36 +5543,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Hubungan $X$ dan $Y$ tidak pasti"
         ],
         "answer": "A",
-        "explanation": "Ingat bahwa $\\sqrt{x^2} = |x|$ selalu bernilai non-negatif. Karena $x < 0$ (negatif), maka $X = -x > 0$, sedangkan $Y = x < 0$. Jadi nilai $X$ selalu lebih besar dari $Y$."
-      },
+        "explanation": "Terapkan rumus $a^2 - b^2 = (a + b)(a - b)$: $X = (105 + 95)(105 - 95) = 200 \\times 10 = 2000$. Karena $2000 > 1950$, maka nilai $X$ lebih besar dari $Y$."
+      }
+    ],
+    "12": [
       {
-        "pattern": "Pertidaksamaan & Perkalian/Pembagian Variabel",
-        "question": "Diketahui $a > b$ dan $c \\neq 0$. Bandingkan nilai berikut:\n\n$X: ac^2$\n\n$Y: bc^2$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "A",
-        "explanation": "Karena $c \\neq 0$, nilai $c^2$ selalu positif ($c^2 > 0$). Mengalikan pertidaksamaan $a > b$ dengan bilangan positif $c^2$ mempertahankan arah tanda, sehingga $ac^2 > bc^2$ ($X > Y$)."
-      },
-      {
-        "pattern": "Zona Domain Bilangan ($0 < x < 1$ vs $x > 1$ vs $x < 0$)",
-        "question": "Diketahui $0 < y < 1$. Bandingkan nilai berikut:\n\n$X: y^3$\n\n$Y: y$",
-        "options": [
-          "A. Nilai $X$ lebih besar dari $Y$",
-          "B. Nilai $X$ lebih kecil dari $Y$",
-          "C. Nilai $X$ sama dengan $Y$",
-          "D. Nilai $X$ dua kali nilai $Y$",
-          "E. Hubungan $X$ dan $Y$ tidak pasti"
-        ],
-        "answer": "B",
-        "explanation": "Pada domain $0 < y < 1$, berlaku hirarki $y^3 < y^2 < y < \\sqrt{y} < 1$. Contoh uji $y = 0{,}5$ menghasilkan $X = 0{,}125 < Y = 0{,}5$. Jadi nilai $X$ lebih kecil dari $Y$."
-      },
-      {
-        "pattern": "Regresi ke Tengah pada Perbandingan Pecahan",
+        "pattern": "Pergeseran Pecahan Kurang dari Satu",
         "question": "Bandingkan nilai berikut:\n\n$X: \\dfrac{7}{11}$\n\n$Y: \\dfrac{7 + 15}{11 + 15}$",
         "options": [
           "A. Nilai $X$ lebih besar dari $Y$",
@@ -6100,11 +5558,39 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Hubungan $X$ dan $Y$ tidak pasti"
         ],
         "answer": "B",
-        "explanation": "Karena pecahan awal $\\frac{7}{11} < 1$, menambah pembilang dan penyebut dengan bilangan positif yang sama ($+15$) akan menarik pecahan **naik mendekati $1$**. Jadi $\\frac{7}{11} < \\frac{22}{26}$, artinya $X < Y$."
+        "explanation": "Karena pecahan awal $\\frac{7}{11} < 1$, menambah pembilang dan penyebut dengan bilangan positif yang sama ($+15$) akan menarik pecahan **naik mendekati $1$**. Jadi $\\frac{7}{11} < \\frac{22}{26}$, artinya nilai $X$ lebih kecil dari $Y$."
       },
       {
-        "pattern": "Kecukupan Data (DS): Nilai Pasti vs Yes/No & PLDV",
-        "question": "Berapakah nilai $x - y$?\n\n(1) $2x + 3y = 19$\n(2) $4x + 6y = 38$",
+        "pattern": "Pergeseran Pecahan Lebih dari Satu",
+        "question": "Bandingkan nilai berikut:\n\n$X: \\dfrac{13}{9}$\n\n$Y: \\dfrac{13 + 20}{9 + 20}$",
+        "options": [
+          "A. Nilai $X$ lebih besar dari $Y$",
+          "B. Nilai $X$ lebih kecil dari $Y$",
+          "C. Nilai $X$ sama dengan $Y$",
+          "D. Nilai $X$ dua kali nilai $Y$",
+          "E. Hubungan $X$ dan $Y$ tidak pasti"
+        ],
+        "answer": "A",
+        "explanation": "Karena pecahan awal $\\frac{13}{9} > 1$, menambah pembilang dan penyebut dengan bilangan positif yang sama ($+20$) akan menarik nilai pecahan **turun mendekati $1$**. Jadi $\\frac{13}{9} > \\frac{33}{29}$, artinya nilai $X$ lebih besar dari $Y$."
+      }
+    ],
+    "13": [
+      {
+        "pattern": "Jebakan Pertidaksamaan dengan c²",
+        "question": "Diketahui $a > b$ dan $c \\neq 0$. Bandingkan nilai berikut:\n\n$X: ac^2$\n\n$Y: bc^2$",
+        "options": [
+          "A. Nilai $X$ lebih besar dari $Y$",
+          "B. Nilai $X$ lebih kecil dari $Y$",
+          "C. Nilai $X$ sama dengan $Y$",
+          "D. Nilai $X$ dua kali nilai $Y$",
+          "E. Hubungan $X$ dan $Y$ tidak pasti"
+        ],
+        "answer": "A",
+        "explanation": "Karena syarat menyebut $c \\neq 0$, nilai $c^2$ selalu positif ($c^2 > 0$). Mengalikan pertidaksamaan $a > b$ dengan bilangan positif $c^2$ mempertahankan arah tanda, sehingga $ac^2 > bc^2$ ($X > Y$)."
+      },
+      {
+        "pattern": "Gabungan Kecukupan Data & Solusi Ganda",
+        "question": "Berapa nilai bilangan bulat positif $p$?\n\n(1) $p^2 - 7p + 12 = 0$\n(2) $p$ adalah bilangan ganjil",
         "options": [
           "A. Pernyataan (1) saja cukup untuk menjawab",
           "B. Pernyataan (2) saja cukup untuk menjawab",
@@ -6112,8 +5598,8 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "D. Masing-masing pernyataan saja sudah cukup",
           "E. Kedua pernyataan tidak cukup menjawab"
         ],
-        "answer": "E",
-        "explanation": "Perhatikan perbandingan koefisien kedua persamaan: $\\frac{2}{4} = \\frac{3}{6} = \\frac{19}{38}$. Persamaan (2) hanyalah kelipatan $2$ dari persamaan (1), sehingga keduanya **identik** dan tidak menghasilkan satu nilai pasti untuk $x - y$."
+        "answer": "C",
+        "explanation": "Uji **(1) saja**: $(p - 3)(p - 4) = 0$ menghasilkan dua nilai ($p = 3$ atau $p = 4$), sehingga belum tunggal dan belum cukup. Uji **(2) saja**: banyak bilangan ganjil positif, tidak cukup. Jika **digabung**, satu-satunya bilangan ganjil dari $\\{3, 4\\}$ adalah $p = 3$ (tepat satu nilai)."
       }
     ]
   },

@@ -9,188 +9,197 @@ export const tiuN03PerbandinganXy: StudyModule = {
     'Sifat pertidaksamaan, uji titik domain bilangan, serta format Kecukupan Data (Data Sufficiency) 2 pernyataan.',
   estimatedMinutes: 60,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Aturan Dasar Perbandingan X dan Y: Sifat Pertidaksamaan',
-      fundamentalConcept:
-        '**Perbandingan Kuantitatif** adalah jenis soal untuk menentukan hubungan besar kecil antara nilai X dan nilai Y. Anda tidak selalu harus menghitung angka pastinya. Aturan dasarnya memakai sifat pertidaksamaan **bilangan real** ($\\mathbb{R}$, yaitu semua angka positif, negatif, nol, dan pecahan):\n\n**Sifat 1 — Berurutan (Transitif):** Jika $a > b$ dan $b > c$, maka pasti $a > c$.\n\n**Sifat 2 — Tambah dan Kurang:** Jika $a > b$, maka $a + c > b + c$ berlaku untuk **semua** angka $c \\in \\mathbb{R}$ (positif, negatif, maupun nol).\n\n**Sifat 3 — Perkalian (sangat penting!):** Jika $a > b$, maka:\n- $ac > bc$ hanya berlaku jika $c > 0$ (dikali angka positif, tanda tetap)\n- $ac < bc$ jika $c < 0$ **(dikali angka negatif, tanda BERBALIK)**\n- $ac = bc$ jika $c = 0$\n\n**Sifat 4 — Pangkat:** Jika $a > b \\geq 0$, maka $a^n > b^n$ untuk pangkat $n > 0$. Jika tanda positif atau negatifnya belum jelas, uji langsung dengan angka tertentu.\n\n**Sifat 5 — Akar:** Jika $a > b \\geq 0$, maka $\\sqrt{a} > \\sqrt{b}$. Aturan akar ini **tidak berlaku** jika angka di dalam akar bernilai negatif.',
-      fastTrick:
-        'Cara cepat 3 langkah untuk soal Perbandingan Kuantitatif:\n1. **Sederhanakan** nilai X dan Y secara bersamaan (tambah atau kurangi kedua sisi dengan angka yang sama).\n2. **Hitung selisihnya** ($X - Y$ atau $Y - X$). Jika hasilnya selalu positif, selalu negatif, atau selalu nol, hubungannya **sudah pasti**.\n3. **Uji dengan angka contoh.** Jika langkah 1 dan 2 belum memberi hasil pasti, masukkan angka positif kecil ($0{,}1$), angka negatif ($-1$), dan nol ($0$). Jika hasilnya berubah-ubah, pilih **"Tidak Dapat Ditentukan"**.',
-      commonTrap:
-        'Kesalahan yang paling sering terjadi adalah **menganggap $x > 0$**, padahal soal tidak menyebutkan syarat itu. Contoh: soal hanya meminta membandingkan $X: x^2$ dan $Y: x$ tanpa batas nilai $x$. Jawabannya BUKAN selalu "$X > Y$". Untuk $x = -1$, hasilnya $x^2 = 1 > -1 = x$ ($X$ lebih besar). Namun untuk $x = 0{,}5$, hasilnya $x^2 = 0{,}25 < 0{,}5 = x$ ($Y$ lebih besar). Jadi, jawabannya adalah **Tidak Dapat Ditentukan**.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Daftar Angka Uji Berdasarkan Syarat Variabel',
-      headers: ['Kondisi Variabel', 'Titik Uji Wajib', 'Alasan Matematis'],
-      rows: [
-        [
-          'Tidak ada batasan (semua bilangan real)',
-          '$x = -2,\\ x = 0,\\ x = 0{,}5,\\ x = 2$',
-          'Mencakup negatif besar, nol, pecahan $0 < x < 1$, dan positif besar — keempat zona memiliki perilaku berbeda untuk operasi pangkat dan akar.',
-        ],
-        [
-          'Dinyatakan $x > 0$ (positif)',
-          '$x = 0{,}1,\\ x = 1,\\ x = 100$',
-          'Pecahan $(0 < x < 1)$ bersifat "terbalik" untuk pangkat ($x^2 < x$) versus bilangan besar ($x^2 > x$).',
-        ],
-        [
-          'Dinyatakan $x$ bilangan bulat',
-          '$x = -1,\\ x = 0,\\ x = 1,\\ x = 2$',
-          'Nol dan $1$ adalah titik kritis di mana banyak operasi menghasilkan nilai identik (mis. $1^n = 1$, $0^n = 0$).',
-        ],
-        [
-          'Dinyatakan $0 < x < 1$',
-          '$x = 0{,}5,\\ x = 0{,}1,\\ x = 0{,}99$',
-          'Di zona ini berlaku: $x^2 < x < \\sqrt{x} < 1$. Hirarki ini adalah kunci menjawab banyak soal QC tanpa kalkulasi.',
-        ],
-        [
-          'Dinyatakan $x > 1$',
-          '$x = 1{,}5,\\ x = 2,\\ x = 10$',
-          'Di zona ini berlaku kebalikannya: $\\sqrt{x} < x < x^2$.',
-        ],
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Masalah Perbandingan X vs Y dan Kecukupan Data dari Nol",
+    "content": "Dalam kehidupan sehari-hari, kita sering membandingkan dua nilai dan menilai kecukupan informasi sebelum mengambil keputusan. Sebagai contoh, saat berbelanja di toko, kamu ingin tahu apakah harga dua buku tulis lebih mahal daripada harga tiga pensil, atau apakah petunjuk harga satu barang sudah cukup untuk menebak total belanjaanmu. Pada ujian TIU SKD CPNS, kemampuan membandingkan dua besaran dan memeriksa kelengkapan petunjuk itulah yang diuji secara matematis.\n\nSecara khusus, modul ini membahas dua bentuk soal utama yang sering keluar. Bentuk pertama adalah **Perbandingan Kuantitatif ($X$ vs $Y$)**, yaitu soal yang meminta kamu menentukan apakah nilai $X$ lebih besar, lebih kecil, sama dengan, atau tidak bisa dipastikan hubungannya terhadap nilai $Y$. Bentuk kedua adalah **Kecukupan Data** (dalam bahasa Inggris disebut *Data Sufficiency*), yaitu soal yang tidak selalu menuntut kamu menghitung hasil akhir sampai tuntas, melainkan menguji apakah dua informasi tambahan yang diberikan sudah cukup untuk menjawab pertanyaan dengan satu jawaban pasti.\n\nUntuk mengerjakan kedua bentuk soal tersebut dari nol, kamu perlu mengenal empat komponen dasar yang selalu muncul. Komponen tersebut adalah **angka pasti** (bilangan tetap seperti $5$ atau $12$), **huruf peubah atau variabel** (huruf seperti $x$, $y$, $p$, atau $m$ yang mewakili suatu angka yang belum diketahui), **syarat batas** (aturan pembatas nilai huruf, misalnya harus positif atau bilangan bulat), serta **tanda hubung** seperti tanda sama dengan ($=$) yang dibaca \"sama dengan\" dan tanda tidak sama dengan ($\\neq$) yang dibaca \"tidak sama dengan\" (contohnya $c \\neq 0$ berarti nilai $c$ bukan nol).",
+    "keyPoints": [
+      "Soal Perbandingan $X$ vs $Y$ meminta penentuan hubungan pasti antara nilai kelompok $X$ dan nilai kelompok $Y$.",
+      "Soal Kecukupan Data menguji apakah pernyataan (1) dan (2) mampu menghasilkan tepat satu jawaban pasti, bukan menebak-nebak angka secara acak.",
+      "Huruf peubah (variabel) seperti $x$, $y$, $m$, atau $p$ adalah wadah kosong yang nilainya harus mengikuti syarat yang tertulis di soal.",
+      "Simbol $=$ (dua garis mendatar sejajar) berarti nilainya persis setara, sedangkan $\\neq$ (tanda sama dengan yang dicoret miring) dibaca \"tidak sama dengan\", contohnya $4 \\neq 5$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Kamus Simbol Perbandingan, Pangkat, Akar, Nilai Mutlak, dan Persen",
+    "content": "Banyak peserta gagal menjawab soal perbandingan bukan karena salah berhitung, melainkan karena keliru membaca simbol matematika. Jika kamu belum terbiasa dengan tanda matematika, bayangkan setiap simbol sebagai singkatan dari satu kalimat bahasa Indonesia yang utuh. Membaca simbol menjadi kalimat sehari-hari akan membuat otakmu langsung paham maksud syarat soal tanpa merasa terintimidasi.\n\nPertama, kenali empat tanda pertidaksamaan. Tanda $>$ berbentuk ujung runcing menghadap ke kanan dan mulut terbuka di sebelah kiri, artinya nilai di kiri **lebih besar dari** nilai di kanan (contoh: $x > 2$ dibaca \"nilai $x$ lebih besar dari $2$\", seperti umur lebih dari $2$ tahun). Sebaliknya, tanda $<$ berbentuk ujung runcing menghadap ke kiri, artinya nilai di kiri **lebih kecil dari** nilai di kanan (contoh: $x < 0$ dibaca \"nilai $x$ lebih kecil dari $0$\", artinya negatif). Jika ada garis datar di bawahnya, yaitu $\\geq$ dan $\\leq$, maka angka batasnya ikut terbawa: $\\geq$ dibaca **lebih besar dari atau sama dengan** (minimal sebesar angka itu), sedangkan $\\leq$ dibaca **lebih kecil dari atau sama dengan** (maksimal sebesar angka itu).\n\nKedua, kenali simbol operasi cepat yang sering muncul di soal $X$ vs $Y$. Simbol pangkat dua seperti $x^2$ (angka $2$ kecil di kanan atas) dibaca \"$x$ kuadrat\", artinya $x$ dikalikan dengan dirinya sendiri ($x \\times x$, contoh $5^2 = 5 \\times 5 = 25$). Simbol pangkat tiga seperti $x^3$ dibaca \"$x$ pangkat tiga\" atau \"$x$ kubik\", artinya perkalian berulang tiga kali ($x \\times x \\times x$). Simbol $\\sqrt{x}$ berbentuk huruf $V$ berekor panjang di atas dibaca \"akar kuadrat dari $x$\", yang menanyakan bilangan positif berapa yang jika dikuadratkan menjadi $x$ (contoh $\\sqrt{36} = 6$ karena $6 \\times 6 = 36$). Simbol $|x|$ berupa dua garis tegak mengapit huruf dibaca \"nilai mutlak dari $x$\", artinya jarak angka ke nol sehingga hasilnya selalu positif atau nol (contoh $|-6| = 6$). Terakhir, simbol $\\%$ (dua lingkaran kecil dipisah garis miring) dibaca \"persen\", yang artinya \"per seratus\" (contoh $50\\% = \\frac{50}{100}$).",
+    "keyPoints": [
+      "Simbol $>$ dibaca \"lebih besar dari\" (angka di kiri lebih banyak), contoh $10 > 7$; simbol $<$ dibaca \"lebih kecil dari\", contoh $-3 < 2$.",
+      "Simbol $\\geq$ dibaca \"lebih besar dari atau sama dengan\" (contoh $m \\geq 5$ berarti $m$ boleh $5, 6, 7$, dst.); simbol $\\leq$ dibaca \"lebih kecil dari atau sama dengan\" (contoh $k \\leq 3$ berarti $k$ boleh $3, 2, 1$, dst.).",
+      "Simbol $x^2$ artinya $x \\times x$, simbol $x^3$ artinya $x \\times x \\times x$, dan simbol $\\sqrt{x}$ mencari bilangan non-negatif yang jika dikuadratkan hasilnya $x$.",
+      "Simbol $|x|$ (nilai mutlak) selalu mengubah bilangan negatif menjadi positif, misalnya $|-9| = 9$, dan simbol $\\%$ berarti dibagi $100$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Aturan Dasar Pertidaksamaan dan Metode Selisih (X - Y)",
+    "content": "Saat mengerjakan soal perbandingan $X$ vs $Y$ yang berbentuk aljabar seperti $4m - 3$ dan $3m - 1$, kamu sering kali tidak perlu menebak satu per satu nilai hurufnya. Ada aturan dasar pertidaksamaan yang berlaku tetap untuk semua bilangan nyata. Prinsipnya mirip timbangan dua lengan: jika kedua sisi timbangan ditambah atau dikurangi beban yang sama, sisi yang awalnya lebih berat akan tetap lebih berat.\n\nAturan pertama adalah penjumlahan, pengurangan, dan pengalian atau pembagian dengan **bilangan positif**. Jika kamu menambah kedua sisi dengan angka yang sama, mengurangi dengan angka yang sama, atau mengalikan dan membagi kedua sisi dengan bilangan positif (misalnya dikali $c^2$ saat $c \\neq 0$, karena hasil kuadrat bilangan bukan nol pasti positif), maka **arah tanda pertidaksamaan tetap sama**. Namun, aturan berbalik terjadi saat kamu mengalikan atau membagi kedua sisi dengan **bilangan negatif** (misalnya $r < 0$): arah tanda pertidaksamaan **wajib dibalik** dari $<$ menjadi $>$, atau sebaliknya. Mengapa demikian? Ambil contoh nyata: $2 < 5$ itu benar, tetapi jika keduanya dikali $-1$, hasilnya menjadi $-2$ dan $-5$, padahal di garis bilangan posisi $-2$ lebih besar dari $-5$ ($-2 > -5$).\n\nSelain mengolah kedua ruas, cara paling aman untuk membandingkan $X$ dan $Y$ yang memuat huruf yang sama adalah **Metode Selisih ($X - Y$)**. Caranya, kurangkan bentuk $X$ dengan bentuk $Y$, lalu cek tandanya berdasarkan syarat soal. Jika hasil $X - Y$ pasti lebih besar dari nol ($> 0$), maka pasti $X > Y$. Jika hasil $X - Y$ pasti lebih kecil dari nol ($< 0$), maka pasti $X < Y$. Jika hasilnya nol ($= 0$), maka $X = Y$.",
+    "keyPoints": [
+      "Operasi tambah ($+$) dan kurang ($-$) dengan bilangan apa pun di kedua ruas tidak pernah membalik tanda pertidaksamaan.",
+      "Operasi kali ($\\times$) dan bagi ($\\div$) dengan bilangan positif ($> 0$) mempertahankan tanda; operasi kali/bagi dengan bilangan negatif ($< 0$) membalik arah tanda ($<$ menjadi $>$, dan $>$ menjadi $<$).",
+      "Jika sebuah huruf dikuadratkan dengan syarat bukan nol ($c \\neq 0$), maka $c^2$ pasti positif ($c^2 > 0$), sehingga mengalikan pertidaksamaan dengan $c^2$ tidak mengubah arah tanda.",
+      "Metode Selisih: hitung $X - Y$. Jika hasilnya positif ($> 0$) maka $X > Y$; jika negatif ($< 0$) maka $X < Y$; jika bisa positif dan bisa negatif maka jawabannya E (tidak pasti)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Teknik Memilih Angka Uji Saat Batasan Variabel Masih Longgar",
+    "content": "Tidak semua soal $X$ vs $Y$ bisa disederhanakan hanya dengan menghitung selisih $X - Y$, terutama jika soal membandingkan pangkat yang berbeda seperti $x^3$ dengan $x^2$, atau jika syarat variabelnya sangat longgar. Dalam kondisi seperti itu, senjata paling cepat dan akurat adalah **Teknik Uji Angka**. Bayangkan kamu menjadi detektif yang mencoba mencari apakah ada dua angka berbeda yang memberi kesimpulan berbeda.\n\nMengapa banyak peserta terjebak saat menguji angka? Karena mereka hanya memasukkan satu atau dua angka bulat positif yang nyaman seperti $x = 2$ dan $x = 3$. Padahal, dunia bilangan terbagi menjadi beberapa wilayah yang perilakunya berbeda jauh: bilangan negatif besar ($-2$), pecahan negatif ($-0{,}5$), angka nol ($0$), pecahan di antara nol dan satu ($0{,}5$), angka satu ($1$), dan bilangan di atas satu ($2$). Jika syarat soal tidak membatasi nilai $x$ (berlaku untuk semua bilangan nyata), atau hanya menyebut \"$x > 0$\" atau \"$x$ bilangan bulat\", kamu wajib menguji titik-titik kritis dari wilayah yang diizinkan oleh syarat soal.\n\nAturan pengambilan keputusannya sangat tegas dan sederhana. Begitu kamu menemukan **dua angka uji yang menghasilkan hubungan berlawanan**—misalnya pada angka pertama $X > Y$, tetapi pada angka kedua $X < Y$ atau $X = Y$—kamu boleh langsung berhenti menghitung dan memilih opsi **E (Hubungan $X$ dan $Y$ tidak pasti)**. Sebaliknya, jika syarat soal cukup ketat dan semua titik perwakilan di zona tersebut konsisten memberi arah yang sama, barulah kamu memilih jawaban pasti.",
+    "keyPoints": [
+      "Jika tidak ada batasan nilai $x$ (semua bilangan nyata), uji perwakilan dari semua wilayah: $x = -2$, $x = -0{,}5$, $x = 0$, $x = 0{,}5$, $x = 1$, dan $x = 2$.",
+      "Jika syarat hanya menyebut $x > 0$ (positif), jangan hanya uji $x = 2$; wajib uji juga bilangan pecahan $x = 0{,}5$ (atau $0{,}1$) dan batas $x = 1$.",
+      "Jika syarat menyebut $x$ adalah bilangan bulat (boleh negatif, nol, atau positif), uji titik kritis $x = -1$, $x = 0$, $x = 1$, dan $x = 2$.",
+      "Satu saja ketidakkonsistenan hasil antar-angka uji (misalnya sekali $X > Y$ dan sekali $X = Y$) sudah cukup membuktikan bahwa hubungan $X$ dan $Y$ tidak pasti (opsi E)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Perilaku Khusus Zona Pecahan (0 < x < 1) Melawan Zona Di Atas Satu (x > 1) dan Negatif (x < 0)",
+    "content": "Dalam kehidupan sehari-hari, kita terbiasa menganggap bahwa mengalikan atau memangkatkan suatu angka pasti membuatnya semakin besar. Anggapan ini hanya benar jika angka asalnya lebih besar dari $1$. Ketika berhadapan dengan bilangan pecahan di antara $0$ dan $1$—ditulis $0 < x < 1$ dan dibaca \"$x$ di antara nol dan satu\", seperti $0{,}5$ atau $\\frac{1}{4}$—aturan alam perkalian justru bekerja terbalik.\n\nMengapa demikian? Mengalikan suatu angka dengan setengah ($0{,}5$) sama artinya dengan memotong nilainya menjadi separuh. Jadi jika $x = 0{,}25$, maka $x^2 = 0{,}25 \\times 0{,}25 = 0{,}0625$ (semakin mengecil), dan $x^3 = 0{,}015625$ (jauh lebih kecil lagi). Sebaliknya, mengambil akar kuadrat di zona ini justru memperbesar nilainya: $\\sqrt{0{,}25} = 0{,}5$, karena $0{,}5 \\times 0{,}5 = 0{,}25$. Oleh karena itu, pada wilayah $0 < x < 1$, berlaku urutan tetap dari terkecil ke terbesar: $x^3 < x^2 < x < \\sqrt{x} < 1$.\n\nBandingkan dengan wilayah bilangan di atas satu ($x > 1$), misalnya $x = 4$. Di sini urutan normal berlaku: $\\sqrt{x} < x < x^2 < x^3$ (contoh: $\\sqrt{4} = 2 < 4 < 16 < 64$). Sementara itu, pada wilayah bilangan negatif ($x < 0$), ada satu jebakan akar kuadrat yang sangat terkenal di soal CPNS: nilai $\\sqrt{x^2}$ **bukan** $x$, melainkan $|x|$ (nilai mutlak $x$). Contohnya, jika $x = -5$, maka $x^2 = 25$ dan $\\sqrt{25} = 5$ (bernilai positif), sedangkan $x = -5$ (bernilai negatif), sehingga $\\sqrt{x^2}$ pasti lebih besar dari $x$.",
+    "keyPoints": [
+      "Pada zona pecahan $0 < x < 1$ (contoh uji $x = 0{,}25$ atau $0{,}5$), pangkat tinggi justru paling kecil: $x^3 < x^2 < x < \\sqrt{x} < 1$.",
+      "Pada zona bilangan di atas satu $x > 1$ (contoh uji $x = 4$), pangkat tinggi paling besar: $\\sqrt{x} < x < x^2 < x^3$.",
+      "Pada zona negatif $x < 0$, pangkat genap ($x^2, x^4$) selalu menghasilkan bilangan positif, sedangkan pangkat ganjil ($x^3, x^5$) tetap menghasilkan bilangan negatif.",
+      "Hafalkan aturan penting: $\\sqrt{x^2} = |x|$ selalu bernilai $\\geq 0$. Jika diketahui $x < 0$, maka $\\sqrt{x^2}$ bernilai positif sehingga pasti lebih besar dari $x$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Mengenal Format Soal Kecukupan Data (Data Sufficiency) dan Cara Mengujinya",
+    "content": "Soal Kecukupan Data memiliki bentuk yang sangat berbeda dari soal matematika biasa. Di awal soal, kamu diberi satu pertanyaan utama—misalnya \"Berapakah nilai $x$?\"—lalu di bawahnya disediakan dua petunjuk terpisah yang diberi label **(1)** dan **(2)**. Tugasmu bukan sekadar mencari angkanya, melainkan menilai petunjuk mana yang benar-benar dibutuhkan untuk menemukan jawaban tunggal yang pasti.\n\nKelima pilihan jawaban (A sampai E) pada soal Kecukupan Data selalu memiliki arti baku yang sama: **A** berarti pernyataan (1) saja sudah cukup, **B** berarti pernyataan (2) saja sudah cukup, **C** berarti harus memakai (1) dan (2) secara bersama-sama baru cukup, **D** berarti masing-masing pernyataan berdiri sendiri saja sudah cukup, dan **E** berarti meski sudah digabung keduanya tetap belum cukup. Bayangkan kamu seorang hakim yang menilai dua saksi: apakah kesaksian Saksi 1 saja sudah membuktikan kasusnya, atau Saksi 2 saja, atau keduanya harus digabung.\n\nAgar tidak pernah tertukar antara opsi A, B, C, dan D, kamu wajib mengikuti **Prosedur Uji Tiga Langkah Secara Berurutan**. Langkah pertama: uji pernyataan (1) sendirian dan tutup atau lupakan dulu pernyataan (2) sepenuhnya. Langkah kedua: lupakan pernyataan (1) dan uji pernyataan (2) sendirian. Jika salah satu atau keduanya sudah cukup saat berdiri sendiri, jawabannya langsung A, B, atau D—tidak perlu digabung. Hanya jika keduanya sama-sama gagal saat diuji sendirian, barulah kamu masuk ke Langkah ketiga, yaitu menggabungkan (1) dan (2) sekaligus.",
+    "keyPoints": [
+      "Langkah 1: Tutup pernyataan (2), uji apakah pernyataan (1) sendirian sudah memberi tepat satu jawaban pasti.",
+      "Langkah 2: Tutup pernyataan (1), uji apakah pernyataan (2) sendirian sudah memberi tepat satu jawaban pasti.",
+      "Jika hanya (1) cukup -> pilih A; jika hanya (2) cukup -> pilih B; jika (1) saja cukup DAN (2) saja juga cukup -> pilih D.",
+      "Langkah 3 (hanya dilakukan jika (1) gagal dan (2) gagal): gabungkan (1) dan (2). Jika gabungan menghasilkan satu jawaban pasti -> pilih C; jika tetap tidak pasti -> pilih E."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Jebakan Kecukupan Data: Solusi Ganda, Pertanyaan Ya/Tidak, dan Persamaan Kelipatan",
+    "content": "Setelah memahami urutan pengujian Kecukupan Data, kamu perlu mengenali tiga jebakan terbesar yang paling sering menjatuhkan peserta. Kesalahan terjadi karena peserta mengira setiap persamaan yang bisa dihitung otomatis berarti \"cukup\", padahal kata \"cukup\" di Kecukupan Data punya syarat ketat: jawabannya harus **tunggal dan pasti**.\n\nJebakan pertama terjadi pada pertanyaan bertipe **Nilai Pasti** (seperti \"Berapakah nilai $p$?\"). Jika sebuah pernyataan menghasilkan **lebih dari satu kemungkinan jawaban**—misalnya persamaan kuadrat $(p - 3)(p - 4) = 0$ yang menghasilkan $p = 3$ atau $p = 4$—maka pernyataan itu **belum cukup**, karena nilai $p$ belum tunggal. Sebaliknya, hati-hati pada soal yang menanyakan bentuk gabungan seperti \"Berapa nilai $2a + b$?\". Terkadang kamu tidak perlu mencari $a$ dan $b$ satu per satu; jika pernyataan (1) menyebut $4a + 2b = 26$, cukup bagi kedua sisi dengan $2$ untuk langsung mendapat $2a + b = 13$ (satu nilai pasti, berarti cukup!).\n\nJebakan kedua adalah **persamaan kelipatan (identik)** saat menggabungkan dua pernyataan linear dua variabel (persamaan dengan dua huruf peubah, misalnya $x$ dan $y$). Secara umum, mencari dua huruf butuh dua persamaan yang berbeda. Namun, jika persamaan kedua ternyata hanya hasil perkalian dari persamaan pertama—misalnya (1) $2x + 3y = 19$ dan (2) $4x + 6y = 38$ (hanya dikali $2$)—maka kedua petunjuk itu sebenarnya menyampaikan info yang persis sama sehingga tetap tidak cukup. Jebakan ketiga muncul pada pertanyaan **Ya/Tidak** (seperti \"Apakah $m$ bilangan genap?\"). Di tipe ini, jawaban **\"Pasti Ya\"** maupun **\"Pasti Tidak\"** sama-sama berstatus **CUKUP**. Pernyataan baru dianggap tidak cukup jika jawabannya masih mengambang (\"Bisa Ya, Bisa Tidak\").",
+    "keyPoints": [
+      "Pada pertanyaan \"Berapakah nilai ...?\", jika masih ada 2 pilihan angka (misalnya $p = 3$ atau $p = 4$), maka pernyataan tersebut BELUM CUKUP.",
+      "Selalu cek apakah target soal (misalnya $2a + b$) bisa didapat langsung dengan membagi atau mengalikan satu persamaan (misalnya $4a + 2b = 26$ dibagi $2$).",
+      "Waspadai persamaan kelipatan: periksa perbandingan koefisien $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$. Jika sama persis, kedua pernyataan identik dan tidak memberi info baru.",
+      "Pada pertanyaan \"Apakah ...?\" (Ya/Tidak), jawaban \"Pasti Ya\" bernilai CUKUP dan jawaban \"Pasti Tidak\" juga bernilai CUKUP; hanya kondisi \"Bisa Ya, Bisa Tidak\" yang tidak cukup."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Mengubah Persen ke Pecahan Dasar (1/2 sampai 1/25) dan Trik Tukar Posisi Persen",
+    "content": "Dalam soal perbandingan $X$ vs $Y$ maupun hitungan cepat SKD CPNS, angka persen berdesimal seperti $14{,}28\\% \\times 147$ atau $6{,}25\\% \\times 176$ sengaja dibuat agar peserta yang menghitung dengan perkalian susun biasa kehabisan waktu. Rahasia mengerjakannya dalam lima detik adalah mengubah angka persen tersebut kembali ke bentuk **pecahan dasar (pecahan ber-pembilang 1)** dari $\\frac{1}{2}$ sampai $\\frac{1}{25}$.\n\nMengapa cara ini sangat ampuh? Karena angka pengali di soal SKD hampir selalu merupakan kelipatan dari penyebut pecahan tersebut, misalnya $147$ habis dibagi $7$, atau $176$ habis dibagi $16$. Kamu pun tidak perlu menghafal ke-24 pecahan secara terpisah. Gunakan **prinsip membagi dua secara berantai**: jika kamu hafal $\\frac{1}{3} = 33{,}33\\%$, maka setengahnya pasti $\\frac{1}{6} = 16{,}67\\%$, setengahnya lagi $\\frac{1}{12} = 8{,}33\\%$, dan setengahnya lagi $\\frac{1}{24} = 4{,}17\\%$. Pola serupa berlaku untuk jalur empat ($\frac{1}{4} = 25\\% \\rightarrow \\frac{1}{8} = 12{,}5\\% \\rightarrow \\frac{1}{16} = 6{,}25\\%$), jalur tujuh ($\\frac{1}{7} = 14{,}28\\% \\rightarrow \\frac{1}{14} = 7{,}14\\%$), jalur sembilan ($\\frac{1}{9} = 11{,}11\\% \\rightarrow \\frac{1}{18} = 5{,}56\\%$), dan jalur sebelas ($\\frac{1}{11} = 9{,}09\\% \\rightarrow \\frac{1}{22} = 4{,}55\\%$). Untuk $\\frac{1}{10}$ ($10\\%$), $\\frac{1}{20}$ ($5\\%$), dan $\\frac{1}{25}$ ($4\\%$), angkanya bulat sehingga sangat mudah diingat.\n\nSelain mengubah ke pecahan dasar, ada satu trik penting bernama **sifat pertukaran posisi persen (sifat komutatif)**: $a\\%$ dari $b$ selalu sama nilainya dengan $b\\%$ dari $a$. Contoh nyatanya, menghitung $28\\%$ dari $75$ terasa sulit, tetapi jika ditukar menjadi $75\\%$ dari $28$, kita langsung tahu $75\\% = \\frac{3}{4}$, sehingga $\\frac{3}{4} \\times 28 = 21$.",
+    "keyPoints": [
+      "Jalur genap mudah: $\\frac{1}{2} = 50\\%$, $\\frac{1}{4} = 25\\%$, $\\frac{1}{8} = 12{,}5\\%$, $\\frac{1}{16} = 6{,}25\\%$, $\\frac{1}{5} = 20\\%$, $\\frac{1}{10} = 10\\%$, $\\frac{1}{20} = 5\\%$, $\\frac{1}{25} = 4\\%$.",
+      "Jalur kelipatan tiga: $\\frac{1}{3} = 33{,}33\\%$, $\\frac{1}{6} = 16{,}67\\%$, $\\frac{1}{12} = 8{,}33\\%$, $\\frac{1}{24} = 4{,}17\\%$, serta $\\frac{1}{15} = 6{,}67\\%$.",
+      "Jalur angka kembar & berulang: $\\frac{1}{9} = 11{,}11\\%$, $\\frac{1}{18} = 5{,}56\\%$, $\\frac{1}{11} = 9{,}09\\%$, $\\frac{1}{22} = 4{,}55\\%$, $\\frac{1}{7} = 14{,}28\\%$, $\\frac{1}{14} = 7{,}14\\%$, $\\frac{1}{21} = 4{,}76\\%$.",
+      "Jalur prima jarang (ingat angka depan): $\\frac{1}{13} = 7{,}69\\%$, $\\frac{1}{17} = 5{,}88\\%$, $\\frac{1}{19} = 5{,}26\\%$, $\\frac{1}{23} = 4{,}35\\%$.",
+      "Trik Komutatif Persen: $a\\% \\times b = b\\% \\times a$ (tukar posisi agar angka persen menjadi pecahan istimewa seperti $25\\%, 50\\%, 75\\%$, atau $20\\%$)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Kelipatan Pecahan Penting (Per-3, 4, 5, 6) dan Siklus Ajaib 142857 (Per-7)",
+    "content": "Setelah menguasai pecahan dasar dengan pembilang $1$, langkah berikutnya adalah mengenali kelipatannya dengan pembilang $2, 3, 4, 5$, dan $6$. Dalam soal SKD, pembuat soal sering menampilkan bentuk persen seperti $66{,}67\\%$ atau $83{,}33\\%$, bahkan bentuk panjang enam digit seperti $57{,}1428\\%$. Jika kamu tahu cara membentuknya dari pecahan dasar, kamu tidak perlu menghafal semuanya secara membabi buta.\n\nUntuk kelipatan per-$3$, per-$4$, per-$5$, dan per-$6$, cukup kalikan nilai dasarnya atau kurangkan dari $100\\%$. Sebagai contoh: $\\frac{2}{3} = 2 \\times 33{,}33\\% = 66{,}67\\%$; $\\frac{3}{4} = 75\\%$; kelipatan per-$5$ tinggal mengalikan $20\\%$ ($\\frac{2}{5} = 40\\%$, $\\frac{3}{5} = 60\\%$, $\\frac{4}{5} = 80\\%$); sedangkan $\\frac{5}{6}$ cukup dihitung sebagai $100\\% - \\frac{1}{6} = 100\\% - 16{,}67\\% = 83{,}33\\%$.\n\nAdapun untuk kelipatan per-$7$ ($\\frac{1}{7}$ sampai $\\frac{6}{7}$), terdapat pola angka berulang yang sangat rapi, yaitu urutan enam digit **142857**. Setiap kelipatan per-$7$ memakai keenam digit yang persis sama, hanya titik mulainya yang bergeser mengikuti urutan besarnya digit dari terkecil ke terbesar. Urutkan digit `1, 4, 2, 8, 5, 7` dari yang paling kecil: ke-1 adalah `1`, ke-2 adalah `2`, ke-3 adalah `4`, ke-4 adalah `5`, ke-5 adalah `7`, dan ke-6 adalah `8`. Jadi $\\frac{1}{7}$ dimulai dari digit terkecil ke-1 (`14,2857%`), $\\frac{2}{7}$ dari digit terkecil ke-2 (`28,5714%`), $\\frac{3}{7}$ dari `4` (`42,8571%`), $\\frac{4}{7}$ dari `5` (`57,1428%`), $\\frac{5}{7}$ dari `7` (`71,4285%`), dan $\\frac{6}{7}$ dari `8` (`85,7142%`).",
+    "keyPoints": [
+      "Per-3, Per-4, Per-5, dan Per-6: $\\frac{2}{3} = 66{,}67\\%$; $\\frac{3}{4} = 75\\%$; $\\frac{3}{5} = 60\\%$; $\\frac{4}{5} = 80\\%$; $\\frac{5}{6} = 83{,}33\\%$.",
+      "Kunci Per-7 menggunakan siklus berulang $142857$ yang diputar searah tanpa mengubah urutan angka.",
+      "Cara cepat membaca persen Per-7: lihat angka paling depan (urutan digit dari kecil ke besar: $1, 2, 4, 5, 7, 8$) untuk menentukan pembilangnya ($\\frac{1}{7}$ mulai $14$, $\\frac{2}{7}$ mulai $28$, $\\frac{3}{7}$ mulai $42$, $\\frac{4}{7}$ mulai $57$, $\\frac{5}{7}$ mulai $71$, $\\frac{6}{7}$ mulai $85$).",
+      "Jika koma digeser dan angkanya masih bagian dari $142857$, kamu cukup membagi bilangan pengalinya dengan $7$ lalu kalikan dengan pembilangnya."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Pola Kelipatan Cepat Per-8, Per-9, Per-11, Per-12, dan Per-16",
+    "content": "Kelompok pecahan berulang berikutnya yang paling sering muncul di soal TIU adalah per-$8$, per-$9$, per-$11$, per-$12$, dan per-$16$. Sekilas bentuk persennya tampak rumit seperti $63{,}64\\%$ atau $58{,}33\\%$, tetapi keempat kelompok ini sebenarnya memiliki pola angka yang sangat mudah dikenali dalam satu detik.\n\nPertama, kelompok **per-$8$** berpatokan pada kelipatan ganjil dari $12{,}5\\%$: $\\frac{1}{8} = 12{,}5\\%$, $\\frac{3}{8} = 37{,}5\\%$, $\\frac{5}{8} = 62{,}5\\%$, $\\frac{7}{8} = 87{,}5\\%$, dan bahkan untuk persen di atas $100\\%$ seperti $\\frac{9}{8} = 112{,}5\\%$. Kedua, kelompok **per-$9$** sangat khas karena selalu membentuk **angka kembar** di bagian depan: $\\frac{1}{9} = 11{,}11\\%$, $\\frac{2}{9} = 22{,}22\\%$, $\\frac{4}{9} = 44{,}44\\%$, $\\frac{5}{9} = 55{,}56\\%$ (pembulatan dari $55{,}555...$), $\\frac{7}{9} = 77{,}78\\%$, dan $\\frac{8}{9} = 88{,}89\\%$.\n\nKetiga, kelompok **per-$11$** memakai **kelipatan angka $9$ yang berulang dua kali**: $\\frac{1}{11} = 9{,}09\\%$, $\\frac{2}{11} = 18{,}18\\%$, $\\frac{3}{11} = 27{,}27\\%$, $\\frac{4}{11} = 36{,}36\\%$, $\\frac{5}{11} = 45{,}45\\%$, $\\frac{6}{11} = 54{,}55\\%$, $\\frac{7}{11} = 63{,}64\\%$, $\\frac{8}{11} = 72{,}73\\%$, dan $\\frac{9}{11} = 81{,}82\\%$. Cukup bagi dua digit pertamanya dengan $9$ untuk langsung tahu pembilangnya (contoh: $63{,}64\\%$ berawalan $63$, karena $63 \\div 9 = 7$, maka nilainya pasti $\\frac{7}{11}$). Keempat, untuk **per-$12$** hafalkan dua angka kunci ganjil: $\\frac{5}{12} = 41{,}67\\%$ dan $\\frac{7}{12} = 58{,}33\\%$ (sedangkan $\\frac{11}{12} = 91{,}67\\%$). Untuk **per-$16$**, gunakan kelipatan $6{,}25\\%$: $\\frac{3}{16} = 18{,}75\\%$ dan $\\frac{5}{16} = 31{,}25\\%$.",
+    "keyPoints": [
+      "Per-8 (kelipatan ganjil $12{,}5\\%$): $\\frac{3}{8} = 37{,}5\\%$, $\\frac{5}{8} = 62{,}5\\%$, $\\frac{7}{8} = 87{,}5\\%$, $\\frac{9}{8} = 112{,}5\\%$.",
+      "Per-9 (digit kembar $11{,}11\\%$): angka depan menunjukkan pembilangnya, misalnya $22{,}22\\% = \\frac{2}{9}$, $55{,}56\\% = \\frac{5}{9}$, $77{,}78\\% = \\frac{7}{9}$.",
+      "Per-11 (kelipatan $9$ berulang): bagi angka depan dengan $9$ untuk mencari pembilang, misalnya $27{,}27\\% = \\frac{3}{11}$, $45{,}45\\% = \\frac{5}{11}$, $63{,}64\\% = \\frac{7}{11}$, $81{,}82\\% = \\frac{9}{11}$.",
+      "Per-12 & Per-16 kunci: $\\frac{5}{12} = 41{,}67\\%$, $\\frac{7}{12} = 58{,}33\\%$, $\\frac{3}{16} = 18{,}75\\%$, dan $\\frac{5}{16} = 31{,}25\\%$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Daftar Bilangan Kuadrat (1^2–30^2) dan Kubik (1^3–12^3) untuk Perbandingan Cepat",
+    "content": "Dalam soal perbandingan $X$ vs $Y$, sering muncul bentuk pangkat dua dan pangkat tiga yang harus dibandingkan secara langsung dalam hitungan detik, seperti membandingkan $24^2 - 14^2$ dengan $4^3 \\times 6$, atau $12^3 - 11^3$ dengan $400$. Jika kamu masih menghitung $24 \\times 24$ atau $12 \\times 12 \\times 12$ dengan cara perkalian bersusun di kertas buram, waktu ujianmu akan tersita sangat banyak.\n\nMenguasai daftar kuadrat $1^2$ sampai $30^2$ dan kubik $1^3$ sampai $12^3$ sangat membantu mempercepat langkahmu. Untuk bilangan kuadrat $1^2$ sampai $10^2$ tentu sudah sangat akrab ($1$ sampai $100$). Untuk $11^2$ sampai $20^2$, kamu hanya perlu mengingat sepuluh pasang angka dari $121$ hingga $400$. Sedangkan untuk $21^2$ sampai $30^2$, perhatikan bahwa angka satuannya selalu simetris dengan pasangan $11$ sampai $19$ (misalnya $21^2 = 441$ berakhiran $1$ seperti $11^2 = 121$; $25^2 = 625$ berakhiran $25$ seperti $15^2 = 225$; dan $29^2 = 841$ berakhiran $41$ seperti $21^2$).\n\nSementara itu, daftar pangkat tiga (kubik) dari $1^3$ sampai $12^3$ jumlahnya hanya dua belas bilangan sehingga sangat ringan untuk dihafal bertahap. Perhatikan juga keunikan angka satuan pada bilangan kubik: selain pasangan $2\\leftrightarrow 8$ ($2^3=8$, $8^3=512$) dan $3\\leftrightarrow 7$ ($3^3=27$, $7^3=343$), angka satuan hasil pangkat tiga selalu sama dengan angka dasarnya (misalnya $4^3 = 64$, $5^3 = 125$, $6^3 = 216$, $9^3 = 729$).",
+    "keyPoints": [
+      "Kuadrat $1^2$–$10^2$: $1, 4, 9, 16, 25, 36, 49, 64, 81, 100$.",
+      "Kuadrat $11^2$–$20^2$: $121, 144, 169, 196, 225, 256, 289, 324, 361, 400$.",
+      "Kuadrat $21^2$–$30^2$: $441, 484, 529, 576, 625, 676, 729, 784, 841, 900$.",
+      "Kubik $1^3$–$12^3$: $1, 8, 27, 64, 125, 216, 343, 512, 729, 1000, 1331, 1728$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Trik Identitas Selisih Kuadrat (a^2 - b^2) untuk Soal Angka Besar",
+    "content": "Bagaimana jika soal CPNS menampilkan angka kuadrat raksasa di luar daftar hafalan $1^2$ sampai $30^2$, misalnya $2028^2 - 2024^2$? Tentu saja soal tersebut bukan dibuat untuk menyuruhmu mengalikan ribuan dengan ribuan secara manual. Pembuat soal sedang menguji apakah kamu mengenal rumus pintar **Selisih Dua Kuadrat**, yaitu $a^2 - b^2 = (a + b)(a - b)$.\n\nMengapa rumus ini selalu benar untuk bilangan apa pun? Jika kamu mengalikan $(a + b)$ dengan $(a - b)$ satu per satu, hasilnya adalah $a^2 - ab + ab - b^2$. Bagian tengah $-ab$ dan $+ab$ saling meniadakan menjadi nol, sehingga yang tersisa persis hanya $a^2 - b^2$. Dengan mengubah pengurangan kuadrat menjadi perkalian antara \"jumlah kedua angka\" dan \"selisih kedua angka\", hitungan raksasa berubah menjadi penjumlahan dan pengurangan biasa yang sangat ringan.\n\nMari lihat contoh penerapannya pada $2028^2 - 2024^2$. Cukup jumlahkan keduanya ($2028 + 2024 = 4052$) lalu kalikan dengan selisihnya ($2028 - 2024 = 4$), sehingga menjadi $4052 \\times 4$. Bahkan jika soal membagi hasil itu dengan $4$, angka $4$ di atas dan di bawah langsung saling mencoret sehingga jawabannya seketika terlihat: $4052$. Rumus yang sama juga sangat cepat dipakai untuk angka ratusan seperti $105^2 - 95^2 = (105 + 95)(105 - 95) = 200 \\times 10 = 2000$.",
+    "keyPoints": [
+      "Rumus Selisih Dua Kuadrat: $a^2 - b^2 = (a + b) \\times (a - b)$.",
+      "Langkah 1: Jumlahkan kedua bilangan dasar ($a + b$); Langkah 2: Kurangkan kedua bilangan dasar ($a - b$); Langkah 3: Kalikan kedua hasil tersebut.",
+      "Sangat efektif untuk soal bertahun besar seperti $2028^2 - 2024^2$ atau angka yang berdekatan dengan kelipatan $100$ seperti $105^2 - 95^2$.",
+      "Jika soal berbentuk pecahan seperti $\\frac{a^2 - b^2}{a - b}$, hasilnya langsung menjadi $a + b$ tanpa perlu mengalikan apa pun."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Aturan Pergeseran Pecahan Mendekati Angka Satu (Regresi ke Tengah)",
+    "content": "Salah satu soal HOTS (soal penalaran tingkat lanjut) di bagian Perbandingan $X$ vs $Y$ adalah membandingkan dua pecahan ketika pembilang (angka atas) dan penyebut (angka bawah) sama-sama ditambah dengan bilangan positif yang sama, misalnya membandingkan $\\frac{7}{11}$ dengan $\\frac{7 + 15}{11 + 15}$. Banyak peserta mencoba melakukan perkalian silang dengan angka besar atau membagi desimal yang memakan waktu lama, padahal aturan pergeseran pecahan bisa menentukan jawabannya dalam tiga detik.\n\nPrinsip dasarnya sangat mudah dibayangkan dalam kehidupan sehari-hari. Anggaplah sebuah pecahan adalah rasio nilai ujianmu atau perbandingan campuran sirup dan air. Jika kamu mulai dari pecahan yang nilainya **kurang dari $1$** (artinya angka atas lebih kecil dari angka bawah, seperti $\\frac{7}{11}$), lalu bagian atas dan bagian bawah sama-sama ditambah angka positif yang sama besar (misalnya $+15$), maka kedua angka itu menjadi lebih seimbang perbandingannya sehingga nilai pecahannya **naik mendekati angka $1$**. Artinya, pecahan baru menjadi **lebih besar** daripada pecahan awal ($\\frac{7}{11} < \\frac{22}{26}$).\n\nSebaliknya, bagaimana jika pecahan awalnya sudah **lebih besar dari $1$** (angka atas lebih besar dari angka bawah, misalnya $\\frac{13}{9}$)? Ketika bagian atas dan bagian bawah sama-sama ditambah angka positif yang sama (misalnya $+20$), perbedaan relatif antara atas dan bawah semakin mengecil sehingga nilai pecahannya **turun mendekati angka $1$**. Akibatnya, pecahan baru justru menjadi **lebih kecil** daripada pecahan awal ($\\frac{13}{9} > \\frac{33}{29}$). Satu kalimat kuncinya: menambah atas dan bawah dengan angka positif yang sama selalu menarik nilai pecahan **mendekati angka $1$**.",
+    "keyPoints": [
+      "Syarat berlaku: pembilang dan penyebut sama-sama ditambah dengan bilangan positif yang sama ($+k$, dengan $k > 0$) dan pecahan awal bernilai positif.",
+      "Jika pecahan awal $< 1$ (atas $<$ bawah, contoh $\\frac{7}{11}$), hasil penambahannya akan NAIK mendekati $1$, sehingga pecahan baru lebih besar.",
+      "Jika pecahan awal $> 1$ (atas $>$ bawah, contoh $\\frac{13}{9}$), hasil penambahannya akan TURUN mendekati $1$, sehingga pecahan baru lebih kecil.",
+      "Jika pecahan awal tepat $= 1$ (atas $=$ bawah), nilainya tidak berubah dan tetap sama dengan $1$."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Rangkuman Aturan Cepat & Daftar Jebakan yang Sering Mengecoh Peserta",
+    "headers": [
+      "Topik Materi",
+      "Aturan Kunci & Rumus Cepat",
+      "Jebakan yang Wajib Dihindari"
+    ],
+    "rows": [
+      [
+        "Pertidaksamaan Dasar",
+        "Tambah/kurang & kali/bagi bilangan positif mempertahankan tanda; metode selisih $X - Y$ cek tanda positif/negatif.",
+        "Lupa membalik tanda ($<$ menjadi $>$) saat mengalikan atau membagi kedua ruas dengan bilangan negatif."
       ],
-    },
-    {
-      type: 'summary',
-      title: '3. Panduan Soal Kecukupan Data (Data Sufficiency)',
-      content:
-        'Soal **Kecukupan Data** (**Data Sufficiency**) adalah jenis soal SKD yang tidak meminta Anda mencari hasil akhir hitungan. Soal ini hanya bertanya apakah informasi yang diberikan **sudah cukup untuk menjawab pertanyaan**. Pola pilihan jawabannya selalu tetap:',
-      keyPoints: [
-        '**A** — Pernyataan (1) **SAJA cukup**, tetapi pernyataan (2) saja **TIDAK cukup**.',
-        '**B** — Pernyataan (2) **SAJA cukup**, tetapi pernyataan (1) saja **TIDAK cukup**.',
-        '**C** — **KEDUA** pernyataan harus digabung agar cukup, tetapi jika dipakai sendiri-sendiri **tidak cukup**.',
-        '**D** — **MASING-MASING** pernyataan saja (pakai (1) saja atau (2) saja) **sudah cukup**.',
-        '**E** — Pernyataan (1) dan (2) digabungkan pun tetap **TIDAK cukup** untuk menjawab pertanyaan.',
-        '**Cara menjawab pertanyaan Ya/Tidak:** Untuk pertanyaan seperti "Apakah $x > 5$?", suatu pernyataan dianggap **CUKUP** jika jawabannya selalu pasti, yaitu selalu "Ya" atau selalu "Tidak". Jika jawabannya kadang "Ya" dan kadang "Tidak", pernyataan itu **TIDAK CUKUP**.',
-        '**Cara menjawab pertanyaan Nilai Pasti:** Untuk pertanyaan "Berapa nilai $x$?", suatu pernyataan dianggap **CUKUP** jika hanya menghasilkan **tepat satu nilai** $x$. Jika masih ada dua kemungkinan nilai atau lebih, pernyataan itu **TIDAK CUKUP**.',
-        '**Urutan pemeriksaan wajib:** Pertama, periksa pernyataan (1) secara **terpisah** (anggap pernyataan (2) tidak ada). Kedua, periksa pernyataan (2) secara **terpisah** (anggap pernyataan (1) tidak ada). Ketiga, barulah gabungkan keduanya jika masing-masing belum cukup.',
+      [
+        "Angka Uji & Zona Bilangan",
+        "Uji $-2, -0{,}5, 0, 0{,}5, 1, 2$ jika syarat longgar. Zona $0 < x < 1$: $x^3 < x^2 < x < \\sqrt{x}$. Zona $x > 1$: $\\sqrt{x} < x < x^2$.",
+        "Hanya menguji bilangan bulat positif seperti $x = 2$, padahal soal mengizinkan pecahan $0 < x < 1$, angka $0$, atau negatif."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '4. Pecahan Dasar (1/2 sampai 1/25) & Cara Hitung Persen Cepat',
-      headers: ['Pecahan', 'Desimal', 'Persentase', 'Catatan / Pola Pengingat'],
-      rows: [
-        ['$\\frac{1}{2}$', '$0{,}5$', '$50\\%$', 'Setengah; acuan pembagian 2'],
-        ['$\\frac{1}{3}$', '$0{,}333\\dots$', '$33{,}33\\%$', 'Persis $\\frac{100}{3}\\%$; perhatikan akhiran $\\dots,33$'],
-        ['$\\frac{1}{4}$', '$0{,}25$', '$25\\%$', 'Seperempat; $\\frac{1}{2}$ dari $\\frac{1}{2}$'],
-        ['$\\frac{1}{5}$', '$0{,}2$', '$20\\%$', 'Setiap kelipatan $\\frac{1}{5}$ naik $20\\%$'],
-        ['$\\frac{1}{6}$', '$0{,}1667$', '$16{,}67\\%$', 'Setengah dari $\\frac{1}{3}$ ($33{,}33\\% \\div 2$)'],
-        ['$\\frac{1}{7}$', '$0{,}142857\\dots$', '$14{,}29\\%$', 'Siklus abadi $142857$ (sering keluar: $14{,}28\\% = \\frac{1}{7}$)'],
-        ['$\\frac{1}{8}$', '$0{,}125$', '$12{,}5\\%$', 'Setengah dari $\\frac{1}{4}$ ($25\\% \\div 2$)'],
-        ['$\\frac{1}{9}$', '$0{,}1111\\dots$', '$11{,}11\\%$', 'Digit kembar: $\\frac{n}{9} \\approx (11n){,}(11n)\\%$'],
-        ['$\\frac{1}{10}$', '$0{,}1$', '$10\\%$', 'Geser koma 1 digit ke kiri'],
-        ['$\\frac{1}{11}$', '$0{,}0909\\dots$', '$9{,}09\\%$', 'Kelipatan $9$: $\\frac{n}{11} = (9n){,}(9n)\\%$'],
-        ['$\\frac{1}{12}$', '$0{,}0833\\dots$', '$8{,}33\\%$', 'Setengah dari $\\frac{1}{6}$ ($16{,}67\\% \\div 2$)'],
-        ['$\\frac{1}{13}$', '$0{,}0769$', '$7{,}69\\%$', 'Mendekati $7{,}7\\%$; cek $13 \\times 77 = 1001$'],
-        ['$\\frac{1}{14}$', '$0{,}0714$', '$7{,}14\\%$', 'Setengah dari $\\frac{1}{7}$ ($14{,}28\\% \\div 2$)'],
-        ['$\\frac{1}{15}$', '$0{,}0667$', '$6{,}67\\%$', 'Sepertiga dari $20\\%$ ($\\frac{1}{3} \\times \\frac{1}{5}$)'],
-        ['$\\frac{1}{16}$', '$0{,}0625$', '$6{,}25\\%$', 'Setengah dari $\\frac{1}{8}$ ($12{,}5\\% \\div 2$)'],
-        ['$\\frac{1}{17}$', '$0{,}0588$', '$5{,}88\\%$', 'Sedikit di bawah $6\\%$ ($17 \\times 5{,}88 \\approx 100$)'],
-        ['$\\frac{1}{18}$', '$0{,}0556$', '$5{,}56\\%$', 'Setengah dari $\\frac{1}{9}$ ($11{,}11\\% \\div 2$)'],
-        ['$\\frac{1}{19}$', '$0{,}0526$', '$5{,}26\\%$', 'Sedikit di atas $5\\%$ ($19 \\times 5{,}26 \\approx 100$)'],
-        ['$\\frac{1}{20}$', '$0{,}05$', '$5\\%$', 'Seperdua puluh; $5\\% \\times 20 = 100\\%$'],
-        ['$\\frac{1}{21}$', '$0{,}0476$', '$4{,}76\\%$', 'Sepertiga dari $\\frac{1}{7}$ ($14{,}28\\% \\div 3$)'],
-        ['$\\frac{1}{22}$', '$0{,}0455$', '$4{,}55\\%$', 'Setengah dari $\\frac{1}{11}$ ($9{,}09\\% \\div 2$)'],
-        ['$\\frac{1}{23}$', '$0{,}0435$', '$4{,}35\\%$', 'Antara $4{,}5\\%$ dan $4{,}17\\%$ ($23 \\times 4{,}35 \\approx 100$)'],
-        ['$\\frac{1}{24}$', '$0{,}0417$', '$4{,}17\\%$', 'Setengah dari $\\frac{1}{12}$ ($8{,}33\\% \\div 2$)'],
-        ['$\\frac{1}{25}$', '$0{,}04$', '$4\\%$', 'Pas $4\\%$ karena $25 \\times 4 = 100$'],
+      [
+        "Akar Kuadrat & Nilai Mutlak",
+        "Hasil $\\sqrt{x^2} = |x|$ selalu $\\geq 0$. Jika $x < 0$, maka $\\sqrt{x^2} = -x > 0 > x$.",
+        "Menganggap $\\sqrt{x^2}$ selalu sama dengan $x$ saat $x$ bernilai negatif."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Kelipatan Pecahan Penting & Pola Angka Berulang (2/3, 3/4, Per-7, 8, 9, 11, 12)',
-      headers: ['Kelompok', 'Pecahan', 'Desimal & Persen', 'Rumus Pola Cepat'],
-      rows: [
-        ['Per-3 & Per-4', '$\\frac{2}{3},\\ \\frac{3}{4}$', '$66{,}67\\%\\ (0{,}667);\\ 75\\%\\ (0{,}75)$', '$\\frac{2}{3} = 2 \\times 33{,}33\\%$; $\\frac{3}{4} = 3 \\times 25\\%$'],
-        ['Per-5', '$\\frac{2}{5},\\ \\frac{3}{5},\\ \\frac{4}{5}$', '$40\\%\\ (0{,}4);\\ 60\\%\\ (0{,}6);\\ 80\\%\\ (0{,}8)$', 'Kalikan pembilang dengan $20\\%$'],
-        ['Per-6', '$\\frac{5}{6}$', '$83{,}33\\%\\ (0{,}8333)$', '$100\\% - 16{,}67\\% = 83{,}33\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{1}{7}$', '$14{,}2857\\%\\ (0{,}\\overline{142857})$', 'Mulai dari digit terkecil ke-1: $1 \\to 14{,}28\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{2}{7}$', '$28{,}5714\\%\\ (0{,}\\overline{285714})$', 'Mulai dari digit terkecil ke-2: $2 \\to 28{,}57\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{3}{7}$', '$42{,}8571\\%\\ (0{,}\\overline{428571})$', 'Mulai dari digit terkecil ke-3: $4 \\to 42{,}86\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{4}{7}$', '$57{,}1428\\%\\ (0{,}\\overline{571428})$', 'Mulai dari digit terkecil ke-4: $5 \\to 57{,}14\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{5}{7}$', '$71{,}4285\\%\\ (0{,}\\overline{714285})$', 'Mulai dari digit terkecil ke-5: $7 \\to 71{,}43\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{6}{7}$', '$85{,}7142\\%\\ (0{,}\\overline{857142})$', 'Mulai dari digit terkecil ke-6: $8 \\to 85{,}71\\%$'],
-        ['Per-8 (Ganjil)', '$\\frac{1}{8},\\ \\frac{3}{8},\\ \\frac{5}{8},\\ \\frac{7}{8}$', '$12{,}5\\%;\\ 37{,}5\\%;\\ 62{,}5\\%;\\ 87{,}5\\%$', 'Genapnya: $\\frac{2}{8}=25\\%$, $\\frac{4}{8}=50\\%$, $\\frac{6}{8}=75\\%$'],
-        ['Per-9 (1–4)', '$\\frac{1}{9},\\ \\frac{2}{9},\\ \\frac{3}{9},\\ \\frac{4}{9}$', '$11{,}11\\%;\\ 22{,}22\\%;\\ 33{,}33\\%;\\ 44{,}44\\%$', 'Digit kembar $n \\times 11{,}11\\%$ ($\\frac{3}{9}=\\frac{1}{3}$)'],
-        ['Per-9 (5–8)', '$\\frac{5}{9},\\ \\frac{6}{9},\\ \\frac{7}{9},\\ \\frac{8}{9}$', '$55{,}56\\%;\\ 66{,}67\\%;\\ 77{,}78\\%;\\ 88{,}89\\%$', '$\\frac{6}{9}=\\frac{2}{3}$; pembulatan naik mulai $\\frac{5}{9}$'],
-        ['Per-11 (1–5)', '$\\frac{1}{11},\\ \\frac{2}{11},\\ \\frac{3}{11},\\ \\frac{4}{11},\\ \\frac{5}{11}$', '$9{,}09\\%;\\ 18{,}18\\%;\\ 27{,}27\\%;\\ 36{,}36\\%;\\ 45{,}45\\%$', 'Pola $9n{,}09n\\%$ ($0{,}\\overline{09}, 0{,}\\overline{18}, \\dots$)'],
-        ['Per-11 (6–10)', '$\\frac{6}{11},\\ \\frac{7}{11},\\ \\frac{8}{11},\\ \\frac{9}{11},\\ \\frac{10}{11}$', '$54{,}55\\%;\\ 63{,}64\\%;\\ 72{,}73\\%;\\ 81{,}82\\%;\\ 90{,}91\\%$', 'Pola $9n{,}09n\\%$ ($0{,}\\overline{54}, \\dots, 0{,}\\overline{90}$)'],
-        ['Per-12 (Kunci)', '$\\frac{1}{12},\\ \\frac{5}{12},\\ \\frac{7}{12},\\ \\frac{11}{12}$', '$8{,}33\\%;\\ 41{,}67\\%;\\ 58{,}33\\%;\\ 91{,}67\\%$', 'Lainnya disederhanakan: $\\frac{2}{12}=\\frac{1}{6}, \\frac{3}{12}=\\frac{1}{4}, \\frac{4}{12}=\\frac{1}{3}, \\frac{8}{12}=\\frac{2}{3}, \\frac{9}{12}=\\frac{3}{4}, \\frac{10}{12}=\\frac{5}{6}$'],
-        ['Per-15 & Per-16', '$\\frac{2}{15},\\ \\frac{3}{16},\\ \\frac{5}{16},\\ \\frac{7}{16}$', '$13{,}33\\%;\\ 18{,}75\\%;\\ 31{,}25\\%;\\ 43{,}75\\%$', 'Per-16 ganjil kelipatan $6{,}25\\%$; $\\frac{1}{20}=5\\%$, $\\frac{1}{25}=4\\%$'],
+      [
+        "Kecukupan Data (DS)",
+        "Uji (1) saja -> tutup (1), uji (2) saja -> baru gabungkan jika keduanya gagal. Cukup berarti tepat satu jawaban pasti.",
+        "Menganggap persamaan kuadrat berakar dua ($p=3$ atau $4$) sudah cukup, atau tertipu dua persamaan kelipatan identik."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '6. Tabel Bilangan Kuadrat (1²–30²) & Kubik (1³–12³)',
-      headers: ['Basis ($n$)', 'Kuadrat ($n^2$)', 'Basis ($n$)', 'Kuadrat ($n^2$) & Kubik ($n^3$)'],
-      rows: [
-        ['$1$ / $11$', '$1^2 = 1$ ; $11^2 = 121$', '$21$ / $1^3$', '$21^2 = 441$ ; $1^3 = 1$'],
-        ['$2$ / $12$', '$2^2 = 4$ ; $12^2 = 144$', '$22$ / $2^3$', '$22^2 = 484$ ; $2^3 = 8$'],
-        ['$3$ / $13$', '$3^2 = 9$ ; $13^2 = 169$', '$23$ / $3^3$', '$23^2 = 529$ ; $3^3 = 27$'],
-        ['$4$ / $14$', '$4^2 = 16$ ; $14^2 = 196$', '$24$ / $4^3$', '$24^2 = 576$ ; $4^3 = 64$'],
-        ['$5$ / $15$', '$5^2 = 25$ ; $15^2 = 225$', '$25$ / $5^3$', '$25^2 = 625$ ; $5^3 = 125$'],
-        ['$6$ / $16$', '$6^2 = 36$ ; $16^2 = 256$', '$26$ / $6^3$', '$26^2 = 676$ ; $6^3 = 216$'],
-        ['$7$ / $17$', '$7^2 = 49$ ; $17^2 = 289$', '$27$ / $7^3$', '$27^2 = 729$ ; $7^3 = 343$'],
-        ['$8$ / $18$', '$8^2 = 64$ ; $18^2 = 324$', '$28$ / $8^3$', '$28^2 = 784$ ; $8^3 = 512$'],
-        ['$9$ / $19$', '$9^2 = 81$ ; $19^2 = 361$', '$29$ / $9^3$', '$29^2 = 841$ ; $9^3 = 729$'],
-        ['$10$ / $20$', '$10^2 = 100$ ; $20^2 = 400$', '$30$ / $10^3$', '$30^2 = 900$ ; $10^3 = 1000$'],
-        ['$11^3$', '$11^3 = 1331$ (simetris Pascal)', '$12^3$', '$12^3 = 1728$ (1 lusin kubik)'],
+      [
+        "Pecahan, Persen & Komutatif",
+        "Ubah persen ke $\\frac{1}{2}$–$\\frac{1}{25}$; hafal siklus $142857$ (per-7), digit kembar (per-9), kelipatan $9$ (per-11); $a\\% \\times b = b\\% \\times a$.",
+        "Menghitung perkalian desimal persen secara bersusun dan lupa membalik posisi persen agar menjadi pecahan mudah."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '7. Ringkasan Hafalan Cepat & Daftar Kesalahan yang Perlu Dihindari',
-      headers: [
-        'Topik / Kasus Khusus',
-        'Rumus Pintas & Aturan Kunci',
-        'Jebakan Hitungan & Cara Menghindarinya',
+      [
+        "Kuadrat, Kubik & Selisih Kuadrat",
+        "Hafal $1^2$–$30^2$ dan $1^3$–$12^3$; gunakan identitas $a^2 - b^2 = (a+b)(a-b)$ untuk bilangan besar.",
+        "Menghitung kuadrat angka ribuan secara manual padahal selisihnya kecil dan bisa difaktorkan."
       ],
-      rows: [
-        [
-          'Pecahan Istimewa Unit ($\\frac{1}{2}$ s.d. $\\frac{1}{25}$)',
-          '$\\frac{1}{3}=33{,}33\\%;\\ \\frac{1}{6}=16{,}67\\%;\\ \\frac{1}{7}=14{,}29\\%;\\ \\frac{1}{8}=12{,}5\\%;\\ \\frac{1}{9}=11{,}11\\%;\\ \\frac{1}{11}=9{,}09\\%;\\ \\frac{1}{12}=8{,}33\\%;\\ \\frac{1}{16}=6{,}25\\%;\\ \\frac{1}{20}=5\\%;\\ \\frac{1}{25}=4\\%$',
-          'Jangan mengalikan desimal panjang secara manual! Konversi persen ke pecahan unit atau kelipatannya ($37{,}5\\%=\\frac{3}{8}$, $83{,}33\\%=\\frac{5}{6}$, $112{,}5\\%=\\frac{9}{8}$).',
-        ],
-        [
-          'Trik Komutatif & Dekomposisi Persen',
-          '$a\\% \\text{ dari } b = b\\% \\text{ dari } a$; siklus per-7 ($142857$): $\\frac{1}{7}=14{,}28\\%,\\ \\frac{2}{7}=28{,}57\\%,\\ \\frac{3}{7}=42{,}86\\%,\\ \\frac{4}{7}=57{,}14\\%,\\ \\frac{5}{7}=71{,}43\\%,\\ \\frac{6}{7}=85{,}71\\%$',
-          'Tukar arah persen bila angka lebih ramah (mis. $16\\% \\times 25 = 25\\% \\times 16 = 4$); untuk desimal berulang, gunakan $0{,}\\overline{a}=\\frac{a}{9}$ dan $0{,}\\overline{ab}=\\frac{ab}{99}$.',
-        ],
-        [
-          'Identitas Aljabar untuk X vs Y',
-          '$a^2 - b^2 = (a+b)(a-b)$; $(a \\pm b)^2 = a^2 \\pm 2ab + b^2$; $a^3 \\pm b^3 = (a \\pm b)(a^2 \\mp ab + b^2)$',
-          'Jebakan fatal: mengira $(a+b)^2 = a^2 + b^2$ atau $\\sqrt{a^2+b^2} = a+b$. Selalu pakai selisih kuadrat untuk angka besar seperti $2027^2 - 2025^2$.',
-        ],
-        [
-          'Bilangan Kuadrat ($1^2$–$30^2$), Kubik ($1^3$–$12^3$) & Akar',
-          'Akhiran $5$: $(a5)^2 = [a(a+1)]25$; selisih berurutan: $(n+1)^2 - n^2 = 2n+1$; nilai mutlak akar: $\\sqrt{x^2} = |x|$',
-          'Digit satuan kuadrat sempurna TIDAK PERNAH berakhir pada $2, 3, 7, 8$. Jebakan QC: $\\sqrt{x^2}$ bernilai $-x$ saat $x < 0$ (bukan selalu $x$!).',
-        ],
-        [
-          'Pertidaksamaan & Perkalian/Pembagian Variabel',
-          'Jika $a > b$ dan $c < 0 \\implies ac < bc$ (tanda BERBALIK); uji selisih $X - Y$ terlebih dahulu',
-          'Jangan mengalikan/membagi silang pertidaksamaan dengan variabel $x$ jika tanda $x$ belum pasti positif, karena $x$ bisa negatif atau nol.',
-        ],
-        [
-          'Zona Domain Bilangan ($0 < x < 1$ vs $x > 1$ vs $x < 0$)',
-          '$0 < x < 1$: $x^3 < x^2 < x < \\sqrt{x} < 1$; $x > 1$: $\\sqrt{x} < x < x^2 < x^3$; selalu uji titik $\\{-2, -0{,}5, 0, 0{,}5, 1, 2\\}$',
-          'Asumsi implisit $x > 0$ atau $x$ bilangan bulat adalah jebakan tersering; $x^2 > x$ bisa dipenuhi oleh $x = -1$ maupun $x = 2$, namun gagal di $x = 0{,}5$.',
-        ],
-        [
-          'Regresi ke Tengah pada Perbandingan Pecahan',
-          'Untuk $a, b, k > 0$: jika $\\frac{a}{b} < 1$ maka $\\frac{a+k}{b+k} > \\frac{a}{b}$; jika $\\frac{a}{b} > 1$ maka $\\frac{a+k}{b+k} < \\frac{a}{b}$',
-          'Menambah pembilang dan penyebut dengan bilangan positif sama $k$ selalu menarik pecahan mendekati $1$ (bukan mempertahankan nilainya).',
-        ],
-        [
-          'Kecukupan Data (DS): Nilai Pasti vs Yes/No & PLDV',
-          'Nilai Pasti: harus tepat $1$ nilai unik; Yes/No: pasti Ya ATAU pasti Tidak = Cukup; $2$ PLDV unik jika $\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$',
-          'Selalu uji Pernyataan (1) terisolasi lalu Pernyataan (2) terisolasi sebelum menggabung (1)+(2). Hati-hati persamaan kuadrat $x^2 = 9$ memberi 2 nilai ($\\pm 3$), sehingga TIDAK cukup!',
-        ],
-      ],
-    },
-  ],
+      [
+        "Pergeseran Pecahan (+k)",
+        "Menambah atas & bawah dengan $+k$ positif menarik pecahan mendekati $1$: $< 1$ menjadi naik, $> 1$ menjadi turun.",
+        "Mengira menambah pembilang dan penyebut dengan angka yang sama tidak mengubah nilai atau selalu membuat pecahan membesar."
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-N03-MD-01',
