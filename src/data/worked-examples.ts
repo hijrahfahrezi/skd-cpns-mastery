@@ -3720,18 +3720,48 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-V02": {
     "0": [
       {
-        "question": "Pernyataan yang ekuivalen dengan kalimat \"Jika layanan publik berbasis digital diterapkan, maka waktu antrean warga berkurang\" adalah ....",
+        "pattern": "Ingkaran Kalimat Tunggal",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Petugas loket pelayanan mencetak nomor antrean peserta sejak pukul tujuh pagi\" adalah ....",
         "options": [
-          "A. Jika waktu antrean warga berkurang, maka layanan publik berbasis digital diterapkan",
-          "B. Jika layanan publik berbasis digital tidak diterapkan, maka waktu antrean warga tidak berkurang",
-          "C. Jika waktu antrean warga tidak berkurang, maka layanan publik berbasis digital tidak diterapkan",
-          "D. Layanan publik berbasis digital diterapkan dan waktu antrean warga tidak berkurang",
-          "E. Waktu antrean warga berkurang atau layanan publik berbasis digital sudah diterapkan"
+          "A. Petugas loket pelayanan tidak mencetak nomor antrean peserta sejak pukul tujuh pagi",
+          "B. Semua peserta mengambil nomor antrean di loket pelayanan sejak pukul tujuh pagi",
+          "C. Petugas loket pelayanan mencetak nomor antrean peserta setelah pukul tujuh pagi",
+          "D. Sebagian petugas loket pelayanan lupa mencetak nomor antrean sejak pukul tujuh",
+          "E. Peserta pelayanan tidak menerima nomor antrean dari petugas sejak pukul tujuh pagi"
         ],
-        "answer": "C",
-        "explanation": "Implikasi $p \\Rightarrow q$ ekuivalen dengan **kontraposisinya** $\\neg q \\Rightarrow \\neg p$, yaitu **jika waktu antrean warga tidak berkurang, maka layanan publik berbasis digital tidak diterapkan**."
+        "answer": "A",
+        "explanation": "Jika kalimat awal dilambangkan sebagai $p$, maka ingkaran tunggalnya adalah $\\neg p$ dengan menambahkan kata penyangkalan **tidak** tanpa mengubah subjek dan keterangan waktunya."
       },
       {
+        "pattern": "Ingkaran Ganda pada Kalimat Negatif",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Mesin pencetak kartu layanan di kantor kecamatan tidak mengalami gangguan teknis hari ini\" adalah ....",
+        "options": [
+          "A. Mesin pencetak kartu layanan di kantor kecamatan tidak beroperasi hari ini",
+          "B. Mesin pencetak kartu layanan di kantor kecamatan mengalami gangguan teknis hari ini",
+          "C. Semua mesin pencetak kartu di kantor kecamatan sedang diperbaiki teknisi hari ini",
+          "D. Petugas kantor kecamatan mematikan mesin pencetak kartu sejak pagi hari ini",
+          "E. Mesin pencetak kartu layanan di kantor kecamatan belum rusak pada hari ini"
+        ],
+        "answer": "B",
+        "explanation": "Kalimat awal sudah berbentuk negatif ($\\neg p$, memakai kata **tidak**). Berdasarkan aturan ingkaran ganda $\\neg(\\neg p) \\equiv p$, menyangkal kalimat tersebut menghilangkan kata **tidak** sehingga menjadi **mengalami gangguan teknis hari ini**."
+      }
+    ],
+    "1": [
+      {
+        "pattern": "Hukum De Morgan: Ingkaran Kata \"Dan\"",
+        "question": "Ingkaran yang tepat dari pernyataan \"Pegawai negeri wajib menjaga rahasia jabatan **dan** menaati jam kerja instansi\" adalah ....",
+        "options": [
+          "A. Pegawai negeri tidak wajib menjaga rahasia jabatan dan tidak menaati jam kerja",
+          "B. Pegawai negeri tidak wajib menjaga rahasia jabatan atau tidak menaati jam kerja",
+          "C. Jika pegawai negeri menjaga rahasia jabatan, maka ia tidak menaati jam kerja",
+          "D. Pegawai negeri wajib menjaga rahasia jabatan tetapi tidak menaati jam kerja",
+          "E. Tidak ada pegawai negeri yang wajib menjaga rahasia jabatan dan jam kerja"
+        ],
+        "answer": "B",
+        "explanation": "Menurut **Hukum De Morgan** $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$, menyangkal kalimat gabungan kata **dan** akan mengubahnya menjadi kata **atau** disertai penyangkalan pada kedua bagiannya."
+      },
+      {
+        "pattern": "Hukum De Morgan: Ingkaran Kata \"Atau\"",
         "question": "Ingkaran yang paling tepat dari pernyataan \"Peserta ujian membawa kartu identitas **atau** surat keterangan domisili\" adalah ....",
         "options": [
           "A. Peserta ujian tidak membawa kartu identitas atau tidak membawa surat keterangan domisili",
@@ -3741,64 +3771,12 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Jika peserta ujian membawa kartu identitas, maka ia membawa surat keterangan domisili"
         ],
         "answer": "D",
-        "explanation": "Berdasarkan **Hukum De Morgan**, negasi disjungsi $\\neg(p \\lor q)$ menjadi konjungsi $\\neg p \\land \\neg q$ (kata **atau** berubah menjadi **dan**)."
+        "explanation": "Menurut **Hukum De Morgan** $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$, menyangkal kalimat berpenghubung **atau** akan mengubah kata **atau** menjadi **dan** serta menyangkal kedua bagian kalimat."
       }
     ],
-    "1": [
+    "2": [
       {
-        "pattern": "Modus Ponens (Sah)",
-        "question": "Jika pegawai menyelesaikan laporan bulanan tepat waktu, maka tunjangan kinerja dicairkan penuh. Rina menyelesaikan laporan bulanan tepat waktu. Simpulan yang tepat adalah ....",
-        "options": [
-          "A. Tunjangan kinerja Rina dicairkan penuh oleh bendahara",
-          "B. Rina tidak menerima tunjangan kinerja pada bulan ini",
-          "C. Laporan bulanan Rina diperiksa ulang oleh kepala bagian",
-          "D. Tunjangan kinerja Rina dipotong sebagian karena terlambat",
-          "E. Rina mendapat tambahan cuti tahunan dari pimpinan kantor"
-        ],
-        "answer": "A",
-        "explanation": "Berdasarkan pola **Modus Ponens** $(p \\Rightarrow q) \\land p \\implies q$, karena syarat $p$ terpenuhi oleh Rina, maka akibat $q$ (**tunjangan kinerja Rina dicairkan penuh**) terjadi."
-      },
-      {
-        "pattern": "Modus Tollens (Sah)",
-        "question": "Jika sistem pendingin ruang arsip berfungsi normal, maka suhu ruangan tetap stabil di bawah dua puluh derajat. Pagi ini suhu ruang arsip meningkat melewati dua puluh derajat. Simpulan yang sah adalah ....",
-        "options": [
-          "A. Pintu ruang arsip terbuka lebar sejak kemarin sore",
-          "B. Sistem pendingin ruang arsip tidak berfungsi normal",
-          "C. Petugas kebersihan mematikan sakelar listrik utama kantor",
-          "D. Berkas dokumen di ruang arsip dipindahkan ke gedung lain",
-          "E. Suhu udara di luar gedung sedang mengalami kenaikan drastis"
-        ],
-        "answer": "B",
-        "explanation": "Berdasarkan pola **Modus Tollens** $(p \\Rightarrow q) \\land \\neg q \\implies \\neg p$, fakta suhu tidak stabil ($\\neg q$) memastikan **sistem pendingin ruang arsip tidak berfungsi normal** ($\\neg p$)."
-      },
-      {
-        "pattern": "Silogisme Hipotetis (Sah)",
-        "question": "Jika kurikulum pelatihan diperbarui, maka keterampilan digital pegawai meningkat. Jika keterampilan digital pegawai meningkat, maka pelayanan masyarakat menjadi lebih cepat. Simpulan yang paling tepat adalah ....",
-        "options": [
-          "A. Jika pelayanan masyarakat lebih cepat, maka kurikulum pelatihan diperbarui",
-          "B. Jika kurikulum pelatihan tidak diperbarui, maka pelayanan masyarakat melambat",
-          "C. Jika kurikulum pelatihan diperbarui, maka pelayanan masyarakat menjadi lebih cepat",
-          "D. Keterampilan digital pegawai meningkat meskipun kurikulum pelatihan tetap lama",
-          "E. Pelayanan masyarakat menjadi lebih cepat tanpa pembaruan kurikulum pelatihan"
-        ],
-        "answer": "C",
-        "explanation": "Melalui **Silogisme Hipotetis** $(p \\Rightarrow q) \\land (q \\Rightarrow r) \\implies (p \\Rightarrow r)$, rantai syarat menghasilkan simpulan **jika kurikulum pelatihan diperbarui, maka pelayanan masyarakat menjadi lebih cepat**."
-      },
-      {
-        "pattern": "Silogisme Disjungtif",
-        "question": "Pada akhir pekan ini, panitia menyelenggarakan simulasi ujian secara daring **atau** mengadakan pembekalan tatap muka di aula. Ternyata panitia tidak menyelenggarakan simulasi ujian secara daring. Simpulan yang sah adalah ....",
-        "options": [
-          "A. Panitia membatalkan seluruh rangkaian kegiatan akhir pekan ini",
-          "B. Peserta ujian diminta belajar mandiri dari rumah masing-masing",
-          "C. Simulasi ujian secara daring diundur hingga pekan depan",
-          "D. Panitia mengadakan pembekalan tatap muka di aula kantor",
-          "E. Pembekalan tatap muka di aula juga ikut ditunda pelaksanaannya"
-        ],
-        "answer": "D",
-        "explanation": "Berdasarkan **Silogisme Disjungtif** $(p \\lor q) \\land \\neg p \\implies q$, karena pilihan pertama tidak dilakukan ($\\neg p$), pilihan kedua (**mengadakan pembekalan tatap muka di aula**) pasti dijalankan."
-      },
-      {
-        "pattern": "Ekuivalensi Implikasi (Kontraposisi & Disjungsi)",
+        "pattern": "Ekuivalensi Implikasi ke Bentuk \"Atau\"",
         "question": "Pernyataan yang ekuivalen dengan kalimat \"Jika berkas pengajuan lengkap, maka izin usaha diterbitkan hari ini\" adalah ....",
         "options": [
           "A. Berkas pengajuan lengkap dan izin usaha tidak diterbitkan hari ini",
@@ -3808,10 +3786,53 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Berkas pengajuan tidak lengkap atau izin usaha diterbitkan hari ini"
         ],
         "answer": "E",
-        "explanation": "Bentuk implikasi $p \\Rightarrow q$ ekuivalen dengan bentuk disjungsi $\\neg p \\lor q$, yaitu **berkas pengajuan tidak lengkap atau izin usaha diterbitkan hari ini**."
+        "explanation": "Kalimat implikasi $p \\Rightarrow q$ setara dengan bentuk disjungsi $\\neg p \\lor q$, yakni menyangkal syarat depan (**berkas pengajuan tidak lengkap**) **atau** membiarkan akibat belakang tetap (**izin usaha diterbitkan hari ini**)."
       },
       {
-        "pattern": "Negasi Implikasi (Ingkaran \"Jika–Maka\")",
+        "pattern": "Mengubah Bentuk \"Atau\" Menjadi \"Jika–Maka\"",
+        "question": "Pernyataan yang ekuivalen dengan kalimat \"Pendaftar melengkapi berkas utama **atau** panitia menunda proses wawancara\" adalah ....",
+        "options": [
+          "A. Jika pendaftar tidak melengkapi berkas utama, maka panitia menunda proses wawancara",
+          "B. Jika pendaftar melengkapi berkas utama, maka panitia tetap menunda proses wawancara",
+          "C. Jika panitia menunda proses wawancara, maka pendaftar telah melengkapi berkas utama",
+          "D. Pendaftar tidak melengkapi berkas utama dan panitia tidak menunda proses wawancara",
+          "E. Jika pendaftar melengkapi berkas utama, maka panitia tidak menunda proses wawancara"
+        ],
+        "answer": "A",
+        "explanation": "Bentuk disjungsi $p \\lor q$ setara dengan implikasi $\\neg p \\Rightarrow q$, yaitu **jika pendaftar tidak melengkapi berkas utama, maka panitia menunda proses wawancara**."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "Kontraposisi Implikasi Positif",
+        "question": "Pernyataan yang ekuivalen dengan kalimat \"Jika layanan publik berbasis digital diterapkan, maka waktu antrean warga berkurang\" adalah ....",
+        "options": [
+          "A. Jika waktu antrean warga berkurang, maka layanan publik berbasis digital diterapkan",
+          "B. Jika layanan publik berbasis digital tidak diterapkan, maka waktu antrean warga tidak berkurang",
+          "C. Jika waktu antrean warga tidak berkurang, maka layanan publik berbasis digital tidak diterapkan",
+          "D. Layanan publik berbasis digital sudah diterapkan dan waktu antrean warga tidak berkurang",
+          "E. Waktu antrean warga berkurang atau layanan publik berbasis digital sudah mulai diterapkan"
+        ],
+        "answer": "C",
+        "explanation": "Implikasi $p \\Rightarrow q$ setara dengan **kontraposisinya** $\\neg q \\Rightarrow \\neg p$ (menukar posisi syarat dan akibat sekaligus menyangkal kedua bagiannya), yaitu **opsi C**."
+      },
+      {
+        "pattern": "Kontraposisi dengan Kalimat Awal Negatif",
+        "question": "Pernyataan yang ekuivalen dengan kalimat \"Jika pemohon tidak melampirkan surat tugas, maka akses ruang arsip ditutup\" adalah ....",
+        "options": [
+          "A. Jika akses ruang arsip tidak ditutup, maka pemohon melampirkan surat tugas",
+          "B. Jika akses ruang arsip ditutup, maka pemohon tidak melampirkan surat tugas",
+          "C. Jika pemohon melampirkan surat tugas, maka akses ruang arsip tidak ditutup",
+          "D. Pemohon tidak melampirkan surat tugas dan akses ruang arsip tidak ditutup",
+          "E. Pemohon tidak melampirkan surat tugas atau akses ruang arsip tidak ditutup"
+        ],
+        "answer": "A",
+        "explanation": "Kalimat awal berbentuk $\\neg p \\Rightarrow q$. Kontraposisinya menukar posisi dan menyangkal keduanya menjadi $\\neg q \\Rightarrow \\neg(\\neg p)$, yakni $\\neg q \\Rightarrow p$: **jika akses ruang arsip tidak ditutup, maka pemohon melampirkan surat tugas**."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Negasi Implikasi Tunggal",
         "question": "Ingkaran yang paling tepat dari pernyataan \"Jika cuaca cerah sepanjang pagi, maka upacara bendera dilaksanakan di lapangan\" adalah ....",
         "options": [
           "A. Cuaca cerah sepanjang pagi dan upacara bendera tidak dilaksanakan di lapangan",
@@ -3821,23 +3842,165 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Cuaca tidak cerah sepanjang pagi dan upacara bendera dilaksanakan di lapangan"
         ],
         "answer": "A",
-        "explanation": "Ingkaran implikasi $\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$ berbentuk konjungsi: syarat $p$ terjadi (**cuaca cerah sepanjang pagi**) tetapi akibat $q$ tidak terjadi (**upacara bendera tidak dilaksanakan di lapangan**)."
+        "explanation": "Ingkaran implikasi $\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$ menghilangkan kata \"jika–maka\": syarat $p$ tetap terjadi (**cuaca cerah sepanjang pagi**) dan akibat $q$ tidak terjadi (**upacara bendera tidak dilaksanakan di lapangan**)."
       },
       {
-        "pattern": "Hukum De Morgan",
-        "question": "Ingkaran yang tepat dari pernyataan \"Pegawai negeri wajib menjaga rahasia jabatan **dan** menaati jam kerja instansi\" adalah ....",
+        "pattern": "Negasi Implikasi dengan Akibat Gabungan",
+        "question": "Ingkaran yang paling tepat dari pernyataan \"Jika anggaran pemeliharaan disetujui, maka jalan desa diaspal **dan** lampu penerangan dipasang\" adalah ....",
         "options": [
-          "A. Pegawai negeri tidak wajib menjaga rahasia jabatan dan tidak menaati jam kerja",
-          "B. Pegawai negeri tidak wajib menjaga rahasia jabatan atau tidak menaati jam kerja",
-          "C. Jika pegawai negeri menjaga rahasia jabatan, maka ia tidak menaati jam kerja",
-          "D. Pegawai negeri wajib menjaga rahasia jabatan tetapi tidak menaati jam kerja",
-          "E. Tidak ada pegawai negeri yang menjaga rahasia jabatan maupun jam kerja"
+          "A. Anggaran pemeliharaan disetujui dan jalan desa tidak diaspal dan lampu tidak dipasang",
+          "B. Anggaran pemeliharaan disetujui dan jalan desa tidak diaspal atau lampu tidak dipasang",
+          "C. Jika anggaran pemeliharaan tidak disetujui, maka jalan tidak diaspal atau lampu mati",
+          "D. Anggaran pemeliharaan tidak disetujui atau jalan desa tidak diaspal dan lampu dipasang",
+          "E. Jika jalan desa tidak diaspal atau lampu tidak dipasang, maka anggaran tidak disetujui"
         ],
         "answer": "B",
-        "explanation": "Menurut **Hukum De Morgan** $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$, negasi konjungsi mengubah kata **dan** menjadi **atau** serta menegasikan masing-masing pernyataan."
+        "explanation": "Ingkaran $\\neg(p \\Rightarrow (q \\land r)) \\equiv p \\land (\\neg q \\lor \\neg r)$ mempertahankan $p$ tetap terjadi dan menggunakan Hukum De Morgan untuk mengubah kata **dan** pada akibat menjadi **atau** (**opsi B**)."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Modus Ponens Dasar",
+        "question": "Jika pegawai menyelesaikan laporan bulanan tepat waktu, maka tunjangan kinerja dicairkan penuh. Rina menyelesaikan laporan bulanan tepat waktu. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Tunjangan kinerja Rina dicairkan penuh oleh bendahara",
+          "B. Rina tidak menerima tunjangan kinerja pada bulan ini",
+          "C. Laporan bulanan Rina diperiksa ulang oleh kepala bagian",
+          "D. Tunjangan kinerja Rina dipotong sebagian karena terlambat",
+          "E. Rina mendapat tambahan cuti tahunan dari pimpinan kantor"
+        ],
+        "answer": "A",
+        "explanation": "Berdasarkan pola **Modus Ponens** $(p \\Rightarrow q) \\land p \\implies q$, karena syarat $p$ terpenuhi oleh Rina, maka akibat $q$ (**tunjangan kinerja Rina dicairkan penuh**) pasti terjadi."
       },
       {
-        "pattern": "Negasi Kuantor Universal (\"Semua\")",
+        "pattern": "Modus Ponens dengan Syarat Ganda",
+        "question": "Jika peserta seleksi hadir sebelum pukul delapan **dan** membawa kartu peserta asli, maka peserta diizinkan masuk ke ruang ujian. Pagi ini Dani hadir pukul tujuh tiga puluh **dan** membawa kartu peserta asli. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Dani diwajibkan menunggu di luar ruangan hingga sesi berikutnya",
+          "B. Dani diarahkan mengikuti ujian susulan pada hari berikutnya",
+          "C. Dani diizinkan masuk ke ruang ujian pada pagi hari tersebut",
+          "D. Panitia meminta Dani mengganti kartu peserta dengan fotokopi",
+          "E. Ruang ujian bagi Dani dipindahkan panitia ke gedung sebelah"
+        ],
+        "answer": "C",
+        "explanation": "Syarat gabungan $p \\land r$ (hadir sebelum pukul delapan dan membawa kartu peserta asli) keduanya terpenuhi oleh Dani, sehingga dengan **Modus Ponens** akibat $q$ (**Dani diizinkan masuk ke ruang ujian**) terjadi."
+      }
+    ],
+    "6": [
+      {
+        "pattern": "Modus Tollens Dasar",
+        "question": "Jika sistem pendingin ruang arsip berfungsi normal, maka suhu ruangan tetap stabil di bawah dua puluh derajat. Pagi ini suhu ruang arsip meningkat melewati dua puluh derajat. Simpulan yang sah adalah ....",
+        "options": [
+          "A. Pintu ruang arsip terbuka lebar sejak kemarin sore",
+          "B. Sistem pendingin ruang arsip tidak berfungsi normal",
+          "C. Petugas kebersihan mematikan sakelar listrik utama",
+          "D. Berkas dokumen di ruang arsip dipindahkan ke luar",
+          "E. Suhu udara di luar gedung mengalami kenaikan drastis"
+        ],
+        "answer": "B",
+        "explanation": "Berdasarkan pola **Modus Tollens** $(p \\Rightarrow q) \\land \\neg q \\implies \\neg p$, fakta suhu tidak stabil ($\\neg q$) memastikan **sistem pendingin ruang arsip tidak berfungsi normal** ($\\neg p$)."
+      },
+      {
+        "pattern": "Modus Tollens pada Pernyataan Negatif",
+        "question": "Jika petugas jaga tidak mengunci gerbang utama, maka alarm gedung berbunyi otomatis. Malam ini alarm gedung tidak berbunyi otomatis. Simpulan yang paling tepat adalah ....",
+        "options": [
+          "A. Petugas jaga belum mengunci gerbang utama pada malam ini",
+          "B. Sistem alarm gedung mengalami kerusakan sejak sore tadi",
+          "C. Petugas jaga sudah mengunci gerbang utama pada malam ini",
+          "D. Listrik di sekitar gerbang utama dipadamkan oleh petugas",
+          "E. Seluruh pintu gedung utama dibiarkan terbuka sepanjang malam"
+        ],
+        "answer": "C",
+        "explanation": "Premis 1 berbentuk $\\neg p \\Rightarrow q$ ($p$ = petugas mengunci gerbang utama). Karena alarm tidak berbunyi ($\\neg q$), menurut **Modus Tollens** hasilnya adalah $\\neg(\\neg p) \\equiv p$, yaitu **petugas jaga sudah mengunci gerbang utama**."
+      }
+    ],
+    "7": [
+      {
+        "pattern": "Silogisme Hipotetis Dasar",
+        "question": "Jika kurikulum pelatihan diperbarui, maka keterampilan digital pegawai meningkat. Jika keterampilan digital pegawai meningkat, maka pelayanan masyarakat menjadi lebih cepat. Simpulan yang paling tepat adalah ....",
+        "options": [
+          "A. Jika pelayanan masyarakat menjadi lebih cepat, maka kurikulum pelatihan diperbarui",
+          "B. Jika kurikulum pelatihan tidak diperbarui, maka pelayanan masyarakat menjadi melambat",
+          "C. Jika kurikulum pelatihan diperbarui, maka pelayanan masyarakat menjadi lebih cepat",
+          "D. Keterampilan digital pegawai meningkat meskipun kurikulum pelatihan tidak diperbarui",
+          "E. Pelayanan masyarakat menjadi lebih cepat tanpa adanya pembaruan kurikulum pelatihan"
+        ],
+        "answer": "C",
+        "explanation": "Melalui **Silogisme Hipotetis** $(p \\Rightarrow q) \\land (q \\Rightarrow r) \\implies (p \\Rightarrow r)$, bagian penghubung $q$ (keterampilan digital meningkat) dicoret sehingga tersisa **opsi C**."
+      },
+      {
+        "pattern": "Silogisme Hipotetis dalam Bentuk Kontraposisi",
+        "question": "Jika generator cadangan aktif, maka server data beroperasi. Jika server data beroperasi, maka layanan daring tetap lancar. Simpulan yang paling tepat adalah ....",
+        "options": [
+          "A. Jika layanan daring tetap lancar, maka generator cadangan aktif",
+          "B. Jika generator cadangan tidak aktif, maka layanan daring terhenti",
+          "C. Jika server data tidak beroperasi, maka layanan daring tetap lancar",
+          "D. Jika layanan daring tidak lancar, maka generator cadangan tidak aktif",
+          "E. Generator cadangan tidak aktif meskipun layanan daring tetap lancar"
+        ],
+        "answer": "D",
+        "explanation": "Dengan **Silogisme Hipotetis**, rantai premis menghasilkan $p \\Rightarrow r$ (jika generator aktif, maka layanan lancar). Bentuk yang setara di opsi jawaban adalah **kontraposisinya** $\\neg r \\Rightarrow \\neg p$ (**opsi D**)."
+      }
+    ],
+    "8": [
+      {
+        "pattern": "Silogisme Disjungtif Dasar",
+        "question": "Pada akhir pekan ini, panitia menyelenggarakan simulasi ujian secara daring **atau** mengadakan pembekalan tatap muka di aula. Ternyata panitia tidak menyelenggarakan simulasi ujian secara daring. Simpulan yang sah adalah ....",
+        "options": [
+          "A. Panitia membatalkan seluruh rangkaian kegiatan akhir pekan ini",
+          "B. Peserta ujian diminta belajar mandiri dari rumah masing-masing",
+          "C. Simulasi ujian secara daring diundur hingga pekan berikutnya",
+          "D. Panitia menyelenggarakan pembekalan tatap muka di aula kantor",
+          "E. Pembekalan tatap muka di aula juga ikut ditunda pelaksanaannya"
+        ],
+        "answer": "D",
+        "explanation": "Berdasarkan **Silogisme Disjungtif** $(p \\lor q) \\land \\neg p \\implies q$, karena pilihan pertama tidak dilaksanakan ($\\neg p$), pilihan kedua (**pembekalan tatap muka di aula**) pasti diselenggarakan."
+      },
+      {
+        "pattern": "Batas Silogisme Disjungtif (Satu Pilihan Terjadi)",
+        "question": "Untuk meningkatkan kompetensi, pegawai mengikuti kursus bahasa asing **atau** mengikuti pelatihan analisis data. Diketahui Raka telah mengikuti kursus bahasa asing. Simpulan yang paling tepat berdasarkan kaidah logika adalah ....",
+        "options": [
+          "A. Raka dipastikan tidak mengikuti pelatihan analisis data sama sekali",
+          "B. Raka pasti gagal mendaftar pada program pelatihan analisis data",
+          "C. Raka juga pasti mengikuti pelatihan analisis data di bulan yang sama",
+          "D. Raka memilih tidak mengikuti kursus bahasa asing maupun analisis data",
+          "E. Tidak dapat dipastikan apakah Raka mengikuti pelatihan analisis data"
+        ],
+        "answer": "E",
+        "explanation": "Dalam kalimat $p \\lor q$, kata **atau** memungkinkan kedua pilihan terjadi bersamaan. Karena fakta hanya menyebut $p$ terjadi, kita **tidak dapat memastikan** apakah $q$ (pelatihan analisis data) ikut diambil Raka atau tidak."
+      }
+    ],
+    "9": [
+      {
+        "pattern": "Kesesatan Akibat Terjadi (Affirming Consequent)",
+        "question": "Jika jaringan serat optik putus, maka koneksi internet kantor terputus. Siang ini koneksi internet kantor terputus. Simpulan yang paling tepat berdasarkan kaidah logika adalah ....",
+        "options": [
+          "A. Tidak dapat ditarik simpulan bahwa jaringan serat optik putus",
+          "B. Jaringan serat optik di sekitar kantor dipastikan telah putus",
+          "C. Penyedia layanan internet sedang melakukan perbaikan jaringan",
+          "D. Jaringan serat optik tidak putus melainkan listrik yang padam",
+          "E. Seluruh perangkat komputer kantor mengalami kerusakan sistem"
+        ],
+        "answer": "A",
+        "explanation": "Pola $(p \\Rightarrow q) \\land q \\not\\implies p$ adalah kesesatan logika karena terputusnya koneksi internet bisa disebabkan oleh hal lain di luar putusnya serat optik."
+      },
+      {
+        "pattern": "Kesesatan Syarat Gagal (Denying Antecedent)",
+        "question": "Jika curah hujan di wilayah kota sangat tinggi, maka beberapa ruas jalan utama tergenang air. Hari ini curah hujan di wilayah kota tidak tinggi. Simpulan yang paling tepat adalah ....",
+        "options": [
+          "A. Seluruh ruas jalan utama di wilayah kota dipastikan kering tanpa air",
+          "B. Tidak dapat disimpulkan bahwa ruas jalan utama tidak tergenang air",
+          "C. Beberapa ruas jalan utama di wilayah kota pasti tergenang air hujan",
+          "D. Saluran drainase di sepanjang jalan utama berfungsi dengan sangat baik",
+          "E. Pemerintah kota tidak perlu menyiagakan petugas pompa air di jalan"
+        ],
+        "answer": "B",
+        "explanation": "Pola $(p \\Rightarrow q) \\land \\neg p \\not\\implies \\neg q$ merupakan kesesatan logika karena kondisi jalan tetap mungkin tergenang akibat penyebab selain curah hujan tinggi."
+      }
+    ],
+    "10": [
+      {
+        "pattern": "Ingkaran Kuantor Universal (\"Semua\")",
         "question": "Ingkaran yang paling tepat dari pernyataan \"Semua peserta seleksi kompetensi dasar membawa papan ujian transparan\" adalah ....",
         "options": [
           "A. Semua peserta seleksi kompetensi dasar tidak membawa papan ujian transparan",
@@ -3847,143 +4010,53 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Hanya satu peserta seleksi kompetensi dasar yang membawa papan ujian transparan"
         ],
         "answer": "C",
-        "explanation": "Ingkaran kuantor universal $\\neg(\\forall x,\\, P(x)) \\equiv \\exists x,\\, \\neg P(x)$ mengubah kata **semua** menjadi **ada/sebagian** disertai penyangkalan predikatnya."
+        "explanation": "Ingkaran kuantor universal $\\neg(\\forall x,\\, P(x)) \\equiv \\exists x,\\, \\neg P(x)$ mengganti kata **semua** menjadi **ada/sebagian** disertai penyangkalan predikatnya (**tidak membawa**)."
       },
       {
-        "pattern": "Negasi Kuantor Eksistensial (\"Ada/Sebagian\")",
-        "question": "Ingkaran yang paling tepat dari pernyataan \"Beberapa petugas loket pelayanan datang terlambat pada hari Senin\" adalah ....",
-        "options": [
-          "A. Beberapa petugas loket pelayanan tidak datang terlambat pada hari Senin",
-          "B. Sebagian petugas loket pelayanan datang lebih awal pada hari Senin",
-          "C. Hanya sedikit petugas loket pelayanan yang datang terlambat hari Senin",
-          "D. Semua petugas loket pelayanan tidak datang terlambat pada hari Senin",
-          "E. Tidak ada petugas loket pelayanan yang hadir bertugas pada hari Senin"
-        ],
-        "answer": "D",
-        "explanation": "Ingkaran kuantor eksistensial $\\neg(\\exists x,\\, P(x)) \\equiv \\forall x,\\, \\neg P(x)$ mengubah **beberapa** menjadi **semua** diikuti bentuk negatif **tidak datang terlambat**."
-      },
-      {
-        "pattern": "Silogisme Kuantor ($\\text{Semua} + \\text{Sebagian}$)",
-        "question": "Semua anggota tim pemeriksa keuangan wajib menyerahkan laporan harta kekayaan. Sebagian pegawai di bagian perencanaan merupakan anggota tim pemeriksa keuangan. Simpulan yang tepat adalah ....",
-        "options": [
-          "A. Semua pegawai di bagian perencanaan wajib menyerahkan laporan harta kekayaan",
-          "B. Tidak ada pegawai di bagian perencanaan yang menyerahkan laporan harta kekayaan",
-          "C. Semua yang menyerahkan laporan harta kekayaan berasal dari bagian perencanaan",
-          "D. Sebagian pegawai di bagian perencanaan tidak wajib menyerahkan laporan kekayaan",
-          "E. Sebagian pegawai di bagian perencanaan wajib menyerahkan laporan harta kekayaan"
-        ],
-        "answer": "E",
-        "explanation": "Kombinasi premis **Semua** dan **Sebagian** wajib menghasilkan simpulan berkuantor **Sebagian**, yakni **sebagian pegawai di bagian perencanaan wajib menyerahkan laporan harta kekayaan**."
-      },
-      {
-        "pattern": "Kesesatan: Affirming Consequent (TIDAK SAH)",
-        "question": "Jika jaringan serat optik putus, maka koneksi internet kantor terputus. Siang ini koneksi internet kantor terputus. Simpulan yang paling tepat berdasarkan kaidah logika adalah ....",
-        "options": [
-          "A. Tidak dapat ditarik simpulan bahwa jaringan serat optik putus",
-          "B. Jaringan serat optik di sekitar kantor dipastikan telah putus",
-          "C. Penyedia layanan internet sedang melakukan perbaikan rutin",
-          "D. Jaringan serat optik tidak putus melainkan listrik yang padam",
-          "E. Seluruh perangkat komputer kantor mengalami kerusakan sistem"
-        ],
-        "answer": "A",
-        "explanation": "Pola $(p \\Rightarrow q) \\land q \\not\\implies p$ merupakan kesesatan **affirming consequent** karena terputusnya internet dapat disebabkan faktor lain selain serat optik putus."
-      },
-      {
-        "pattern": "Kesesatan: Denying Antecedent (TIDAK SAH)",
-        "question": "Jika curah hujan di wilayah kota sangat tinggi, maka beberapa ruas jalan utama tergenang air. Hari ini curah hujan di wilayah kota tidak tinggi. Simpulan yang paling tepat adalah ....",
-        "options": [
-          "A. Seluruh ruas jalan utama di wilayah kota dipastikan kering",
-          "B. Tidak dapat disimpulkan bahwa ruas jalan utama tidak tergenang air",
-          "C. Beberapa ruas jalan utama di wilayah kota pasti tergenang air",
-          "D. Saluran drainase di sepanjang jalan utama berfungsi dengan baik",
-          "E. Pemerintah kota tidak perlu menyiagakan petugas pompa air"
-        ],
-        "answer": "B",
-        "explanation": "Pola $(p \\Rightarrow q) \\land \\neg p \\not\\implies \\neg q$ merupakan kesesatan **denying antecedent** sehingga kondisi jalan tidak dapat dipastikan bebas genangan."
-      }
-    ],
-    "2": [
-      {
-        "pattern": "Universal + Universal",
-        "question": "Semua perawat di rumah sakit daerah memiliki surat tanda registrasi. Semua pemilik surat tanda registrasi wajib mengikuti uji kompetensi berkala. Simpulan yang tepat adalah ....",
-        "options": [
-          "A. Sebagian perawat di rumah sakit daerah wajib mengikuti uji kompetensi berkala",
-          "B. Semua peserta uji kompetensi berkala bekerja sebagai perawat rumah sakit daerah",
-          "C. Semua perawat di rumah sakit daerah wajib mengikuti uji kompetensi berkala",
-          "D. Tidak ada perawat di rumah sakit daerah yang mengikuti uji kompetensi berkala",
-          "E. Sebagian pemilik surat tanda registrasi bukan perawat rumah sakit daerah"
-        ],
-        "answer": "C",
-        "explanation": "Dua premis **Universal** ($A \\Rightarrow B$ dan $B \\Rightarrow C$) menghasilkan simpulan **Universal** $A \\Rightarrow C$: **semua perawat di rumah sakit daerah wajib mengikuti uji kompetensi berkala**."
-      },
-      {
-        "pattern": "Universal + Eksistensial",
-        "question": "Semua buku referensi di ruang baca utama dilarang dipinjam keluar gedung. Sebagian koleksi terbitan lama ditempatkan di ruang baca utama. Simpulan yang tepat adalah ....",
-        "options": [
-          "A. Semua koleksi terbitan lama dilarang dipinjam keluar gedung perpustakaan",
-          "B. Semua buku yang dilarang dipinjam keluar gedung merupakan terbitan lama",
-          "C. Tidak ada koleksi terbitan lama yang disimpan di ruang baca utama",
-          "D. Sebagian koleksi terbitan lama dilarang dipinjam keluar gedung perpustakaan",
-          "E. Sebagian buku di ruang baca utama boleh dipinjam keluar oleh pengunjung"
-        ],
-        "answer": "D",
-        "explanation": "Premis **Universal** dan **Eksistensial** beririsan menghasilkan simpulan **Eksistensial**: **sebagian koleksi terbitan lama dilarang dipinjam keluar gedung perpustakaan**."
-      },
-      {
-        "pattern": "Eksistensial + Eksistensial",
-        "question": "Sebagian peserta seminar nasional berasal dari perguruan tinggi negeri. Sebagian lulusan perguruan tinggi negeri bekerja di lembaga riset pemerintah. Simpulan yang tepat adalah ....",
-        "options": [
-          "A. Sebagian peserta seminar nasional bekerja di lembaga riset pemerintah",
-          "B. Semua peserta seminar nasional bekerja di lembaga riset pemerintah",
-          "C. Tidak ada peserta seminar nasional yang bekerja di lembaga riset",
-          "D. Semua pekerja di lembaga riset pemerintah mengikuti seminar nasional",
-          "E. Tidak dapat ditarik kesimpulan hubungan peserta seminar dan lembaga riset"
-        ],
-        "answer": "E",
-        "explanation": "Dua premis **Eksistensial** (**Sebagian** + **Sebagian**) tidak menjamin kedua irisan bertemu di dalam himpunan perantara sehingga **tidak dapat ditarik kesimpulan**."
-      },
-      {
-        "pattern": "Universal Negatif (\"Tidak ada $A$ yang $B$\")",
-        "question": "Tidak ada berkas rahasia negara yang boleh dikirim melalui surat elektronik pribadi. Sebagian laporan hasil audit merupakan berkas rahasia negara. Simpulan yang tepat adalah ....",
-        "options": [
-          "A. Sebagian laporan hasil audit tidak boleh dikirim melalui surat elektronik pribadi",
-          "B. Semua laporan hasil audit tidak boleh dikirim melalui surat elektronik pribadi",
-          "C. Tidak ada laporan hasil audit yang dikirim melalui surat elektronik resmi",
-          "D. Semua berkas yang dikirim lewat surat elektronik pribadi adalah laporan audit",
-          "E. Sebagian berkas rahasia negara boleh dikirim melalui surat elektronik pribadi"
-        ],
-        "answer": "A",
-        "explanation": "**Tidak ada $A$ yang $B$** bermakna semua $A$ bukan $B$. Karena sebagian laporan audit adalah $A$, maka **sebagian laporan hasil audit tidak boleh dikirim melalui surat elektronik pribadi**."
-      },
-      {
-        "pattern": "Ingkaran Kuantor Universal",
-        "question": "Ingkaran yang paling tepat dari pernyataan \"Semua tenaga kesehatan di puskesmas telah mendapatkan pelatihan gawat darurat\" adalah ....",
-        "options": [
-          "A. Semua tenaga kesehatan di puskesmas belum mendapatkan pelatihan gawat darurat",
-          "B. Ada tenaga kesehatan di puskesmas yang belum mendapatkan pelatihan gawat darurat",
-          "C. Tidak ada tenaga kesehatan di puskesmas yang mengikuti pelatihan gawat darurat",
-          "D. Hanya kepala puskesmas yang sudah mendapatkan pelatihan gawat darurat",
-          "E. Sebagian tenaga kesehatan di rumah sakit belum mengikuti pelatihan dasar"
-        ],
-        "answer": "B",
-        "explanation": "Ingkaran pernyataan **Semua $A$ adalah $B$** adalah **Ada/Sebagian $A$ bukan $B$**, yaitu **ada tenaga kesehatan di puskesmas yang belum mendapatkan pelatihan gawat darurat**."
-      },
-      {
-        "pattern": "Ingkaran Kuantor Eksistensial",
+        "pattern": "Ingkaran Kuantor Eksistensial (\"Ada/Beberapa\")",
         "question": "Ingkaran yang paling tepat dari pernyataan \"Ada peserta rapat koordinasi yang tidak menandatangani daftar hadir\" adalah ....",
         "options": [
-          "A. Ada peserta rapat koordinasi yang menandatangani daftar hadir",
+          "A. Ada peserta rapat koordinasi yang sudah menandatangani daftar hadir",
           "B. Sebagian besar peserta rapat koordinasi tidak mengisi daftar hadir",
-          "C. Semua peserta rapat koordinasi menandatangani daftar hadir",
+          "C. Semua peserta rapat koordinasi telah menandatangani daftar hadir",
           "D. Semua peserta rapat koordinasi tidak menandatangani daftar hadir",
           "E. Tidak ada peserta rapat koordinasi yang hadir di ruang pertemuan"
         ],
         "answer": "C",
-        "explanation": "Ingkaran $\\neg(\\exists x,\\, \\neg H(x)) \\equiv \\forall x,\\, H(x)$ meniadakan penyangkalan sehingga menjadi **semua peserta rapat koordinasi menandatangani daftar hadir**."
+        "explanation": "Ingkaran $\\neg(\\exists x,\\, \\neg H(x)) \\equiv \\forall x,\\, H(x)$ mengubah **ada** menjadi **semua** dan meniadakan kata **tidak**, sehingga menjadi **semua peserta rapat koordinasi telah menandatangani daftar hadir**."
       }
     ],
-    "3": [
+    "11": [
       {
+        "pattern": "Silogisme Universal + Eksistensial",
+        "question": "Semua buku referensi di ruang baca utama dilarang dipinjam keluar gedung. Sebagian koleksi terbitan lama ditempatkan di ruang baca utama. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Semua koleksi terbitan lama dilarang dipinjam keluar gedung perpustakaan",
+          "B. Semua buku yang dilarang dipinjam keluar gedung merupakan terbitan lama",
+          "C. Tidak ada koleksi terbitan lama yang disimpan di dalam ruang baca utama",
+          "D. Sebagian koleksi terbitan lama dilarang dipinjam keluar gedung perpustakaan",
+          "E. Sebagian buku di ruang baca utama boleh dipinjam keluar oleh pengunjung"
+        ],
+        "answer": "D",
+        "explanation": "Kombinasi premis **Semua** dan **Sebagian** yang saling beririsan di ruang baca utama wajib menghasilkan simpulan berkuantor **Sebagian** (**opsi D**)."
+      },
+      {
+        "pattern": "Silogisme Dua Premis Eksistensial (\"Sebagian + Sebagian\")",
+        "question": "Sebagian peserta seminar nasional berasal dari perguruan tinggi negeri. Sebagian lulusan perguruan tinggi negeri bekerja di lembaga riset pemerintah. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Sebagian peserta seminar nasional bekerja di lembaga riset pemerintah",
+          "B. Semua peserta seminar nasional bekerja di lembaga riset pemerintah",
+          "C. Tidak ada peserta seminar nasional yang bekerja di lembaga riset negara",
+          "D. Semua pekerja di lembaga riset pemerintah mengikuti seminar nasional",
+          "E. Tidak dapat ditarik kesimpulan hubungan peserta seminar dan lembaga riset"
+        ],
+        "answer": "E",
+        "explanation": "Dua premis yang sama-sama berkuantor **Sebagian** tidak menjamin kedua irisan bertemu pada anggota yang sama di dalam kelompok perantara, sehingga **tidak dapat ditarik kesimpulan**."
+      }
+    ],
+    "12": [
+      {
+        "pattern": "Silogisme 3 Premis dengan Kata \"Kecuali\"",
         "question": "Semua pegawai di unit layanan terpadu wajib mengenakan seragam batik pada hari Kamis, **kecuali** pegawai yang bertugas di lapangan. Setiap pegawai yang mengenakan seragam batik wajib memakai tanda pengenal resmi. Diketahui Sari adalah pegawai unit layanan terpadu yang hari Kamis ini tidak memakai tanda pengenal resmi. Simpulan yang tepat mengenai Sari adalah ....",
         "options": [
           "A. Sari sedang menjalani cuti tahunan di luar kota pada hari Kamis",
@@ -3993,89 +4066,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Sari mendapat izin khusus untuk tidak memakai tanda pengenal kantor"
         ],
         "answer": "D",
-        "explanation": "Karena Sari tidak memakai tanda pengenal ($\\neg R$), dengan **Modus Tollens** ia tidak mengenakan seragam batik ($\\neg B$), sehingga ia pasti masuk kelompok pengecualian (**bertugas di lapangan**)."
+        "explanation": "Mulai dari fakta akhir: Sari tidak memakai tanda pengenal ($\\neg R$). Dengan **Modus Tollens** pada premis kedua, Sari pasti tidak mengenakan batik ($\\neg B$), sehingga ia wajib masuk kelompok pengecualian (**bertugas di lapangan**)."
       },
       {
-        "question": "Jika sistem pembayaran pajak diperbarui, maka wajib pajak dapat melapor dari rumah **dan** penerimaan daerah meningkat. Jika penerimaan daerah meningkat, maka pembangunan fasilitas umum dipercepat. Diketahui pembangunan fasilitas umum tidak dipercepat. Simpulan yang paling tepat adalah ....",
-        "options": [
-          "A. Wajib pajak sudah dapat melapor pajak langsung dari rumah masing-masing",
-          "B. Penerimaan daerah tetap meningkat meskipun pembangunan belum dipercepat",
-          "C. Sebagian wajib pajak enggan menggunakan sistem pembayaran pajak terbaru",
-          "D. Pembangunan fasilitas umum ditunda karena kekurangan tenaga kontraktor",
-          "E. Sistem pembayaran pajak belum diperbarui oleh pemerintah daerah"
-        ],
-        "answer": "E",
-        "explanation": "Karena pembangunan tidak dipercepat, maka penerimaan daerah tidak meningkat. Satu komponen konjungsi akibat salah sudah cukup memakai **Modus Tollens** untuk menyimpulkan **sistem pembayaran pajak belum diperbarui**."
-      }
-    ],
-    "4": [
-      {
-        "pattern": "Ekuivalensi Implikasi (Kontraposisi & Disjungsi)",
-        "question": "Pernyataan yang ekuivalen dengan kalimat \"Jika ruang server mengalami panas berlebih, maka sistem peringatan dini berbunyi\" adalah ....",
-        "options": [
-          "A. Jika sistem peringatan dini tidak berbunyi, maka ruang server tidak panas berlebih",
-          "B. Jika ruang server tidak panas berlebih, maka sistem peringatan dini tidak berbunyi",
-          "C. Jika sistem peringatan dini berbunyi, maka ruang server mengalami panas berlebih",
-          "D. Ruang server mengalami panas berlebih dan sistem peringatan dini tidak berbunyi",
-          "E. Ruang server mengalami panas berlebih atau sistem peringatan dini berbunyi"
-        ],
-        "answer": "A",
-        "explanation": "Opsi konvers dan invers tidak ekuivalen; bentuk yang setara dengan $p \\Rightarrow q$ adalah **kontraposisinya** $\\neg q \\Rightarrow \\neg p$ (**opsi A**)."
-      },
-      {
-        "pattern": "Negasi Implikasi & Hukum De Morgan",
-        "question": "Ingkaran yang paling tepat dari pernyataan \"Jika anggaran pemeliharaan disetujui, maka jalan desa diaspal **dan** lampu penerangan dipasang\" adalah ....",
-        "options": [
-          "A. Anggaran pemeliharaan disetujui dan jalan desa tidak diaspal dan lampu tidak dipasang",
-          "B. Anggaran pemeliharaan disetujui dan jalan desa tidak diaspal atau lampu tidak dipasang",
-          "C. Jika anggaran pemeliharaan tidak disetujui, maka jalan desa tidak diaspal atau lampu mati",
-          "D. Anggaran pemeliharaan tidak disetujui atau jalan desa tidak diaspal dan lampu dipasang",
-          "E. Jika jalan desa tidak diaspal atau lampu tidak dipasang, maka anggaran tidak disetujui"
-        ],
-        "answer": "B",
-        "explanation": "Ingkaran $\\neg(p \\Rightarrow (q \\land r)) \\equiv p \\land (\\neg q \\lor \\neg r)$ mempertahankan $p$ tetap terjadi dan mengubah **dan** pada akibat menjadi **atau** (**opsi B**)."
-      },
-      {
-        "pattern": "Negasi Kuantor Universal & Eksistensial",
-        "question": "Ingkaran yang paling tepat dari pernyataan \"Semua berkas permohonan paspor telah diverifikasi oleh petugas loket\" adalah ....",
-        "options": [
-          "A. Semua berkas permohonan paspor belum diverifikasi oleh petugas loket",
-          "B. Tidak ada berkas permohonan paspor yang diverifikasi oleh petugas loket",
-          "C. Sebagian berkas permohonan paspor belum diverifikasi oleh petugas loket",
-          "D. Hanya satu berkas permohonan paspor yang sudah diverifikasi petugas",
-          "E. Seluruh petugas loket belum memverifikasi berkas permohonan paspor"
-        ],
-        "answer": "C",
-        "explanation": "Coret opsi berawalan **Semua** atau **Tidak ada**; ingkaran **Semua** adalah **Sebagian/Ada** dengan predikat negatif (**belum diverifikasi**)."
-      },
-      {
-        "pattern": "Silogisme Kuantor (Semua + Sebagian)",
-        "question": "Semua peserta pelatihan dasar wajib mengikuti apel pagi. Sementara peserta gelombang kedua adalah peserta pelatihan dasar. Simpulan yang tepat adalah ....",
-        "options": [
-          "A. Semua peserta gelombang kedua wajib mengikuti apel pagi setiap hari",
-          "B. Tidak ada peserta gelombang kedua yang wajib mengikuti apel pagi",
-          "C. Semua peserta yang mengikuti apel pagi berasal dari gelombang kedua",
-          "D. Sebagian peserta gelombang kedua wajib mengikuti apel pagi",
-          "E. Sebagian peserta pelatihan dasar tidak mengikuti kegiatan apel pagi"
-        ],
-        "answer": "D",
-        "explanation": "Kata **Sementara** bermakna sama dengan **Sebagian** ($\\exists$), sehingga opsi berawalan **Semua** dicoret dan tersisa **sebagian peserta gelombang kedua wajib mengikuti apel pagi**."
-      },
-      {
-        "pattern": "Kaidah Sah: Ponens, Tollens, Hipotetis, Disjungtif",
-        "question": "Jika dokumen kontrak ditandatangani hari ini, maka pengiriman logistik dimulai besok pagi. Pengiriman logistik tidak dimulai besok pagi. Simpulan yang sah adalah ....",
-        "options": [
-          "A. Pengiriman logistik ditunda karena armada kendaraan belum tersedia",
-          "B. Dokumen kontrak sudah ditandatangani sejak kemarin siang di kantor",
-          "C. Sebagian barang logistik sudah dikirim lebih awal sebelum kontrak",
-          "D. Pimpinan instansi membatalkan seluruh rencana pengiriman logistik",
-          "E. Dokumen kontrak tidak ditandatangani pada hari ini oleh para pihak"
-        ],
-        "answer": "E",
-        "explanation": "Dengan **Modus Tollens** $(p \\Rightarrow q, \\neg q) \\vdash \\neg p$, karena akibat $q$ tidak terjadi, maka syarat $p$ tidak terjadi (**dokumen kontrak tidak ditandatangani pada hari ini**)."
-      },
-      {
-        "pattern": "Operator Jebakan (\"Hanya Jika\" & \"Kecuali\")",
+        "pattern": "Kata Jebakan \"Hanya Jika\" dan Modus Tollens",
         "question": "Dana bantuan operasional dicairkan **hanya jika** laporan pertanggungjawaban triwulan sebelumnya telah disahkan. Diketahui laporan pertanggungjawaban triwulan sebelumnya milik sekolah X belum disahkan. Simpulan yang tepat adalah ....",
         "options": [
           "A. Dana bantuan operasional untuk sekolah X tidak dicairkan",
@@ -4085,7 +4079,35 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. Sekolah X tidak perlu menyusun laporan pertanggungjawaban lagi"
         ],
         "answer": "A",
-        "explanation": "Kalimat \"$p$ **hanya jika** $q$\" berarti $p \\Rightarrow q$. Karena laporan belum disahkan ($\\neg q$), dengan **Modus Tollens** dana bantuan operasional sekolah X **tidak dicairkan** ($\\neg p$)."
+        "explanation": "Kalimat \"$p$ **hanya jika** $q$\" berarti $p \\Rightarrow q$. Karena laporan belum disahkan ($\\neg q$), dengan **Modus Tollens** dana bantuan operasional untuk sekolah X **tidak dicairkan** ($\\neg p$)."
+      }
+    ],
+    "13": [
+      {
+        "pattern": "Eliminasi Cepat: 3 Premis Akibat Gabungan",
+        "question": "Jika sistem pembayaran pajak diperbarui, maka wajib pajak dapat melapor dari rumah **dan** penerimaan daerah meningkat. Jika penerimaan daerah meningkat, maka pembangunan fasilitas umum dipercepat. Diketahui pembangunan fasilitas umum tidak dipercepat. Simpulan yang paling tepat adalah ....",
+        "options": [
+          "A. Wajib pajak sudah dapat melapor pajak langsung dari rumah masing-masing",
+          "B. Penerimaan daerah tetap meningkat meskipun pembangunan belum dipercepat",
+          "C. Sebagian wajib pajak enggan menggunakan sistem pembayaran pajak terbaru",
+          "D. Pembangunan fasilitas umum ditunda karena kekurangan tenaga kontraktor",
+          "E. Sistem pembayaran pajak belum diperbarui oleh pihak pemerintah daerah"
+        ],
+        "answer": "E",
+        "explanation": "Telusuri dari belakang: pembangunan tidak dipercepat $\\implies$ penerimaan daerah tidak meningkat. Gagalnya satu komponen pada akibat gabungan \"dan\" sudah cukup memakai **Modus Tollens** untuk memastikan **sistem pembayaran pajak belum diperbarui**."
+      },
+      {
+        "pattern": "Eliminasi Cepat: Kuantor \"Sementara\" & Kata Jebakan",
+        "question": "Semua peserta pelatihan dasar wajib mengikuti apel pagi. Sementara peserta gelombang kedua adalah peserta pelatihan dasar. Simpulan yang tepat adalah ....",
+        "options": [
+          "A. Semua peserta gelombang kedua wajib mengikuti apel pagi setiap hari",
+          "B. Tidak ada peserta gelombang kedua yang wajib mengikuti apel pagi",
+          "C. Semua peserta yang mengikuti apel pagi berasal dari gelombang kedua",
+          "D. Sebagian peserta gelombang kedua wajib mengikuti kegiatan apel pagi",
+          "E. Sebagian peserta pelatihan dasar tidak mengikuti kegiatan apel pagi"
+        ],
+        "answer": "D",
+        "explanation": "Kata **Sementara** bermakna sama dengan **Sebagian** ($\\exists$). Kombinasi **Semua + Sebagian** langsung mencoret opsi berawalan **Semua** atau **Tidak ada**, sehingga menyisakan **opsi D**."
       }
     ]
   },

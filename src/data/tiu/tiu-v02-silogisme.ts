@@ -9,131 +9,216 @@ export const tiuV02Silogisme: StudyModule = {
     'Implikasi, kontraposisi, hukum De Morgan, ingkaran kuantor (semua/sebagian), dan silogisme 3 premis.',
   estimatedMinutes: 55,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Dasar Logika Proposisi (Kalimat Pernyataan): Implikasi, Kontraposisi, & Hukum De Morgan',
-      fundamentalConcept:
-        'Dalam logika **proposisi** (kalimat pernyataan yang bernilai benar atau salah), **implikasi** $p \\Rightarrow q$ ("Jika $p$, maka $q$") hanya bernilai **salah** saat syarat depan ($p$) benar tetapi akibat belakang ($q$) salah. Ada dua bentuk yang nilainya selalu **sama (ekuivalen)** dengan $p \\Rightarrow q$. Pertama, **Kontraposisi** (tukar posisi lalu beri kata "tidak"): $p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p$. Kedua, **Bentuk "Atau" (Disjungsi)**: $p \\Rightarrow q \\equiv \\neg p \\lor q$. Akibatnya, **ingkaran (negasi)** dari $p \\Rightarrow q$ adalah $\\neg(p \\Rightarrow q) \\equiv \\neg(\\neg p \\lor q) \\equiv p \\land \\neg q$. Hasilnya bukan kalimat "jika–maka" lagi, melainkan gabungan **"dan"** ($p$ terjadi, tetapi $q$ tidak terjadi). Untuk kalimat gabungan yang memakai tanda **dan** ($\\land$) atau **atau** ($\\lor$), pakai **Hukum De Morgan** (aturan membalik tanda saat diingkari): $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$ dan $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$.',
-      fastTrick:
-        'Gunakan **3 Langkah Mengubah Kalimat ke Simbol** berikut. (1) Ubah semua **premis** (kalimat pernyataan dasar) ke bentuk panah $p \\Rightarrow q$. Jika ada kalimat "atau" ($p \\lor q$), langsung ubah menjadi $\\neg p \\Rightarrow q$ atau $\\neg q \\Rightarrow p$. (2) Susun urutan panah yang terhubung berurutan, misalnya $p \\Rightarrow q \\Rightarrow r$. (3) Saat memakai **Modus Tollens** (menarik kesimpulan mundur dari fakta akibat yang tidak terjadi, $\\neg r$), balik arah panah. Setelah itu, beri tanda tidak ($\\neg$) pada semua bagian dan balik tanda "dan"/"atau" sesuai **Hukum De Morgan**.',
-      commonTrap:
-        'Tiga kesalahan ini paling sering membuat peserta SKD salah memilih jawaban. (1) **Kesesatan Konvers** (salah membalik urutan): dari aturan $p \\Rightarrow q$ dan fakta $q$, langsung menyimpulkan $p$. (2) **Kesesatan Invers** (salah menegasi langsung): dari aturan $p \\Rightarrow q$ dan fakta $\\neg p$, langsung menyimpulkan $\\neg q$. (3) **Salah Mengingkari Implikasi**: menjawab ingkaran $p \\Rightarrow q$ dengan $\\neg p \\Rightarrow \\neg q$, atau lupa mengubah tanda **dan** ($\\land$) menjadi **atau** ($\\lor$) dan sebaliknya saat memakai **Hukum De Morgan**.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Hukum Logika, Ekuivalensi, Negasi Implikasi & Kuantor',
-      headers: ['Kaidah / Bentuk Logika', 'Notasi Formal & Ekuivalensi / Simpulan', 'Contoh Aplikasi & Jebakan'],
-      rows: [
-        ['Modus Ponens (Sah)', '$(p \\Rightarrow q) \\land p \\implies q$', 'Jika rajin belajar ($p$), lulus SKD ($q$). Budi rajin ($p$). Simpulan: Budi lulus SKD ($q$).'],
-        ['Modus Tollens (Sah)', '$(p \\Rightarrow q) \\land \\neg q \\implies \\neg p$', 'Jika hujan, jalan basah. Jalan TIDAK basah ($\\neg q$). Simpulan: TIDAK hujan ($\\neg p$).'],
-        ['Silogisme Hipotetis (Sah)', '$(p \\Rightarrow q) \\land (q \\Rightarrow r) \\implies (p \\Rightarrow r)$', 'Jika $A$ maka $B$, jika $B$ maka $C \\implies$ Jika $A$ maka $C$ (dan kontraposisinya $\\neg C \\Rightarrow \\neg A$).'],
-        ['Silogisme Disjungtif', '$(p \\lor q) \\land \\neg p \\implies q$', 'Pilih ikut diklat atau mutasi. Tidak ikut diklat $\\implies$ mutasi.'],
-        ['Ekuivalensi Implikasi (Kontraposisi & Disjungsi)', '$p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p \\equiv \\neg p \\lor q$', '"Jika lulus maka syukuran" $\\equiv$ "Jika tidak syukuran maka tidak lulus" $\\equiv$ "Tidak lulus ATAU syukuran".'],
-        ['Negasi Implikasi (Ingkaran "Jika–Maka")', '$\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$', 'Jebakan! Negasi implikasi BUKAN implikasi lagi, melainkan DAN ($p$ terjadi TETAPI $q$ tidak terjadi).'],
-        ['Hukum De Morgan', '$\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$ ; $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$', 'Negasi "dan" berubah menjadi "atau"; negasi "atau" berubah menjadi "dan".'],
-        ['Negasi Kuantor Universal ("Semua")', '$\\neg(\\forall x,\\, P(x)) \\equiv \\exists x,\\, \\neg P(x)$', 'Ingkaran "Semua ASN disiplin" adalah "Ada/Beberapa ASN yang tidak disiplin" (BUKAN "Semua ASN tidak disiplin").'],
-        ['Negasi Kuantor Eksistensial ("Ada/Sebagian")', '$\\neg(\\exists x,\\, P(x)) \\equiv \\forall x,\\, \\neg P(x)$', 'Ingkaran "Beberapa peserta terlambat" adalah "Semua peserta tidak terlambat".'],
-        ['Silogisme Kuantor ($\\text{Semua} + \\text{Sebagian}$)', '$(\\forall x, A \\to B) \\land (\\exists x, C \\land A) \\implies \\exists x, C \\land B$', 'Jika 1 premis memuat "Sebagian/Ada", kesimpulan wajib memuat "Sebagian/Ada/Sementara" (tidak boleh "Semua").'],
-        ['Kesesatan: Affirming Consequent (TIDAK SAH)', '$(p \\Rightarrow q) \\land q \\not\\implies p$', 'Jika hujan, jalan basah. Jalan basah ($q$). TIDAK BISA disimpulkan hujan!'],
-        ['Kesesatan: Denying Antecedent (TIDAK SAH)', '$(p \\Rightarrow q) \\land \\neg p \\not\\implies \\neg q$', 'Jika hujan, jalan basah. Tidak hujan ($\\neg p$). TIDAK BISA disimpulkan jalan tidak basah!'],
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Kalimat Pernyataan, Simbol p dan q, serta Ingkaran",
+    "content": "Dalam kehidupan sehari-hari, kita selalu berhadapan dengan kalimat aturan dan pengumuman, misalnya \"Jika hari hujan, maka upacara dipindahkan ke aula\" atau \"Semua peserta ujian wajib membawa kartu identitas.\" Pada tes TIU SKD CPNS, soal logika proposisi (aturan penarikan simpulan dari kalimat pernyataan) menguji apakah kamu bisa menemukan kesimpulan yang **pasti benar** atau kalimat yang **artinya sama persis** hanya berdasarkan kalimat yang tertulis di soal. Kamu dilarang keras menebak menggunakan perasaan pribadi atau pengetahuan umum di luar teks soal.\n\nKomponen paling dasar yang dipakai dalam materi ini adalah **kalimat pernyataan**, yaitu kalimat berita yang pasti bisa dinilai **benar** atau **salah** (bukan kalimat tanya, kalimat perintah, atau harapan). Agar kalimat yang panjang mudah diolah saat mengerjakan soal, kita menyingkat satu kalimat utuh menjadi satu huruf kecil, seperti **$p$**, **$q$**, atau **$r$**. Contohnya, kalimat \"Layanan kantor dibuka pukul delapan pagi\" cukup disingkat menjadi huruf **$p$**.\n\nSetelah mengenal pernyataan **$p$**, kita perlu mengenal lawannya yang disebut **ingkaran** atau **negasi** (penyangkalan yang membalik nilai benar dan salah suatu kalimat). Simbolnya berupa tanda siku kecil **$\\neg$**, ditulis di depan huruf seperti **$\\neg p$**, dan dibaca **\"tidak $p$\"** atau **\"bukan $p$\"**. Jika **$p$** berarti \"Rudi hadir rapat hari ini\", maka **$\\neg p$** dibaca \"Rudi **tidak** hadir rapat hari ini.\" Bagaimana jika kalimat yang sudah memakai kata \"tidak\" diingkari lagi? Berdasarkan aturan **ingkaran ganda**, dua kali penyangkalan saling meniadakan (**$\\neg(\\neg p)$** kembali menjadi **$p$**), sehingga ingkaran dari \"Rudi tidak hadir rapat\" adalah \"Rudi hadir rapat.\"",
+    "keyPoints": [
+      "**Kalimat pernyataan**: kalimat berita yang pasti bernilai benar atau salah, bukan kalimat tanya atau perintah.",
+      "**Kamus Simbol $p$, $q$, $r$**: huruf kecil yang dipakai untuk menyingkat satu kalimat pernyataan utuh. Contoh: $p$ = \"Berkas pengajuan sudah lengkap.\"",
+      "**Kamus Simbol $\\neg$ (Ingkaran/Negasi)**: simbol penyangkalan yang dibaca **\"tidak ...\"** atau **\"bukan ...\"**. Contoh: $\\neg p$ = \"Berkas pengajuan tidak lengkap.\"",
+      "**Aturan Ingkaran Ganda**: menyangkal pernyataan yang sudah bernilai negatif mengembalikannya ke kalimat positif awal. Contoh: ingkaran dari \"Mesin tidak rusak\" adalah \"Mesin rusak.\""
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Kata Hubung \"Dan\" serta \"Atau\" dan Hukum De Morgan",
+    "content": "Dua kalimat pernyataan **$p$** dan **$q$** sering digabungkan menggunakan kata **\"dan\"** atau **\"atau\"**. Penggabungan dengan kata **\"dan\"** disebut **konjungsi** dan ditulis **$p \\land q$** menggunakan simbol **$\\land$** (berbentuk seperti huruf A tanpa garis tengah, dibaca **\"dan\"**). Penggabungan dengan kata **\"atau\"** disebut **disjungsi** dan ditulis **$p \\lor q$** menggunakan simbol **$\\lor$** (berbentuk seperti huruf V, dibaca **\"atau\"**). Kalimat **$p \\land q$** baru benar apabila kedua syarat terjadi bersama, sedangkan **$p \\lor q$** sudah benar apabila minimal salah satu terjadi.\n\nKetika kamu ingin menyangkal kalimat gabungan \"dan\" atau \"atau\", kamu tidak boleh sekadar menyisipkan kata \"tidak\" tanpa mengubah kata hubungnya. Aturan bakunya bernama **Hukum De Morgan** (aturan pengubahan kata **\"dan\"** menjadi **\"atau\"**, dan kata **\"atau\"** menjadi **\"dan\"**, saat suatu kalimat gabungan disangkal). Untuk menyatakan bahwa dua bentuk kalimat memiliki arti yang sama persis, kita menggunakan simbol tiga garis mendatar **$\\equiv$** (**ekuivalensi** atau kesetaraan makna), yang dibaca **\"sama artinya dengan\"** atau **\"setara dengan\"**.\n\nMengapa kata hubungnya harus ditukar saat disangkal? Bayangkan aturan ujian: \"Peserta wajib membawa kartu identitas **dan** kartu ujian.\" Aturan ini sudah dianggap gagal apabila peserta **tidak membawa kartu identitas atau tidak membawa kartu ujian** (cukup salah satu saja yang tertinggal). Sebaliknya, jika aturan berbunyi \"Peserta membawa kartu identitas **atau** surat keterangan domisili\", aturan ini baru dianggap gagal total apabila peserta **tidak membawa kartu identitas dan tidak membawa surat keterangan domisili** (keduanya sama-sama tidak dibawa).",
+    "keyPoints": [
+      "**Kamus Simbol $\\land$ (Konjungsi)**: dibaca **\"dan\"** (kedua bagian wajib terpenuhi). Contoh: $p \\land q$ = \"Pegawai hadir tepat waktu **dan** memakai seragam.\"",
+      "**Kamus Simbol $\\lor$ (Disjungsi)**: dibaca **\"atau\"** (cukup minimal satu bagian terpenuhi). Contoh: $p \\lor q$ = \"Peserta membawa KTP **atau** surat domisili.\"",
+      "**Kamus Simbol $\\equiv$ (Ekuivalensi)**: dibaca **\"setara dengan\"** atau **\"sama artinya dengan\"**.",
+      "**Hukum De Morgan 1**: $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$. Menyangkal kalimat **\"dan\"** mengubahnya menjadi **\"atau\"** dengan kedua bagian disangkal.",
+      "**Hukum De Morgan 2**: $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$. Menyangkal kalimat **\"atau\"** mengubahnya menjadi **\"dan\"** dengan kedua bagian disangkal."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Kalimat Bersyarat \"Jika–Maka\" dan Bentuk Setara \"Atau\"",
+    "content": "Bentuk kalimat yang paling sering diujikan di TIU SKD CPNS adalah kalimat sebab-akibat berpola **\"Jika ..., maka ...\"**, yang disebut **implikasi** (kalimat bersyarat). Bentuk ini ditulis **$p \\Rightarrow q$** menggunakan simbol panah ganda **$\\Rightarrow$**, yang dibaca **\"jika $p$, maka $q$\"**. Bagian di sebelah kiri panah (**$p$**) disebut **syarat**, sedangkan bagian di sebelah kanan panah (**$q$**) disebut **akibat**. Contoh nyata: \"Jika berkas pengajuan lengkap ($p$), maka izin usaha diterbitkan hari ini ($q$).\"\n\nKapan sebuah aturan **\"Jika $p$, maka $q$\"** dianggap benar dan dipatuhi? Ternyata hanya ada dua keadaan yang membuat aturan itu aman: syarat **$p$ tidak terjadi** (sehingga janjinya tidak pernah dilanggar), **atau** akibat **$q$ benar-benar terjadi**. Itulah sebabnya kalimat **\"Jika $p$, maka $q$\"** memiliki arti yang sama persis dengan kalimat **\"tidak $p$ atau $q$\"**, yang ditulis **$p \\Rightarrow q \\equiv \\neg p \\lor q$**.\n\nSebagai ilustrasi sehari-hari, perhatikan kalimat: \"Jika hari ini hujan ($p$), maka saya membawa payung ($q$).\" Kalimat tersebut sama persis maknanya dengan: \"Hari ini **tidak hujan** ($\\neg p$) **atau** saya **membawa payung** ($q$).\" Di soal SKD CPNS, pembuat soal sering menyembunyikan jawaban yang benar ke dalam bentuk kalimat **\"atau\"** seperti ini agar peserta yang hanya mencari kata \"jika–maka\" terkecoh.",
+    "keyPoints": [
+      "**Kamus Simbol $\\Rightarrow$ (Implikasi)**: panah ganda ke kanan yang dibaca **\"jika ..., maka ...\"**. Bagian kiri ($p$) adalah **syarat** dan bagian kanan ($q$) adalah **akibat**.",
+      "**Aturan Ekuivalensi Disjungsi**: $p \\Rightarrow q \\equiv \\neg p \\lor q$ (\"Jika $p$, maka $q$\" setara dengan **\"tidak $p$ atau $q$\"**).",
+      "**Langkah Ubah \"Jika–Maka\" ke \"Atau\"**: sangkal bagian syarat depan ($p$ menjadi $\\neg p$), ganti kata \"jika–maka\" dengan **\"atau\"**, lalu biarkan akibat ($q$) tetap sama.",
+      "**Langkah Sebaliknya (\"Atau\" ke \"Jika–Maka\")**: kalimat $A \\lor B$ setara dengan \"Jika tidak $A$, maka $B$\"."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Kontraposisi, Cara Aman Membalik Kalimat \"Jika–Maka\"",
+    "content": "Banyak peserta tes langsung membalik posisi kalimat \"Jika $p$, maka $q$\" menjadi \"Jika $q$, maka $p$\" saat mencari pernyataan yang setara. Padahal, cara tersebut salah. Satu-satunya cara membalik kalimat \"Jika–Maka\" agar maknanya tetap sama persis adalah aturan **kontraposisi** (menukar posisi syarat dan akibat sekaligus menyangkal kedua bagiannya). Secara simbol, aturan ini ditulis **$p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p$**.\n\nMengapa menukar posisi tanpa menyangkal itu salah? Perhatikan contoh nyata: \"Jika lampu lalu lintas menyala merah ($p$), maka semua kendaraan berhenti ($q$).\" Jika kamu membaliknya begitu saja menjadi \"Jika semua kendaraan berhenti, maka lampu lalu lintas menyala merah\" ($q \\Rightarrow p$, disebut *konvers* atau sekadar menukar letak), kalimat ini keliru karena kendaraan bisa berhenti akibat jalanan macet. Begitu pula menyangkal kedua sisi tanpa membalik urutan menjadi \"Jika lampu tidak merah, maka kendaraan tidak berhenti\" ($\\neg p \\Rightarrow \\neg q$, disebut *invers* atau sekadar menyangkal tanpa menukar letak) juga keliru karena kendaraan bisa tetap berhenti saat ada pejalan kaki menyeberang.\n\nSekarang bandingkan jika kamu memakai **kontraposisi**, yakni menukar posisi lalu menyangkal keduanya: \"Jika ada kendaraan yang **tidak berhenti** ($\\neg q$), maka lampu lalu lintas **tidak menyala merah** ($\\neg p$).\" Kalimat ini pasti benar mengikuti aturan awal. Jadi, ingat dua tindakan wajib kontraposisi: **balikkan** letak depan dan belakang, lalu **sangkal** kedua bagiannya.",
+    "keyPoints": [
+      "**Rumus Kontraposisi**: $p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p$ (\"Jika $p$, maka $q$\" setara dengan **\"Jika tidak $q$, maka tidak $p$\"**).",
+      "**Dua Langkah Wajib**: tukar posisi syarat ($p$) dan akibat ($q$), kemudian balikkan tanda positif/negatif pada kedua bagian sekaligus.",
+      "**Bentuk yang Salah**: jangan pernah memilih opsi yang hanya membalik urutan ($q \\Rightarrow p$) atau hanya menyangkal tanpa membalik ($\\neg p \\Rightarrow \\neg q$).",
+      "**Kehati-hatian pada Kalimat Negatif**: jika bagian kalimat awal sudah mengandung kata \"tidak\", menyangkalnya di kontraposisi akan menghapus kata \"tidak\" tersebut."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Ingkaran Kalimat \"Jika–Maka\" (Negasi Implikasi)",
+    "content": "Selain mencari kalimat yang setara, soal SKD CPNS sering meminta **ingkaran** (penyangkalan) dari kalimat **\"Jika $p$, maka $q$\"**. Aturan tunggal yang berlaku adalah **$\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$**. Artinya, ingkaran dari \"Jika $p$, maka $q$\" tidak lagi berbentuk kalimat bersyarat, melainkan kalimat gabungan **\"$p$ dan tidak $q$\"** (kata \"dan\" dalam kalimat sehari-hari sering pula ditulis dengan kata **\"tetapi\"**).\n\nMengapa bentuk ingkarannya tidak lagi memakai kata \"jika–maka\"? Bayangkan seorang pimpinan instansi berjanji: \"Jika kinerja tim mencapai target ($p$), maka seluruh pegawai menerima tunjangan tambahan ($q$).\" Kapan janji tersebut terbukti bohong atau dilanggar? Janji itu hanya terbukti bohong saat **kinerja tim benar-benar mencapai target ($p$), DAN seluruh pegawai tidak menerima tunjangan tambahan ($\\neg q$)**. Apabila targetnya memang tidak tercapai, janji pimpinan tersebut tidak bisa dikatakan bohong.\n\nBagaimana jika bagian akibatnya terdiri dari dua hal yang digabung dengan kata **\"dan\"**, misalnya \"Jika anggaran pemeliharaan disetujui ($p$), maka jalan diaspal ($q$) **dan** lampu dipasang ($r$)\"? Gunakan dua langkah berurutan: pertama terapkan ingkaran implikasi menjadi **$p \\land \\neg(q \\land r)$**, lalu gunakan **Hukum De Morgan** dari Bagian 2 pada bagian akibatnya sehingga menjadi **$p \\land (\\neg q \\lor \\neg r)$**. Perhatikan bahwa syarat **$p$ tetap terjadi** tanpa disangkal, sementara kata **\"dan\"** di bagian belakang berubah menjadi **\"atau\"**.",
+    "keyPoints": [
+      "**Rumus Ingkaran Implikasi**: $\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$.",
+      "**Ciri Jawaban Benar**: hasil ingkaran kalimat \"Jika–Maka\" **tidak pernah** memakai kata \"jika–maka\" lagi, melainkan memakai kata **\"dan\"** atau **\"tetapi\"**.",
+      "**Bagian yang Disangkal**: syarat depan ($p$) **tetap terjadi** (jangan disangkal), sedangkan akibat belakang ($q$) **wajib disangkal** menjadi $\\neg q$.",
+      "**Gabungan dengan Hukum De Morgan**: ingkaran dari $p \\Rightarrow (q \\land r)$ adalah $p \\land (\\neg q \\lor \\neg r)$ (kata \"dan\" pada akibat berubah menjadi \"atau\")."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Modus Ponens, Menarik Simpulan Saat Syarat Terpenuhi",
+    "content": "Setelah menguasai pengolahan satu kalimat pernyataan, kita masuk ke soal **penarikan simpulan** (silogisme) yang terdiri atas dua kalimat patokan (disebut **premis**) dan satu kalimat hasil akhir. Untuk memisahkan premis yang diketahui dengan simpulan akhir, kita menggunakan simbol panah panjang ke kanan **$\\implies$**, yang dibaca **\"maka kesimpulannya adalah\"**.\n\nPola penarikan simpulan sah pertama disebut **Modus Ponens** (pola penarikan simpulan ketika bagian syarat benar-benar terpenuhi). Bentuk aturannya: Premis 1 menyatakan **\"Jika $p$, maka $q$\"** ($p \\Rightarrow q$), dan Premis 2 menyatakan fakta bahwa **$p$ terjadi**. Karena syaratnya sudah dipenuhi secara nyata, maka akibat **$q$ pasti terjadi**. Dalam simbol logika, pola ini ditulis: **$(p \\Rightarrow q) \\land p \\implies q$**.\n\nContoh nyatanya sangat mudah dipahami: \"Jika pegawai menyelesaikan laporan bulanan tepat waktu ($p$), maka tunjangan kinerja dicairkan penuh ($q$). Bulan ini Rina menyelesaikan laporan bulanan tepat waktu ($p$).\" Karena Rina memenuhi syarat $p$, maka akibat $q$ pasti berlaku untuk Rina, yaitu **tunjangan kinerja Rina dicairkan penuh**. Pastikan kamu mengecek dengan teliti bahwa fakta di Premis 2 benar-benar cocok dengan bagian **syarat** (di depan kata \"maka\"), bukan bagian akibatnya.",
+    "keyPoints": [
+      "**Kamus Simbol $\\implies$**: panah panjang yang dibaca **\"maka kesimpulannya adalah\"** (memisahkan gabungan premis di kiri dengan kesimpulan sah di kanan).",
+      "**Rumus Modus Ponens**: $(p \\Rightarrow q) \\land p \\implies q$.",
+      "**Ciri Khas Soal**: Premis 1 berisi kalimat \"Jika $p$, maka $q$\", dan Premis 2 menegaskan bahwa syarat **$p$** benar-benar terjadi.",
+      "**Simpulan Sah**: akibat **$q$** pasti terjadi mengikuti subjek atau nama orang pada Premis 2."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Modus Tollens, Menarik Simpulan Saat Akibat Tidak Terjadi",
+    "content": "Pola penarikan simpulan sah kedua yang sangat sering diujikan di SKD CPNS disebut **Modus Tollens** (pola penarikan simpulan ketika bagian akibat ternyata tidak terjadi). Bentuk aturannya: Premis 1 menyatakan **\"Jika $p$, maka $q$\"** ($p \\Rightarrow q$), dan Premis 2 menyatakan fakta bahwa **$\\neg q$** (bagian akibat **tidak** terjadi). Simpulan yang pasti sah adalah **$\\neg p$** (bagian syarat pasti **tidak** terjadi). Dalam simbol logika, pola ini ditulis: **$(p \\Rightarrow q) \\land \\neg q \\implies \\neg p$**.\n\nMengapa pola ini pasti benar? Ingat kembali aturan **kontraposisi** pada Bagian 4: kalimat \"Jika $p$, maka $q$\" sama artinya dengan \"Jika tidak $q$, maka tidak $p$\" ($\\neg q \\Rightarrow \\neg p$). Jadi, saat fakta di lapangan menunjukkan akibat $q$ gagal terwujud ($\\neg q$), otomatis syarat $p$ tidak mungkin sedang terjadi ($\\neg p$). Sebab, andai saja syarat $p$ terjadi, akibat $q$ pasti ikut terjadi.\n\nPerhatikan contoh sehari-hari berikut: \"Jika sistem pendingin ruang arsip berfungsi normal ($p$), maka suhu ruangan tetap stabil di bawah dua puluh derajat ($q$). Pagi ini suhu ruang arsip meningkat melewati dua puluh derajat ($\\neg q$).\" Karena akibat $q$ tidak tercapai, syarat $p$ dipastikan gagal, sehingga simpulan yang sah adalah **sistem pendingin ruang arsip tidak berfungsi normal** ($\\neg p$).",
+    "keyPoints": [
+      "**Rumus Modus Tollens**: $(p \\Rightarrow q) \\land \\neg q \\implies \\neg p$.",
+      "**Ciri Khas Soal**: Premis 1 berisi \"Jika $p$, maka $q$\", dan Premis 2 berisi penyangkalan terhadap bagian belakang (**$\\neg q$**).",
+      "**Simpulan Sah**: penyangkalan terhadap bagian depan (**$\\neg p$**).",
+      "**Hati-hati Kalimat Negatif**: jika bagian depan ($p$) sudah mengandung kata \"tidak\" (misalnya \"tidak mengunci gerbang\"), maka simpulan $\\neg p$ berubah menjadi kalimat positif (\"mengunci gerbang\")."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Silogisme Hipotetis, Menyambung Rantai \"Jika–Maka\"",
+    "content": "Pola penarikan simpulan sah ketiga dipakai ketika dua premis sama-sama berbentuk kalimat bersyarat **\"Jika–Maka\"** yang saling bersambung. Pola ini disebut **Silogisme Hipotetis** (penarikan simpulan dengan menyambungkan dua kalimat bersyarat lewat satu bagian penghubung yang sama). Bentuk aturannya: Premis 1 menyatakan **$p \\Rightarrow q$** dan Premis 2 menyatakan **$q \\Rightarrow r$**, sehingga kesimpulan sahnya adalah **$p \\Rightarrow r$**. Dalam simbol logika ditulis: **$(p \\Rightarrow q) \\land (q \\Rightarrow r) \\implies (p \\Rightarrow r)$**.\n\nMengapa bagian tengah **$q$** bisa dilewati? Karena kejadian **$p$** menyebabkan kejadian **$q$**, dan kejadian **$q$** menyebabkan kejadian **$r$**, sehingga secara berantai **$p$** pasti menyebabkan **$r$**. Cara kerja paling cepatnya adalah mencoret kalimat penghubung **$q$** yang muncul kembar (sekali sebagai akibat di satu premis dan sekali sebagai syarat di premis lain), lalu menggabungkan awal premis pertama (**$p$**) dengan akhir premis kedua (**$r$**).\n\nContoh nyata: \"Jika kurikulum pelatihan diperbarui ($p$), maka keterampilan digital pegawai meningkat ($q$). Jika keterampilan digital pegawai meningkat ($q$), maka pelayanan masyarakat menjadi lebih cepat ($r$).\" Coret bagian yang kembar ($q$), maka tersisa simpulan: **Jika kurikulum pelatihan diperbarui ($p$), maka pelayanan masyarakat menjadi lebih cepat ($r$)**. Pada soal SKD yang lebih menantang, urutan premis bisa dibalik letaknya, atau opsi jawaban benar ditulis dalam bentuk kontraposisi (**$\\neg r \\Rightarrow \\neg p$**).",
+    "keyPoints": [
+      "**Rumus Silogisme Hipotetis**: $(p \\Rightarrow q) \\land (q \\Rightarrow r) \\implies (p \\Rightarrow r)$.",
+      "**Langkah Praktis**: temukan kalimat kembar ($q$) yang menjadi akibat di satu premis dan syarat di premis lainnya, lalu coret keduanya.",
+      "**Waspada Urutan Terbalik**: jika soal menulis $q \\Rightarrow r$ lebih dulu lalu $p \\Rightarrow q$, tetap susun rantai dari penyebab awal ($p$) menuju hasil akhir ($r$).",
+      "**Variasi Bentuk Opsi**: jika $p \\Rightarrow r$ tidak tersedia di pilihan jawaban, cari bentuk setaranya yaitu kontraposisi ($\\neg r \\Rightarrow \\neg p$) atau bentuk \"atau\" ($\\neg p \\lor r$)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Silogisme Disjungtif, Menentukan Pilihan pada Kalimat \"Atau\"",
+    "content": "Pola penarikan simpulan sah keempat melibatkan kalimat pilihan dengan kata hubung **\"atau\"**, dan disebut **Silogisme Disjungtif** (penarikan simpulan dari dua pilihan ketika salah satu pilihan terbukti tidak dilakukan). Bentuk aturannya: Premis 1 menyatakan **$p \\lor q$** (\"$p$ atau $q$\"), dan Premis 2 menyatakan **$\\neg p$** (pilihan $p$ tidak terjadi). Agar kalimat pilihan pada Premis 1 tetap bernilai benar, pilihan yang tersisa (**$q$**) pasti terjadi. Secara simbol ditulis: **$(p \\lor q) \\land \\neg p \\implies q$**.\n\nAturan ini berlaku dua arah secara simetris: apabila Premis 2 justru menyatakan **$\\neg q$** (pilihan $q$ tidak terjadi), maka pilihan **$p$** pasti terjadi. Namun, ada satu batas penting yang wajib diingat: dalam logika formal, kata **\"atau\"** bermakna **minimal salah satu terjadi, dan keduanya boleh terjadi bersamaan** (kecuali soal menulis tegas kata \"hanya salah satu\"). Karena itu, apabila Premis 2 justru mengabarkan bahwa **$p$ terjadi**, kamu **tidak boleh** menyimpulkan bahwa $q$ tidak terjadi.\n\nPerhatikan ilustrasi berikut: \"Pada akhir pekan ini, panitia menyelenggarakan simulasi ujian secara daring ($p$) **atau** mengadakan pembekalan tatap muka di aula ($q$). Ternyata panitia tidak menyelenggarakan simulasi ujian secara daring ($\\neg p$).\" Karena pilihan pertama dibatalkan, pilihan kedua wajib dijalankan, sehingga simpulan yang sah adalah **panitia mengadakan pembekalan tatap muka di aula** ($q$).",
+    "keyPoints": [
+      "**Rumus Silogisme Disjungtif**: $(p \\lor q) \\land \\neg p \\implies q$ (dan berlaku simetris: $(p \\lor q) \\land \\neg q \\implies p$).",
+      "**Syarat Sah**: harus ada satu pilihan yang terbukti **tidak terjadi** (batal) agar pilihan lainnya dipastikan terjadi.",
+      "**Batas Penting Kata \"Atau\"**: jika Premis 2 menyatakan $p$ **terjadi** pada kalimat $p \\lor q$, kita **tidak bisa** memastikan apakah $q$ ikut dilakukan atau tidak (keduanya mungkin terjadi bersama)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Jebakan Kesesatan Logika, Saat Simpulan Tidak Sah",
+    "content": "Salah satu jebakan terbesar di soal TIU SKD CPNS adalah menyajikan dua premis yang sekilas memancing otak untuk langsung menyimpulkan sesuatu, padahal secara kaidah logika **tidak sah** ditarik kesimpulan. Untuk menyatakan bahwa sebuah premis tidak bisa menghasilkan simpulan tertentu, kita menggunakan simbol panah panjang dicoret **$\\not\\implies$**, yang dibaca **\"tidak dapat disimpulkan bahwa\"**. Ketika soal masuk ke dalam dua pola kesesatan berikut, jawaban yang benar adalah opsi **\"Tidak dapat ditarik kesimpulan\"**.\n\nKesesatan pertama adalah **menganggap akibat yang terjadi pasti disebabkan oleh syarat tersebut** (*affirming consequent*). Polanya adalah Premis 1: $p \\Rightarrow q$, lalu Premis 2: fakta **$q$ terjadi**. Dari sini kita **tidak bisa** menyimpulkan bahwa $p$ terjadi (**$(p \\Rightarrow q) \\land q \\not\\implies p$**), karena akibat $q$ bisa muncul dari penyebab lain! Kesesatan kedua adalah **menganggap syarat yang tidak terjadi pasti menggagalkan akibat** (*denying antecedent*). Polanya adalah Premis 1: $p \\Rightarrow q$, lalu Premis 2: fakta **$\\neg p$** ($p$ tidak terjadi). Dari sini kita **tidak bisa** menyimpulkan $\\neg q$ (**$(p \\Rightarrow q) \\land \\neg p \\not\\implies \\neg q$**), karena akibat $q$ tetap bisa terjadi melalui jalur lain.\n\nContoh nyata kesesatan pertama: \"Jika jaringan serat optik putus ($p$), maka koneksi internet kantor terputus ($q$). Siang ini koneksi internet kantor terputus ($q$).\" Apakah serat optik pasti putus? Belum tentu, karena internet bisa mati akibat listrik padam atau gangguan penyedia layanan. Contoh nyata kesesatan kedua: \"Jika curah hujan sangat tinggi ($p$), maka beberapa ruas jalan utama tergenang air ($q$). Hari ini curah hujan tidak tinggi ($\\neg p$).\" Apakah jalan pasti kering? Belum tentu, karena jalan tetap bisa tergenang akibat saluran air tersumbat atau pipa pecah.",
+    "keyPoints": [
+      "**Kamus Simbol $\\not\\implies$**: panah panjang dicoret yang dibaca **\"tidak dapat disimpulkan bahwa\"** atau **\"belum tentu menyebabkan\"**.",
+      "**Kesesatan 1 (Akibat Terjadi)**: $(p \\Rightarrow q) \\land q \\not\\implies p$. Terjadinya akibat $q$ tidak membuktikan bahwa syarat $p$ terjadi.",
+      "**Kesesatan 2 (Syarat Gagal)**: $(p \\Rightarrow q) \\land \\neg p \\not\\implies \\neg q$. Tidak terjadinya syarat $p$ tidak menjamin bahwa akibat $q$ ikut batal.",
+      "**Patokan Cepat Sah vs Tidak Sah**: dari kalimat $p \\Rightarrow q$, simpulan hanya sah apabila fakta kedua menyebut **$p$ terjadi** (Modus Ponens) atau **$q$ tidak terjadi** (Modus Tollens)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Mengenal Kuantor \"Semua\" dan \"Sebagian\" serta Ingkarannya",
+    "content": "Selain kalimat \"Jika–Maka\", soal SKD CPNS sangat sering memakai kata penunjuk jumlah kelompok yang disebut **kuantor**. Ada dua jenis kuantor utama. Pertama, **kuantor universal** (penunjuk jumlah menyeluruh seperti kata **\"semua\"**, **\"setiap\"**, atau **\"seluruh\"**) dengan simbol huruf A terbalik **$\\forall$**, yang dibaca **\"untuk semua anggota $x$ berlaku ...\"**. Kedua, **kuantor eksistensial** (penunjuk jumlah sebagian seperti kata **\"ada\"**, **\"sebagian\"**, **\"beberapa\"**, atau **\"sementara\"**) dengan simbol huruf E menghadap ke kiri **$\\exists$**, yang dibaca **\"ada anggota $x$ yang ...\"**. Penulisan **$P(x)$** melambangkan sifat atau kegiatan yang dimiliki anggota $x$, misalnya \"$x$ membawa papan ujian.\"\n\nSatu hal penting dalam logika CPNS: kata **\"sebagian\"** atau **\"ada\"** hanya berarti **minimal satu anggota memiliki sifat itu**, dan **tidak otomatis berarti anggota yang lain tidak memilikinya**. Lalu, bagaimana cara mengingkari kalimat berkuantor? Untuk menggugurkan pernyataan **\"Semua $A$ bersifat $B$\"** ($\\forall x,\\, P(x)$), kamu tidak perlu membuktikan seluruh anggota $A$ salah. Cukup ditemukan **minimal satu** anggota yang menyimpang, maka klaim \"semua\" langsung terbantahkan! Jadi, ingkaran dari \"Semua $A$ bersifat $B$\" adalah **\"Ada/Sebagian $A$ tidak bersifat $B$\"** ($\\neg(\\forall x,\\, P(x)) \\equiv \\exists x,\\, \\neg P(x)$).\n\nSebaliknya, bagaimana cara menyangkal pernyataan **\"Ada/Beberapa $A$ bersifat $B$\"** ($\\exists x,\\, P(x)$)? Agar klaim \"ada minimal satu\" terbukti salah, berarti **tidak boleh ada satu pun** anggota yang bersifat $B$, atau dengan kata lain **\"Semua $A$ tidak bersifat $B$\"** ($\\neg(\\exists x,\\, P(x)) \\equiv \\forall x,\\, \\neg P(x)$). Sebagai contoh, ingkaran dari \"Semua peserta membawa papan ujian\" adalah \"Ada peserta yang tidak membawa papan ujian.\" Sedangkan ingkaran dari \"Ada peserta rapat yang tidak mengisi daftar hadir\" adalah \"Semua peserta rapat mengisi daftar hadir.\"",
+    "keyPoints": [
+      "**Kamus Simbol $\\forall$ (Kuantor Universal)**: simbol A terbalik yang dibaca **\"semua\"**, **\"setiap\"**, atau **\"seluruh\"**. Contoh: $\\forall x,\\, P(x)$ = \"Semua peserta membawa papan ujian.\"",
+      "**Kamus Simbol $\\exists$ (Kuantor Eksistensial)**: simbol E terbalik yang dibaca **\"ada\"**, **\"sebagian\"**, **\"beberapa\"**, atau **\"sementara\"**.",
+      "**Ingkaran \"Semua\"**: $\\neg(\\forall x,\\, P(x)) \\equiv \\exists x,\\, \\neg P(x)$. Ubah kata **\"semua\"** menjadi **\"ada/sebagian\"**, lalu sangkal predikatnya.",
+      "**Ingkaran \"Ada/Sebagian\"**: $\\neg(\\exists x,\\, P(x)) \\equiv \\forall x,\\, \\neg P(x)$. Ubah kata **\"ada/sebagian\"** menjadi **\"semua\"**, lalu sangkal predikatnya (setara juga dengan **\"tidak ada yang ...\"**)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Aturan Irisan Kuantor pada Silogisme Dua Premis",
+    "content": "Saat soal menyajikan dua premis yang menggunakan kata **\"semua\"**, **\"sebagian\"**, **\"sementara\"**, atau **\"tidak ada\"**, bayangkan setiap kelompok sebagai himpunan anggota yang saling masuk atau beririsan. Pertama, kombinasi **Semua + Semua $\\implies$ Semua**: jika seluruh anggota $A$ berada di dalam kelompok $B$, dan seluruh anggota $B$ berada di dalam kelompok $C$, maka otomatis **semua** anggota $A$ berada di dalam kelompok $C$. Kedua, kombinasi **Semua + Sebagian $\\implies$ Sebagian**: jika seluruh anggota $B$ punya sifat $C$, dan **sebagian** anggota $A$ (ingat: kata **\"sementara\"** di soal CPNS maknanya sama persis dengan **\"sebagian\"**) termasuk ke dalam $B$, maka **sebagian** anggota $A$ itu pasti memiliki sifat $C$.\n\nKetiga, kombinasi **Sebagian + Sebagian $\\implies$ Tidak dapat ditarik kesimpulan**: mengapa dua kata \"sebagian\" tidak bisa disambung? Bayangkan **sebagian** peserta seminar berasal dari perguruan tinggi negeri ($A$ beririsan dengan $B$), dan **sebagian** lulusan perguruan tinggi negeri bekerja di lembaga riset ($B$ beririsan dengan $C$). Karena irisan pertama dan irisan kedua bisa menempati sisi yang terpisah di dalam kelompok $B$, tidak ada jaminan bahwa keduanya bertemu pada orang yang sama.\n\nKeempat, bagaimana menghadapi kalimat kuantor universal negatif seperti **\"Tidak ada $A$ yang $B$\"**? Ubah dahulu maknanya menjadi **\"Semua $A$ bukan $B$\"**. Sebagai contoh: \"Tidak ada berkas rahasia negara yang boleh dikirim lewat surat elektronik pribadi\" berarti \"Semua berkas rahasia negara tidak boleh dikirim lewat surat elektronik pribadi.\" Jika ditambah premis \"Sebagian laporan hasil audit merupakan berkas rahasia negara\", terapkan aturan **Semua + Sebagian $\\implies$ Sebagian**, sehingga kesimpulan sahnya adalah **sebagian laporan hasil audit tidak boleh dikirim lewat surat elektronik pribadi**.",
+    "keyPoints": [
+      "**Semua + Semua $\\implies$ Semua**: dua premis menyeluruh yang tersambung menghasilkan simpulan berkuantor **\"semua\"**.",
+      "**Semua + Sebagian $\\implies$ Sebagian**: gabungan premis menyeluruh dan sebagian wajib menghasilkan simpulan **\"sebagian\"** (kata **\"sementara\"** bermakna sama dengan **\"sebagian\"**).",
+      "**Sebagian + Sebagian $\\implies$ Tidak Dapat Disimpulkan**: dua irisan sebagian tidak menjamin adanya pertemuan anggota di kelompok perantara.",
+      "**Aturan \"Tidak Ada $A$ yang $B$\"**: terjemahkan dahulu menjadi **\"Semua $A$ bukan $B$\"**, lalu gabungkan dengan premis lainnya sesuai aturan irisan."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Soal HOTS 3 Premis serta Kata Jebakan \"Kecuali\" dan \"Hanya Jika\"",
+    "content": "Pada soal SKD CPNS tingkat lanjut atau HOTS (*Higher Order Thinking Skills*, yaitu soal penalaran yang menggabungkan beberapa aturan sekaligus), kamu akan menjumpai tiga premis yang disertai kata penghubung jebakan. Strategi paling efektif untuk menyelesaikannya adalah **membaca dari premis terakhir yang berisi fakta spesifik** (misalnya kondisi satu orang atau satu instansi), lalu menelusuri mundur menggunakan **Modus Tollens** atau **Modus Ponens** satu per satu sampai mencapai kesimpulan akhir.\n\nDua pola yang sering mengecoh peserta pada soal 3 premis adalah kata **\"kecuali\"** dan akibat gabungan **\"dan\"**. Pertama, kalimat \"Semua pegawai wajib memakai seragam batik, **kecuali** pegawai yang bertugas di lapangan\" berarti tidak ada pengecualian lain selain tugas di lapangan. Jika diketahui seorang pegawai ternyata tidak memakai seragam batik, ia dipastikan **sedang bertugas di lapangan**. Kedua, pada implikasi dengan akibat gabungan $p \\Rightarrow (q \\land r)$, apabila fakta menunjukkan salah satu komponen akibat gagal (misalnya $\\neg r$ saja), seluruh akibat $(q \\land r)$ dianggap gagal, sehingga dengan **Modus Tollens** kamu wajib menyimpulkan **$\\neg p$**.\n\nJebakan ketiga yang paling sering membalik logika peserta adalah frasa **\"$p$ hanya jika $q$\"**. Banyak peserta mengiranya sama dengan \"$q \\Rightarrow p$\", padahal artinya justru **$p \\Rightarrow q$**! Kalimat \"$p$ hanya jika $q$\" bermakna bahwa **$p$ tidak mungkin terwujud apabila $q$ tidak dipenuhi lebih dulu**. Contohnya: \"Dana bantuan operasional dicairkan ($p$) **hanya jika** laporan pertanggungjawaban sudah disahkan ($q$).\" Kalimat ini berpola $p \\Rightarrow q$. Jadi, ketika diketahui laporan pertanggungjawaban **belum disahkan** ($\\neg q$), dengan **Modus Tollens** kita memastikan bahwa dana bantuan operasional **tidak dicairkan** ($\\neg p$).",
+    "keyPoints": [
+      "**Langkah Mundur Soal 3 Premis**: mulai dari premis berisi fakta spesifik di bagian akhir, lalu kaitkan ke belakang menggunakan Modus Tollens atau Modus Ponens.",
+      "**Aturan Kata \"Kecuali\"**: jika seseorang tidak memenuhi aturan umum, maka orang tersebut pasti termasuk dalam kelompok pengecualian yang tertulis.",
+      "**Aturan Akibat Gabungan \"Dan\"**: pada $p \\Rightarrow (q \\land r)$, gagalnya satu komponen akibat ($\\neg q$ saja atau $\\neg r$ saja) sudah cukup untuk menarik simpulan $\\neg p$.",
+      "**Aturan Frasa \"$p$ hanya jika $q$\"**: wajib diterjemahkan menjadi **$p \\Rightarrow q$** (jangan terbalik menjadi $q \\Rightarrow p$)."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Rangkuman Cepat & Cara Mencoret Jawaban Salah dalam 15 Detik",
+    "headers": [
+      "Bentuk Soal / Premis",
+      "Rumus Simbol",
+      "Simpulan atau Setara yang Sah",
+      "Opsi Jebakan untuk Langsung Dicoret"
+    ],
+    "rows": [
+      [
+        "Ekuivalensi Implikasi (Kontraposisi & Bentuk \"Atau\")",
+        "$p \\Rightarrow q$",
+        "$\\neg q \\Rightarrow \\neg p$ (tukar & sangkal kedua sisi) atau $\\neg p \\lor q$ (\"tidak $p$ atau $q$\")",
+        "Hanya menukar posisi ($q \\Rightarrow p$) atau hanya menyangkal tanpa menukar ($\\neg p \\Rightarrow \\neg q$)"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '3. Logika Kuantor (Semua vs Sebagian) & Aturan Irisan Himpunan',
-      headers: [
-        'Tipe Kombinasi / Operasi',
-        'Notasi Formal',
-        'Aturan Penarikan Simpulan / Ingkaran',
+      [
+        "Ingkaran Implikasi (\"Jika–Maka\")",
+        "$\\neg(p \\Rightarrow q)$",
+        "$p \\land \\neg q$ ($p$ tetap terjadi **dan** $q$ tidak terjadi)",
+        "Opsi yang masih memakai kata \"jika–maka\" atau ikut menyangkal bagian depan ($p$)"
       ],
-      rows: [
-        [
-          'Universal + Universal',
-          '$\\forall x (A(x) \\Rightarrow B(x))$ dan $\\forall x (B(x) \\Rightarrow C(x))$',
-          'Simpulan sah bersifat **Universal**: $\\forall x (A(x) \\Rightarrow C(x))$ ("Semua $A$ adalah $C$").',
-        ],
-        [
-          'Universal + Eksistensial',
-          '$\\forall x (A(x) \\Rightarrow B(x))$ dan $\\exists x (A(x) \\land C(x))$',
-          'Simpulan sah bersifat **Eksistensial**: $\\exists x (B(x) \\land C(x))$ ("Sebagian $B$ adalah $C$").',
-        ],
-        [
-          'Eksistensial + Eksistensial',
-          '$\\exists x (A(x) \\land B(x))$ dan $\\exists x (B(x) \\land C(x))$',
-          '**TIDAK SAH.** Dua irisan "sebagian" di dalam $B$ belum tentu saling beririsan ($A \\cap C$ bisa kosong).',
-        ],
-        [
-          'Universal Negatif ("Tidak ada $A$ yang $B$")',
-          '$\\forall x (A(x) \\Rightarrow \\neg B(x))$',
-          'Sama kuatnya dengan "Semua $A$ bukan $B$". Jika ada $C$ yang merupakan $A$, maka sebagian $C$ bukan $B$.',
-        ],
-        [
-          'Ingkaran Kuantor Universal',
-          '$\\neg(\\forall x, P(x)) \\equiv \\exists x, \\neg P(x)$',
-          'Ingkaran "Semua $A$ adalah $B$" adalah **"Ada/Sebagian $A$ bukan $B$"** (bukan "Semua $A$ bukan $B$").',
-        ],
-        [
-          'Ingkaran Kuantor Eksistensial',
-          '$\\neg(\\exists x, P(x)) \\equiv \\forall x, \\neg P(x)$',
-          'Ingkaran "Sebagian/Ada $A$ yang $B$" adalah **"Semua $A$ bukan $B$"** atau **"Tidak ada $A$ yang $B$"**.',
-        ],
+      [
+        "Hukum De Morgan (\"Dan\" / \"Atau\")",
+        "$\\neg(p \\land q)$ dan $\\neg(p \\lor q)$",
+        "$\\neg p \\lor \\neg q$ (\"dan\" jadi \"atau\") dan $\\neg p \\land \\neg q$ (\"atau\" jadi \"dan\")",
+        "Opsi yang menyangkal kalimat tetapi tidak mengubah kata \"dan\" menjadi \"atau\" (atau sebaliknya)"
       ],
-    },
-    {
-      type: 'summary',
-      title: '4. Langkah Mengerjakan Soal HOTS Silogisme 3 Premis & Pengecualian',
-      content:
-        'Pada soal SKD tingkat lanjut (**HOTS**), **premis** (kalimat pernyataan dasar) sering ditulis panjang dengan lebih dari satu kata hubung, kata pengecualian ("kecuali"), atau tiga premis yang urutannya diacak. Ikuti daftar langkah berikut agar tidak salah memilih jawaban:',
-      keyPoints: [
-        'Ubah kata hubung syarat dengan tepat. Kata **"jika"**, **"apabila"**, **"asalkan"**, dan **"bila"** menandai bagian syarat ($\\to$ letakkan di **kiri panah**). Kata **"hanya jika"** dan **"syarat mutlak"** menandai bagian akibat ($\\to$ letakkan di **kanan panah**).',
-        'Untuk premis pengecualian ("Semua $A$ wajib $B$, kecuali $C$"), ubah ke bentuk syarat: $\\forall x: (A(x) \\land \\neg C(x)) \\Rightarrow B(x)$ (anggota $A$ yang bukan $C$ pasti mengalami $B$). Jika ada $A$ yang tidak mengalami $B$ ($\\neg B$), maka ia pasti masuk kelompok pengecualian $C$.',
-        'Jika sisi kanan panah berisi dua akibat dengan kata **dan** ($p \\Rightarrow (q \\land r)$), cukup satu bagian saja yang tidak terjadi ($\\neg q$ atau $\\neg r$). Fakta itu sudah cukup untuk memakai **Modus Tollens** dan menyimpulkan $\\neg p$.',
-        'Selalu periksa **Diagram Euler** (diagram lingkaran kelompok) pada soal **kuantor** (kata jumlah seperti **semua** atau **sebagian**). Jika kata penghubung yang sama di dua premis tidak pernah memakai kata **"semua"** (universal), kedua kelompok bisa jadi tidak bertemu. Jika begitu, jawabannya **"Tidak dapat ditarik kesimpulan"**.',
-        'Kata **"Sementara"**, **"Sebagian"**, dan **"Ada"** dalam soal TIU punya arti yang sama, yaitu $\\exists$ (**minimal 1 anggota**). Kata-kata ini tidak berarti sebagian lainnya pasti tidak ikut.',
+      [
+        "Ingkaran Kuantor (\"Semua\" / \"Ada\")",
+        "$\\neg(\\forall x,\\, P(x))$ dan $\\neg(\\exists x,\\, P(x))$",
+        "Ingkaran \"Semua\" $\\equiv$ \"Ada/Sebagian tidak\"; ingkaran \"Ada\" $\\equiv$ \"Semua tidak\"",
+        "Ingkaran \"Semua\" yang tetap dijawab memakai kata \"Semua\" atau \"Tidak ada\""
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Ringkasan Hafalan Cepat & Cara Mencoret Jawaban Salah dalam 15 Detik',
-      headers: [
-        'Hukum Logika / Pola Kuantor',
-        'Rumus Ekuivalensi & Simpulan Sah',
-        'Jebakan Fatal & Protokol Eliminasi Cepat',
+      [
+        "Modus Ponens & Modus Tollens",
+        "$(p \\Rightarrow q) \\land p \\implies q$ dan $(p \\Rightarrow q) \\land \\neg q \\implies \\neg p$",
+        "Syarat $p$ terjadi $\\implies$ akibat $q$ terjadi; akibat $q$ gagal $\\implies$ syarat $p$ gagal",
+        "Opsi yang menyimpulkan $p$ dari terjadinya $q$, atau menyimpulkan $\\neg q$ dari gagalnya $p$"
       ],
-      rows: [
-        [
-          'Ekuivalensi Implikasi (Kontraposisi & Disjungsi)',
-          '$p \\Rightarrow q \\equiv \\neg q \\Rightarrow \\neg p \\equiv \\neg p \\lor q$',
-          'Coret opsi **Konvers** ($q \\Rightarrow p$) dan **Invers** ($\\neg p \\Rightarrow \\neg q$); keduanya TIDAK ekuivalen dengan $p \\Rightarrow q$.',
-        ],
-        [
-          'Negasi Implikasi & Hukum De Morgan',
-          '$\\neg(p \\Rightarrow q) \\equiv p \\land \\neg q$; $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$; $\\neg(p \\lor q) \\equiv \\neg p \\land \\neg q$',
-          'Negasi implikasi BUKAN implikasi lagi, melainkan **$p$ terjadi TETAPI $q$ tidak terjadi**; pastikan operator $\\land \\leftrightarrow \\lor$ ikut berbalik.',
-        ],
-        [
-          'Negasi Kuantor Universal & Eksistensial',
-          '$\\neg(\\forall x, P(x)) \\equiv \\exists x, \\neg P(x)$; $\\neg(\\exists x, P(x)) \\equiv \\forall x, \\neg P(x)$',
-          'Ingkaran "Semua $A$ adalah $B$" adalah **"Ada/Sebagian $A$ bukan $B$"** (BUKAN "Semua $A$ bukan $B$").',
-        ],
-        [
-          'Silogisme Kuantor (Semua + Sebagian)',
-          '$(\\forall x, A \\to B) \\land (\\exists x, C \\land A) \\implies \\exists x, C \\land B$; kata **Sementara/Sebagian/Ada** bermakna sama ($\\exists$)',
-          'Jika 1 premis memuat "Sebagian/Ada", langsung coret semua opsi berawalan **"Semua"**; jika kedua premis "Sebagian", jawab **"Tidak dapat ditarik kesimpulan"**.',
-        ],
-        [
-          'Kaidah Sah: Ponens, Tollens, Hipotetis, Disjungtif',
-          'Ponens: $(p \\Rightarrow q, p) \\vdash q$; Tollens: $(p \\Rightarrow q, \\neg q) \\vdash \\neg p$; Disjungtif: $(p \\lor q, \\neg p) \\vdash q$',
-          'Waspadai **Affirming Consequent** ($p \\Rightarrow q, q \\not\\vdash p$) dan **Denying Antecedent** ($p \\Rightarrow q, \\neg p \\not\\vdash \\neg q$).',
-        ],
-        [
-          'Operator Jebakan ("Hanya Jika" & "Kecuali")',
-          '"$p$ hanya jika $q$" $\\equiv p \\Rightarrow q$; "Semua $A$ wajib $B$ kecuali $C$" $\\equiv (A \\land \\neg C) \\Rightarrow B$',
-          'Jika muncul fakta $A$ dan $\\neg B$, langsung tarik simpulan bahwa subjek pasti masuk kelompok pengecualian $C$.',
-        ],
+      [
+        "Silogisme Hipotetis & Disjungtif",
+        "$(p \\Rightarrow q) \\land (q \\Rightarrow r) \\implies (p \\Rightarrow r)$ dan $(p \\lor q) \\land \\neg p \\implies q$",
+        "Rantai syarat menyambung awal ke akhir; satu pilihan batal $\\implies$ pilihan lain terjadi",
+        "Menyimpulkan $\\neg q$ padahal premis hanya menyebut $p$ terjadi pada kalimat \"atau\""
       ],
-    },
-  ],
+      [
+        "Kesesatan Logika (Tidak Sah)",
+        "$(p \\Rightarrow q) \\land q \\not\\implies p$ dan $(p \\Rightarrow q) \\land \\neg p \\not\\implies \\neg q$",
+        "Tidak dapat ditarik simpulan (sebab lain masih mungkin terjadi)",
+        "Opsi yang memaksakan kepastian saat premis hanya menyebut akibat terjadi atau syarat gagal"
+      ],
+      [
+        "Irisan Kuantor (Dua Premis)",
+        "Semua + Semua; Semua + Sebagian; Sebagian + Sebagian",
+        "Semua + Semua $\\implies$ Semua; Semua + Sebagian $\\implies$ Sebagian; Sebagian + Sebagian $\\implies$ Tidak dapat disimpulkan",
+        "Premis \"Semua\" + \"Sebagian/Sementara\" yang dijawab dengan kata \"Semua\""
+      ],
+      [
+        "Kata Jebakan (\"Hanya Jika\" & \"Kecuali\")",
+        "\"$p$ hanya jika $q$\" $\\equiv p \\Rightarrow q$; akibat $q \\land r$ gagal satu",
+        "Telusuri mundur dari fakta spesifik menggunakan Modus Tollens atau kelompok pengecualian",
+        "Membalik \"$p$ hanya jika $q$\" menjadi $q \\Rightarrow p$"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-V02-MD-01',
