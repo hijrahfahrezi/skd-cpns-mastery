@@ -9,190 +9,213 @@ export const tiuN06AritmetikaTabel: StudyModule = {
     'Untung-rugi, diskon bertingkat, bruto-netto-tara, bunga tunggal, dan interpretasi rasio tabel statistik.',
   estimatedMinutes: 55,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Dasar Aritmetika Sosial: Untung-Rugi & Diskon Ganda',
-      fundamentalConcept:
-        'Semua soal untung-rugi memakai satu rumus utama: $\\text{Harga Jual (HJ)} = \\text{Harga Beli (HB)} \\pm \\text{Laba/Rugi}$. Persentase **laba** (untung) atau **rugi** selalu dihitung dari **Harga Beli (modal)**, kecuali jika soal menulis jelas "dari harga jual". Rumus dasarnya: $\\%\\text{Laba} = \\frac{\\text{HJ} - \\text{HB}}{\\text{HB}} \\times 100\\%$.\n\nUntuk **diskon bertingkat** (potongan harga dua kali berurutan), dua diskon $d_1\\%$ dan $d_2\\%$ **tidak boleh dijumlahkan langsung**. Rumus gabungan diskon ganda: $D_{\\text{total}} = 1 - (1 - d_1)(1 - d_2)$. Contohnya, diskon $20\\% + 10\\%$ bukan $30\\%$, melainkan $1 - (0{,}8)(0{,}9) = 1 - 0{,}72 = 28\\%$.\n\nUntuk **bruto, netto, dan tara**: **bruto** adalah berat kotor (isi ditambah kemasan), **netto** adalah berat bersih (isi saja), dan **tara** adalah berat kemasan. Rumusnya: $\\text{Bruto} = \\text{Netto} + \\text{Tara}$, dan $\\%\\text{Tara} = \\frac{\\text{Tara}}{\\text{Bruto}} \\times 100\\%$. Pembeli hanya membayar berat **netto**, jadi harga sebenarnya $= \\text{Netto} \\times \\text{Harga per kg netto}$.',
-      fastTrick:
-        'Pakai **faktor pengali (FP)**, yaitu angka pengali untuk sisa harga yang dibayar. Jika diskon $20\\%$, bagian yang dibayar adalah $80\\%$ sehingga $\\text{FP} = 0{,}8$. Untuk diskon $20\\%$ lalu $10\\%$, kalikan langsung: $\\text{FP} = 0{,}8 \\times 0{,}9 = 0{,}72$, artinya pembeli cukup membayar $72\\%$ dari harga awal. Cara ini jauh lebih cepat daripada menghitung potongan harga dua kali.',
-      commonTrap:
-        'Jebakan pertama: langsung menjumlahkan dua angka diskon ($20\\% + 10\\% = 30\\%$), padahal seharusnya dikalikan berurutan memakai faktor pengali. Jebakan kedua: membagi nilai untung dengan **harga jual**, padahal pembaginya wajib **harga beli (modal)**.',
-    },
-    {
-      type: 'formula_derivation',
-      title: '2. Bunga Tunggal & Angsuran',
-      fundamentalConcept:
-        '**Bunga tunggal** adalah bunga yang hanya dihitung dari **pokok awal** (uang tabungan atau pinjaman mula-mula), jadi bunganya tidak ikut berbunga lagi. Rumus utamanya: $B = P \\times r \\times t$, dengan $P$ = pokok awal, $r$ = persentase bunga per jangka waktu (bulan atau tahun), dan $t$ = lama menabung atau meminjam. Total uang akhir: $A = P(1 + rt)$.\n\nUntuk soal **angsuran flat** (cicilan yang jumlahnya sama setiap bulan): **angsuran pokok** per bulan $= \\frac{P}{n}$ dan **angsuran bunga** per bulan $= P \\times r_{\\text{bulanan}}$ (selalu tetap). Jadi, total cicilan per bulan $= \\frac{P}{n} + P \\times r_{\\text{bulanan}}$.\n\nUntuk mencari **bunga total** selama $n$ bulan: $B_{\\text{total}} = P \\times r_{\\text{bulan}} \\times n$. Berbeda dengan **bunga majemuk** (bunga berbunga dengan rumus $A = P(1 + r)^n$), pada bunga tunggal tidak ada bunga dari bunga sebelumnya.',
-      fastTrick:
-        'Jika soal menyebut "bunga $p\\%$ per tahun selama $m$ bulan", ubah dulu bunganya menjadi per bulan: $r_{\\text{bulan}} = \\frac{p}{12}\\%$. Setelah itu, hitung $B = P \\times \\frac{p}{12}\\% \\times m$. Pastikan **satuan waktu** bunga dan lama menabung sudah sama sebelum dikalikan.',
-      commonTrap:
-        'Jebakan utama: lupa menyamakan **satuan waktu**. Misalnya, soal memberi bunga per tahun tetapi menanyakan bunga 6 bulan, lalu peserta langsung mengalikan $P \\times r_{\\text{tahunan}}$ tanpa membagi $12$. Jebakan kedua: tertukar memakai rumus bunga majemuk pada soal bertuliskan "bunga bank", padahal soal SKD umumnya memakai **bunga tunggal**.',
-    },
-    {
-      type: 'comparison_table',
-      title: '3. Peta Konsep Bruto-Netto-Tara & Analisis Tabel Data',
-      headers: ['Konsep', 'Definisi & Rumus Kunci', 'Jebakan Umum di Soal SKD'],
-      rows: [
-        [
-          'Bruto',
-          'Berat kotor = berat kemasan + isi. $\\text{Bruto} = \\text{Netto} + \\text{Tara}$',
-          'Menghitung harga berdasarkan bruto, padahal harga berlaku untuk netto.',
-        ],
-        [
-          'Netto',
-          'Berat bersih (isi saja). $\\text{Netto} = \\text{Bruto} - \\text{Tara}$',
-          'Lupa bahwa $\\%$ tara dihitung dari bruto, bukan netto.',
-        ],
-        [
-          'Tara',
-          'Berat kemasan. $\\%\\text{Tara} = \\frac{\\text{Tara}}{\\text{Bruto}} \\times 100\\%$',
-          'Menafsirkan $\\%$ tara sebagai persentase dari netto.',
-        ],
-        [
-          'Diskon Ganda',
-          'Bayar $= \\text{Harga} \\times (1-d_1)(1-d_2)$',
-          'Menjumlahkan $d_1 + d_2$ secara langsung.',
-        ],
-        [
-          'Analisis Tabel Data',
-          'Baca baris/kolom dengan teliti; hitung rasio yang diminta; waspadai satuan yang berbeda antar-kolom.',
-          'Membaca nilai absolut padahal soal meminta persentase, atau sebaliknya.',
-        ],
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Aritmetika Sosial, Tabel Data, dan Kamus Simbol Dasar",
+    "content": "Dalam kehidupan sehari-hari, Anda pasti pernah berbelanja barang yang sedang diberi potongan harga, menabung uang di bank, menimbang barang dalam kemasan, atau membaca tabel laporan jumlah penduduk di papan pengumuman. Seluruh kegiatan hitung-menghitung yang berkaitan dengan jual beli, keuangan, dan pembacaan data angka nyata itulah yang disebut **aritmetika sosial** dan **interpretasi data**.\n\nPada tes SKD CPNS, soal di bagian ini menguji dua kemampuan utama. Pertama, ketelitian Anda menentukan apakah suatu transaksi menghasilkan untung, rugi, potongan harga, atau bunga. Kedua, kemampuan Anda membaca angka dari sebuah tabel dan menghitung perbandingannya secara cepat tanpa tertipu oleh satuan kolom atau acuan pembagi yang keliru.\n\nSebelum mulai menghitung, kita perlu menyamakan bahasa melalui komponen dasar dan simbol yang sering muncul di soal. Simbol `%` disebut **persen**, artinya per seratus, dan dibaca \"persen\". Contohnya, `20%` dibaca \"dua puluh persen\", yang berarti $20$ bagian dari $100$ bagian sama besar. Simbol pecahan `$\\frac{a}{b}$` dibaca \"$a$ per $b$\" atau \"$a$ dibagi $b$\", misalnya `$\\frac{1}{4}$` dibaca \"satu per empat\". Sementara itu, singkatan huruf besar dan kecil di bawahnya seperti `$H_B$` dibaca \"harga beli\" (modal awal), `$H_J$` dibaca \"harga jual\" (uang yang diterima saat menjual), `$U$` dibaca \"untung\" (kelebihan uang jika harga jual lebih tinggi dari harga beli), dan `$R$` dibaca \"rugi\" (kekurangan uang jika harga jual lebih rendah dari harga beli).",
+    "keyPoints": [
+      "**Kamus Simbol Dasar:** `%` dibaca \"persen\" (per seratus); `$\\frac{a}{b}$` dibaca \"$a$ per $b$\"; `$\\times$` dibaca \"dikali\"; `$=$` dibaca \"sama dengan\".",
+      "**Kamus Simbol Jual Beli:** `$H_B$` dibaca \"harga beli\"; `$H_J$` dibaca \"harga jual\"; `$U$` dibaca \"untung\"; `$R$` dibaca \"rugi\".",
+      "**Aturan Untung:** Terjadi jika harga jual lebih besar dari harga beli, ditulis `$U = H_J - H_B$` (dibaca: untung sama dengan harga jual dikurangi harga beli).",
+      "**Aturan Rugi:** Terjadi jika harga jual lebih kecil dari harga beli, ditulis `$R = H_B - H_J$` (dibaca: rugi sama dengan harga beli dikurangi harga jual).",
+      "**Ilustrasi Sehari-hari:** Jika Anda membeli roti seharga Rp10.000 (`$H_B$`) lalu menjualnya Rp12.000 (`$H_J$`), maka Anda untung Rp2.000 (`$U$`). Jika laku hanya Rp8.000, berarti Anda rugi Rp2.000 (`$R$`)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Persentase Untung-Rugi dan Cara Membalik Mencari Harga Beli",
+    "content": "Mengetahui keuntungan dalam rupiah saja belum cukup untuk membandingkan dua usaha yang modalnya berbeda. Untung Rp50.000 dari modal Rp100.000 tentu jauh lebih besar tingkat hasilnya dibandingkan untung Rp50.000 dari modal Rp1.000.000. Oleh karena itu, dalam transaksi jual beli, ukuran keberhasilan selalu dinyatakan dalam **persentase terhadap harga beli (modal awal)**, bukan terhadap harga jual.\n\nSimbol `$\\implies$` berbentuk panah ganda ke kanan dibaca \"maka\" atau \"sehingga menghasilkan\". Jika kita ingin mencari persentase untung (`$\\%U$`, dibaca \"persentase untung\") atau persentase rugi (`$\\%R$`, dibaca \"persentase rugi\"), penyebut pecahannya wajib selalu menggunakan `$H_B$`. Mengapa demikian? Karena modal awal (`$H_B$`) adalah uang yang pertama kali Anda keluarkan sebelum transaksi terjadi, sehingga besar kecilnya hasil selalu diukur dari modal tersebut.\n\nBagaimana jika soal justru hanya memberi tahu harga jual (`$H_J$`) dan persentase untung atau ruginya, lalu meminta kita mencari harga beli (`$H_B$`)? Kesalahan paling sering adalah langsung mengurangi harga jual dengan persentase untung tersebut. Cara itu keliru karena persentase untung dihitung dari harga beli, bukan dari harga jual. Bayangkan modal awal sebagai $100\\%$ bagian utuh. Jika untung $15\\%$, artinya harga jual bernilai $100\\% + 15\\% = 115\\%$ dari harga beli. Jika rugi $15\\%$, artinya harga jual bernilai $100\\% - 15\\% = 85\\%$ dari harga beli. Dengan membayangkan bagian utuh $100\\%$ tersebut, kita tinggal membalik perbandingannya untuk menemukan `$H_B$`.",
+    "keyPoints": [
+      "**Rumus Persentase Untung:** `$\\%U = \\frac{U}{H_B} \\times 100\\%$` (dibaca: persentase untung sama dengan nominal untung dibagi harga beli lalu dikali seratus persen).",
+      "**Rumus Persentase Rugi:** `$\\%R = \\frac{R}{H_B} \\times 100\\%$` (dibaca: persentase rugi sama dengan nominal rugi dibagi harga beli lalu dikali seratus persen).",
+      "**Mencari Harga Beli saat Untung:** `$H_B = \\frac{100}{100 + \\%U} \\times H_J$` (dibaca: harga beli sama dengan seratus dibagi hasil penjumlahan seratus dan persen untung, lalu dikali harga jual).",
+      "**Mencari Harga Beli saat Rugi:** `$H_B = \\frac{100}{100 - \\%R} \\times H_J$` (dibaca: harga beli sama dengan seratus dibagi hasil pengurangan seratus oleh persen rugi, lalu dikali harga jual)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Diskon Ganda, Pajak (PPN), dan Menentukan Harga Label Awal",
+    "content": "Saat melihat papan promo bertuliskan **Diskon 40% + 25%** di toko pakaian, banyak orang mengira total potongan harganya adalah $40\\% + 25\\% = 65\\%$. Anggapan tersebut keliru. **Diskon ganda** (potongan harga bertingkat) berarti potongan pertama dihitung dari harga awal, lalu potongan kedua dihitung dari **sisa harga setelah potongan pertama**, bukan dari harga awal lagi. Simbol `$d_1$` dibaca \"diskon pertama\", `$d_2$` dibaca \"diskon kedua\", dan `$D_{\\text{total}}$` dibaca \"total diskon\".\n\nPrinsip bertahap yang sama juga berlaku ketika potongan harga digabungkan dengan **Pajak Pertambahan Nilai (PPN)**, yaitu pajak resmi pemerintah yang ditambahkan ke harga barang yang harus dibayar pembeli. Jika sebuah barang didiskon $20\\%$ lalu dikenakan PPN $10\\%$, pembeli tidak boleh mengurangi $20\\%$ dengan $10\\%$. Pembeli harus menghitung sisa bayar setelah diskon terlebih dahulu ($80\\%$), baru mengalikannya dengan faktor tambahan pajak ($110\\%$).\n\nKonsep diskon dan untung juga sering digabung dalam soal penentuan **harga bandrol** (`$H_{\\text{bandrol}}$`, dibaca \"harga label awal yang dipasang sebelum diskon\"). Misalnya, seorang pedagang membeli tas seharga Rp100.000 (`$H_B$`), ingin memberi diskon $20\\%$ kepada pembeli, tetapi tetap ingin untung $20\\%$ dari modalnya. Pedagang tidak bisa menaikkan harga hanya $20\\%$, karena diskon $20\\%$ nanti memotong harga label yang lebih besar. Oleh karena itu, harga setelah diskon (`$(1 - d) \\times H_{\\text{bandrol}}$`) harus disamakan dengan target harga jual (`$(1 + u) \\times H_B$`).",
+    "keyPoints": [
+      "**Menghitung Harga Bayar Diskon Ganda:** `$\\text{Bayar} = \\text{Harga Awal} \\times (1 - d_1) \\times (1 - d_2)$`, dengan `$d_1$` dan `$d_2$` diubah ke desimal (misalnya $40\\% = 0{,}40$).",
+      "**Rumus Cepat Total Diskon Tunggal:** `$D_{\\text{total}} = d_1 + d_2 - \\frac{d_1 \\times d_2}{100}\\%$` (dibaca: diskon pertama ditambah diskon kedua lalu dikurangi hasil kali keduanya dibagi seratus).",
+      "**Gabungan Diskon dan PPN:** `$\\text{Bayar} = \\text{Harga Awal} \\times (1 - d) \\times (1 + \\text{pajak})$`, karena pajak menambah harga setelah dipotong diskon.",
+      "**Menentukan Harga Label (Bandrol):** `$H_{\\text{bandrol}} = H_B \\times \\frac{1 + u}{1 - d}$`, di mana `$u$` adalah persentase untung yang diinginkan dan `$d$` adalah persentase diskon yang diberikan."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Bruto, Netto, dan Tara pada Barang Kemasan",
+    "content": "Saat Anda membeli sekarung beras atau sekaleng biskuit, berat yang tertulis di timbangan bersama wadahnya berbeda dengan berat isi yang benar-benar bisa dimakan. Dalam aritmetika sosial, terdapat tiga istilah asing yang wajib Anda pahami padanan bahasa Indonesianya secara tepat: **bruto** (berat kotor, yaitu berat isi barang ditambah berat kemasannya), **netto** (berat bersih, yaitu berat isi barangnya saja tanpa kemasan), dan **tara** (berat kemasan atau wadah pembungkusnya saja).\n\nHubungan ketiganya sangat logis dan mudah dibayangkan. Jika Anda menimbang kotak kayu berisi jeruk seberat $40\\text{ kg}$, angka $40\\text{ kg}$ itu adalah **bruto**. Setelah semua jeruk dikeluarkan dan berat jeruknya saja $38{,}5\\text{ kg}$, angka $38{,}5\\text{ kg}$ itu adalah **netto**. Sisa berat kotak kayu kosong sebesar $1{,}5\\text{ kg}$ itulah yang disebut **tara**.\n\nPada soal SKD CPNS, berat kemasan sering kali tidak disebutkan dalam kilogram, melainkan dalam bentuk persentase (`$\\%\\text{Tara}$`, dibaca \"persentase tara\"). Aturan terpenting yang wajib Anda ingat adalah **persentase tara selalu dihitung dari berat kotor (bruto)**, bukan dari berat bersih. Selain itu, perhatikan baik-baik apakah harga beli atau ongkos kirim pada soal dikalikan dengan berat kotor atau berat bersih.",
+    "keyPoints": [
+      "**Arti Istilah Kemasan:** **Bruto** = berat kotor (isi + kemasan); **Netto** = berat bersih (isi saja); **Tara** = berat kemasan saja.",
+      "**Rumus Hubungan Dasar:** `$\\text{Bruto} = \\text{Netto} + \\text{Tara}$` (dibaca: berat kotor sama dengan berat bersih ditambah berat kemasan).",
+      "**Menghitung Berat Kemasan dari Persen:** `$\\text{Tara} = \\%\\text{Tara} \\times \\text{Bruto}$`, lalu `$\\text{Netto} = \\text{Bruto} - \\text{Tara}$`.",
+      "**Cara Cepat Menghitung Netto Langsung:** `$\\text{Netto} = (100\\% - \\%\\text{Tara}) \\times \\text{Bruto}$`. Contoh: jika tara $2\\%$, maka netto langsung sebesar $98\\%$ dari bruto."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Bunga Tunggal Tabungan dan Angsuran Tetap (Flat)",
+    "content": "Ketika Anda menabung di bank atau meminjam uang di koperasi, jumlah uang dapat bertambah karena adanya jasa simpanan atau biaya pinjaman yang disebut **bunga**. Dalam soal SKD CPNS, jenis bunga yang paling sering diujikan adalah **bunga tunggal**. Bunga tunggal berarti besarnya tambahan uang selalu dihitung dari **modal awal (`$M$`)** saja, sehingga jumlah bunga setiap periode selalu tetap dan tidak ikut berbunga lagi.\n\nMari kita kenali kamus simbol untuk materi bunga tunggal. Huruf `$M$` dibaca \"modal awal\" (uang yang pertama kali ditabung atau dipinjam). Huruf kecil `$i$` dibaca \"suku bunga per tahun\" (ditulis dalam bentuk persen). Huruf kecil `$t$` dibaca \"lama waktu menabung atau meminjam dalam satuan bulan\". Sementara huruf besar `$I$` dibaca \"nominal bunga yang diperoleh\" (dalam rupiah). Karena suku bunga bank biasanya dinyatakan per tahun ($12$ bulan), maka jika menabung selama `$t$` bulan, waktunya ditulis sebagai pecahan `$\\frac{t}{12}$` (dibaca: \"$t$ per dua belas tahun\").\n\nKonsep yang sama juga berlaku pada pinjaman dengan **angsuran tetap (bunga flat)**, yaitu sistem cicilan di mana besarnya angsuran sama persis setiap bulan dari awal hingga lunas. Setiap kali membayar cicilan bulanan, uang yang Anda bayarkan terdiri dari dua bagian yang dijumlahkan: **cicilan pokok bulanan** (pinjaman awal dibagi jumlah bulan) ditambah **bunga bulanan** (persentase bunga dikali pinjaman awal).",
+    "keyPoints": [
+      "**Kamus Simbol Bunga:** `$M$` = modal awal; `$i$` = suku bunga per tahun; `$t$` = lama waktu (dalam bulan); `$I$` = nominal bunga (rupiah).",
+      "**Rumus Bunga Tunggal ($t$ bulan):** `$I = M \\times i \\times \\frac{t}{12}$` (dibaca: nominal bunga sama dengan modal awal dikali suku bunga tahunan dikali jumlah bulan dibagi dua belas).",
+      "**Total Tabungan Akhir:** `$\\text{Tabungan Akhir} = M + I$` (modal awal ditambah nominal bunga yang terkumpul).",
+      "**Mencari Lama Menabung ($t$):** `$t = \\frac{I}{M \\times i} \\times 12$` bulan.",
+      "**Menghitung Angsuran Tetap (Flat):** `$\\text{Angsuran/bulan} = \\frac{\\text{Pinjaman Awal}}{\\text{Lama Bulan}} + (\\text{Bunga/bulan} \\times \\text{Pinjaman Awal})$`."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Membaca Tabel Data, Satuan Kolom, Perubahan Persen, dan Kontribusi",
+    "content": "Soal membaca tabel data di SKD CPNS tidak menguji rumus yang rumit, melainkan menguji ketelitian Anda menangkap informasi yang tersembunyi di dalam tabel. Hal pertama yang wajib Anda periksa sebelum menyentuh angka adalah **judul kolom dan satuan di kepala tabel**. Sering kali tabel menuliskan angka kecil seperti `$1{,}8$`, tetapi di bagian atas kolom tertulis `(dalam ribu ton)` atau `(dalam juta rupiah)`. Jika Anda lupa mengalikan dengan satuannya, hasil pembagian dengan kolom lain pasti meleset.\n\nSetelah membaca satuan dengan benar, ada tiga pertanyaan yang paling sering muncul pada tabel data. Pertama, mencari **persentase perubahan** (kenaikan atau penurunan nilai dari waktu lama ke waktu baru). Simbol segitiga Yunani `$\\Delta$` dibaca \"selisih perubahan\", sedangkan `$\\Delta\\%$` dibaca \"persentase perubahan\". Aturan mutlaknya: pembagi pada pecahan selalu menggunakan **nilai lama (awal)**, bukan nilai baru.\n\nPertanyaan kedua adalah mencari **persentase capaian realisasi** (hasil nyata yang berhasil dicapai terhadap target yang direncanakan) atau **persentase kontribusi** (sumbangan satu bagian terhadap jumlah keseluruhan). Misalnya, jika sebuah toko menargetkan penjualan $80$ unit dan hanya laku $76$ unit, maka tingkat capaiannya adalah `$\\frac{76}{80} \\times 100\\% = 95\\%$`. Selalu pastikan angka mana yang menjadi pembilang (yang ditanya) dan angka mana yang menjadi penyebut (pembanding atau total).",
+    "keyPoints": [
+      "**Cek Satuan Kepala Tabel:** Ubah angka tabel sesuai satuan aslinya (misalnya `ribu ton` dikali $1.000$, `juta rupiah` dikali $1.000.000$) sebelum membagi dengan kolom bersatuan berbeda.",
+      "**Kamus Simbol Perubahan:** `$\\Delta$` dibaca \"delta\" atau \"selisih perubahan\"; `$\\Delta\\%$` dibaca \"persentase kenaikan atau penurunan\".",
+      "**Rumus Persentase Perubahan:** `$\\Delta\\% = \\frac{\\text{Nilai Baru} - \\text{Nilai Lama}}{\\text{Nilai Lama}} \\times 100\\%$` (selalu bagi dengan nilai awal/lama).",
+      "**Rumus Kontribusi & Capaian:** `$\\text{Kontribusi} = \\frac{\\text{Nilai Bagian}}{\\text{Total Keseluruhan}} \\times 100\\%$`, dan `$\\text{Capaian} = \\frac{\\text{Hasil Nyata}}{\\text{Target}} \\times 100\\%$`."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Rata-Rata Gabungan dalam Data Kelompok",
+    "content": "Misalkan dalam sebuah kelas terdapat $12$ siswa putra dengan rata-rata berat badan $60\\text{ kg}$, dan $8$ siswa putri dengan rata-rata berat badan $50\\text{ kg}$. Jika Anda ditanya berapa rata-rata berat badan seluruh siswa di kelas itu, Anda **dilarang keras** langsung menjumlahkan $60 + 50$ lalu membaginya dengan $2$ menjadi $55\\text{ kg}$. Mengapa demikian? Karena jumlah anggota kedua kelompok tidak sama; siswa putra lebih banyak daripada siswa putri sehingga berat badan rata-rata gabungan akan lebih condong mendekati angka $60\\text{ kg}$.\n\nUntuk menggabungkan rata-rata dari dua kelompok atau lebih yang jumlah anggotanya berbeda, kita harus menghitung **jumlah total nilai** dari masing-masing kelompok terlebih dahulu, menjumlahkannya, lalu membaginya dengan **jumlah total seluruh anggota**.\n\nMari kenali simbol statistik yang dipakai. Simbol huruf `x` dengan garis datar di atasnya, ditulis `$\\bar{x}$`, dibaca \"x bar\" atau cukup dibaca \"nilai rata-rata\". Simbol `$\\bar{x}_{\\text{gab}}$` dibaca \"rata-rata gabungan\". Sementara huruf `$n_1$` dan `$n_2$` dibaca \"banyaknya anggota kelompok pertama\" dan \"banyaknya anggota kelompok kedua\". Dengan memahami bahwa rata-rata selalu merupakan hasil bagi antara total nilai dan banyak anggota, soal rata-rata gabungan akan terasa sangat mudah.",
+    "keyPoints": [
+      "**Kamus Simbol Rata-Rata:** `$\\bar{x}$` dibaca \"rata-rata\"; `$\\bar{x}_{\\text{gab}}$` dibaca \"rata-rata gabungan\"; `$n_1$` dan `$n_2$` dibaca \"jumlah anggota kelompok satu dan kelompok dua\".",
+      "**Rumus Rata-Rata Gabungan:** `$\\bar{x}_{\\text{gab}} = \\frac{(n_1 \\times \\bar{x}_1) + (n_2 \\times \\bar{x}_2)}{n_1 + n_2}$` (dibaca: total nilai kelompok satu ditambah total nilai kelompok dua, lalu dibagi jumlah seluruh anggota).",
+      "**Prinsip Pembobotan:** Kelompok dengan jumlah anggota lebih banyak memiliki pengaruh lebih besar terhadap rata-rata gabungan."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Diagram Venn Dua dan Tiga Himpunan",
+    "content": "Dalam soal cerita SKD, Anda sering menjumpai kelompok orang yang memiliki dua pilihan sekaligus—misalnya siswa yang suka olahraga lari, renang, suka keduanya, atau tidak suka keduanya. Masalah pengelompokan yang saling bertumpuk seperti ini diselesaikan dengan konsep **himpunan (Diagram Venn)**. Kesalahan umum peserta adalah menjumlahkan semua angka begitu saja tanpa menyadari ada orang yang terhitung dua kali karena menyukai kedua pilihan.\n\nUntuk soal **dua himpunan**, gunakan rumus pintas yang mudah diingat: `$S + I = A + B + T$`. Dalam kalimat sehari-hari, rumus ini dibaca: \"jumlah seluruh orang ditambah yang ikut keduanya, sama dengan jumlah pemilih A ditambah jumlah pemilih B ditambah yang tidak memilih keduanya\". Simbol `$S$` berarti semesta (jumlah total orang), `$I$` berarti irisan (yang ikut keduanya), `$A$` dan `$B$` adalah jumlah masing-masing kelompok, dan `$T$` adalah jumlah yang tidak ikut satu pun.\n\nUntuk soal **tiga himpunan**, kita memakai dua simbol khusus himpunan. Simbol `$\\cup$` (berbentuk mangkuk terbuka ke atas) dibaca \"gabungan\" atau \"atau\", artinya anggota yang ikut minimal satu kelompok. Simbol `$\\cap$` (berbentuk mangkuk terbuka ke bawah) dibaca \"irisan\" atau \"dan sekaligus\", artinya anggota yang ikut lebih dari satu kelompok bersamaan. Rumus `$n(A \\cup B \\cup C)$` dibaca \"banyaknya orang yang menyukai A, atau B, atau C\". Untuk mendapatkannya, jumlahkan seluruh kelompok tunggal, kurangi semua irisan dua kelompok, lalu tambahkan kembali irisan tiga kelompok agar tidak terkurangi berlebih.",
+    "keyPoints": [
+      "**Kamus Simbol Himpunan:** `$S$` = total seluruh orang; `$I$` = yang suka keduanya; `$T$` = yang tidak suka keduanya; `$\\cup$` dibaca \"gabungan\" (minimal ikut satu); `$\\cap$` dibaca \"irisan\" (ikut sekaligus).",
+      "**Rumus Cepat 2 Himpunan:** `$S + I = A + B + T$`. Tinggal masukkan angka yang diketahui untuk mencari angka yang ditanya.",
+      "**Rumus 3 Himpunan:** `$n(A \\cup B \\cup C) = n(A) + n(B) + n(C) - n(A \\cap B) - n(B \\cap C) - n(A \\cap C) + n(A \\cap B \\cap C)$`.",
+      "**Mencari yang Tidak Ikut Ketiganya:** Kurangi total orang (`$S$`) dengan hasil gabungan tiga himpunan (`$n(A \\cup B \\cup C)$`)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Permutasi (Urutan Penting) dan Kombinasi (Urutan Diabaikan)",
+    "content": "Saat menghadapi soal tentang banyaknya cara menyusun pengurus kelas, memilih juara lomba, atau menghitung banyak jabat tangan, langkah pertama yang harus Anda tentukan adalah: **apakah urutan posisi itu berpengaruh atau tidak?** Jika urutan membedakan hasil (misalnya A sebagai Juara 1 dan B sebagai Juara 2 berbeda dengan B sebagai Juara 1 dan A sebagai Juara 2), maka gunakan **permutasi** (cara menyusun objek dengan memperhatikan urutan). Sebaliknya, jika urutan tidak berpengaruh (misalnya A bersalaman dengan B sama saja dengan B bersalaman dengan A), maka gunakan **kombinasi** (cara memilih objek tanpa memperhatikan urutan).\n\nMari kita pahami simbol barunya. Tanda seru `$!$` di belakang bilangan bulat disebut **faktorial**, dan dibaca \"faktorial\". Artinya adalah perkalian mundur berurutan sampai angka $1$. Misalnya, `$4!$` dibaca \"empat faktorial\", artinya `$4 \\times 3 \\times 2 \\times 1 = 24$`. Sebagai kesepakatan matematika, `$0!$` bernilai `$1$`.\n\nSimbol `$P(n, r)$` dibaca \"permutasi `$r$` unsur dari `$n$` unsur yang tersedia\", sedangkan `$C(n, r)$` dibaca \"kombinasi `$r$` unsur dari `$n$` unsur yang tersedia\". Selain permutasi biasa, ada juga **permutasi unsur yang sama** (misalnya menyusun ulang huruf pada kata yang memiliki huruf kembar seperti STATISTIKA) dengan cara membagi `$n!$` dengan faktorial masing-masing huruf yang kembar tersebut.",
+    "keyPoints": [
+      "**Kamus Simbol Pencacahan:** `$!$` dibaca \"faktorial\" (perkalian mundur hingga $1$); `$P(n, r)$` dibaca \"permutasi $r$ dari $n$\" (urutan penting); `$C(n, r)$` dibaca \"kombinasi $r$ dari $n$\" (urutan diabaikan).",
+      "**Rumus Permutasi:** `$P(n, r) = \\frac{n!}{(n - r)!}$`. Digunakan untuk posisi jabatan (ketua-sekretaris), peringkat juara, atau susunan angka.",
+      "**Rumus Permutasi Unsur Sama:** `$P = \\frac{n!}{k_1! \\times k_2! \\times \\dots}$`, di mana `$k_1, k_2$` adalah jumlah huruf atau benda yang kembar.",
+      "**Rumus Kombinasi:** `$C(n, r) = \\frac{n!}{r! \\times (n - r)!}$`. Digunakan untuk jabat tangan, memilih tim tanpa jabatan, atau mengambil bola sekaligus."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Peluang Kejadian dan Frekuensi Harapan",
+    "content": "Jika Anda melempar satu koin uang logam, ada dua hasil yang mungkin muncul: sisi angka atau sisi gambar. Ukuran besar kecilnya kemungkinan munculnya suatu hasil tertentu disebut **peluang**. Peluang selalu bernilai antara $0$ (mustahil terjadi) hingga $1$ (pasti terjadi).\n\nSimbol `$P(A)$` dibaca \"peluang terjadinya kejadian A\". Simbol `$n(A)$` dibaca \"banyaknya hasil yang diinginkan pada kejadian A\", sedangkan `$n(S)$` dibaca \"banyaknya seluruh hasil yang mungkin terjadi\" (disebut ruang sampel). Nilai peluang dihitung dengan membagi banyaknya hasil yang diinginkan dengan banyaknya seluruh hasil yang mungkin. Misalnya, saat melempar $1$ dadu bermata enam, seluruh hasil yang mungkin ada $6$ (`$n(S) = 6$`). Jika Anda mengharapkan munculnya angka genap ($2, 4, 6$), ada $3$ hasil (`$n(A) = 3$`), sehingga peluangnya adalah `$\\frac{3}{6} = \\frac{1}{2}$`.\n\nPengembangan dari peluang adalah **frekuensi harapan**, yang ditulis dengan simbol `$F_h$` dan dibaca \"frekuensi harapan\". Frekuensi harapan menjawab pertanyaan: jika percobaan dilakukan berulang kali sebanyak `$N$` kali, kira-kira berapa kali kejadian yang diinginkan itu akan muncul? Caranya sangat sederhana: cukup kalikan nilai peluang `$P(A)$` dengan banyaknya percobaan `$N$`.",
+    "keyPoints": [
+      "**Kamus Simbol Peluang:** `$P(A)$` dibaca \"peluang kejadian A\"; `$n(A)$` dibaca \"jumlah hasil yang diharapkan\"; `$n(S)$` dibaca \"jumlah seluruh hasil yang mungkin\"; `$F_h$` dibaca \"frekuensi harapan\".",
+      "**Rumus Peluang:** `$P(A) = \\frac{n(A)}{n(S)}$` (hasil yang diharapkan dibagi seluruh hasil yang mungkin).",
+      "**Rumus Frekuensi Harapan:** `$F_h = P(A) \\times N$`, di mana `$N$` adalah banyaknya percobaan yang dilakukan.",
+      "**Ilustrasi Ruang Sampel 2 Koin:** Melempar 2 koin menghasilkan $4$ kemungkinan (`AA, AG, GA, GG`). Kemungkinan muncul satu angka dan satu gambar ada $2$ (`AG, GA`)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Pecahan Istimewa Unit (1/2 sampai 1/25) untuk Hitung Persen Cepat",
+    "content": "Dalam soal SKD CPNS, waktu pengerjaan satu soal rata-rata kurang dari satu menit. Jika Anda menjumpai soal bertuliskan `$16{,}67\\% \\times 5.400.000$` atau `$6{,}25\\% \\times 320$` lalu menghitungnya dengan perkalian bersusun desimal, Anda akan kehilangan banyak waktu berharga dan berisiko salah koma. Rahasia berhitung kilat pada soal persen adalah **mengubah angka persen desimal menjadi pecahan biasa yang sederhana**.\n\nPada bagian ini, Anda akan mengenal **pecahan unit**, yaitu pecahan yang pembilangnya (angka bagian atas) bernilai `$1$`, mulai dari `$\\frac{1}{2}$` hingga `$\\frac{1}{25}$`. Mengapa persentase tertentu memiliki koma desimal yang tampak rumit seperti `$16{,}67\\%$` atau `$14{,}28\\%$? Karena nilai `$100\\%$` dibagi dengan angka penyebut tersebut tidak menghasilkan bilangan bulat. Misalnya, `$100\\% \\div 6 = 16{,}666...\\%$` yang dibulatkan menjadi `$16{,}67\\%$`, dan `$100\\% \\div 16 = 6{,}25\\%$`. Tanda koma pada penulisan angka Indonesia seperti `$16{,}67$` dibaca \"enam belas koma enam tujuh\".\n\nDengan mengenali pasangan pecahan unit ini, hitungan yang awalnya terasa berat seketika berubah menjadi pembagian sederhana. Sebagai contoh, `$16{,}67\\% \\times 5.400.000$` cukup diubah menjadi `$\\frac{1}{6} \\times 5.400.000 = 900.000$` hanya dalam tiga detik. Begitu juga diskon `$12{,}5\\%$` langsung dibaca sebagai potongan `$\\frac{1}{8}$` bagian.",
+    "keyPoints": [
+      "**Kelompok Mudah ($1/2$ s.d. $1/10$):** `$\\frac{1}{2} = 50\\%$`; `$\\frac{1}{3} = 33{,}33\\%$`; `$\\frac{1}{4} = 25\\%$`; `$\\frac{1}{5} = 20\\%$`; `$\\frac{1}{6} = 16{,}67\\%$`; `$\\frac{1}{7} = 14{,}28\\%$`; `$\\frac{1}{8} = 12{,}5\\%$`; `$\\frac{1}{9} = 11{,}11\\%$`; `$\\frac{1}{10} = 10\\%$`. ",
+      "**Kelompok Menengah ($1/11$ s.d. $1/18$):** `$\\frac{1}{11} = 9{,}09\\%$`; `$\\frac{1}{12} = 8{,}33\\%$`; `$\\frac{1}{13} = 7{,}69\\%$`; `$\\frac{1}{14} = 7{,}14\\%$`; `$\\frac{1}{15} = 6{,}67\\%$`; `$\\frac{1}{16} = 6{,}25\\%$`; `$\\frac{1}{17} = 5{,}88\\%$`; `$\\frac{1}{18} = 5{,}56\\%$`. ",
+      "**Kelompok Kecil ($1/19$ s.d. $1/25$):** `$\\frac{1}{19} = 5{,}26\\%$`; `$\\frac{1}{20} = 5\\%$`; `$\\frac{1}{21} = 4{,}76\\%$`; `$\\frac{1}{22} = 4{,}55\\%$`; `$\\frac{1}{23} = 4{,}35\\%$`; `$\\frac{1}{24} = 4{,}17\\%$`; `$\\frac{1}{25} = 4\\%$`. ",
+      "**Tips Cek Cepat:** Kalikan dua angka depan persen dengan penyebutnya; hasilnya pasti mendekati $100$ (contoh: `$6{,}25 \\times 16 = 100$`, `$7{,}69 \\times 13 \\approx 100$`)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Kelipatan Pecahan Kunci dan Pola Angka Berulang",
+    "content": "Setelah menguasai pecahan unit yang pembilangnya $1$, langkah berikutnya adalah mengenali **kelipatan pecahan kunci** seperti `$\\frac{2}{3}$`, `$\\frac{3}{7}$`, `$\\frac{5}{8}$`, `$\\frac{4}{9}$`, `$\\frac{8}{11}$`, hingga `$\\frac{11}{12}$`. Anda tidak perlu menghafalkan puluhan angka secara terpisah karena hampir semua pecahan kunci ini memiliki **pola angka berulang** yang sangat teratur dan mudah ditebak.\n\nPola paling unik dimiliki oleh **keluarga per-7**. Semua kelipatan dari `$\\frac{1}{7}$` sampai `$\\frac{6}{7}$` selalu menggunakan urutan enam digit yang sama persis, yaitu **`142857`** yang berputar seperti roda. Untuk tahu dimulai dari angka berapa, cukup lihat angka kelipatannya: `$\\frac{1}{7}$` dimulai dari angka terkecil ke-1 (`14,2857%`), `$\\frac{2}{7}$` dimulai dari angka terkecil ke-2 (`28,5714%`), `$\\frac{3}{7}$` dimulai dari angka terkecil ke-3 (`42,8571%`), `$\\frac{4}{7}$` dimulai dari angka terkecil ke-4 (`57,1428%`), `$\\frac{5}{7}$` (`71,4285%`), dan `$\\frac{6}{7}$` (`85,7142%`).\n\nPola kembar dan teratur juga muncul pada **per-9**, **per-11**, **per-8**, **per-12**, dan **per-16**. Pada per-9, angka persennya selalu **digit kembar** kelipatan 11 (`11,11%`, `22,22%`, `44,44%`, `88,89%`). Pada per-11, angka persennya selalu **digit kembar kelipatan 9** (`09,09%`, `18,18%`, `36,36%`, `72,73%`). Sementara pada per-8, per-12, dan per-16, Anda cukup mengalikan pecahan unit dasarnya (`12,5%`, `8,33%`, atau `6,25%`) dengan angka pembilangnya.",
+    "keyPoints": [
+      "**Pola Per-3, Per-4, Per-5, Per-6:** `$\\frac{2}{3} = 66{,}67\\%$`; `$\\frac{3}{4} = 75\\%$`; `$\\frac{2}{5} = 40\\%$`; `$\\frac{5}{6} = 83{,}33\\%$`. ",
+      "**Siklus Roda 142857 (Per-7):** `$\\frac{1}{7} = 14{,}2857\\%$`; `$\\frac{2}{7} = 28{,}5714\\%$`; `$\\frac{3}{7} = 42{,}8571\\%$`; `$\\frac{4}{7} = 57{,}1428\\%$`; `$\\frac{5}{7} = 71{,}4285\\%$`; `$\\frac{6}{7} = 85{,}7142\\%$`. ",
+      "**Pola Per-8 & Per-16:** Per-8 kelipatan `$12{,}5\\%$` (`$\\frac{3}{8} = 37{,}5\\%$`, `$\\frac{5}{8} = 62{,}5\\%$`, `$\\frac{7}{8} = 87{,}5\\%$`); Per-16 kelipatan `$6{,}25\\%$` (contoh: `$\\frac{7}{16} = 43{,}75\\%$`).",
+      "**Pola Digit Kembar (Per-9 & Per-11):** Per-9 selalu kelipatan `$11{,}11\\%$` (contoh: `$\\frac{4}{9} = 44{,}44\\%$`); Per-11 selalu kelipatan `$9{,}09\\%$` (contoh: `$\\frac{4}{11} = 36{,}36\\%$`, `$\\frac{8}{11} = 72{,}73\\%$`).",
+      "**Pecahan Kunci Per-12:** `$\\frac{5}{12} = 41{,}67\\%$`; `$\\frac{7}{12} = 58{,}33\\%$`; `$\\frac{11}{12} = 91{,}67\\%$`. "
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Soal Gabungan Tingkat Lanjut (HOTS) dan Jebakan Umum",
+    "content": "Pada tingkat soal SKD lanjutan (HOTS), pembuat soal hampir selalu menggabungkan dua hingga tiga konsep yang sudah Anda pelajari sebelumnya ke dalam satu cerita. Sebagai contoh, sebuah soal dapat menggabungkan konsep **bruto, netto, dan tara** dengan **ongkos kirim dan harga jual**, atau menggabungkan **diskon bertingkat** dengan **pajak PPN**. Kunci menyelesaikan soal gabungan adalah memecahnya menjadi langkah kecil yang berurutan dan tidak melompati tahap.\n\nSalah satu jebakan yang paling sering mengecoh peserta adalah **tertukarnya acuan persentase**. Misalnya, diketahui untung $25\\%$ dari harga beli, lalu soal menanyakan berapa persen untung itu jika dihitung **terhadap harga jual**. Jika Anda tidak waspada, Anda akan langsung menjawab $25\\%$, padahal penyebutnya sudah berganti dari harga beli (`4` bagian) menjadi harga jual (`5` bagian), sehingga hasilnya berubah menjadi `$\\frac{1}{5} = 20\\%$`. Pemanfaatan pecahan istimewa dari Bagian 11 akan sangat mempercepat penyelesaian jebakan jenis ini.\n\nJebakan lainnya sering terjadi pada soal **ongkos kirim dan barang kemasan** serta **diskon ditambah pajak**. Pada barang kemasan, ongkos kirim perusahaan logistik biasanya dihitung berdasarkan **berat kotor (bruto)** karena truk membawa barang beserta kotaknya, sedangkan harga jual eceran dihitung dari **berat bersih (netto)** isinya. Selalu baca ulang setiap kalimat pertanyaan untuk memastikan basis pengalinya tidak tertukar.",
+    "keyPoints": [
+      "**Pecah Soal Cerita Secara Bertahap:** Tuliskan terlebih dahulu data yang diketahui, pisahkan biaya berdasarkan acuan berat kotor (bruto) dan berat bersih (netto).",
+      "**Waspadai Pertukaran Acuan Untung:** Jika untung diketahui terhadap harga beli (misalnya $25\\% = \\frac{1}{4}$), maka `$H_B = 4$`, `$U = 1$`, dan `$H_J = 5$`, sehingga persentase untung terhadap harga jual adalah `$\\frac{1}{5} = 20\\%$`. ",
+      "**Urutan Diskon lalu PPN:** Hitung harga setelah diskon terlebih dahulu, baru kalikan dengan faktor pajak (`$1 + \\text{pajak}$`). Jangan pernah menjumlahkan atau mengurangkan persen diskon dan persen pajak secara langsung.",
+      "**Periksa Kembali Kalimat Terakhir Soal:** Pastikan apakah pertanyaan meminta **harga akhir yang dibayar**, **nominal potongan harga**, atau **sisa barang yang belum terjual**."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Rangkuman Rumus dan Matriks Anti-Jebakan SKD",
+    "headers": [
+      "Topik & Situasi Soal",
+      "Rumus Kunci yang Dipakai",
+      "Jebakan Umum & Cara Menghindarinya"
+    ],
+    "rows": [
+      [
+        "Persentase Untung & Rugi",
+        "`$\\%U = \\frac{U}{H_B} \\times 100\\%$` atau `$\\%R = \\frac{R}{H_B} \\times 100\\%$`",
+        "Jangan membagi dengan harga jual (`$H_J$`), kecuali soal secara tegas meminta persentase terhadap harga jual."
       ],
-    },
-    {
-      type: 'summary',
-      title: '4. Cara Membaca Tabel Data & Hitungan Statistik Dasar',
-      content:
-        'Soal "Analisis Tabel Data" di SKD biasanya menampilkan tabel berisi 2–5 kolom. Peserta diminta menghitung **perbandingan (rasio)**, **persentase perubahan**, atau mencari nilai tertinggi dan terendah. Lakukan langkah berikut sebelum menjawab:',
-      keyPoints: [
-        'Baca **judul tabel** dan **satuan tiap kolom** lebih dulu, karena beda satuan (misalnya ribu dengan juta, atau meter dengan km) sering dipakai sebagai jebakan.',
-        'Tentukan dulu apa yang ditanya soal: (a) satu angka tertentu, (b) perbandingan dua angka, (c) persentase perubahan $\\frac{\\text{Baru}-\\text{Lama}}{\\text{Lama}} \\times 100\\%$, atau (d) perbandingan antarkolom.',
-        'Untuk persentase kenaikan atau penurunan, selalu pakai **nilai lama (awal)** sebagai pembagi (penyebut), bukan nilai baru.',
-        'Jika soal menanyakan "selisih tertinggi", hitung selisih tiap baris satu per satu lalu bandingkan. Jangan hanya menebak lewat tampilan angka.',
-        'Pakai **taksiran pembulatan** untuk mencoret pilihan yang salah dengan cepat. Jika hitungan kasar sudah jauh dari pilihan jawaban, langsung lewati tanpa menghitung rinci.',
+      [
+        "Mencari Harga Beli dari Harga Jual",
+        "`$H_B = \\frac{100}{100 \\pm \\%U/R} \\times H_J$`",
+        "Jangan memotong langsung harga jual dengan persen untung; pakai faktor pembalik `$100 \\pm \\%$` sebagai penyebut."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Rumus Pintas TIU: Aritmetika Sosial, Statistika, Venn & Peluang',
-      headers: ['Topik', 'Rumus Pintas', 'Catatan & Anti-Jebakan'],
-      rows: [
-        ['Diskon Ganda ($d_1\\%$ lalu $d_2\\%$)', '$D_{\\text{total}} = d_1 + d_2 - \\frac{d_1 \\cdot d_2}{100}\\%$', 'Harga akhir: $H_{\\text{akhir}} = H_0 (1 - d_1)(1 - d_2)$. Diskon $50\\% + 20\\% = 60\\%$ (bukan $70\\%$!)'],
-        ['Persentase Untung & Rugi', '$\\%U = \\frac{H_J - H_B}{H_B} \\times 100\\%$', 'Selalu bagi dengan **Harga Beli ($H_B$)**! Cari $H_B$: $H_B = \\frac{100}{100 + \\%U} \\times H_J$'],
-        ['Bruto, Netto & Tara', '$\\text{Bruto} = \\text{Netto} + \\text{Tara}$', '$\\text{Tara} = \\%\\text{Tara} \\times \\text{Bruto}$; $\\text{Netto} = (100\\% - \\%\\text{Tara}) \\times \\text{Bruto}$'],
-        ['Bunga Tunggal Bank', '$I = M \\times i \\times \\frac{t}{12}$ (bulan)', 'Jika $t$ dalam tahun: $I = M \\times i \\times t$; Tabungan akhir $= M + I$'],
-        ['Rata-Rata Gabungan', '$\\bar{x}_{\\text{gab}} = \\frac{n_1 \\bar{x}_1 + n_2 \\bar{x}_2}{n_1 + n_2}$', 'Trik Jungkat-Jungkit: $\\frac{n_1}{n_2} = \\frac{|\\bar{x}_{\\text{gab}} - \\bar{x}_2|}{|\\bar{x}_{\\text{gab}} - \\bar{x}_1|}$'],
-        ['Diagram Venn 2 Himpunan', '$S + I = A + B + T$', '$S$ = semesta, $I = n(A \\cap B)$ (keduanya), $T$ = tidak keduanya'],
-        ['Diagram Venn 3 Himpunan', '$n(A\\cup B\\cup C) = n(A)+n(B)+n(C) - n(A\\cap B) - n(A\\cap C) - n(B\\cap C) + n(A\\cap B\\cap C)$', 'Versi Semesta: $S = \\sum n(X) - \\sum n(X\\cap Y) + n(A\\cap B\\cap C) + T$'],
-        ['Permutasi (Urutan Penting)', '$P(n, r) = \\frac{n!}{(n - r)!}$', 'Jabatan (ketua-sekretaris-bendahara), sandi/kode angka, susunan berbaris'],
-        ['Permutasi Siklis & Unsur Sama', '$P_{\\text{siklis}} = (n - 1)!$ ; $P_{\\text{sama}} = \\frac{n!}{k_1!\\,k_2!\\dots}$', 'Meja bundar = siklis; jika $k$ orang wajib berdampingan, ikat jadi $1$ blok!'],
-        ['Kombinasi (Urutan Diabaikan)', '$C(n, r) = \\frac{n!}{r!\\,(n - r)!}$', 'Pemilihan tim/panitia tanpa jabatan, jabat tangan: $C(n, 2) = \\frac{n(n-1)}{2}$'],
-        ['Peluang & Frekuensi Harapan', '$P(A) = \\frac{n(A)}{n(S)}$ ; $P(A^c) = 1 - P(A)$', '$F_h = P(A) \\times N$; Saling lepas: $P(A\\cup B) = P(A)+P(B)$; Bebas: $P(A\\cap B)=P(A)P(B)$'],
+      [
+        "Diskon Ganda & Pajak (PPN)",
+        "`$\\text{Bayar} = H_{\\text{awal}} \\times (1 - d_1) \\times (1 - d_2) \\times (1 + \\text{PPN})$`",
+        "Diskon $40\\% + 25\\%$ bukan $65\\%$, dan diskon $20\\%$ + PPN $10\\%$ bukan diskon $10\\%$; hitung berurutan."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '6. Pecahan Istimewa Unit (1/2 s.d. 1/25) & Trik Persen Cepat',
-      headers: ['Pecahan', 'Desimal', 'Persentase', 'Catatan / Pola Pengingat'],
-      rows: [
-        ['$\\frac{1}{2}$', '$0{,}5$', '$50\\%$', 'Setengah; acuan pembagian 2'],
-        ['$\\frac{1}{3}$', '$0{,}333\\dots$', '$33{,}33\\%$', 'Persis $\\frac{100}{3}\\%$; perhatikan akhiran $\\dots,33$'],
-        ['$\\frac{1}{4}$', '$0{,}25$', '$25\\%$', 'Seperempat; $\\frac{1}{2}$ dari $\\frac{1}{2}$'],
-        ['$\\frac{1}{5}$', '$0{,}2$', '$20\\%$', 'Setiap kelipatan $\\frac{1}{5}$ naik $20\\%$'],
-        ['$\\frac{1}{6}$', '$0{,}1667$', '$16{,}67\\%$', 'Setengah dari $\\frac{1}{3}$ ($33{,}33\\% \\div 2$)'],
-        ['$\\frac{1}{7}$', '$0{,}142857\\dots$', '$14{,}29\\%$', 'Siklus abadi $142857$ (sering keluar: $14{,}28\\% = \\frac{1}{7}$)'],
-        ['$\\frac{1}{8}$', '$0{,}125$', '$12{,}5\\%$', 'Setengah dari $\\frac{1}{4}$ ($25\\% \\div 2$)'],
-        ['$\\frac{1}{9}$', '$0{,}1111\\dots$', '$11{,}11\\%$', 'Digit kembar: $\\frac{n}{9} \\approx (11n){,}(11n)\\%$'],
-        ['$\\frac{1}{10}$', '$0{,}1$', '$10\\%$', 'Geser koma 1 digit ke kiri'],
-        ['$\\frac{1}{11}$', '$0{,}0909\\dots$', '$9{,}09\\%$', 'Kelipatan $9$: $\\frac{n}{11} = (9n){,}(9n)\\%$'],
-        ['$\\frac{1}{12}$', '$0{,}0833\\dots$', '$8{,}33\\%$', 'Setengah dari $\\frac{1}{6}$ ($16{,}67\\% \\div 2$)'],
-        ['$\\frac{1}{13}$', '$0{,}0769$', '$7{,}69\\%$', 'Mendekati $7{,}7\\%$; cek $13 \\times 77 = 1001$'],
-        ['$\\frac{1}{14}$', '$0{,}0714$', '$7{,}14\\%$', 'Setengah dari $\\frac{1}{7}$ ($14{,}28\\% \\div 2$)'],
-        ['$\\frac{1}{15}$', '$0{,}0667$', '$6{,}67\\%$', 'Sepertiga dari $20\\%$ ($\\frac{1}{3} \\times \\frac{1}{5}$)'],
-        ['$\\frac{1}{16}$', '$0{,}0625$', '$6{,}25\\%$', 'Setengah dari $\\frac{1}{8}$ ($12{,}5\\% \\div 2$)'],
-        ['$\\frac{1}{17}$', '$0{,}0588$', '$5{,}88\\%$', 'Sedikit di bawah $6\\%$ ($17 \\times 5{,}88 \\approx 100$)'],
-        ['$\\frac{1}{18}$', '$0{,}0556$', '$5{,}56\\%$', 'Setengah dari $\\frac{1}{9}$ ($11{,}11\\% \\div 2$)'],
-        ['$\\frac{1}{19}$', '$0{,}0526$', '$5{,}26\\%$', 'Sedikit di atas $5\\%$ ($19 \\times 5{,}26 \\approx 100$)'],
-        ['$\\frac{1}{20}$', '$0{,}05$', '$5\\%$', 'Seperdua puluh; $5\\% \\times 20 = 100\\%$'],
-        ['$\\frac{1}{21}$', '$0{,}0476$', '$4{,}76\\%$', 'Sepertiga dari $\\frac{1}{7}$ ($14{,}28\\% \\div 3$)'],
-        ['$\\frac{1}{22}$', '$0{,}0455$', '$4{,}55\\%$', 'Setengah dari $\\frac{1}{11}$ ($9{,}09\\% \\div 2$)'],
-        ['$\\frac{1}{23}$', '$0{,}0435$', '$4{,}35\\%$', 'Antara $4{,}5\\%$ dan $4{,}17\\%$ ($23 \\times 4{,}35 \\approx 100$)'],
-        ['$\\frac{1}{24}$', '$0{,}0417$', '$4{,}17\\%$', 'Setengah dari $\\frac{1}{12}$ ($8{,}33\\% \\div 2$)'],
-        ['$\\frac{1}{25}$', '$0{,}04$', '$4\\%$', 'Pas $4\\%$ karena $25 \\times 4 = 100$'],
+      [
+        "Harga Label agar Untung Setelah Diskon",
+        "`$H_{\\text{bandrol}} = H_B \\times \\frac{1 + u}{1 - d}$`",
+        "Menambah harga modal hanya sebesar `$u + d$` tidak cukup karena diskon memotong dari harga bandrol yang lebih tinggi."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '7. Kelipatan Pecahan Kunci & Pola Berulang (2/3, 3/4, Per-7, 8, 9, 11, 12)',
-      headers: ['Kelompok', 'Pecahan', 'Desimal & Persen', 'Rumus Pola Cepat'],
-      rows: [
-        ['Per-3 & Per-4', '$\\frac{2}{3},\\ \\frac{3}{4}$', '$66{,}67\\%\\ (0{,}667);\\ 75\\%\\ (0{,}75)$', '$\\frac{2}{3} = 2 \\times 33{,}33\\%$; $\\frac{3}{4} = 3 \\times 25\\%$'],
-        ['Per-5', '$\\frac{2}{5},\\ \\frac{3}{5},\\ \\frac{4}{5}$', '$40\\%\\ (0{,}4);\\ 60\\%\\ (0{,}6);\\ 80\\%\\ (0{,}8)$', 'Kalikan pembilang dengan $20\\%$'],
-        ['Per-6', '$\\frac{5}{6}$', '$83{,}33\\%\\ (0{,}8333)$', '$100\\% - 16{,}67\\% = 83{,}33\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{1}{7}$', '$14{,}2857\\%\\ (0{,}\\overline{142857})$', 'Mulai dari digit terkecil ke-1: $1 \\to 14{,}28\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{2}{7}$', '$28{,}5714\\%\\ (0{,}\\overline{285714})$', 'Mulai dari digit terkecil ke-2: $2 \\to 28{,}57\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{3}{7}$', '$42{,}8571\\%\\ (0{,}\\overline{428571})$', 'Mulai dari digit terkecil ke-3: $4 \\to 42{,}86\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{4}{7}$', '$57{,}1428\\%\\ (0{,}\\overline{571428})$', 'Mulai dari digit terkecil ke-4: $5 \\to 57{,}14\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{5}{7}$', '$71{,}4285\\%\\ (0{,}\\overline{714285})$', 'Mulai dari digit terkecil ke-5: $7 \\to 71{,}43\\%$'],
-        ['Per-7 ($142857$)', '$\\frac{6}{7}$', '$85{,}7142\\%\\ (0{,}\\overline{857142})$', 'Mulai dari digit terkecil ke-6: $8 \\to 85{,}71\\%$'],
-        ['Per-8 (Ganjil)', '$\\frac{1}{8},\\ \\frac{3}{8},\\ \\frac{5}{8},\\ \\frac{7}{8}$', '$12{,}5\\%;\\ 37{,}5\\%;\\ 62{,}5\\%;\\ 87{,}5\\%$', 'Genapnya: $\\frac{2}{8}=25\\%$, $\\frac{4}{8}=50\\%$, $\\frac{6}{8}=75\\%$'],
-        ['Per-9 (1–4)', '$\\frac{1}{9},\\ \\frac{2}{9},\\ \\frac{3}{9},\\ \\frac{4}{9}$', '$11{,}11\\%;\\ 22{,}22\\%;\\ 33{,}33\\%;\\ 44{,}44\\%$', 'Digit kembar $n \\times 11{,}11\\%$ ($\\frac{3}{9}=\\frac{1}{3}$)'],
-        ['Per-9 (5–8)', '$\\frac{5}{9},\\ \\frac{6}{9},\\ \\frac{7}{9},\\ \\frac{8}{9}$', '$55{,}56\\%;\\ 66{,}67\\%;\\ 77{,}78\\%;\\ 88{,}89\\%$', '$\\frac{6}{9}=\\frac{2}{3}$; pembulatan naik mulai $\\frac{5}{9}$'],
-        ['Per-11 (1–5)', '$\\frac{1}{11},\\ \\frac{2}{11},\\ \\frac{3}{11},\\ \\frac{4}{11},\\ \\frac{5}{11}$', '$9{,}09\\%;\\ 18{,}18\\%;\\ 27{,}27\\%;\\ 36{,}36\\%;\\ 45{,}45\\%$', 'Pola $9n{,}09n\\%$ ($0{,}\\overline{09}, 0{,}\\overline{18}, \\dots$)'],
-        ['Per-11 (6–10)', '$\\frac{6}{11},\\ \\frac{7}{11},\\ \\frac{8}{11},\\ \\frac{9}{11},\\ \\frac{10}{11}$', '$54{,}55\\%;\\ 63{,}64\\%;\\ 72{,}73\\%;\\ 81{,}82\\%;\\ 90{,}91\\%$', 'Pola $9n{,}09n\\%$ ($0{,}\\overline{54}, \\dots, 0{,}\\overline{90}$)'],
-        ['Per-12 (Kunci)', '$\\frac{1}{12},\\ \\frac{5}{12},\\ \\frac{7}{12},\\ \\frac{11}{12}$', '$8{,}33\\%;\\ 41{,}67\\%;\\ 58{,}33\\%;\\ 91{,}67\\%$', 'Lainnya disederhanakan: $\\frac{2}{12}=\\frac{1}{6}, \\frac{3}{12}=\\frac{1}{4}, \\frac{4}{12}=\\frac{1}{3}, \\frac{8}{12}=\\frac{2}{3}, \\frac{9}{12}=\\frac{3}{4}, \\frac{10}{12}=\\frac{5}{6}$'],
-        ['Per-15 & Per-16', '$\\frac{2}{15},\\ \\frac{3}{16},\\ \\frac{5}{16},\\ \\frac{7}{16}$', '$13{,}33\\%;\\ 18{,}75\\%;\\ 31{,}25\\%;\\ 43{,}75\\%$', 'Per-16 ganjil kelipatan $6{,}25\\%$; $\\frac{1}{20}=5\\%$, $\\frac{1}{25}=4\\%$'],
+      [
+        "Bruto, Netto & Tara",
+        "`$\\text{Tara} = \\%\\text{Tara} \\times \\text{Bruto}$`; `$\\text{Netto} = \\text{Bruto} - \\text{Tara}$`",
+        "Persen tara selalu dikalikan ke **bruto** (berat kotor); periksa apakah harga atau ongkir memakai bruto atau netto."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '8. Lembar Hafalan Cepat & Matriks Anti-Jebakan',
-      headers: [
-        'Topik / Kasus Khusus',
-        'Rumus Pintas & Aturan Kunci',
-        'Jebakan Hitungan & Cara Menghindarinya',
+      [
+        "Bunga Tunggal & Cicilan Tetap (Flat)",
+        "`$I = M \\times i \\times \\frac{t}{12}$`; Cicilan = Pokok/bln + Bunga/bln",
+        "Ubah lama waktu ke satuan tahun (`$\\frac{t}{12}$`) jika suku bunga per tahun; jangan lupa menjumlahkan modal + bunga jika ditanya saldo akhir."
       ],
-      rows: [
-        [
-          'Untung, Rugi & Mencari Harga Beli ($H_B$)',
-          '$\\%U = \\frac{H_J - H_B}{H_B} \\times 100\\%$; $H_B = \\frac{100}{100 + \\%U} \\times H_J$ (untung) atau $H_B = \\frac{100}{100 - \\%R} \\times H_J$ (rugi)',
-          'Persentase laba/rugi SELALU dibagi $H_B$, bukan $H_J$! Jangan mencari $H_B$ dengan mengalikan $H_J \\times (1 - \\%U)$, gunakan pembagian $(1 + \\%U)$.',
-        ],
-        [
-          'Diskon Ganda & Diskon + Pajak (PPN)',
-          '$D_{\\text{total}} = d_1 + d_2 - \\frac{d_1 d_2}{100}\\%$; $H_{\\text{akhir}} = H_0 (1 - d_1)(1 - d_2)$; dengan PPN $p$: $H_{\\text{akhir}} = H_0(1-d_1)(1-d_2)(1+p)$',
-          'Diskon $50\\% + 20\\% = 60\\%$ (BUKAN $70\\%$!). Diskon $20\\%$ lalu pajak $10\\%$ memberi pengali $0{,}8 \\times 1{,}1 = 0{,}88$ (turun $12\\%$, bukan $10\\%$).',
-        ],
-        [
-          'Harga Bandrol agar Tetap Untung Setelah Diskon',
-          '$H_{\\text{bandrol}} \\times (1 - d) = H_B \\times (1 + u) \\implies H_{\\text{bandrol}} = H_B \\times \\frac{1 + u}{1 - d}$',
-          'Jangan sekadar menjumlahkan persentase untung dan diskon ($u + d$)! Jika modal $100$, ingin untung $20\\%$ setelah diskon $20\\%$, harga bandrol $= 100 \\times \\frac{1{,}2}{0{,}8} = 150$.',
-        ],
-        [
-          'Pecahan Istimewa untuk Persentase Sosial Cepat',
-          '$12{,}5\\%=\\frac{1}{8};\\ 14{,}28\\%=\\frac{1}{7};\\ 16{,}67\\%=\\frac{1}{6};\\ 25\\%=\\frac{1}{4};\\ 33{,}33\\%=\\frac{1}{3};\\ 37{,}5\\%=\\frac{3}{8};\\ 66{,}67\\%=\\frac{2}{3};\\ 83{,}33\\%=\\frac{5}{6}$; komutatif $a\\%\\cdot b = b\\%\\cdot a$',
-          'Laba $\\frac{1}{4}$ dari $H_B$ ($25\\%$) setara dengan $\\frac{1}{5}$ dari $H_J$ ($20\\%$); rugi $\\frac{1}{5}$ dari $H_B$ ($20\\%$) setara $\\frac{1}{4}$ dari $H_J$.',
-        ],
-        [
-          'Bruto, Netto & Tara',
-          '$\\text{Bruto} = \\text{Netto} + \\text{Tara}$; $\\text{Tara} = \\%\\text{Tara} \\times \\text{Bruto}$; $\\text{Netto} = (100\\% - \\%\\text{Tara}) \\times \\text{Bruto}$',
-          'Persentase Tara selalu dihitung dari BRUTO (berat kotor), bukan Netto! Harga jual isi bersih dihitung berdasarkan berat Netto.',
-        ],
-        [
-          'Bunga Tunggal & Angsuran Flat',
-          '$I = M \\times i \\times \\frac{t}{12}$ ($t$ dalam bulan); $M_{\\text{akhir}} = M + I$; angsuran/bln $= \\frac{M}{n} + M \\cdot \\frac{i_{\\text{tahun}}}{12}$; $t(\\text{bln}) = \\frac{I}{M \\cdot i_{\\text{tahun}}} \\times 12$',
-          'Jebakan tersering: lupa membagi suku bunga tahunan dengan $12$ saat lama menabung/angsuran dinyatakan dalam bulan, atau tertukar antara nilai bunga ($I$) dan tabungan akhir ($M+I$).',
-        ],
-        [
-          'Analisis Tabel Data: Perubahan, Kontribusi & Satuan',
-          '$\\Delta\\% = \\frac{\\text{Baru} - \\text{Lama}}{\\text{Lama}} \\times 100\\%$; $\\%\\text{Kontribusi} = \\frac{\\text{Bagian}}{\\text{Total Kolom/Baris}} \\times 100\\%$',
-          'Selalu bagi perubahan dengan nilai LAMA (tahun awal), bukan nilai baru! Periksa catatan satuan di header tabel (ribuan, jutaan, atau persen) sebelum membandingkan dua kolom.',
-        ],
+      [
+        "Tabel Data (Satuan, Perubahan, Kontribusi)",
+        "`$\\Delta\\% = \\frac{\\text{Baru} - \\text{Lama}}{\\text{Lama}} \\times 100\\%$`",
+        "Cek satuan di kepala tabel (ribu/juta) sebelum membagi; pembagi perubahan persen selalu **nilai lama/awal**."
       ],
-    },
-  ],
+      [
+        "Rata-Rata Gabungan",
+        "`$\\bar{x}_{\\text{gab}} = \\frac{n_1\\bar{x}_1 + n_2\\bar{x}_2}{n_1 + n_2}$`",
+        "Dilarang menjumlahkan dua rata-rata lalu dibagi 2 jika jumlah anggota (`$n_1$` dan `$n_2$`) tidak sama."
+      ],
+      [
+        "Diagram Venn (2 & 3 Himpunan)",
+        "2 Himpunan: `$S + I = A + B + T$`",
+        "Pada 3 himpunan, irisan dua kelompok dikurangkan, lalu irisan ketiganya wajib ditambahkan kembali."
+      ],
+      [
+        "Permutasi, Kombinasi & Peluang",
+        "Permutasi (urutan penting), Kombinasi (urutan bebas), `$F_h = P(A) \\times N$`",
+        "Jabatan/juara memakai permutasi; jabat tangan/pilih tim bebas memakai kombinasi."
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-N06-MD-01',

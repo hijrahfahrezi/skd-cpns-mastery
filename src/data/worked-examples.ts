@@ -6394,97 +6394,92 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-N06": {
     "0": [
       {
-        "question": "Seorang pedagang membeli jaket seharga Rp320.000, lalu menjualnya kembali seharga Rp368.000. Berapa persentase keuntungan yang diperoleh pedagang tersebut?",
+        "pattern": "Identifikasi Komponen & Persen Untung Dasar",
+        "question": "Ibu Rina membeli sebuah tas seharga Rp200.000, lalu menjualnya kembali kepada temannya seharga Rp240.000. Berapa persen keuntungan yang diperoleh Ibu Rina?",
         "options": [
-          "A. $12\\%$",
-          "B. $14\\%$",
-          "C. $15\\%$",
-          "D. $16\\%$",
-          "E. $18\\%$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung nominal keuntungan terlebih dahulu: $U = 368.000 - 320.000 = \\text{Rp}48.000$. Bagi keuntungan dengan **harga beli**: $\\%U = \\frac{48.000}{320.000} \\times 100\\% = \\frac{3}{20} \\times 100\\% = 15\\%$."
-      },
-      {
-        "question": "Sebuah toko memberikan diskon bertingkat $40\\%$ lalu tambahan diskon $25\\%$ untuk sebuah koper seharga Rp800.000. Berapa harga akhir yang harus dibayar pembeli?",
-        "options": [
-          "A. $\\text{Rp}280.000$",
-          "B. $\\text{Rp}320.000$",
-          "C. $\\text{Rp}360.000$",
-          "D. $\\text{Rp}400.000$",
-          "E. $\\text{Rp}440.000$"
-        ],
-        "answer": "C",
-        "explanation": "Kalikan harga awal dengan faktor bayar tiap diskon: $\\text{Bayar} = 800.000 \\times (1 - 0{,}40) \\times (1 - 0{,}25) = 800.000 \\times 0{,}60 \\times 0{,}75 = \\text{Rp}360.000$."
-      },
-      {
-        "question": "Sebuah ponsel dijual seharga Rp2.760.000 dan memberikan keuntungan $15\\%$ bagi penjual. Berapakah harga beli ponsel tersebut?",
-        "options": [
-          "A. $\\text{Rp}2.346.000$",
-          "B. $\\text{Rp}2.400.000$",
-          "C. $\\text{Rp}2.450.000$",
-          "D. $\\text{Rp}2.500.000$",
-          "E. $\\text{Rp}2.520.000$"
+          "A. $10\\%$",
+          "B. $20\\%$",
+          "C. $25\\%$",
+          "D. $30\\%$",
+          "E. $40\\%$"
         ],
         "answer": "B",
-        "explanation": "Gunakan rumus mencari **harga beli** saat untung: $H_B = \\frac{100}{100 + 15} \\times 2.760.000 = \\frac{100}{115} \\times 2.760.000 = 100 \\times 24.000 = \\text{Rp}2.400.000$."
+        "explanation": "Identifikasi komponen dasar: harga beli (`$H_B$`) adalah $\\text{Rp}200.000$ dan harga jual (`$H_J$`) adalah $\\text{Rp}240.000$. Karena harga jual lebih besar dari harga beli, maka diperoleh keuntungan (`$U$`) sebesar `$U = 240.000 - 200.000 = \\text{Rp}40.000$`. Dibandingkan dengan modal awal, persentase keuntungannya adalah `$\\frac{40.000}{200.000} \\times 100\\% = \\frac{1}{5} \\times 100\\% = 20\\%$`."
+      },
+      {
+        "pattern": "Menghitung Nominal Kerugian Dasar",
+        "question": "Sebuah toko buku membeli $1$ lusin buku tulis seharga Rp60.000, lalu seluruh buku tersebut terjual habis dengan total pendapatan Rp54.000. Berapa rupiah kerugian yang dialami toko tersebut?",
+        "options": [
+          "A. $\\text{Rp}3.000$",
+          "B. $\\text{Rp}4.000$",
+          "C. $\\text{Rp}5.000$",
+          "D. $\\text{Rp}6.000$",
+          "E. $\\text{Rp}8.000$"
+        ],
+        "answer": "D",
+        "explanation": "Harga beli (`$H_B$`) toko adalah $\\text{Rp}60.000$, sedangkan total harga jual (`$H_J$`) adalah $\\text{Rp}54.000$. Karena harga jual lebih kecil dari harga beli, toko mengalami kerugian (`$R$`) sebesar `$R = H_B - H_J = 60.000 - 54.000 = \\text{Rp}6.000$`."
       }
     ],
     "1": [
       {
-        "question": "Pak Hendra menabung sebesar Rp8.000.000 di bank dengan bunga tunggal $9\\%$ per tahun. Berapa jumlah tabungan Pak Hendra setelah $8$ bulan?",
+        "pattern": "Persentase Untung terhadap Harga Beli",
+        "question": "Seorang pedagang membeli jaket seharga Rp320.000, lalu menjualnya kembali seharga Rp368.000. Berapa persentase keuntungan yang diperoleh pedagang tersebut?",
         "options": [
-          "A. $\\text{Rp}8.360.000$",
-          "B. $\\text{Rp}8.420.000$",
-          "C. $\\text{Rp}8.480.000$",
-          "D. $\\text{Rp}8.540.000$",
-          "E. $\\text{Rp}8.720.000$"
+          "A. $15\\%$",
+          "B. $16\\%$",
+          "C. $18\\%$",
+          "D. $20\\%$",
+          "E. $22\\%$"
         ],
-        "answer": "C",
-        "explanation": "Hitung **bunga tunggal** selama $8$ bulan: $I = 8.000.000 \\times 9\\% \\times \\frac{8}{12} = 8.000.000 \\times 0{,}06 = \\text{Rp}480.000$. Jumlah tabungan akhir $= 8.000.000 + 480.000 = \\text{Rp}8.480.000$."
+        "answer": "A",
+        "explanation": "Hitung nominal keuntungan terlebih dahulu: `$U = 368.000 - 320.000 = \\text{Rp}48.000$`. Bagi nominal keuntungan dengan **harga beli (`$H_B$`)** sebagai acuan: `$\\%U = \\frac{48.000}{320.000} \\times 100\\% = \\frac{3}{20} \\times 100\\% = 15\\%$`."
       },
       {
-        "question": "Ibu Siska meminjam dana koperasi sebesar Rp9.000.000 yang diangsur selama $18$ bulan dengan bunga tunggal $1\\%$ per bulan (flat). Berapa besar angsuran setiap bulannya?",
+        "pattern": "Mencari Harga Beli saat Mengalami Rugi",
+        "question": "Seorang pedagang menjual sepeda motor bekas seharga Rp10.200.000 dan mengalami kerugian $15\\%$. Berapa rupiah harga beli sepeda motor tersebut?",
         "options": [
-          "A. $\\text{Rp}540.000$",
-          "B. $\\text{Rp}560.000$",
-          "C. $\\text{Rp}590.000$",
-          "D. $\\text{Rp}600.000$",
-          "E. $\\text{Rp}650.000$"
+          "A. $\\text{Rp}11.500.000$",
+          "B. $\\text{Rp}12.000.000$",
+          "C. $\\text{Rp}12.200.000$",
+          "D. $\\text{Rp}12.500.000$",
+          "E. $\\text{Rp}12.800.000$"
         ],
-        "answer": "C",
-        "explanation": "Cicilan pokok per bulan $= \\frac{9.000.000}{18} = \\text{Rp}500.000$, sedangkan bunga per bulan $= 1\\% \\times 9.000.000 = \\text{Rp}90.000$. Total **angsuran bulanan** $= 500.000 + 90.000 = \\text{Rp}590.000$."
-      },
-      {
-        "question": "Modal sebesar Rp4.000.000 didepositokan dengan bunga tunggal $6\\%$ per tahun. Setelah beberapa bulan, bunganya terkumpul sebesar Rp300.000. Berapa bulan lama deposito tersebut?",
-        "options": [
-          "A. $12\\text{ bulan}$",
-          "B. $14\\text{ bulan}$",
-          "C. $15\\text{ bulan}$",
-          "D. $16\\text{ bulan}$",
-          "E. $18\\text{ bulan}$"
-        ],
-        "answer": "C",
-        "explanation": "Substitusikan ke rumus bunga tunggal $I = M \\times i \\times \\frac{t}{12}$: $300.000 = 4.000.000 \\times 6\\% \\times \\frac{t}{12} \\implies 300.000 = 20.000 \\times t \\implies t = 15\\text{ bulan}$."
+        "answer": "B",
+        "explanation": "Karena mengalami kerugian $15\\%$, harga jual bernilai $100\\% - 15\\% = 85\\%$ dari harga beli. Gunakan rumus membalik mencari **harga beli**: `$H_B = \\frac{100}{100 - 15} \\times 10.200.000 = \\frac{100}{85} \\times 10.200.000 = 100 \\times 120.000 = \\text{Rp}12.000.000$`."
       }
     ],
     "2": [
       {
-        "pattern": "Bruto",
-        "question": "Sebuah peti buah memiliki berat bersih (netto) $38{,}5$ kg dan berat peti kosong (tara) $1{,}5$ kg. Jika harga beli per kg bruto adalah Rp14.000, berapa harga beli satu peti buah tersebut?",
+        "pattern": "Menghitung Harga Akhir Diskon Ganda",
+        "question": "Sebuah toko memberikan potongan harga (diskon) bertingkat $40\\%$ lalu tambahan diskon $25\\%$ untuk sebuah koper seharga Rp800.000. Berapa harga akhir yang harus dibayar pembeli?",
         "options": [
-          "A. $\\text{Rp}539.000$",
-          "B. $\\text{Rp}550.000$",
-          "C. $\\text{Rp}560.000$",
-          "D. $\\text{Rp}574.000$",
-          "E. $\\text{Rp}588.000$"
+          "A. $\\text{Rp}280.000$",
+          "B. $\\text{Rp}300.000$",
+          "C. $\\text{Rp}320.000$",
+          "D. $\\text{Rp}360.000$",
+          "E. $\\text{Rp}400.000$"
         ],
-        "answer": "C",
-        "explanation": "Hitung berat kotor terlebih dahulu: $\\text{Bruto} = \\text{Netto} + \\text{Tara} = 38{,}5 + 1{,}5 = 40\\text{ kg}$. Harga beli satu peti $= 40 \\times 14.000 = \\text{Rp}560.000$."
+        "answer": "D",
+        "explanation": "Kalikan harga awal dengan sisa bayar dari setiap tingkat diskon secara berurutan: `$\\text{Bayar} = 800.000 \\times (1 - 0{,}40) \\times (1 - 0{,}25) = 800.000 \\times 0{,}60 \\times 0{,}75 = 480.000 \\times 0{,}75 = \\text{Rp}360.000$`."
       },
       {
-        "pattern": "Netto",
-        "question": "Sekarung gula pasir memiliki bruto $60$ kg dengan persentase tara $2{,}5\\%$. Jika gula dijual eceran Rp16.000 per kg netto, berapa total hasil penjualan seluruh gula tersebut?",
+        "pattern": "Menentukan Harga Bandrol agar Tetap Untung",
+        "question": "Sebuah toko membeli kemeja dengan modal Rp160.000. Berapa harga label (bandrol) yang harus dipasang agar toko tetap untung $25\\%$ setelah memberi diskon $20\\%$?",
+        "options": [
+          "A. $\\text{Rp}250.000$",
+          "B. $\\text{Rp}260.000$",
+          "C. $\\text{Rp}270.000$",
+          "D. $\\text{Rp}280.000$",
+          "E. $\\text{Rp}300.000$"
+        ],
+        "answer": "A",
+        "explanation": "Gunakan rumus **harga bandrol**: `$H_{\\text{bandrol}} = H_B \\times \\frac{1 + u}{1 - d} = 160.000 \\times \\frac{1 + 0{,}25}{1 - 0{,}20} = 160.000 \\times \\frac{1{,}25}{0{,}80} = 160.000 \\times \\frac{25}{16} = \\text{Rp}250.000$`. Pembuktian: jika harga Rp250.000 didiskon $20\\%$, pembayarannya Rp200.000, sehingga tetap untung Rp40.000 ($25\\%$ dari modal Rp160.000)."
+      }
+    ],
+    "3": [
+      {
+        "pattern": "Menghitung Netto dan Penjualan dari Bruto & % Tara",
+        "question": "Sekarung gula pasir memiliki berat kotor (bruto) $60\\text{ kg}$ dengan persentase berat kemasan (tara) $2{,}5\\%$. Jika gula dijual eceran Rp16.000 per kg berat bersih (netto), berapa total hasil penjualan seluruh gula tersebut?",
         "options": [
           "A. $\\text{Rp}912.000$",
           "B. $\\text{Rp}924.000$",
@@ -6493,11 +6488,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $\\text{Rp}960.000$"
         ],
         "answer": "C",
-        "explanation": "Hitung berat kemasan dari bruto: $\\text{Tara} = 2{,}5\\% \\times 60 = 1{,}5\\text{ kg}$, sehingga $\\text{Netto} = 60 - 1{,}5 = 58{,}5\\text{ kg}$. Total hasil penjualan $= 58{,}5 \\times 16.000 = \\text{Rp}936.000$."
+        "explanation": "Hitung berat kemasan dari berat kotor (bruto): `$\\text{Tara} = 2{,}5\\% \\times 60 = 1{,}5\\text{ kg}$`. Maka berat bersih isinya adalah `$\\text{Netto} = 60 - 1{,}5 = 58{,}5\\text{ kg}$`. Total hasil penjualan seluruh gula $= 58{,}5 \\times 16.000 = \\text{Rp}936.000$."
       },
       {
-        "pattern": "Tara",
-        "question": "Sebuah kardus minyak goreng memiliki berat kotor $25$ kg dan berat bersih isi $24$ kg. Berapa persentase tara kardus tersebut?",
+        "pattern": "Menghitung Persentase Tara terhadap Bruto",
+        "question": "Sebuah kardus minyak goreng memiliki berat kotor $25\\text{ kg}$ dan berat bersih isi $24\\text{ kg}$. Berapa persentase berat kemasan (tara) kardus tersebut?",
         "options": [
           "A. $2\\%$",
           "B. $4\\%$",
@@ -6506,23 +6501,40 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $10\\%$"
         ],
         "answer": "B",
-        "explanation": "Berat kemasan $\\text{Tara} = 25 - 24 = 1\\text{ kg}$. Hitung **persentase tara terhadap bruto**: $\\%\\text{Tara} = \\frac{1}{25} \\times 100\\% = 4\\%$."
-      },
+        "explanation": "Hitung berat kemasannya terlebih dahulu: `$\\text{Tara} = \\text{Bruto} - \\text{Netto} = 25 - 24 = 1\\text{ kg}$`. Bagikan berat kemasan dengan berat kotor (bruto): `$\\%\\text{Tara} = \\frac{1}{25} \\times 100\\% = 4\\%$`."
+      }
+    ],
+    "4": [
       {
-        "pattern": "Diskon Ganda",
-        "question": "Sebuah blazer berlabel harga Rp600.000 mendapat diskon $20\\%$ lalu diskon tambahan $10\\%$. Berapa rupiah total potongan harga yang diterima pembeli?",
+        "pattern": "Bunga Tunggal Tabungan Bank",
+        "question": "Pak Hendra menabung sebesar Rp8.000.000 di bank dengan bunga tunggal $9\\%$ per tahun. Berapa jumlah tabungan Pak Hendra setelah $8$ bulan?",
         "options": [
-          "A. $\\text{Rp}144.000$",
-          "B. $\\text{Rp}156.000$",
-          "C. $\\text{Rp}168.000$",
-          "D. $\\text{Rp}180.000$",
-          "E. $\\text{Rp}192.000$"
+          "A. $\\text{Rp}8.320.000$",
+          "B. $\\text{Rp}8.360.000$",
+          "C. $\\text{Rp}8.400.000$",
+          "D. $\\text{Rp}8.440.000$",
+          "E. $\\text{Rp}8.480.000$"
         ],
-        "answer": "C",
-        "explanation": "Harga yang harus dibayar $= 600.000 \\times 0{,}8 \\times 0{,}9 = \\text{Rp}432.000$. Maka total **potongan harga** adalah $600.000 - 432.000 = \\text{Rp}168.000$."
+        "answer": "E",
+        "explanation": "Hitung **bunga tunggal** selama $8$ bulan: `$I = M \\times i \\times \\frac{t}{12} = 8.000.000 \\times 9\\% \\times \\frac{8}{12} = 8.000.000 \\times 6\\% = \\text{Rp}480.000$`. Jumlah tabungan akhir merupakan penjumlahan modal awal dan bunga: `$8.000.000 + 480.000 = \\text{Rp}8.480.000$`."
       },
       {
-        "pattern": "Analisis Tabel Data",
+        "pattern": "Angsuran Tetap (Bunga Flat) Koperasi",
+        "question": "Ibu Siska meminjam dana koperasi sebesar Rp9.000.000 yang dicicil selama $18$ bulan dengan bunga tunggal $1\\%$ per bulan (tetap dari pinjaman awal). Berapa besar angsuran setiap bulannya?",
+        "options": [
+          "A. $\\text{Rp}540.000$",
+          "B. $\\text{Rp}560.000$",
+          "C. $\\text{Rp}575.000$",
+          "D. $\\text{Rp}590.000$",
+          "E. $\\text{Rp}620.000$"
+        ],
+        "answer": "D",
+        "explanation": "Hitung cicilan pokok per bulan: `$\\frac{9.000.000}{18} = \\text{Rp}500.000$`. Hitung bunga tetap per bulan dari pinjaman awal: `$1\\% \\times 9.000.000 = \\text{Rp}90.000$`. Total **angsuran bulanan** $= 500.000 + 90.000 = \\text{Rp}590.000$."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Membaca Satuan Kolom pada Tabel Data",
         "question": "Perhatikan tabel produksi padi di Desa Sukamaju berikut:\n\n| Tahun | Luas Lahan (ha) | Total Panen (ribu ton) |\n|---|---|---|\n| $2024$ | $200$ | $1{,}2$ |\n| $2025$ | $250$ | $1{,}8$ |\n\nBerapa ton hasil panen rata-rata per hektare pada tahun $2025$?",
         "options": [
           "A. $6{,}0\\text{ ton/ha}$",
@@ -6532,113 +6544,51 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $8{,}0\\text{ ton/ha}$"
         ],
         "answer": "C",
-        "explanation": "Perhatikan **satuan kolom**: $1{,}8\\text{ ribu ton} = 1.800\\text{ ton}$. Bagi dengan luas lahan tahun $2025$: $\\frac{1.800\\text{ ton}}{250\\text{ ha}} = 7{,}2\\text{ ton/ha}$."
-      }
-    ],
-    "3": [
+        "explanation": "Perhatikan **satuan pada kepala kolom** panen yaitu `(ribu ton)`, sehingga angka `$1{,}8$` pada tahun $2025$ bernilai `$1{,}8 \\times 1.000 = 1.800\\text{ ton}$`. Bagi total panen tersebut dengan luas lahan tahun $2025$: `$\\frac{1.800\\text{ ton}}{250\\text{ ha}} = 7{,}2\\text{ ton/ha}$`."
+      },
       {
+        "pattern": "Persentase Perubahan dari Tabel",
         "question": "Perhatikan tabel jumlah pengunjung perpustakaan daerah berikut:\n\n| Bulan | Pengunjung (orang) |\n|---|---|\n| Januari | $400$ |\n| Februari | $460$ |\n| Maret | $506$ |\n\nBerapa persen kenaikan jumlah pengunjung dari bulan Januari ke Februari?",
         "options": [
           "A. $12\\%$",
-          "B. $13\\%$",
-          "C. $15\\%$",
-          "D. $16\\%$",
+          "B. $15\\%$",
+          "C. $16\\%$",
+          "D. $18\\%$",
           "E. $20\\%$"
         ],
-        "answer": "C",
-        "explanation": "Gunakan **nilai bulan Januari (lama)** sebagai penyebut: $\\Delta\\% = \\frac{460 - 400}{400} \\times 100\\% = \\frac{60}{400} \\times 100\\% = 15\\%$."
-      },
-      {
-        "question": "Perhatikan tabel pendapatan dan biaya operasional (dalam juta rupiah) berikut:\n\n| Cabang | Pendapatan | Biaya |\n|---|---|---|\n| Timur | $450$ | $310$ |\n| Barat | $520$ | $395$ |\n| Utara | $380$ | $230$ |\n| Selatan | $490$ | $360$ |\n\nCabang manakah yang memperoleh laba (pendapatan dikurangi biaya) terbesar?",
-        "options": [
-          "A. $\\text{Cabang Timur}$",
-          "B. $\\text{Cabang Barat}$",
-          "C. $\\text{Cabang Utara}$",
-          "D. $\\text{Cabang Selatan}$",
-          "E. $\\text{Timur dan Utara}$"
-        ],
-        "answer": "C",
-        "explanation": "Hitung selisih tiap baris: Timur $= 450 - 310 = 140$, Barat $= 520 - 395 = 125$, Utara $= 380 - 230 = 150$, dan Selatan $= 490 - 360 = 130$. Laba terbesar diperoleh **Cabang Utara** ($150\\text{ juta}$)."
-      },
-      {
-        "question": "Perhatikan tabel target dan realisasi penjualan unit kendaraan berikut:\n\n| Tipe | Target (unit) | Realisasi (unit) |\n|---|---|---|\n| Tipe A | $120$ | $102$ |\n| Tipe B | $150$ | $135$ |\n| Tipe C | $80$ | $76$ |\n\nBerapa persen tingkat capaian realisasi terhadap target untuk Tipe C?",
-        "options": [
-          "A. $85\\%$",
-          "B. $90\\%$",
-          "C. $92\\%$",
-          "D. $95\\%$",
-          "E. $96\\%$"
-        ],
-        "answer": "D",
-        "explanation": "Bandingkan realisasi Tipe C dengan targetnya: $\\frac{76}{80} \\times 100\\% = \\frac{19}{20} \\times 100\\% = 95\\%$."
+        "answer": "B",
+        "explanation": "Gunakan **nilai lama (bulan Januari)** sebagai penyebut pecahan perubahan: `$\\Delta\\% = \\frac{460 - 400}{400} \\times 100\\% = \\frac{60}{400} \\times 100\\% = 15\\%$`."
       }
     ],
-    "4": [
+    "6": [
       {
-        "pattern": "Diskon Ganda ($d_1\\%$ lalu $d_2\\%$)",
-        "question": "Sebuah toko memberikan diskon $50\\%$ lalu diskon tambahan $20\\%$. Berapa persen total diskon tunggal yang setara dengan diskon ganda tersebut?",
+        "pattern": "Rata-Rata Gabungan Berat Badan",
+        "question": "Rata-rata berat badan $12$ siswa putra adalah $60\\text{ kg}$, sedangkan rata-rata berat badan $8$ siswa putri adalah $50\\text{ kg}$. Berapa kilogram rata-rata gabungan seluruh siswa tersebut?",
         "options": [
-          "A. $55\\%$",
-          "B. $60\\%$",
-          "C. $65\\%$",
-          "D. $70\\%$",
-          "E. $75\\%$"
+          "A. $53\\text{ kg}$",
+          "B. $54\\text{ kg}$",
+          "C. $55\\text{ kg}$",
+          "D. $56\\text{ kg}$",
+          "E. $57\\text{ kg}$"
         ],
-        "answer": "B",
-        "explanation": "Gunakan rumus **diskon ganda** $D_{\\text{total}} = d_1 + d_2 - \\frac{d_1 \\cdot d_2}{100}\\% = 50 + 20 - \\frac{50 \\times 20}{100} = 70 - 10 = 60\\%$."
+        "answer": "D",
+        "explanation": "Kalikan setiap rata-rata kelompok dengan jumlah anggotanya lalu bagi dengan total seluruh siswa: `$\\bar{x}_{\\text{gab}} = \\frac{(12 \\times 60) + (8 \\times 50)}{12 + 8} = \\frac{720 + 400}{20} = \\frac{1.120}{20} = 56\\text{ kg}$`."
       },
       {
-        "pattern": "Persentase Untung & Rugi",
-        "question": "Seorang pedagang menjual lemari seharga Rp1.560.000 dan memperoleh untung $30\\%$ dari harga beli. Berapakah harga beli lemari tersebut?",
+        "pattern": "Rata-Rata Gabungan Nilai Kelas",
+        "question": "Rata-rata nilai ujian matematika $15$ siswa kelas A adalah $80$, sedangkan rata-rata nilai $10$ siswa kelas B adalah $70$. Berapa nilai rata-rata gabungan siswa kedua kelas tersebut?",
         "options": [
-          "A. $\\text{Rp}1.092.000$",
-          "B. $\\text{Rp}1.200.000$",
-          "C. $\\text{Rp}1.260.000$",
-          "D. $\\text{Rp}1.300.000$",
-          "E. $\\text{Rp}1.350.000$"
+          "A. $76$",
+          "B. $77$",
+          "C. $78$",
+          "D. $79$",
+          "E. $80$"
         ],
-        "answer": "B",
-        "explanation": "Gunakan rumus $H_B = \\frac{100}{100 + \\%U} \\times H_J = \\frac{100}{130} \\times 1.560.000 = 100 \\times 12.000 = \\text{Rp}1.200.000$."
-      },
-      {
-        "pattern": "Bruto, Netto & Tara",
-        "question": "Sebanyak $4$ karung kedelai masing-masing memiliki bruto $50$ kg dan tara $2\\%$. Berapa kilogram total berat bersih (netto) keempat karung kedelai tersebut?",
-        "options": [
-          "A. $192\\text{ kg}$",
-          "B. $194\\text{ kg}$",
-          "C. $196\\text{ kg}$",
-          "D. $198\\text{ kg}$",
-          "E. $200\\text{ kg}$"
-        ],
-        "answer": "C",
-        "explanation": "Netto tiap karung $= (100\\% - 2\\%) \\times 50 = 98\\% \\times 50 = 49\\text{ kg}$. Untuk $4$ karung, total berat bersihnya adalah $4 \\times 49 = 196\\text{ kg}$."
-      },
-      {
-        "pattern": "Bunga Tunggal Bank",
-        "question": "Tabungan awal Rina sebesar Rp6.000.000 disimpan di bank dengan bunga tunggal $8\\%$ per tahun. Berapa rupiah bunga yang diterima Rina setelah $9$ bulan?",
-        "options": [
-          "A. $\\text{Rp}240.000$",
-          "B. $\\text{Rp}320.000$",
-          "C. $\\text{Rp}360.000$",
-          "D. $\\text{Rp}400.000$",
-          "E. $\\text{Rp}480.000$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus **bunga tunggal** $I = M \\times i \\times \\frac{t}{12} = 6.000.000 \\times 8\\% \\times \\frac{9}{12} = 6.000.000 \\times 6\\% = \\text{Rp}360.000$."
-      },
-      {
-        "pattern": "Rata-Rata Gabungan",
-        "question": "Rata-rata berat badan $12$ siswa putra adalah $60$ kg, sedangkan rata-rata berat badan $8$ siswa putri adalah $50$ kg. Berapa kilogram rata-rata gabungan seluruh siswa tersebut?",
-        "options": [
-          "A. $54\\text{ kg}$",
-          "B. $55\\text{ kg}$",
-          "C. $56\\text{ kg}$",
-          "D. $57\\text{ kg}$",
-          "E. $58\\text{ kg}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus **rata-rata gabungan**: $\\bar{x}_{\\text{gab}} = \\frac{12(60) + 8(50)}{12 + 8} = \\frac{720 + 400}{20} = \\frac{1120}{20} = 56\\text{ kg}$."
-      },
+        "answer": "A",
+        "explanation": "Hitung jumlah total nilai masing-masing kelas: kelas A $= 15 \\times 80 = 1.200$ dan kelas B $= 10 \\times 70 = 700$. Bagikan jumlah total tersebut dengan seluruh siswa ($15 + 10 = 25$): `$\\bar{x}_{\\text{gab}} = \\frac{1.200 + 700}{25} = \\frac{1.900}{25} = 76$`."
+      }
+    ],
+    "7": [
       {
         "pattern": "Diagram Venn 2 Himpunan",
         "question": "Dari $45$ peserta seleksi, $28$ orang lulus tes tulis, $22$ orang lulus tes praktik, dan $5$ orang tidak lulus keduanya. Berapa orang yang lulus kedua tes tersebut?",
@@ -6650,7 +6600,7 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $15\\text{ orang}$"
         ],
         "answer": "C",
-        "explanation": "Gunakan rumus pintas **2 himpunan** $S + I = A + B + T$: $45 + I = 28 + 22 + 5 \\implies 45 + I = 55 \\implies I = 10\\text{ orang}$."
+        "explanation": "Masukkan angka yang diketahui ke rumus cepat **2 himpunan** `$S + I = A + B + T$`: `$45 + I = 28 + 22 + 5 \\implies 45 + I = 55 \\implies I = 55 - 45 = 10\\text{ orang}$`."
       },
       {
         "pattern": "Diagram Venn 3 Himpunan",
@@ -6663,37 +6613,26 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $15\\text{ orang}$"
         ],
         "answer": "B",
-        "explanation": "Hitung gabungan 3 himpunan: $n(A \\cup B \\cup C) = 30 + 25 + 20 - 10 - 8 - 7 + 5 = 55\\text{ orang}$. Maka yang tidak gemar ketiganya adalah $60 - 55 = 5\\text{ orang}$."
-      },
+        "explanation": "Hitung jumlah orang yang gemar minimal satu olahraga menggunakan rumus gabungan 3 himpunan: `$n(A \\cup B \\cup C) = 30 + 25 + 20 - 10 - 8 - 7 + 5 = 55\\text{ orang}$`. Kurangi total anggota komunitas dengan hasil tersebut: `$60 - 55 = 5\\text{ orang}$`."
+      }
+    ],
+    "8": [
       {
         "pattern": "Permutasi (Urutan Penting)",
         "question": "Dari $7$ finalis lomba pidato, akan dipilih Juara 1, Juara 2, dan Juara 3. Berapa banyak susunan pemenang yang mungkin terbentuk?",
         "options": [
-          "A. $35\\text{ susunan}$",
-          "B. $120\\text{ susunan}$",
-          "C. $210\\text{ susunan}$",
+          "A. $210\\text{ susunan}$",
+          "B. $240\\text{ susunan}$",
+          "C. $310\\text{ susunan}$",
           "D. $343\\text{ susunan}$",
           "E. $504\\text{ susunan}$"
         ],
-        "answer": "C",
-        "explanation": "Karena peringkat juara memperhatikan **urutan**, gunakan **permutasi**: $P(7, 3) = \\frac{7!}{(7 - 3)!} = 7 \\times 6 \\times 5 = 210\\text{ susunan}$."
-      },
-      {
-        "pattern": "Permutasi Siklis & Unsur Sama",
-        "question": "Berapa banyak susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata **STATISTIKA**?",
-        "options": [
-          "A. $37.800\\text{ susunan}$",
-          "B. $50.400\\text{ susunan}$",
-          "C. $75.600\\text{ susunan}$",
-          "D. $151.200\\text{ susunan}$",
-          "E. $302.400\\text{ susunan}$"
-        ],
-        "answer": "C",
-        "explanation": "Kata **STATISTIKA** memiliki $10$ huruf dengan unsur sama: S ($2$), T ($3$), A ($2$), I ($2$). Gunakan **permutasi unsur sama**: $P = \\frac{10!}{2! \\cdot 3! \\cdot 2! \\cdot 2!} = \\frac{3.628.800}{48} = 75.600\\text{ susunan}$."
+        "answer": "A",
+        "explanation": "Karena posisi Juara 1, Juara 2, dan Juara 3 memiliki **urutan yang berbeda**, gunakan **permutasi**: `$P(7, 3) = \\frac{7!}{(7 - 3)!} = \\frac{7!}{4!} = 7 \\times 6 \\times 5 = 210\\text{ susunan}$`."
       },
       {
         "pattern": "Kombinasi (Urutan Diabaikan)",
-        "question": "Dalam sebuah pertemuan bisnis terdapat $9$ peserta yang saling berjabat tangan satu sama lain tepat satu kali. Berapa banyak jabat tangan yang terjadi seluruhnya?",
+        "question": "Dalam sebuah pertemuan kerja terdapat $9$ peserta yang saling berjabat tangan satu sama lain tepat satu kali. Berapa banyak jabat tangan yang terjadi seluruhnya?",
         "options": [
           "A. $18\\text{ kali}$",
           "B. $27\\text{ kali}$",
@@ -6702,589 +6641,125 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $72\\text{ kali}$"
         ],
         "answer": "C",
-        "explanation": "Jabat tangan tidak memperhatikan urutan, sehingga gunakan **kombinasi**: $C(9, 2) = \\frac{9 \\times 8}{2} = 36\\text{ kali}$."
+        "explanation": "Orang A berjabat tangan dengan B sama saja dengan B berjabat tangan dengan A, artinya **urutan diabaikan**. Gunakan **kombinasi**: `$C(9, 2) = \\frac{9!}{2! \\times 7!} = \\frac{9 \\times 8}{2 \\times 1} = 36\\text{ kali}$`."
+      }
+    ],
+    "9": [
+      {
+        "pattern": "Peluang Kejadian Sederhana",
+        "question": "Sebuah kantong berisi $4$ bola merah, $3$ bola biru, dan $5$ bola kuning. Jika diambil $1$ bola secara acak, berapa peluang terambilnya bola berwarna merah?",
+        "options": [
+          "A. $\\frac{1}{6}$",
+          "B. $\\frac{1}{5}$",
+          "C. $\\frac{1}{4}$",
+          "D. $\\frac{2}{7}$",
+          "E. $\\frac{1}{3}$"
+        ],
+        "answer": "E",
+        "explanation": "Hitung seluruh kemungkinan hasil yang ada di kantong: `$n(S) = 4 + 3 + 5 = 12\\text{ bola}$`. Jumlah bola merah yang diinginkan adalah `$n(A) = 4$`. Maka peluangnya `$P(A) = \\frac{4}{12} = \\frac{1}{3}$`."
       },
       {
-        "pattern": "Peluang & Frekuensi Harapan",
-        "question": "Dua keping uang logam setimbang dilempar bersamaan sebanyak $120$ kali. Berapa frekuensi harapan munculnya satu angka dan satu gambar?",
+        "pattern": "Frekuensi Harapan Pelemparan Koin",
+        "question": "Dua keping uang logam setimbang dilempar bersamaan sebanyak $120$ kali. Berapa frekuensi harapan munculnya satu sisi angka dan satu sisi gambar?",
         "options": [
           "A. $30\\text{ kali}$",
-          "B. $45\\text{ kali}$",
-          "C. $60\\text{ kali}$",
-          "D. $80\\text{ kali}$",
-          "E. $90\\text{ kali}$"
-        ],
-        "answer": "C",
-        "explanation": "Ruang sampel dua koin ada $4$ titik, dan kejadian satu angka satu gambar ada $2$ titik ($\\text{AG, GA}$), sehingga $P(A) = \\frac{2}{4} = \\frac{1}{2}$. **Frekuensi harapan** $F_h = \\frac{1}{2} \\times 120 = 60\\text{ kali}$."
-      }
-    ],
-    "5": [
-      {
-        "pattern": "$\\frac{1}{2}$",
-        "question": "Harga sebuah tas Rp240.000 mendapat potongan harga $50\\%$. Berapa rupiah harga tas setelah potongan?",
-        "options": [
-          "A. $\\text{Rp}100.000$",
-          "B. $\\text{Rp}110.000$",
-          "C. $\\text{Rp}120.000$",
-          "D. $\\text{Rp}130.000$",
-          "E. $\\text{Rp}140.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $50\\%$ menjadi $\\frac{1}{2}$. Maka harga setelah potongan adalah $\\frac{1}{2} \\times 240.000 = \\text{Rp}120.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{3}$",
-        "question": "Seorang karyawan menyisihkan $33{,}33\\%$ dari gajinya sebesar Rp4.500.000 untuk ditabung. Berapa rupiah uang yang ditabung?",
-        "options": [
-          "A. $\\text{Rp}1.200.000$",
-          "B. $\\text{Rp}1.350.000$",
-          "C. $\\text{Rp}1.500.000$",
-          "D. $\\text{Rp}1.650.000$",
-          "E. $\\text{Rp}1.800.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $33{,}33\\%$ menjadi $\\frac{1}{3}$. Maka uang yang ditabung adalah $\\frac{1}{3} \\times 4.500.000 = \\text{Rp}1.500.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{4}$",
-        "question": "Sebuah toko memberi diskon $25\\%$ untuk sepatu seharga Rp360.000. Berapa rupiah besar diskon tersebut?",
-        "options": [
-          "A. $\\text{Rp}80.000$",
-          "B. $\\text{Rp}90.000$",
-          "C. $\\text{Rp}100.000$",
-          "D. $\\text{Rp}110.000$",
-          "E. $\\text{Rp}120.000$"
-        ],
-        "answer": "B",
-        "explanation": "Konversikan $25\\%$ menjadi $\\frac{1}{4}$. Besar diskon yang diperoleh adalah $\\frac{1}{4} \\times 360.000 = \\text{Rp}90.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{5}$",
-        "question": "Pedagang memperoleh keuntungan $20\\%$ dari modal sebesar Rp650.000. Berapa rupiah besar keuntungannya?",
-        "options": [
-          "A. $\\text{Rp}110.000$",
-          "B. $\\text{Rp}120.000$",
-          "C. $\\text{Rp}130.000$",
-          "D. $\\text{Rp}140.000$",
-          "E. $\\text{Rp}150.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $20\\%$ menjadi $\\frac{1}{5}$. Besar keuntungannya adalah $\\frac{1}{5} \\times 650.000 = \\text{Rp}130.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{6}$",
-        "question": "Biaya potongan jasa seorang konsultan adalah $16{,}67\\%$ dari honor Rp5.400.000. Berapa rupiah besar potongan tersebut?",
-        "options": [
-          "A. $\\text{Rp}750.000$",
-          "B. $\\text{Rp}800.000$",
-          "C. $\\text{Rp}900.000$",
-          "D. $\\text{Rp}950.000$",
-          "E. $\\text{Rp}1.080.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $16{,}67\\%$ menjadi $\\frac{1}{6}$. Besar potongannya adalah $\\frac{1}{6} \\times 5.400.000 = \\text{Rp}900.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{7}$",
-        "question": "Sekarung biji kopi berbobot $70$ kg mengalami penyusutan sebesar $14{,}28\\%$. Berapa kilogram penyusutan kopi tersebut?",
-        "options": [
-          "A. $7\\text{ kg}$",
-          "B. $8\\text{ kg}$",
-          "C. $10\\text{ kg}$",
-          "D. $12\\text{ kg}$",
-          "E. $14\\text{ kg}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $14{,}28\\%$ menjadi $\\frac{1}{7}$. Penyusutan berat kopi adalah $\\frac{1}{7} \\times 70 = 10\\text{ kg}$."
-      },
-      {
-        "pattern": "$\\frac{1}{8}$",
-        "question": "Komisi penjualan seorang agen adalah $12{,}5\\%$ dari nilai transaksi Rp640.000.000. Berapa juta rupiah komisi yang diterima agen tersebut?",
-        "options": [
-          "A. $64\\text{ juta}$",
-          "B. $72\\text{ juta}$",
-          "C. $80\\text{ juta}$",
-          "D. $88\\text{ juta}$",
-          "E. $96\\text{ juta}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $12{,}5\\%$ menjadi $\\frac{1}{8}$. Komisi yang diterima agen adalah $\\frac{1}{8} \\times 640 = 80\\text{ juta}$."
-      },
-      {
-        "pattern": "$\\frac{1}{9}$",
-        "question": "Dari $270$ peserta pelatihan, sebanyak $11{,}11\\%$ berasal dari luar kota. Berapa orang peserta yang berasal dari luar kota?",
-        "options": [
-          "A. $24\\text{ orang}$",
-          "B. $27\\text{ orang}$",
-          "C. $30\\text{ orang}$",
-          "D. $33\\text{ orang}$",
-          "E. $36\\text{ orang}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $11{,}11\\%$ menjadi $\\frac{1}{9}$. Peserta dari luar kota berjumlah $\\frac{1}{9} \\times 270 = 30\\text{ orang}$."
-      },
-      {
-        "pattern": "$\\frac{1}{10}$",
-        "question": "Sebuah restoran mengenakan biaya layanan $10\\%$ atas tagihan makan sebesar Rp480.000. Berapa rupiah total tagihan beserta biaya layanannya?",
-        "options": [
-          "A. $\\text{Rp}504.000$",
-          "B. $\\text{Rp}516.000$",
-          "C. $\\text{Rp}528.000$",
-          "D. $\\text{Rp}540.000$",
-          "E. $\\text{Rp}552.000$"
-        ],
-        "answer": "C",
-        "explanation": "Biaya layanan $10\\% = \\frac{1}{10} \\times 480.000 = \\text{Rp}48.000$. Total tagihan akhir $= 480.000 + 48.000 = \\text{Rp}528.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{11}$",
-        "question": "Hasil panen kebun jeruk naik $9{,}09\\%$ dari tahun lalu yang berjumlah $220$ ton. Berapa ton kenaikan hasil panen tersebut?",
-        "options": [
-          "A. $16\\text{ ton}$",
-          "B. $18\\text{ ton}$",
-          "C. $20\\text{ ton}$",
-          "D. $22\\text{ ton}$",
-          "E. $24\\text{ ton}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $9{,}09\\%$ menjadi $\\frac{1}{11}$. Kenaikan hasil panennya adalah $\\frac{1}{11} \\times 220 = 20\\text{ ton}$."
-      },
-      {
-        "pattern": "$\\frac{1}{12}$",
-        "question": "Suku bunga tunggal suatu pinjaman adalah $8{,}33\\%$ per tahun. Jika pokok pinjaman Rp4.800.000, berapa rupiah bunganya dalam setahun?",
-        "options": [
-          "A. $\\text{Rp}320.000$",
-          "B. $\\text{Rp}360.000$",
-          "C. $\\text{Rp}400.000$",
-          "D. $\\text{Rp}440.000$",
-          "E. $\\text{Rp}480.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $8{,}33\\%$ menjadi $\\frac{1}{12}$. Bunga pinjaman selama setahun adalah $\\frac{1}{12} \\times 4.800.000 = \\text{Rp}400.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{13}$",
-        "question": "Sebanyak $7{,}69\\%$ dari $260$ karyawan perusahaan mengikuti program pertukaran staf. Berapa orang karyawan yang mengikuti program tersebut?",
-        "options": [
-          "A. $16\\text{ orang}$",
-          "B. $18\\text{ orang}$",
-          "C. $20\\text{ orang}$",
-          "D. $22\\text{ orang}$",
-          "E. $24\\text{ orang}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $7{,}69\\%$ menjadi $\\frac{1}{13}$. Karyawan yang mengikuti program berjumlah $\\frac{1}{13} \\times 260 = 20\\text{ orang}$."
-      },
-      {
-        "pattern": "$\\frac{1}{14}$",
-        "question": "Sebuah mesin mengalami penurunan kapasitas sebesar $7{,}14\\%$ dari kapasitas awal $280$ unit/jam. Berapa unit/jam penurunan kapasitas mesin tersebut?",
-        "options": [
-          "A. $16\\text{ unit/jam}$",
-          "B. $18\\text{ unit/jam}$",
-          "C. $20\\text{ unit/jam}$",
-          "D. $22\\text{ unit/jam}$",
-          "E. $24\\text{ unit/jam}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $7{,}14\\%$ menjadi $\\frac{1}{14}$. Penurunan kapasitas mesin adalah $\\frac{1}{14} \\times 280 = 20\\text{ unit/jam}$."
-      },
-      {
-        "pattern": "$\\frac{1}{15}$",
-        "question": "Potongan biaya administrasi transaksi adalah $6{,}67\\%$ dari nominal Rp3.000.000. Berapa rupiah besar potongan biaya tersebut?",
-        "options": [
-          "A. $\\text{Rp}150.000$",
-          "B. $\\text{Rp}180.000$",
-          "C. $\\text{Rp}200.000$",
-          "D. $\\text{Rp}220.000$",
-          "E. $\\text{Rp}250.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $6{,}67\\%$ menjadi $\\frac{1}{15}$. Potongan biayanya adalah $\\frac{1}{15} \\times 3.000.000 = \\text{Rp}200.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{16}$",
-        "question": "Persentase tara sebuah peti kayu adalah $6{,}25\\%$ dari bruto $320$ kg. Berapa kilogram berat tara peti kayu tersebut?",
-        "options": [
-          "A. $16\\text{ kg}$",
-          "B. $18\\text{ kg}$",
-          "C. $20\\text{ kg}$",
-          "D. $22\\text{ kg}$",
-          "E. $24\\text{ kg}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $6{,}25\\%$ menjadi $\\frac{1}{16}$. Berat tara peti kayu tersebut adalah $\\frac{1}{16} \\times 320 = 20\\text{ kg}$."
-      },
-      {
-        "pattern": "$\\frac{1}{17}$",
-        "question": "Sebanyak $5{,}88\\%$ dari $340$ buku di rak perpustakaan merupakan buku ensiklopedia. Berapa eksemplar buku ensiklopedia tersebut?",
-        "options": [
-          "A. $16\\text{ eksemplar}$",
-          "B. $18\\text{ eksemplar}$",
-          "C. $20\\text{ eksemplar}$",
-          "D. $22\\text{ eksemplar}$",
-          "E. $24\\text{ eksemplar}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $5{,}88\\%$ menjadi $\\frac{1}{17}$. Jumlah buku ensiklopedia adalah $\\frac{1}{17} \\times 340 = 20\\text{ eksemplar}$."
-      },
-      {
-        "pattern": "$\\frac{1}{18}$",
-        "question": "Harga bahan baku turun $5{,}56\\%$ dari harga semula Rp360.000 per kuintal. Berapa rupiah penurunan harga bahan baku tersebut?",
-        "options": [
-          "A. $\\text{Rp}16.000$",
-          "B. $\\text{Rp}18.000$",
-          "C. $\\text{Rp}20.000$",
-          "D. $\\text{Rp}22.000$",
-          "E. $\\text{Rp}24.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $5{,}56\\%$ menjadi $\\frac{1}{18}$. Penurunan harga bahan bakunya adalah $\\frac{1}{18} \\times 360.000 = \\text{Rp}20.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{19}$",
-        "question": "Dari $380$ pelamar kerja, sebanyak $5{,}26\\%$ lolos hingga tahap wawancara akhir. Berapa orang pelamar yang lolos tahap tersebut?",
-        "options": [
-          "A. $16\\text{ orang}$",
-          "B. $18\\text{ orang}$",
-          "C. $20\\text{ orang}$",
-          "D. $22\\text{ orang}$",
-          "E. $24\\text{ orang}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $5{,}26\\%$ menjadi $\\frac{1}{19}$. Pelamar yang lolos berjumlah $\\frac{1}{19} \\times 380 = 20\\text{ orang}$."
-      },
-      {
-        "pattern": "$\\frac{1}{20}$",
-        "question": "Seorang pembeli mendapat potongan langsung $5\\%$ dari total belanja Rp720.000. Berapa rupiah potongan yang diterima pembeli tersebut?",
-        "options": [
-          "A. $\\text{Rp}30.000$",
-          "B. $\\text{Rp}32.000$",
-          "C. $\\text{Rp}36.000$",
-          "D. $\\text{Rp}40.000$",
-          "E. $\\text{Rp}45.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $5\\%$ menjadi $\\frac{1}{20}$. Besar potongan yang diterima adalah $\\frac{1}{20} \\times 720.000 = \\text{Rp}36.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{21}$",
-        "question": "Sebanyak $4{,}76\\%$ dari $420$ tamu undangan seminar berhalangan hadir. Berapa orang tamu yang berhalangan hadir?",
-        "options": [
-          "A. $16\\text{ orang}$",
-          "B. $18\\text{ orang}$",
-          "C. $20\\text{ orang}$",
-          "D. $22\\text{ orang}$",
-          "E. $24\\text{ orang}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $4{,}76\\%$ menjadi $\\frac{1}{21}$. Tamu yang berhalangan hadir berjumlah $\\frac{1}{21} \\times 420 = 20\\text{ orang}$."
-      },
-      {
-        "pattern": "$\\frac{1}{22}$",
-        "question": "Tingkat kerusakan produk dalam satu kali produksi adalah $4{,}55\\%$ dari $440$ unit. Berapa unit produk yang rusak?",
-        "options": [
-          "A. $16\\text{ unit}$",
-          "B. $18\\text{ unit}$",
-          "C. $20\\text{ unit}$",
-          "D. $22\\text{ unit}$",
-          "E. $24\\text{ unit}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $4{,}55\\%$ menjadi $\\frac{1}{22}$. Jumlah produk yang rusak adalah $\\frac{1}{22} \\times 440 = 20\\text{ unit}$."
-      },
-      {
-        "pattern": "$\\frac{1}{23}$",
-        "question": "Sebanyak $4{,}35\\%$ dari $460$ peserta ujian meraih nilai sempurna. Berapa orang peserta yang meraih nilai sempurna?",
-        "options": [
-          "A. $16\\text{ orang}$",
-          "B. $18\\text{ orang}$",
-          "C. $20\\text{ orang}$",
-          "D. $22\\text{ orang}$",
-          "E. $24\\text{ orang}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $4{,}35\\%$ menjadi $\\frac{1}{23}$. Peserta yang meraih nilai sempurna berjumlah $\\frac{1}{23} \\times 460 = 20\\text{ orang}$."
-      },
-      {
-        "pattern": "$\\frac{1}{24}$",
-        "question": "Bunga simpanan koperasi selama satu periode adalah $4{,}17\\%$ dari saldo Rp480.000. Berapa rupiah bunga yang diperoleh?",
-        "options": [
-          "A. $\\text{Rp}16.000$",
-          "B. $\\text{Rp}18.000$",
-          "C. $\\text{Rp}20.000$",
-          "D. $\\text{Rp}22.000$",
-          "E. $\\text{Rp}24.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $4{,}17\\%$ menjadi $\\frac{1}{24}$. Bunga yang diperoleh adalah $\\frac{1}{24} \\times 480.000 = \\text{Rp}20.000$."
-      },
-      {
-        "pattern": "$\\frac{1}{25}$",
-        "question": "Sebuah kemasan minuman memiliki tara $4\\%$ dari bruto $500$ gram. Berapa gram berat bersih (netto) minuman tersebut?",
-        "options": [
-          "A. $450\\text{ gram}$",
-          "B. $460\\text{ gram}$",
-          "C. $475\\text{ gram}$",
-          "D. $480\\text{ gram}$",
-          "E. $496\\text{ gram}$"
+          "B. $40\\text{ kali}$",
+          "C. $50\\text{ kali}$",
+          "D. $60\\text{ kali}$",
+          "E. $80\\text{ kali}$"
         ],
         "answer": "D",
-        "explanation": "Konversikan $4\\%$ menjadi $\\frac{1}{25}$. Berat tara $= \\frac{1}{25} \\times 500 = 20\\text{ gram}$, sehingga berat bersih $\\text{Netto} = 500 - 20 = 480\\text{ gram}$."
+        "explanation": "Seluruh hasil pelemparan 2 koin ada $4$ (`AA, AG, GA, GG`), sedangkan hasil satu angka dan satu gambar ada $2$ (`AG, GA`), sehingga `$P(A) = \\frac{2}{4} = \\frac{1}{2}$`. Kalikan peluang dengan banyaknya percobaan: `$F_h = \\frac{1}{2} \\times 120 = 60\\text{ kali}$`."
       }
     ],
-    "6": [
+    "10": [
       {
-        "pattern": "Per-3 & Per-4",
-        "question": "Harga jaket Rp480.000 dijual dengan potongan sehingga pembeli cukup membayar $66{,}67\\%$ dari harga label. Berapa rupiah yang harus dibayar pembeli?",
+        "pattern": "Pecahan Unit 1/6 (16,67%)",
+        "question": "Biaya potongan jasa seorang konsultan adalah $16{,}67\\%$ dari honor Rp5.400.000. Berapa rupiah besar potongan tersebut?",
         "options": [
-          "A. $\\text{Rp}240.000$",
-          "B. $\\text{Rp}300.000$",
-          "C. $\\text{Rp}320.000$",
-          "D. $\\text{Rp}360.000$",
-          "E. $\\text{Rp}400.000$"
+          "A. $\\text{Rp}600.000$",
+          "B. $\\text{Rp}720.000$",
+          "C. $\\text{Rp}750.000$",
+          "D. $\\text{Rp}840.000$",
+          "E. $\\text{Rp}900.000$"
         ],
-        "answer": "C",
-        "explanation": "Konversikan $66{,}67\\%$ menjadi $\\frac{2}{3}$. Maka yang harus dibayar pembeli adalah $\\frac{2}{3} \\times 480.000 = \\text{Rp}320.000$."
+        "answer": "E",
+        "explanation": "Ubah persen desimal `$16{,}67\\%$` menjadi pecahan unit `$\\frac{1}{6}$`. Besar potongannya langsung dihitung dengan membagi $6$: `$\\frac{1}{6} \\times 5.400.000 = \\text{Rp}900.000$`."
       },
       {
-        "pattern": "Per-5",
-        "question": "Seorang pedagang menjual barang dengan keuntungan $40\\%$ dari modal Rp350.000. Berapa rupiah harga jual barang tersebut?",
+        "pattern": "Pecahan Unit 1/16 (6,25%)",
+        "question": "Persentase berat kemasan (tara) sebuah peti kayu adalah $6{,}25\\%$ dari berat kotor $320\\text{ kg}$. Berapa kilogram berat kemasan peti kayu tersebut?",
         "options": [
-          "A. $\\text{Rp}420.000$",
-          "B. $\\text{Rp}455.000$",
-          "C. $\\text{Rp}490.000$",
-          "D. $\\text{Rp}525.000$",
-          "E. $\\text{Rp}560.000$"
+          "A. $12\\text{ kg}$",
+          "B. $14\\text{ kg}$",
+          "C. $16\\text{ kg}$",
+          "D. $18\\text{ kg}$",
+          "E. $20\\text{ kg}$"
         ],
-        "answer": "C",
-        "explanation": "Konversikan $40\\%$ menjadi $\\frac{2}{5}$. Besar keuntungan $= \\frac{2}{5} \\times 350.000 = \\text{Rp}140.000$, sehingga harga jualnya $= 350.000 + 140.000 = \\text{Rp}490.000$."
-      },
+        "answer": "E",
+        "explanation": "Ubah persen desimal `$6{,}25\\%$` menjadi pecahan unit `$\\frac{1}{16}$`. Berat kemasan peti kayu tersebut adalah `$\\frac{1}{16} \\times 320 = 20\\text{ kg}$`."
+      }
+    ],
+    "11": [
       {
-        "pattern": "Per-6",
-        "question": "Sebanyak $83{,}33\\%$ dari $240$ kursi di aula telah terisi peserta. Berapa kursi yang masih kosong?",
+        "pattern": "Siklus Roda 142857 (Per-7)",
+        "question": "Sebanyak $42{,}8571\\%$ dari $420\\text{ ton}$ hasil panen jagung dikirim ke luar pulau. Berapa ton hasil panen yang dikirim tersebut?",
         "options": [
-          "A. $30\\text{ kursi}$",
-          "B. $40\\text{ kursi}$",
-          "C. $50\\text{ kursi}$",
-          "D. $60\\text{ kursi}$",
-          "E. $200\\text{ kursi}$"
+          "A. $160\\text{ ton}$",
+          "B. $180\\text{ ton}$",
+          "C. $200\\text{ ton}$",
+          "D. $210\\text{ ton}$",
+          "E. $240\\text{ ton}$"
         ],
         "answer": "B",
-        "explanation": "Konversikan $83{,}33\\%$ menjadi $\\frac{5}{6}$. Kursi terisi $= \\frac{5}{6} \\times 240 = 200\\text{ kursi}$, sehingga kursi yang masih kosong berjumlah $240 - 200 = 40\\text{ kursi}$."
+        "explanation": "Perhatikan pola digit siklus `142857`. Karena dimulai dari angka `4` (angka terkecil ke-3 dalam himpunan `{1, 2, 4, 5, 7, 8}`), maka `$42{,}8571\\%$` sama dengan `$\\frac{3}{7}$`. Hasil panen yang dikirim adalah `$\\frac{3}{7} \\times 420 = 3 \\times 60 = 180\\text{ ton}$`."
       },
       {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Biaya distribusi barang adalah $14{,}2857\\%$ dari total omzet Rp2.800.000. Berapa rupiah biaya distribusi tersebut?",
+        "pattern": "Pecahan Kunci Per-12 (91,67%)",
+        "question": "Sebanyak $91{,}67\\%$ dari $240$ paket bantuan telah disalurkan ke warga. Berapa paket bantuan yang sudah disalurkan?",
         "options": [
-          "A. $\\text{Rp}300.000$",
-          "B. $\\text{Rp}350.000$",
-          "C. $\\text{Rp}400.000$",
-          "D. $\\text{Rp}450.000$",
-          "E. $\\text{Rp}500.000$"
+          "A. $190\\text{ paket}$",
+          "B. $200\\text{ paket}$",
+          "C. $210\\text{ paket}$",
+          "D. $220\\text{ paket}$",
+          "E. $230\\text{ paket}$"
         ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen $14{,}2857\\%$ sama dengan $\\frac{1}{7}$. Maka biaya distribusinya adalah $\\frac{1}{7} \\times 2.800.000 = \\text{Rp}400.000$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Sebanyak $28{,}5714\\%$ dari $350$ siswa memilih ekstrakurikuler olahraga. Berapa siswa yang memilih ekstrakurikuler olahraga?",
-        "options": [
-          "A. $80\\text{ siswa}$",
-          "B. $90\\text{ siswa}$",
-          "C. $100\\text{ siswa}$",
-          "D. $110\\text{ siswa}$",
-          "E. $120\\text{ siswa}$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen $28{,}5714\\%$ sama dengan $\\frac{2}{7}$. Maka jumlah siswa yang memilih olahraga adalah $\\frac{2}{7} \\times 350 = 100\\text{ siswa}$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $42{,}8571\\% \\times 420$ adalah ....",
-        "options": [
-          "A. $140$",
-          "B. $160$",
-          "C. $180$",
-          "D. $200$",
-          "E. $210$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen $42{,}8571\\%$ sama dengan $\\frac{3}{7}$. Maka hasilnya adalah $\\frac{3}{7} \\times 420 = 180$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Sebanyak $57{,}1428\\%$ dari $280$ ton hasil panen diekspor ke luar negeri. Berapa ton hasil panen yang diekspor?",
-        "options": [
-          "A. $120\\text{ ton}$",
-          "B. $140\\text{ ton}$",
-          "C. $160\\text{ ton}$",
-          "D. $180\\text{ ton}$",
-          "E. $200\\text{ ton}$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen $57{,}1428\\%$ sama dengan $\\frac{4}{7}$. Maka hasil panen yang diekspor adalah $\\frac{4}{7} \\times 280 = 160\\text{ ton}$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Nilai dari $71{,}4285\\% \\times 210$ adalah ....",
-        "options": [
-          "A. $120$",
-          "B. $135$",
-          "C. $150$",
-          "D. $165$",
-          "E. $180$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen $71{,}4285\\%$ sama dengan $\\frac{5}{7}$. Maka hasilnya adalah $\\frac{5}{7} \\times 210 = 150$."
-      },
-      {
-        "pattern": "Per-7 ($142857$)",
-        "question": "Sebanyak $85{,}7142\\%$ dari $490$ peserta dinyatakan lulus seleksi administrasi. Berapa peserta yang lulus?",
-        "options": [
-          "A. $350\\text{ peserta}$",
-          "B. $385\\text{ peserta}$",
-          "C. $420\\text{ peserta}$",
-          "D. $440\\text{ peserta}$",
-          "E. $455\\text{ peserta}$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan siklus $142857$, persen $85{,}7142\\%$ sama dengan $\\frac{6}{7}$. Maka jumlah peserta yang lulus adalah $\\frac{6}{7} \\times 490 = 420\\text{ peserta}$."
-      },
-      {
-        "pattern": "Per-8 (Ganjil)",
-        "question": "Harga sebuah ponsel turun $37{,}5\\%$ dari harga awal Rp3.200.000. Berapa rupiah harga ponsel setelah turun?",
-        "options": [
-          "A. $\\text{Rp}1.200.000$",
-          "B. $\\text{Rp}1.600.000$",
-          "C. $\\text{Rp}2.000.000$",
-          "D. $\\text{Rp}2.200.000$",
-          "E. $\\text{Rp}2.400.000$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $37{,}5\\%$ menjadi $\\frac{3}{8}$. Besar penurunan $= \\frac{3}{8} \\times 3.200.000 = \\text{Rp}1.200.000$, sehingga harga akhirnya $= 3.200.000 - 1.200.000 = \\text{Rp}2.000.000$."
-      },
-      {
-        "pattern": "Per-9 (1–4)",
-        "question": "Hasil dari $44{,}44\\% \\times 270$ adalah ....",
-        "options": [
-          "A. $90$",
-          "B. $105$",
-          "C. $120$",
-          "D. $135$",
-          "E. $150$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan pola digit kembar per-9: $44{,}44\\% = \\frac{4}{9}$. Maka $\\frac{4}{9} \\times 270 = 120$."
-      },
-      {
-        "pattern": "Per-9 (5–8)",
-        "question": "Nilai dari $88{,}89\\% \\times 360$ adalah ....",
-        "options": [
-          "A. $280$",
-          "B. $300$",
-          "C. $320$",
-          "D. $340$",
-          "E. $350$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $88{,}89\\%$ menjadi $\\frac{8}{9}$. Maka $\\frac{8}{9} \\times 360 = 320$."
-      },
-      {
-        "pattern": "Per-11 (1–5)",
-        "question": "Hasil dari $36{,}36\\% \\times 330$ adalah ....",
-        "options": [
-          "A. $90$",
-          "B. $108$",
-          "C. $120$",
-          "D. $132$",
-          "E. $150$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan pola kelipatan $9$ per-11: $36{,}36\\% = \\frac{4}{11}$. Maka $\\frac{4}{11} \\times 330 = 120$."
-      },
-      {
-        "pattern": "Per-11 (6–10)",
-        "question": "Nilai dari $72{,}73\\% \\times 440$ adalah ....",
-        "options": [
-          "A. $280$",
-          "B. $300$",
-          "C. $320$",
-          "D. $340$",
-          "E. $360$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan $72{,}73\\%$ menjadi $\\frac{8}{11}$. Maka $\\frac{8}{11} \\times 440 = 320$."
-      },
-      {
-        "pattern": "Per-12 (Kunci)",
-        "question": "Sebanyak $91{,}67\\%$ dari $240$ paket bantuan telah disalurkan. Berapa paket bantuan yang sudah disalurkan?",
-        "options": [
-          "A. $200\\text{ paket}$",
-          "B. $210\\text{ paket}$",
-          "C. $220\\text{ paket}$",
-          "D. $230\\text{ paket}$",
-          "E. $235\\text{ paket}$"
-        ],
-        "answer": "C",
-        "explanation": "Konversikan pecahan kunci per-12: $91{,}67\\% = \\frac{11}{12}$. Maka jumlah paket yang disalurkan adalah $\\frac{11}{12} \\times 240 = 220\\text{ paket}$."
-      },
-      {
-        "pattern": "Per-15 & Per-16",
-        "question": "Hasil dari $43{,}75\\% \\times 320$ adalah ....",
-        "options": [
-          "A. $100$",
-          "B. $120$",
-          "C. $140$",
-          "D. $160$",
-          "E. $180$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan kelipatan $6{,}25\\%$ pada per-16: $43{,}75\\% = \\frac{7}{16}$. Maka $\\frac{7}{16} \\times 320 = 140$."
+        "answer": "D",
+        "explanation": "Ubah pecahan kunci per-12: `$91{,}67\\% = \\frac{11}{12}$` (karena kurang `$8{,}33\\%$` atau `$\\frac{1}{12}$` dari `$100\\%$`). Jumlah paket yang sudah disalurkan adalah `$\\frac{11}{12} \\times 240 = 11 \\times 20 = 220\\text{ paket}$`."
       }
     ],
-    "7": [
+    "12": [
       {
-        "pattern": "Untung, Rugi & Mencari Harga Beli ($H_B$)",
-        "question": "Seorang pedagang menjual sepeda motor bekas seharga Rp10.200.000 dan mengalami kerugian $15\\%$. Berapa rupiah harga beli sepeda motor tersebut?",
+        "pattern": "HOTS Gabungan Bruto-Netto & Ongkos Kirim",
+        "question": "Sebanyak $3$ dus keramik masing-masing memiliki berat kotor $40\\text{ kg}$ dengan berat kemasan $5\\%$. Jika ongkos kirim dihitung dari berat kotor sebesar Rp2.000/kg, sedangkan harga isi keramik Rp5.000/kg berat bersih, berapa total biaya barang dan ongkos kirim?",
         "options": [
-          "A. $\\text{Rp}11.500.000$",
-          "B. $\\text{Rp}11.730.000$",
-          "C. $\\text{Rp}12.000.000$",
-          "D. $\\text{Rp}12.200.000$",
-          "E. $\\text{Rp}12.500.000$"
+          "A. $\\text{Rp}720.000$",
+          "B. $\\text{Rp}750.000$",
+          "C. $\\text{Rp}780.000$",
+          "D. $\\text{Rp}790.000$",
+          "E. $\\text{Rp}810.000$"
         ],
-        "answer": "C",
-        "explanation": "Gunakan rumus mencari **harga beli** saat rugi: $H_B = \\frac{100}{100 - 15} \\times 10.200.000 = \\frac{100}{85} \\times 10.200.000 = 100 \\times 120.000 = \\text{Rp}12.000.000$."
+        "answer": "E",
+        "explanation": "Hitung berat kotor total: `$3 \\times 40 = 120\\text{ kg}$`. Karena ongkos kirim dihitung dari berat kotor, ongkirnya `$= 120 \\times 2.000 = \\text{Rp}240.000$`. Hitung berat bersih total: `$\\text{Netto} = (100\\% - 5\\%) \\times 120 = 95\\% \\times 120 = 114\\text{ kg}$`. Harga isi barang `$= 114 \\times 5.000 = \\text{Rp}570.000$`. Total seluruh biaya $= 240.000 + 570.000 = \\text{Rp}810.000$."
       },
       {
-        "pattern": "Diskon Ganda & Diskon + Pajak (PPN)",
-        "question": "Harga sebuah televisi Rp5.000.000. Toko memberi diskon $20\\%$, lalu dikenakan PPN $10\\%$ dari harga setelah diskon. Berapa rupiah yang harus dibayar pembeli?",
+        "pattern": "HOTS Gabungan Diskon & Pajak PPN",
+        "question": "Harga sebuah televisi Rp5.000.000. Toko memberi diskon $20\\%$, lalu dikenakan Pajak Pertambahan Nilai (PPN) $10\\%$ dari harga setelah diskon. Berapa rupiah yang harus dibayar pembeli?",
         "options": [
           "A. $\\text{Rp}4.000.000$",
-          "B. $\\text{Rp}4.200.000$",
-          "C. $\\text{Rp}4.400.000$",
-          "D. $\\text{Rp}4.500.000$",
-          "E. $\\text{Rp}4.600.000$"
+          "B. $\\text{Rp}4.100.000$",
+          "C. $\\text{Rp}4.250.000$",
+          "D. $\\text{Rp}4.400.000$",
+          "E. $\\text{Rp}4.500.000$"
         ],
-        "answer": "C",
-        "explanation": "Kalikan faktor diskon dan faktor pajak: $H_{\\text{akhir}} = 5.000.000 \\times (1 - 0{,}20) \\times (1 + 0{,}10) = 5.000.000 \\times 0{,}88 = \\text{Rp}4.400.000$."
-      },
+        "answer": "D",
+        "explanation": "Hitung harga setelah diskon $20\\%$ terlebih dahulu: `$5.000.000 \\times (1 - 0{,}20) = \\text{Rp}4.000.000$`. Setelah itu, tambahkan pajak PPN $10\\%$ dari harga Rp4.000.000: `$4.000.000 \\times (1 + 0{,}10) = \\text{Rp}4.400.000$`."
+      }
+    ],
+    "13": [
       {
-        "pattern": "Harga Bandrol agar Tetap Untung Setelah Diskon",
-        "question": "Sebuah toko membeli kemeja dengan modal Rp160.000. Berapa harga bandrol yang harus dipasang agar toko tetap untung $25\\%$ setelah memberi diskon $20\\%$?",
-        "options": [
-          "A. $\\text{Rp}220.000$",
-          "B. $\\text{Rp}232.000$",
-          "C. $\\text{Rp}250.000$",
-          "D. $\\text{Rp}260.000$",
-          "E. $\\text{Rp}280.000$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan rumus **harga bandrol**: $H_{\\text{bandrol}} = H_B \\times \\frac{1 + u}{1 - d} = 160.000 \\times \\frac{1{,}25}{0{,}80} = 160.000 \\times \\frac{25}{16} = \\text{Rp}250.000$."
-      },
-      {
-        "pattern": "Pecahan Istimewa untuk Persentase Sosial Cepat",
-        "question": "Seorang pedagang memperoleh laba sebesar $25\\%$ dari harga beli. Berapa persen laba tersebut jika dihitung terhadap harga jual?",
+        "pattern": "Anti-Jebakan Pertukaran Acuan Untung",
+        "question": "Seorang pedagang memperoleh keuntungan sebesar $25\\%$ dari harga beli. Berapa persen keuntungan tersebut jika dihitung terhadap harga jualnya?",
         "options": [
           "A. $15\\%$",
           "B. $20\\%$",
@@ -7293,37 +6768,11 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $33{,}33\\%$"
         ],
         "answer": "B",
-        "explanation": "Laba $25\\% = \\frac{1}{4}$ dari harga beli ($H_B = 4$, laba $= 1$, maka $H_J = 5$). Jika dihitung terhadap harga jual, labanya adalah $\\frac{1}{5} = 20\\%$."
+        "explanation": "Ubah keuntungan $25\\%$ terhadap harga beli menjadi pecahan unit `$\\frac{1}{4}$`. Artinya, modal beli (`$H_B$`) bernilai $4$ bagian dan untung (`$U$`) bernilai $1$ bagian, sehingga harga jual (`$H_J$`) bernilai `$4 + 1 = 5$` bagian. Jika keuntungan dihitung **terhadap harga jual**, persentasenya adalah `$\\frac{1}{5} \\times 100\\% = 20\\%$`."
       },
       {
-        "pattern": "Bruto, Netto & Tara",
-        "question": "Sebanyak $3$ dus keramik masing-masing memiliki bruto $40$ kg dengan tara $5\\%$. Jika ongkos kirim dihitung dari bruto sebesar Rp2.000/kg, sedangkan harga isi keramik Rp5.000/kg netto, berapa total biaya barang dan ongkir?",
-        "options": [
-          "A. $\\text{Rp}750.000$",
-          "B. $\\text{Rp}780.000$",
-          "C. $\\text{Rp}810.000$",
-          "D. $\\text{Rp}840.000$",
-          "E. $\\text{Rp}870.000$"
-        ],
-        "answer": "C",
-        "explanation": "Total bruto $= 3 \\times 40 = 120\\text{ kg}$, sehingga ongkir $= 120 \\times 2.000 = \\text{Rp}240.000$. Total netto $= 95\\% \\times 120 = 114\\text{ kg}$, sehingga harga isi $= 114 \\times 5.000 = \\text{Rp}570.000$. Total biaya $= 240.000 + 570.000 = \\text{Rp}810.000$."
-      },
-      {
-        "pattern": "Bunga Tunggal & Angsuran Flat",
-        "question": "Raka menabung Rp10.000.000 dengan bunga tunggal $9\\%$ per tahun. Berapa bulan waktu yang dibutuhkan agar total tabungannya menjadi Rp11.200.000?",
-        "options": [
-          "A. $12\\text{ bulan}$",
-          "B. $14\\text{ bulan}$",
-          "C. $16\\text{ bulan}$",
-          "D. $18\\text{ bulan}$",
-          "E. $20\\text{ bulan}$"
-        ],
-        "answer": "C",
-        "explanation": "Bunga yang diperoleh $I = 11.200.000 - 10.000.000 = \\text{Rp}1.200.000$. Gunakan rumus lama menabung: $t = \\frac{1.200.000}{10.000.000 \\times 9\\%} \\times 12 = \\frac{4}{3} \\times 12 = 16\\text{ bulan}$."
-      },
-      {
-        "pattern": "Analisis Tabel Data: Perubahan, Kontribusi & Satuan",
-        "question": "Perhatikan tabel ekspor kopi dan teh (dalam ribu ton) berikut:\n\n| Komoditas | $2024$ | $2025$ |\n|---|---|---|\n| Kopi | $120$ | $150$ |\n| Teh | $80$ | $100$ |\n\nBerapa persen kontribusi ekspor Kopi terhadap total ekspor kedua komoditas pada tahun $2025$?",
+        "pattern": "Anti-Jebakan Kontribusi pada Tabel Data",
+        "question": "Perhatikan tabel ekspor kopi dan teh (dalam ribu ton) berikut:\n\n| Barang Dagangan | $2024$ | $2025$ |\n|---|---|---|\n| Kopi | $120$ | $150$ |\n| Teh | $80$ | $100$ |\n\nBerapa persen sumbangan (kontribusi) ekspor Kopi terhadap total ekspor kedua barang tersebut pada tahun $2025$?",
         "options": [
           "A. $50\\%$",
           "B. $55\\%$",
@@ -7332,7 +6781,7 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $75\\%$"
         ],
         "answer": "C",
-        "explanation": "Total ekspor tahun $2025$ adalah $150 + 100 = 250\\text{ ribu ton}$. **Kontribusi ekspor Kopi** $= \\frac{150}{250} \\times 100\\% = 60\\%$."
+        "explanation": "Fokus hanya pada kolom tahun $2025$. Hitung total ekspor kedua barang pada tahun $2025$: `$150 + 100 = 250\\text{ ribu ton}$`. Karena pembilang dan penyebut sudah sama-sama dalam satuan ribu ton, langsung bagi ekspor Kopi dengan totalnya: `$\\frac{150}{250} \\times 100\\% = \\frac{3}{5} \\times 100\\% = 60\\%$`."
       }
     ]
   },
