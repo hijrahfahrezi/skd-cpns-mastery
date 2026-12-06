@@ -9,131 +9,185 @@ export const tiuF01AnalogiGambar: StudyModule = {
     'Membedah transformasi rotasi, refleksi, perubahan jumlah sisi, inversi arsiran, dan pergeseran elemen melalui visual SVG parametrik.',
   estimatedMinutes: 45,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Konsep Dasar Perubahan Gambar pada Soal Analogi Figural SKD',
-      fundamentalConcept:
-        'Pada soal analogi gambar $A : B = C : D$, kita mencari aturan perubahan $T$ dari gambar $A$ ke gambar $B$, yaitu $B = T(A)$. Setelah itu, pakai aturan $T$ yang **sama persis** pada gambar $C$ untuk mendapat gambar $D$, yaitu $D = T(C)$. Umumnya, perubahan gambar adalah gabungan dari dua hal. Pertama, **perubahan letak dan arah**: putaran sudut $\\theta$ (**rotasi**), pencerminan kiri-kanan atau atas-bawah pada sumbu-$x$/sumbu-$y$ (**refleksi**), dan pergeseran posisi (**translasi**). Kedua, **perubahan bentuk dan isi**: tambah atau kurang jumlah sisi bangun ($n \\pm k$), balik warna atau arsiran (**inversi**), dan tukar tempat bagian dalam dengan luar.',
-      fastTrick:
-        'Pakai **Cara Coret Satu Ciri**: jangan memeriksa semua bagian gambar sekaligus. Pilih **satu bagian paling mencolok** (misalnya arah panah atau warna titik). Tentukan bentuknya pada gambar $D$, lalu langsung coret 2–3 pilihan jawaban yang salah sebelum mengecek ciri kedua.',
-      commonTrap:
-        'Jebakan yang sering muncul adalah tertukar antara **putar $180^\\circ$ (rotasi)** dan **cermin kiri-kanan (refleksi `flipX`)**. Pada bentuk yang sisi kiri-kanannya tidak sama, **putar $180^\\circ$** membalik arah atas-bawah sekaligus kiri-kanan. Sementara itu, **cermin kiri-kanan** hanya menukar posisi kiri dan kanan tanpa mengubah posisi atas-bawah.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Tabel 6 Ciri Perubahan yang Wajib Dicek',
-      headers: ['Parameter', 'Contoh Pola A ke B', 'Cara Verifikasi Cepat'],
-      rows: [
-        [
-          '1. Rotasi Sudut ($\\theta$)',
-          'Panah menghadap atas ($0^\\circ$) $\\to$ menghadap kanan ($90^\\circ$ CW).',
-          'Tentukan arah putaran: searah jarum jam (CW) atau berlawanan (CCW) beserta besar sudutnya ($45^\\circ, 90^\\circ, 135^\\circ, 180^\\circ$).',
-        ],
-        [
-          '2. Refleksi (Pencerminan)',
-          'Elemen di sisi kiri berpindah simetris ke sisi kanan.',
-          'Bayangkan garis cermin vertikal (kiri $\\leftrightarrow$ kanan) atau horizontal (atas $\\leftrightarrow$ bawah).',
-        ],
-        [
-          '3. Jumlah Sisi / Elemen',
-          'Segitiga ($3$ sisi) $\\to$ Persegi ($4$ sisi).',
-          'Hitung selisih sisi poligon ($+1$ atau $-1$) maupun penambahan/pengurangan titik kecil.',
-        ],
-        [
-          '4. Inversi Arsiran / Warna',
-          'Putih (`none`) $\\to$ Hitam (`solid`), atau Arsir (`striped`) $\\to$ Abu-abu (`gray`).',
-          'Periksa apakah warna bangun utama dan titik di dalamnya ikut bertukar atau tetap.',
-        ],
-        [
-          '5. Pertukaran Lapisan (In-Out)',
-          'Lingkaran kecil di dalam kotak besar $\\to$ Kotak kecil di dalam lingkaran besar.',
-          'Bangun terluar mengecil ke dalam, bangun terdalam membesar ke luar.',
-        ],
-        [
-          '6. Translasi Sudut / Posisi',
-          'Titik di sudut kiri atas bergeser ke sudut kanan atas.',
-          'Lacak pergerakan titik mengelilingi tepi panel searah atau berlawanan jarum jam.',
-        ],
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Analogi Gambar dari Kehidupan Sehari-hari hingga Soal SKD CPNS",
+    "content": "Bayangkan kamu sedang melihat foto sebelum dan sesudah sebuah lemari diputar ke kanan, atau melihat sepasang baju putih dan celana putih yang keduanya sama-sama dicelupkan ke pewarna hitam. Jika baju putih berubah menjadi baju hitam, kamu langsung tahu bahwa celana putih yang diperlakukan dengan cara yang sama pasti ikut menjadi celana hitam. Prinsip membandingkan perubahan pada pasangan pertama lalu menerapkannya ke pasangan kedua inilah yang disebut **analogi gambar**.\n\nPada ujian Tes Intelegensi Umum (TIU) SKD CPNS, masalah yang sebenarnya diuji bukanlah kemampuan menggambar atau menghafal rumus, melainkan ketelitian kamu dalam **menemukan aturan perubahan** yang tersembunyi di antara gambar pertama dan gambar kedua. Setelah aturan itu ketemu, tugas kamu adalah memakai aturan yang persis sama pada gambar ketiga untuk memilih gambar keempat yang paling tepat di antara lima pilihan jawaban.\n\nAgar tidak bingung saat melihat soal bergambar, kenali dulu komponen dasar yang paling sering muncul di dalam kotak soal. Setiap gambar biasanya tersusun dari **bangun luar** (bingkai besar seperti kotak, lingkaran, atau segitiga), **elemen dalam** (titik, garis, panah, atau bangun kecil di dalamnya), **warna isian** (hitam pekat, putih kosong, atau abu-abu), serta **posisi dan arah hadap** elemen tersebut.",
+    "keyPoints": [
+      "Analogi gambar berarti menyamakan aturan perubahan dari pasangan pertama ke pasangan kedua.",
+      "Tugas utama peserta SKD CPNS adalah mendeteksi apa yang berubah dan apa yang tetap dari gambar pertama ke kedua.",
+      "Komponen dasar yang harus diamati meliputi: bentuk bangun luar, elemen di dalam, warna atau arsiran, arah hadap, posisi sudut, dan jumlah sisi atau titik."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Kamus Simbol dan Cara Membaca Soal Analogi Gambar",
+    "content": "Dalam buku latihan maupun soal ujian SKD CPNS, soal analogi gambar hampir selalu ditulis dengan pola simbol `$A : B = C : D$` atau memakai titik-titik pemisah di antara kotak gambar. Jika pembaca belum terbiasa, tanda titik dua dan tanda sama dengan di tengah gambar sering terlihat membingungkan. Padahal, simbol-simbol ini hanyalah singkatan visual agar kalimat soal menjadi pendek dan cepat dibaca.\n\nBerikut cara membaca setiap simbol yang muncul pada bagian ini dalam kalimat bahasa Indonesia sehari-hari. Pertama, simbol **titik dua** (`:`) di antara dua gambar berarti **berubah menjadi** atau **berpasangan dengan**. Misalnya, tulisan `$A : B$` dibaca **gambar A berubah menjadi gambar B**. Kedua, simbol **empat titik** (`::`) yang sering digambar di tengah soal, atau tanda **sama dengan** (`=`), berarti **sama aturannya dengan** atau **sebagaimana**. Jadi, susunan `$A : B = C : D$` dibaca **perubahan dari gambar A menjadi gambar B sama aturannya dengan perubahan dari gambar C menjadi gambar D**.\n\nKetiga, kotak bergaris putus-putus dengan **tanda tanya** (`?`) di ujung kanan melambangkan **gambar D yang harus kamu cari**. Keempat, simbol **tanda panah** (`$\\to$`) di dalam pembahasan berarti **berubah menjadi** atau **berpindah ke**. Misalnya, tulisan `putih $\\to$ hitam` dibaca **warna putih berubah menjadi warna hitam**. Dengan membaca simbol sebagai kalimat biasa, kamu bisa langsung fokus mengamati perubahan gambar tanpa ragu.",
+    "keyPoints": [
+      "Simbol `:` (titik dua) dibaca 'berubah menjadi' atau 'berpasangan dengan', contoh: `A : B` artinya gambar A berubah menjadi gambar B.",
+      "Simbol `::` (empat titik) atau `=` (sama dengan) dibaca 'sama aturannya dengan', contoh: `A : B = C : D` artinya aturan perubahan A ke B sama dengan C ke D.",
+      "Kotak garis putus-putus berisi `?` (tanda tanya) adalah tempat jawaban D yang harus kamu lengkapi.",
+      "Simbol `$\\to$` (tanda panah) pada penjelasan dibaca 'menjadi' atau 'berpindah ke'."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Aturan Dasar 1 — Rotasi (Perputaran Searah dan Berlawanan Jarum Jam)",
+    "content": "Aturan pertama yang paling sering muncul adalah **rotasi**, yaitu **perputaran gambar mengelilingi titik tengahnya** tanpa mengubah bentuk maupun ukurannya. Dalam kehidupan sehari-hari, bayangkan jarum jam dinding di rumahmu atau setir mobil yang diputar ke kanan dan ke kiri. Ketika sebuah kunci atau panah diputar, ujungnya akan menghadap ke arah mata angin yang baru, tetapi bentuk benda itu sendiri tidak terbalik seperti bayangan cermin.\n\nUntuk mengukur seberapa jauh gambar diputar, soal menggunakan simbol **derajat** (`$^\\circ$`, bentuknya lingkaran kecil di kanan atas angka). Satu lingkaran penuh adalah `$360^\\circ$`. Oleh karena itu, `$90^\\circ$` (dibaca **sembilan puluh derajat**) berarti **seperempat putaran** (misalnya dari menghadap atas menjadi menghadap kanan), `$180^\\circ$` (dibaca **seratus delapan puluh derajat**) berarti **setengah putaran** (berbalik arah penuh, misalnya dari atas menjadi bawah), dan `$45^\\circ$` (dibaca **empat puluh lima derajat**) berarti **seperdelapan putaran** (arah serong atau miring).\n\nSelain besar sudutnya, kamu wajib memperhatikan arah putarannya. Singkatan **CW** (*clockwise*) dibaca **searah jarum jam**, yaitu memutar ke kanan dari atas menuju kanan, lalu bawah, lalu kiri. Sebaliknya, singkatan **CCW** (*counter-clockwise*) dibaca **berlawanan arah jarum jam**, yaitu memutar ke kiri dari atas menuju kiri, lalu bawah, lalu kanan.",
+    "keyPoints": [
+      "Simbol `$^\\circ$` dibaca 'derajat', yaitu satuan besar sudut putaran gambar.",
+      "Putaran `$90^\\circ$` berarti seperempat putaran; putaran `$180^\\circ$` berarti setengah putaran (berbalik arah penuh).",
+      "Singkatan CW berarti searah jarum jam (memutar ke kanan: atas $\\to$ kanan $\\to$ bawah $\\to$ kiri).",
+      "Singkatan CCW berarti berlawanan arah jarum jam (memutar ke kiri: atas $\\to$ kiri $\\to$ bawah $\\to$ kanan)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Aturan Dasar 2 — Refleksi (Pencerminan Mendatar dan Tegak)",
+    "content": "Aturan kedua adalah **refleksi**, yaitu **pencerminan gambar**. Bayangkan kamu berdiri di depan cermin kamar mandi sambil mengangkat tangan kanan: bayangan di cermin tetap memiliki kepala di atas dan kaki di bawah, tetapi tangan yang terangkat terlihat berada di sisi yang berlawanan. Itulah sifat utama pencerminan: sisi yang dekat dengan cermin tetap dekat dengan cermin, sedangkan arah hadap kiri dan kanan saling bertukar.\n\nPada soal analogi gambar SKD CPNS, ada dua jenis pencerminan yang paling sering dipakai. Jenis pertama adalah **pencerminan mendatar (kiri dan kanan bertukar)**, seperti meletakkan cermin tegak di antara gambar A dan gambar B. Bagian yang semula berada di sebelah kiri berpindah ke sebelah kanan dan menghadap ke arah sebaliknya, sedangkan bagian atas tetap di atas dan bagian bawah tetap di bawah.\n\nJenis kedua adalah **pencerminan tegak (atas dan bawah bertukar)**, seperti melihat bayangan gedung di permukaan air kolam yang tenang. Pada pencerminan ini, bagian yang semula berada di atas berpindah ke bawah dalam keadaan terbalik, sedangkan posisi kiri dan kanan tetap berada di tempatnya semula.",
+    "keyPoints": [
+      "Refleksi berarti mencerminkan gambar seperti bayangan benda di depan cermin.",
+      "Pencerminan kiri-kanan menukar posisi kiri dan kanan serta membalik arah hadapnya, sementara posisi atas-bawah tetap.",
+      "Pencerminan atas-bawah menukar posisi atas dan bawah, sementara posisi kiri-kanan tetap.",
+      "Jangan tertukar dengan rotasi: pencerminan membalik sisi kiri-kanan tanpa memutar bagian atas ke bawah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Aturan Dasar 3 — Perubahan Jumlah Sisi Poligon dan Jumlah Titik",
+    "content": "Aturan ketiga berkaitan dengan hitung-hitungan sederhana, yaitu **penambahan atau pengurangan jumlah sisi dan jumlah elemen kecil**. Dalam kehidupan sehari-hari, aturan ini mirip seperti menghitung anak tangga yang bertambah satu demi satu setiap kamu naik satu lantai, atau menghitung buah jeruk di keranjang yang berkurang satu setiap kali diambil. Pada gambar soal, unsur yang dihitung biasanya berupa **poligon** (bangun datar bersisi garis lurus seperti segitiga bersisi 3, persegi bersisi 4, segilima bersisi 5, dan segienam bersisi 6) serta titik-titik hitam atau putih.\n\nMengapa aturan ini harus diperiksa secara teliti? Karena pembuat soal sering mengubah jumlah sisi bangun luar dan jumlah titik di dalamnya dengan arah yang berlawanan atau berbeda-beda. Misalnya, bangun luar bertambah 1 sisi (dari segitiga bersisi 3 menjadi persegi bersisi 4), tetapi titik hitam di dalamnya justru berkurang 1 (dari 4 titik menjadi 3 titik). Jika kamu hanya menghitung sisi bangun luar saja tanpa menghitung titiknya, kamu bisa terjebak memilih jawaban pengecoh.\n\nCara paling aman mengerjakan tipe ini adalah membuat catatan angka singkat di kertas buram atau di dalam pikiran secara terpisah untuk tiap jenis elemen. Contohnya, hitung sisi bangun luar terlebih dahulu, lalu hitung titik hitam di dalam, dan terakhir hitung titik putih di luar bangun.",
+    "keyPoints": [
+      "Poligon adalah bangun datar bersisi lurus: segitiga (3 sisi), persegi (4 sisi), segilima (5 sisi), dan segienam (6 sisi).",
+      "Perubahan jumlah bisa berupa penambahan (+1, +2) maupun pengurangan (-1, -2).",
+      "Jika ada lebih dari satu jenis elemen (misalnya sisi bangun, titik hitam, dan titik putih), hitung masing-masing secara terpisah karena polanya bisa berlawanan arah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Aturan Dasar 4 — Inversi Warna (Pertukaran Hitam, Putih, dan Elemen Tetap)",
+    "content": "Aturan keempat adalah **inversi warna**, yaitu **pembalikan warna isian dari hitam menjadi putih dan dari putih menjadi hitam**. Contoh paling mudah dalam kehidupan sehari-hari adalah foto negatif film kamera zaman dulu atau mode layar gelap pada ponsel: tulisan yang tadinya berwarna hitam di atas latar putih berubah menjadi tulisan putih di atas latar hitam. Bentuk benda dan letaknya tidak berubah sama sekali, hanya warnanya yang saling bertukar.\n\nPada soal SKD CPNS, pembalikan warna ini muncul dalam dua variasi. Variasi pertama adalah **inversi penuh**, yaitu seluruh bagian putih berubah menjadi hitam dan seluruh bagian hitam berubah menjadi putih secara serentak. Misalnya, bangun luar yang semula putih dengan lingkaran kecil hitam di tengahnya berubah menjadi bangun luar hitam dengan lingkaran kecil putih.\n\nVariasi kedua adalah **inversi selektif**, yaitu hanya dua warna utama (hitam dan putih) yang saling bertukar, sedangkan elemen ketiga yang berwarna **abu-abu** (atau garis tepi tertentu) dibiarkan **tetap sama**. Aturan ini menguji ketelitian kamu agar tidak gegabah mengubah warna elemen netral yang memang sengaja dipertahankan oleh pembuat soal.",
+    "keyPoints": [
+      "Inversi warna berarti menukar warna hitam menjadi putih dan warna putih menjadi hitam tanpa mengubah bentuk.",
+      "Pada inversi penuh, warna bingkai luar dan warna elemen dalam ikut bertukar secara bersamaan.",
+      "Pada inversi selektif, bagian hitam dan putih bertukar, tetapi elemen berwarna abu-abu bisa tetap tidak berubah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Aturan Dasar 5 — Pertukaran Lapisan Dalam dan Luar",
+    "content": "Aturan kelima adalah **pertukaran lapisan dalam dan luar**, yaitu kondisi ketika **bangun kecil yang berada di dalam membesar menjadi bingkai luar**, sedangkan **bangun besar yang membungkus di luar mengecil masuk ke bagian dalam**. Bayangkan kamu memiliki dua mangkuk berbeda bentuk, misalnya mangkuk bulat kecil berada di dalam kotak makan persegi besar. Jika posisinya ditukar, kotak persegi diperkecil lalu dimasukkan ke dalam mangkuk bulat yang diperbesar.\n\nMengapa aturan ini penting dipelajari tersendiri? Karena dalam soal pertukaran lapisan, ada dua hal tambahan yang wajib kamu periksa dengan cermat. Pertama, periksa apakah **arah hadap** bangun tersebut ikut berputar atau **tetap tegak seperti semula** (misalnya segilima yang puncaknya menghadap ke atas tetap menghadap ke atas saat menjadi bingkai luar). Kedua, periksa apakah **warna isiannya ikut bertukar** atau tetap sama.\n\nSering kali soal hanya menukar ukuran dan posisi dalam-luar secara murni tanpa mengubah warna maupun arah hadap, tetapi pada soal lain warna bangun yang masuk ke dalam ikut berubah menjadi hitam pekat. Memastikan kedua rincian ini mencegah kamu tertipu oleh pilihan jawaban yang bangunnya sudah tertukar tetapi warnanya atau arah hadapnya keliru.",
+    "keyPoints": [
+      "Pertukaran lapisan berarti bangun dalam membesar menjadi bangun luar, dan bangun luar mengecil masuk ke dalam.",
+      "Periksa apakah orientasi atau arah hadap bangun (misalnya puncak segilima menghadap atas) tetap sama setelah bertukar tempat.",
+      "Periksa juga apakah warna kedua bangun tetap sama atau ikut berubah (misalnya bangun yang masuk ke dalam menjadi hitam pekat)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Aturan Dasar 6 — Translasi (Pergeseran Posisi Sudut dan Langkah Serial)",
+    "content": "Aturan keenam adalah **translasi**, yaitu **pergeseran letak suatu elemen dari satu titik sudut atau sisi ke titik sudut berikutnya** mengelilingi tepi bingkai. Bayangkan seorang penjaga pos keamanan yang berjalan berkeliling dari sudut kiri atas ke sudut kanan atas, lalu ke kanan bawah, dan seterusnya mengelilingi halaman berbentuk persegi. Orangnya sama, bentuknya sama, yang berubah hanyalah posisi tempat berdirinya.\n\nPola pergeseran sudut ini tidak hanya muncul pada soal analogi dua pasangan (`$A : B = C : D$`), tetapi juga sangat sering dipakai pada soal **serial (deret gambar berurutan)** yang menampilkan tiga kotak berturut-turut lalu meminta kotak keempat. Pada soal serial, kamu cukup melacak satu elemen terlebih dahulu dari kotak pertama ke kotak kedua, lalu ke kotak ketiga, untuk mengetahui berapa langkah sudut elemen tersebut melompat di setiap tahap.\n\nJika di dalam kotak terdapat dua elemen sekaligus (misalnya satu titik hitam dan satu titik putih, atau satu titik sudut dan satu garis putar di tengah), lacaklah **masing-masing elemen secara terpisah**. Pastikan apakah kedua elemen bergerak searah jarum jam (CW) atau berlawanan arah jarum jam (CCW), dan berapa sudut atau derajat perpindahannya di setiap langkah.",
+    "keyPoints": [
+      "Translasi berarti pergeseran letak elemen mengelilingi tepi atau sudut bangun tanpa mengubah bentuk elemen tersebut.",
+      "Pola ini berlaku baik pada analogi gambar (1 kali lompatan dari A ke B) maupun pada deret gambar berurutan (lompatan berulang dari kotak 1 $\\to$ 2 $\\to$ 3 $\\to$ 4).",
+      "Jika ada lebih dari satu elemen di dalam kotak, lacak perpindahan tiap elemen secara terpisah agar tidak tertukar."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Membedakan Jebakan Terbesar — Rotasi vs Refleksi pada Bangun Asimetris",
+    "content": "Jebakan yang paling sering membuat peserta SKD CPNS kehilangan poin adalah tertukarnya **rotasi** (perputaran) dengan **refleksi** (pencerminan). Pada bangun yang simetris seperti lingkaran polos atau persegi polos, diputar maupun dicerminkan terlihat sama saja. Namun, pada **bangun asimetris** (bangun yang bentuk sisi kiri dan kanannya tidak sama, misalnya huruf `P`, huruf `b`, huruf `L`, atau panah yang memiliki titik di salah satu sisinya), hasil rotasi dan refleksi sangat berbeda.\n\nBagaimana cara membuktikan dengan cepat apakah suatu gambar merupakan hasil rotasi atau hasil pencerminan? Gunakan teknik **berjalan searah jarum jam mengelilingi pusat gambar**. Pilih satu patokan utama (misalnya ujung kepala panah), lalu sebutkan urutan benda-benda di sekelilingnya sambil melingkar ke kanan (searah jarum jam). Jika gambar hanya **diputar** (rotasi), urutan benda saat kamu berjalan searah jarum jam akan **selalu tetap sama** meski posisinya miring atau terbalik.\n\nSebaliknya, jika gambar adalah hasil **pencerminan** (refleksi), urutan benda saat kamu berjalan searah jarum jam akan **terbalik** (yang tadinya di sebelah kanan patokan berpindah ke sebelah kiri patokan). Teknik sederhana ini sangat ampuh untuk menyelesaikan soal **ketidaksamaan gambar**, yaitu mencari 1 gambar yang berbeda sendiri dari 5 pilihan gambar.",
+    "keyPoints": [
+      "Bangun asimetris adalah bangun yang sisi kiri-kanan atau atas-bawahnya tidak sama persis, sehingga peka terhadap rotasi dan refleksi.",
+      "Metode berjalan searah jarum jam: tentukan satu patokan utama, lalu baca urutan elemen di sekelilingnya searah jarum jam.",
+      "Pada hasil rotasi, urutan elemen searah jarum jam selalu tetap sama.",
+      "Pada hasil refleksi (pencerminan), urutan elemen searah jarum jam berbalik arah."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Soal Tingkat Lanjut — Transformasi Komposit (Dua Operasi Sekaligus)",
+    "content": "Setelah menguasai enam aturan tunggal di bagian-bagian sebelumnya, sekarang kita naik ke tingkat soal SKD CPNS yang paling sering keluar, yaitu **transformasi komposit**. Kata komposit di sini artinya **gabungan dua atau lebih aturan perubahan yang terjadi secara bersamaan** dari gambar A ke gambar B. Contoh nyatanya dalam kehidupan sehari-hari adalah saat kamu memutar foto di ponsel sebesar `$90^\\circ$` ke kanan sekaligus mengaktifkan filter warna hitam-putih terbalik (negatif) pada foto yang sama.\n\nMengapa peserta sering salah pada soal komposit? Karena mereka hanya melihat satu perubahan yang paling mencolok (misalnya hanya melihat arah panahnya yang berputar) lalu terburu-buru memilih jawaban tanpa memeriksa perubahan kedua (misalnya warna panah yang juga harus dibalik). Padahal, pembuat soal sengaja menyediakan opsi pengecoh yang arahnya sudah benar tetapi warnanya salah, serta opsi lain yang warnanya sudah benar tetapi arahnya salah.\n\nKunci menyelesaikan transformasi komposit adalah **memecah proses pengecekan menjadi dua tahap terpisah**. Pada tahap pertama, fokus saja pada operasi pertama (misalnya putar gambarnya dulu sebesar `$90^\\circ$` atau `$180^\\circ$`). Setelah mendapatkan arah hadap yang benar, barulah pada tahap kedua terapkan operasi berikutnya (misalnya balik warnanya dari hitam menjadi putih, atau sebaliknya).",
+    "keyPoints": [
+      "Transformasi komposit berarti dua aturan dasar terjadi bersama-sama pada satu pasangan gambar.",
+      "Jangan menebak sekaligus dalam satu detik; pecah menjadi langkah demi langkah: selesaikan aturan pertama dulu, baru aturan kedua.",
+      "Kombinasi yang paling sering muncul adalah rotasi sudut (`$90^\\circ$` atau `$180^\\circ$`) digabungkan dengan inversi warna."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Matriks Gambar 3 x 3 dan Aturan Saling Menghilangkan (XOR)",
+    "content": "Selain bentuk deret mendatar `$A : B = C : D$`, soal visual SKD CPNS juga kerap muncul dalam bentuk **matriks `$3 \\times 3$`**. Simbol `$3 \\times 3$` dibaca **tiga kali tiga**, artinya terdapat kotak besar berisi 3 baris mendatar dan 3 kolom menurun (total 9 kotak kecil), dengan kotak paling kanan bawah dikosongkan dan diberi tanda tanya (`?`). Cara membacanya adalah mengamati pola dari kolom kiri ke kolom tengah untuk menghasilkan kolom kanan pada setiap baris.\n\nSalah satu aturan paling khas pada matriks `$3 \\times 3$` adalah aturan **saling menghilangkan jika sama, dan tetap muncul jika berbeda**. Dalam logika komputer dan matematika, aturan ini dikenal dengan singkatan **XOR** (*exclusive OR*, yang artinya **hanya muncul jika salah satu punya, tetapi hilang jika keduanya punya**). Bayangkan dua lembar plastik bening bergambar garis yang ditumpuk: garis yang muncul di posisi yang sama pada kedua plastik akan terhapus, sedangkan garis yang hanya ada di salah satu plastik akan tetap terlihat pada gambar ketiga.\n\nUntuk mengerjakan soal matriks `$3 \\times 3$` dengan aturan ini, periksa baris pertama dan baris kedua lebih dulu untuk memastikan bahwa kolom 1 dan kolom 2 memang menghasilkan kolom 3 dengan aturan saling menghilangkan tersebut. Setelah terbukti benar pada dua baris pertama, barulah terapkan aturan yang persis sama pada baris ketiga untuk mengisi kotak tanda tanya.",
+    "keyPoints": [
+      "Simbol `$3 \\times 3$` dibaca 'tiga kali tiga', yaitu kotak berisi 3 baris mendatar dan 3 kolom tegak.",
+      "Aturan XOR (saling menghilangkan): elemen pada posisi yang sama di kolom 1 dan kolom 2 akan hilang di kolom 3.",
+      "Elemen yang hanya muncul di salah satu kotak (hanya di kolom 1 saja atau hanya di kolom 2 saja) akan tetap bertahan di kolom 3.",
+      "Selalu uji aturan pada baris pertama dan baris kedua sebelum menerapkannya pada baris ketiga."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Membaca Bagan Posisi Visual (Antrean Lurus dan Meja Bundar)",
+    "content": "Dalam kelompok materi penalaran analitis dan visual SKD CPNS, peserta juga sering menjumpai soal cerita yang dilengkapi **bagan posisi visual** berupa deretan kotak lurus (antrean/peringkat) atau bagan lingkaran kursi (meja bundar). Mengapa bagan gambar sangat membantu? Karena otak kita jauh lebih mudah memeriksa syarat kalimat jika setiap orang langsung ditempatkan ke dalam kotak atau kursi bernomor daripada hanya dibayangkan di kepala.\n\nPada **bagan antrean lurus**, aturan kuncinya adalah menuliskan nomor urut dari depan ke belakang (`$1, 2, 3, 4, 5$`), lalu membaca syarat perbandingan menggunakan simbol `<` (dibaca **lebih depan dari** atau **lebih kecil urutannya dari**). Mulailah dengan **mengunci posisi yang sudah pasti** (misalnya orang yang disebut berada di urutan ke-1), baru kemudian memasukkan pasangan orang yang berdekatan atau berurutan di tempat yang tersisa.\n\nPada **bagan meja bundar (siklis)**, aturan kuncinya adalah menentukan **arah pandang menghadap ke pusat meja**. Bayangkan dirimu sendiri duduk di kursi nomor tersebut sambil menatap bagian tengah meja: tangan kananmu menentukan arah **kanan**, dan tangan kirimu menentukan arah **kiri**. Selain itu, dua kursi yang saling **berhadapan langsung** pada meja bundar berjumlah genap selalu berjarak setengah lingkaran (pada 6 kursi, selisih nomornya adalah `$6 \\div 2 = 3$`, misalnya kursi 1 berhadapan dengan kursi 4).",
+    "keyPoints": [
+      "Gunakan bagan visual (slot bernomor) agar syarat posisi tidak saling tumpang tindih di ingatan.",
+      "Pada antrean lurus, simbol `<` berarti posisi berada di depan; kunci dulu posisi mutlak yang sudah pasti, lalu uji syarat berurutan.",
+      "Pada meja bundar, selalu bayangkan posisi badan menghadap ke pusat meja untuk membedakan sebelah kanan dan sebelah kiri.",
+      "Dua kursi berhadapan pada meja bundar dengan `$N$` kursi (genap) selalu berselisih `$N \\div 2$` langkah (untuk 6 kursi, selisihnya 3)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Membaca Matriks Bantu Jadwal dan Eliminasi Syarat Negatif",
+    "content": "Bentuk bagan visual berikutnya adalah **matriks bantu jadwal dan penugasan**, yaitu tabel berisi nama orang pada baris sebelah kiri dan daftar hari atau tugas pada kolom sebelah atas. Dalam soal seperti ini, kita sering menjumpai **syarat negatif**, yaitu kalimat larangan seperti *tidak bertugas pada hari Senin maupun Rabu*. Jika langsung ditebak di kepala, syarat larangan sering membuat peserta bingung.\n\nCara termudah menaklukkannya adalah memakai simbol **tanda silang** (`$\\times$`) pada kotak yang tidak mungkin diisi. Jadi, simbol `$\\times$` pada tabel jadwal dibaca **dilarang** atau **tidak bertugas pada hari tersebut**. Begitu satu baris menyisakan hanya satu kotak kosong tanpa tanda silang, kotak itulah yang pasti menjadi jadwal orang tersebut.\n\nSetelah satu orang mendapatkan harinya, seluruh kolom hari itu langsung tertutup untuk orang lain. Barulah kita menggunakan syarat perbandingan waktu (siapa yang bertugas lebih awal dan siapa yang lebih akhir) untuk mengisi sisa kotak yang masih kosong.",
+    "keyPoints": [
+      "Buat tabel nama di baris kiri dan pilihan hari atau tugas di kolom atas.",
+      "Simbol `$\\times$` (tanda silang) dibaca 'tidak mungkin' atau 'dilarang' untuk menandai syarat negatif.",
+      "Jika sebuah baris hanya menyisakan satu kotak kosong tanpa tanda `$\\times$`, kotak itu langsung menjadi kepastian.",
+      "Setelah satu jadwal terkunci, gunakan syarat urutan waktu (lebih awal atau lebih akhir) untuk menentukan sisa peserta."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Rangkuman 6 Ciri Perubahan dan Langkah Cek Cepat 15 Detik",
+    "headers": [
+      "Ciri Perubahan",
+      "Apa yang Diamati pada A ke B",
+      "Langkah Cek Cepat & Cara Coret Jawaban Salah"
+    ],
+    "rows": [
+      [
+        "1. Rotasi (Perputaran)",
+        "Sudut putar (`$45^\\circ$`, `$90^\\circ$`, `$180^\\circ$`) dan arah putar (CW searah jarum jam atau CCW berlawanan jarum jam).",
+        "Detik 5–9: Tentukan arah hadap baru gambar C; langsung coret semua opsi yang arah hadapnya salah."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '3. Jenis Perubahan Analogi Gambar ($A : B = C : D$) dan Cara Coret Jawaban',
-      headers: ['Dimensi Perubahan', 'Ciri Visual ($A \\rightarrow B$)', 'Jebakan Umum & Cara Cek Cepat'],
-      rows: [
-        [
-          'Rotasi vs Refleksi',
-          'Orientasi bangun berputar searah/berlawanan jarum jam ($45^\\circ, 90^\\circ, 180^\\circ$) atau terbalik secara cermin horizontal/vertikal.',
-          'Elemen asimetris yang dicerminkan tidak akan pernah cocok hanya dengan diputar; kunci satu titik sudut sebagai penanda arah.',
-        ],
-        [
-          'Progresi Jumlah Sisi / Titik',
-          'Jumlah sisi poligon atau titik penanda bertambah/berkurang konstan ($n \\pm k$, misal segitiga $\\rightarrow$ segiempat).',
-          'Hitung terpisah antara titik isi (hitam) dan titik kosong (putih) karena keduanya sering memiliki aturan perubahan berlawanan.',
-        ],
-        [
-          'Inversi Warna & Arsiran',
-          'Isian bangun bertukar pola (hitam pekat $\\leftrightarrow$ putih kosong $\\leftrightarrow$ bergaris/abu-abu) antara elemen luar dan dalam.',
-          'Perhatikan apakah pertukaran warna terjadi pada seluruh bangun atau hanya pada bangun yang berpindah posisi.',
-        ],
-        [
-          'Relasi Posisi Dalam–Luar',
-          'Bangun yang semula berada di dalam berpindah menjadi pembungkus luar dengan ukuran membesar, sementara bangun luar mengecil ke dalam.',
-          'Pastikan orientasi rotasi bangun yang berpindah lapisan tetap dipertahankan sesuai aturan $A \\rightarrow B$.',
-        ],
-        [
-          'Transformasi Komposit (2 Operasi)',
-          'Kombinasi dua perubahan serentak, misalnya rotasi $90^\\circ$ CW sekaligus inversi warna atau penambahan satu elemen baru.',
-          'Eliminasi 2–3 opsi salah menggunakan aturan pertama (rotasi/warna), lalu tentukan jawaban akhir dengan aturan kedua.',
-        ],
+      [
+        "2. Refleksi (Pencerminan)",
+        "Apakah kiri-kanan bertukar (cermin tegak) atau atas-bawah bertukar (cermin mendatar).",
+        "Detik 5–9: Gunakan metode berjalan searah jarum jam pada bangun asimetris agar tidak tertukar dengan rotasi `$180^\\circ$`."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '4. Matriks Penalaran Analitis & Transformasi Figural',
-      headers: ['Tipe Soal', 'Aturan / Strategi Inti', 'Ciri & Jebakan Umum'],
-      rows: [
-        ['Urutan Linear (Antrean/Ranking)', 'Gunakan tanda `>` atau slot bernomor $1\\dots n$; kunci dulu syarat mutlak (ujung/tengah/berjarak tepat).', 'Jangan mengasumsikan "A di depan B" berarti tepat di sebelahnya kecuali ada kata "tepat/langsung".'],
-        ['Meja Bundar (Siklis)', 'Gambar lingkaran dengan slot bernomor searah jam; "berhadapan" pada $n$ kursi genap = selisih posisi $n/2$.', 'Kiri/kanan dilihat dari perspektif orang yang **menghadap ke pusat meja**, bukan dari mata pembaca!'],
-        ['Jadwal & Penugasan Kombinasi', 'Buat matriks baris $\\times$ kolom; beri tanda $\\checkmark$ untuk pasti dan $\\times$ untuk larangan.', 'Mulai dari premis negatif ("tidak boleh bersama", "bukan hari Senin") untuk mencoret kandidat cepat.'],
-        ['Figural: Analogi ($A : B = C : D$)', 'Audit 4 parameter: (1) Rotasi sudut, (2) Refleksi cermin, (3) Perubahan jumlah sisi/titik, (4) Inversi warna/arsiran.', 'Sering ada aturan gabungan: rotasi $90^\\circ$ CW + inversi arsiran (hitam $\\leftrightarrow$ putih).'],
-        ['Figural: Ketidaksamaan (Rotasi vs Refleksi)', 'Bangun hasil **rotasi** murni tetap kongruen orientasinya (urutan jarum jam elemen sama); hasil **refleksi** membalik orientasi kiri-kanan.', 'Gunakan metode "jalan searah jarum jam" dari ujung panah/titik: jika urutan titik-arsiran berbalik, itulah cerminan (anomali)!'],
-        ['Figural: Serial (Lanjutan Gambar)', 'Lacak tiap elemen secara terpisah (elemen 1 gerak $+45^\\circ$ CW, elemen 2 gerak $+90^\\circ$ CCW atau lompat sudut).', 'Waspadai pola rotasi bertambah bertingkat: $+45^\\circ, +90^\\circ, +135^\\circ, +180^\\circ$.'],
-        ['Figural: Matriks $3 \\times 3$', 'Cek baris demi baris atau kolom demi kolom untuk 3 hukum: (1) Penjumlahan elemen, (2) Pengurangan, (3) **XOR** (sama hilang, beda tetap).', 'Hukum XOR paling sering muncul di HOTS: garis/titik yang muncul di sel 1 dan sel 2 akan **hilang** di sel 3!'],
+      [
+        "3. Jumlah Sisi & Titik",
+        "Penambahan atau pengurangan jumlah sisi poligon dan jumlah titik hitam/putih.",
+        "Detik 10–12: Hitung sisi bangun luar dulu (coret yang salah jumlah sisi), lalu hitung titik hitam dan putih secara terpisah."
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '5. Ringkasan Hafalan Cepat dan Langkah Cek 15 Detik',
-      headers: [
-        'Langkah / Parameter Audit SVG',
-        'Protokol Eliminasi 15 Detik ($A : B = C : D$)',
-        'Jebakan Visual & Cara Cek Cepat',
+      [
+        "4. Inversi Warna",
+        "Pertukaran warna hitam menjadi putih dan putih menjadi hitam (penuh atau selektif).",
+        "Detik 1–4: Warna adalah ciri paling mencolok; langsung coret semua opsi yang warna bingkai atau isinya tidak sesuai."
       ],
-      rows: [
-        [
-          'Detik 1–4: Isolasi 1 Elemen Mencolok',
-          'Pilih atribut paling kontras di $A \\to B$ (mis. arah kepala panah atau warna `fill`: `none` $\\leftrightarrow$ `solid`), terapkan ke $C$, lalu coret 2–3 opsi salah.',
-          'Jangan menganalisis semua elemen bersamaan; mengunci warna atau arah utama langsung memangkas separuh opsi pengecoh.',
-        ],
-        [
-          'Detik 5–9: Bedakan Rotasi vs Refleksi',
-          'Uji apakah $A \\to B$ berupa putaran $\\theta$ ($45^\\circ, 90^\\circ, 180^\\circ$ CW/CCW) atau pencerminan (`flipX` kiri–kanan / `flipY` atas–bawah).',
-          'Jebakan klasik: mengira **rotasi $180^\\circ$** sama dengan **refleksi vertikal/horizontal**—pada bentuk asimetris, titik penanda kiri–kanan hanya berbalik pada refleksi.',
-        ],
-        [
-          'Detik 10–12: Cek Sisi Poligon & Titik',
-          'Hitung selisih jumlah sisi ($n \\pm k$) serta jumlah titik isi (`filled: true`) vs titik kosong (`filled: false`) secara terpisah.',
-          'Sering kali jumlah sisi bertambah $+1$ sementara titik berkurang $-1$ atau bertukar status isi–kosong secara berlawanan.',
-        ],
-        [
-          'Detik 13–15: Inversi Warna & Lapisan In–Out',
-          'Pastikan apakah isian (`none`, `striped`, `gray`, `solid`) bertukar serentak dan apakah bangun dalam membesar ke luar menggantikan bingkai luar.',
-          'Saat bangun dalam–luar bertukar lapisan, cek apakah sudut rotasi masing-masing elemen ikut dipertahankan atau ikut berputar.',
-        ],
+      [
+        "5. Pertukaran Lapisan (In-Out)",
+        "Bangun dalam membesar jadi bangun luar; bangun luar mengecil masuk ke dalam.",
+        "Detik 13–15: Pastikan bangun luar dan dalam sudah tertukar ukurannya, sekaligus cek apakah warnanya ikut dibalik."
       ],
-    },
-  ],
+      [
+        "6. Translasi (Pergeseran Posisi)",
+        "Lompatan posisi titik atau elemen mengelilingi sudut bingkai (CW atau CCW).",
+        "Detik 10–12: Lacak pergerakan satu elemen yang paling mudah dilihat, lalu coret opsi yang letak sudutnya meleset."
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-F01-MD-01',
