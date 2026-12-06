@@ -9,94 +9,218 @@ export const tiuN02Deret: StudyModule = {
     'Pola 1–3 larik, Fibonacci, deret bertingkat, serta 3 model Deret Tabel terbaru (indeks melompat, kuadrat vertikal, dan matriks 3x3).',
   estimatedMinutes: 60,
   blueprint: [
-    {
-      type: 'formula_derivation',
-      title: '1. Konsep Dasar Barisan Angka dan Cara Membaca Cepat',
-      fundamentalConcept:
-        'Setiap barisan angka menghubungkan **nomor urut** ($n$) dengan **nilai suku** ($U_n$). Jika selisih antarangka yang bersebelahan selalu sama ($b$), polanya berbentuk **persamaan linear** (penjumlahan tetap) dengan rumus $U_n = bn + c$. Jika selisih pada tingkat kedua ($c_2$) selalu sama, polanya berbentuk **persamaan kuadrat** (pangkat dua) dengan rumus $U_n = an^2 + bn + c$ dan $2a = c_2$. Memahami hubungan $n$ dan $U_n$ ini membuat kamu tidak terkecoh saat nomor urut pada soal dibuat melompat.',
-      fastTrick:
-        'Gunakan **cara cek 10 detik**: (1) Hitung selisih antarangka yang bersebelahan. (2) Jika angka melonjak lebih dari $3\\times$ lipat, langsung coba pola **perkalian atau pangkat** ($\\times k + m$ atau $n^2 \\pm k$). (3) Jika angka naik dan turun bergantian, pecah deret menjadi **2 larik** (urutan ganjil dan genap) atau **3 larik** (lompat 2 angka).',
-      commonTrap:
-        'Jebakan yang paling sering muncul adalah mengira selisih $+2, +3, +5, +7$ akan berlanjut menjadi $+9$ (pola bilangan ganjil) seperti **deret aritmetika** (penjumlahan beraturan) biasa. Padahal, selisih tersebut adalah **bilangan prima** (bilangan yang hanya habis dibagi $1$ dan dirinya sendiri), sehingga selisih berikutnya adalah $+11$. Selalu periksa minimal **3 perpindahan angka** secara berurutan sebelum memastikan polanya.',
-    },
-    {
-      type: 'comparison_table',
-      title: '2. Daftar 3 Model Deret Angka Bentuk Tabel (Format Terbaru SKD)',
-      headers: [
-        'Model Tabel',
-        'Ciri Visual di Soal',
-        'Strategi Pengerjaan Fondasional & Cepat',
+  {
+    "type": "summary",
+    "title": "Bagian 1: Mengenal Deret Angka dari Nol, Tujuan Tes SKD, dan Komponennya",
+    "content": "Bayangkan Anda mencatat jumlah uang tabungan setiap hari Senin: minggu pertama Rp100.000, minggu kedua Rp150.000, minggu ketiga Rp200.000, dan minggu keempat Rp250.000. Jika seseorang bertanya berapa tabungan Anda pada minggu kelima, Anda bisa langsung menebak Rp300.000 karena Anda melihat ada aturan penambahan yang selalu sama sebesar Rp50.000 setiap minggu. Susunan angka yang memiliki aturan teratur seperti inilah yang disebut **barisan angka** atau **deret angka**.\n\nPada tes Seleksi Kompetensi Dasar (SKD) CPNS bagian Tes Intelegensi Umum (TIU), soal deret angka dan deret tabel menguji dua hal utama: **ketelitian** dan **kecepatan Anda menemukan aturan tersembunyi** di balik sekumpulan angka. Soal tidak menguji hafalan rumus rumit, melainkan kemampuan Anda mengamati apakah angka-angka tersebut bertambah, berkurang, dikali, dibagi, atau melompat dengan aturan tertentu agar Anda dapat menentukan angka yang hilang.\n\nUntuk membaca dan mengerjakan soal dengan tepat, Anda perlu mengenal empat komponen dasar yang selalu muncul: (1) **Suku**, yaitu setiap angka yang berdiri di dalam barisan; (2) **Urutan atau indeks**, yaitu nomor posisi angka dari kiri ke kanan (suku ke-1, suku ke-2, dan seterusnya); (3) **Selisih atau perubahan**, yaitu jarak nilai antara satu angka dan angka lainnya; serta (4) **Tanda titik-titik atau tanda tanya**, yaitu posisi angka yang harus Anda cari jawabannya.",
+    "keyPoints": [
+      "Barisan angka adalah urutan bilangan yang tersusun menurut aturan perubahan yang tetap atau teratur.",
+      "Masalah utama pada soal SKD adalah menemukan aturan perubahan dari angka yang sudah diketahui untuk mengisi angka yang masih kosong.",
+      "Empat komponen dasar yang wajib dikenali adalah suku (angkanya), indeks (nomor urut posisinya), perubahan antarangka, dan posisi yang ditanyakan."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 2: Kamus Simbol Matematika pada Deret dan Cara Membacanya",
+    "content": "Saat belajar materi deret angka dan deret tabel, Anda akan sering bertemu simbol-simbol matematika singkat. Simbol dibuat untuk meringkas kalimat panjang agar cepat dibaca saat berhitung. Anda tidak perlu menghafalnya sekaligus secara kaku; cukup pahami bentuk simbolnya, artinya, dan cara membacanya dalam kalimat bahasa Indonesia sehari-hari.\n\nPertama, ada simbol posisi dan perubahan: **$U_n$** dibaca \"u ke-n\" atau \"angka pada urutan ke-n\" (huruf $n$ berarti nomor urut, misalnya $U_1$ adalah angka pertama dan $U_4$ adalah angka keempat). Simbol **$\\Delta$** berbentuk segitiga dan dibaca \"delta\" atau \"selisih perubahan\", sehingga $\\Delta U_n$ berarti selisih perubahan nilai angka, sedangkan $\\Delta n$ berarti selisih perubahan nomor urut. Tanda **$\\dots$** (tiga titik) dibaca \"dan seterusnya\", sedangkan tanda panah **$\\to$** dibaca \"menghasilkan\" atau \"berubah menjadi\". Contoh kalimatnya: \"$U_1 = 5 \\to U_2 = 9$\" dibaca \"angka pertama bernilai 5 berubah menjadi angka kedua bernilai 9\".\n\nKedua, ada simbol hitung, pangkat, dan akar: tanda **$+$** (tambah), **$-$** (kurang), **$\\times$** (kali), dan **$\\div$** (bagi). Angka kecil di kanan atas seperti **$a^2$** dibaca \"a pangkat dua\" atau \"a kuadrat\" yang artinya $a \\times a$, sedangkan **$a^3$** dibaca \"a pangkat tiga\" atau \"a kubik\" yang artinya $a \\times a \\times a$. Kebalikannya adalah tanda akar kuadrat **$\\sqrt{x}$** (dibaca \"akar kuadrat dari x\", artinya mencari bilangan positif yang jika dikalikan dirinya sendiri menghasilkan $x$) dan akar pangkat tiga **$\\sqrt[3]{x}$** (dibaca \"akar pangkat tiga dari x\"). Contoh kalimatnya: \"$\\sqrt{144} = 12$\" dibaca \"akar kuadrat dari 144 adalah 12, karena 12 dikali 12 hasilnya 144\".",
+    "keyPoints": [
+      "$U_n$ dibaca \"u ke-n\", artinya nilai angka pada urutan ke-$n$ (contoh: $U_3$ berarti angka ketiga).",
+      "$\\Delta$ dibaca \"delta\", artinya selisih antara nilai akhir dan nilai awal.",
+      "$a^2$ dibaca \"a kuadrat\" ($a \\times a$) dan $a^3$ dibaca \"a kubik\" ($a \\times a \\times a$).",
+      "$\\sqrt{x}$ dibaca \"akar kuadrat dari x\" dan $\\sqrt[3]{x}$ dibaca \"akar pangkat tiga dari x\".",
+      "Tanda $\\to$ dibaca \"menghasilkan\" atau \"berubah menjadi\", dan $\\dots$ dibaca \"dan seterusnya\"."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 3: Pola Satu Larik Dasar (Selisih Tetap dan Rasio Tetap)",
+    "content": "Aturan paling dasar dalam deret angka adalah **pola satu larik**, artinya seluruh angka dibaca secara berurutan satu per satu dari kiri ke kanan tanpa melompati posisi mana pun. Pada pola satu larik dasar, hanya ada satu jenis operasi hitung yang selalu berulang dengan angka yang sama persis dari suku pertama hingga akhir.\n\nJenis pertama adalah **selisih tetap** (sering disebut barisan **aritmetika**, yaitu barisan dengan penambahan atau pengurangan yang nilainya selalu sama). Misalnya Anda menyisihkan uang Rp10.000 setiap hari, atau sebaliknya menghabiskan persediaan beras 2 kilogram setiap hari. Cara mendeteksinya sangat mudah: lihat perubahan dari kiri ke kanan; jika angkanya naik atau turun secara perlahan dan jaraknya wajar, hitung selisihnya dengan mengurangi angka kanan oleh angka kiri.\n\nJenis kedua adalah **rasio tetap** (sering disebut barisan **geometri**, yaitu barisan dengan perkalian atau pembagian yang pengali atau pembaginya selalu sama). Misalnya jumlah bakteri yang membelah diri menjadi dua kali lipat setiap jam: $2, 4, 8, 16, 32$. Ciri khas pola rasio tetap adalah angkanya membesar atau mengecil dengan sangat cepat. Jika Anda melihat lonjakan angka yang drastis, langsung uji pembagian antarangka yang berdekatan untuk menemukan angka pengali atau pembagi tetapnya.",
+    "keyPoints": [
+      "Pola satu larik dibaca berurutan dari kiri ke kanan tanpa melompati angka.",
+      "Jika perubahan angka tampak pelan dan merata, periksa penjumlahan ($+$) atau pengurangan ($-$) tetap.",
+      "Jika lonjakan angka membesar atau mengecil sangat cepat, periksa perkalian ($\\times$) atau pembagian ($\\div$) tetap."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 4: Deret Bertingkat (Menemukan Pola pada Selisih Lapisan Kedua)",
+    "content": "Sering kali saat Anda menghitung selisih antarangka yang bersebelahan, hasilnya ternyata tidak sama. Sebagai contoh, perhatikan barisan $5, 8, 13, 20, 29$. Selisihnya secara berurutan adalah $+3, +5, +7, +9$. Karena angkanya berbeda-beda, peserta pemula sering mengira barisan ini tidak memiliki pola.\n\nAturan untuk kondisi seperti ini disebut **deret bertingkat**. Mengapa aturan ini muncul? Dalam kehidupan sehari-hari, keadaan ini sama seperti tarif pengiriman atau bonus tabungan yang jumlah tambahannya sendiri selalu naik setiap bulan. Pada bulan pertama bertambah 3, bulan kedua bertambah 5, bulan ketiga bertambah 7, dan seterusnya.\n\nCara menyelesaikannya sangat sederhana: jangan berhenti di selisih pertama. Tuliskan hasil selisih pertama di bawah barisan soal, lalu hitung lagi selisih antar-selisih tersebut (disebut **selisih tingkat kedua**). Pada contoh $+3, +5, +7, +9$, selisih tingkat keduanya selalu $+2$. Karena selisih tingkat kedua sudah tetap sebesar $+2$, kita tahu bahwa selisih berikutnya adalah $9 + 2 = +11$, sehingga angka setelah $29$ adalah $29 + 11 = 40$.",
+    "keyPoints": [
+      "Deret bertingkat digunakan ketika selisih tingkat pertama belum sama, tetapi perubahannya masih teratur.",
+      "Langkah 1: Hitung selisih antarangka berurutan dan tulis hasilnya di baris bawah (tingkat pertama).",
+      "Langkah 2: Hitung selisih dari angka-angka pada tingkat pertama tersebut hingga ditemukan angka perubahan yang tetap (tingkat kedua).",
+      "Langkah 3: Tambahkan perubahan tetap tersebut untuk mendapatkan selisih berikutnya, lalu tambahkan ke suku terakhir pada soal."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 5: Deret Banyak Larik (Membaca Pola Selang-Seling Dua atau Tiga Larik)",
+    "content": "Terkadang Anda akan menemui barisan angka yang terlihat naik lalu tiba-tiba turun, kemudian naik lagi dan turun lagi, misalnya $2, 30, 6, 25, 10, 20$. Jika Anda mencoba mencari selisih dari angka pertama ke kedua lalu ketiga, polanya akan tampak kacau karena meloncat dari $+28$ menjadi $-24$, lalu $+19$.\n\nDi balik barisan seperti ini berlaku aturan **deret banyak larik** (dua larik atau tiga larik). Bayangkan ada dua antrean yang berbeda: antrean A berisi angka yang selalu bertambah, sedangkan antrean B berisi angka yang selalu berkurang. Kedua antrean tersebut kemudian digabung secara selang-seling ke dalam satu barisan. Akibatnya, urutan ke-1, ke-3, dan ke-5 milik antrean A, sedangkan urutan ke-2, ke-4, dan ke-6 milik antrean B.\n\nCara mendeteksi deret banyak larik ada dua tanda: jumlah angkanya pada soal biasanya lebih panjang (7 sampai 10 angka), dan nilainya sering naik-turun atau ditanyakan dua angka sekaligus di bagian akhir. Untuk mengerjakannya, tarik garis penghubung yang melompati 1 angka (untuk **dua larik**: urutan ganjil dengan ganjil, urutan genap dengan genap) atau melompati 2 angka (untuk **tiga larik**: urutan ke-1 ke ke-4 ke ke-7, ke-2 ke ke-5 ke ke-8, dan ke-3 ke ke-6 ke ke-9).",
+    "keyPoints": [
+      "Ciri utama deret banyak larik adalah barisan soal cukup panjang, angkanya naik-turun tidak searah, atau menanyakan dua titik-titik sekaligus.",
+      "Pada deret dua larik, pisahkan perhitungan untuk posisi ganjil ($U_1, U_3, U_5, \\dots$) dan posisi genap ($U_2, U_4, U_6, \\dots$).",
+      "Pada deret tiga larik, hubungkan setiap angka dengan melompati dua posisi ($U_1 \\to U_4 \\to U_7$, dan seterusnya)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 6: Deret Fibonacci (Suku Baru dari Penjumlahan Suku Sebelumnya)",
+    "content": "Setelah memahami pola selisih dan pola melompat, ada satu aturan penting di mana perubahan tidak berasal dari angka luar yang tetap, melainkan berasal dari **penjumlahan angka-angka sebelumnya di dalam barisan itu sendiri**. Pola ini dikenal dengan nama **deret Fibonacci** (diambil dari nama matematikawan Italia yang memperkenalkannya).\n\nDalam aturan Fibonacci dasar, suku ketiga diperoleh dari penjumlahan suku pertama dan suku kedua; suku keempat diperoleh dari penjumlahan suku kedua dan suku ketiga, dan begitu seterusnya. Sebagai ilustrasi, misalkan di hari pertama ada 3 berkas, hari kedua ada 5 berkas, lalu jumlah berkas pada hari-hari berikutnya selalu merupakan gabungan dari dua hari sebelumnya: $3 + 5 = 8$, lalu $5 + 8 = 13$, lalu $8 + 13 = 21$.\n\nPada soal SKD tingkat lanjut, pola ini juga sering muncul dalam bentuk **variasi tiga suku** (disebut **Tribonacci**), yaitu satu angka baru merupakan hasil penjumlahan tiga angka tepat di depannya. Ciri khas yang perlu Anda perhatikan untuk mengenali pola ini adalah dua angka pertama sering bernilai kecil atau mirip (misalnya $1, 1, 2, 3, 5$ atau $2, 3, 5, 8, 13$), dan hasil penjumlahannya selalu terlihat jelas jika Anda menjumlahkan dua atau tiga angka secara berdekatan.",
+    "keyPoints": [
+      "Deret Fibonacci membentuk suku baru dengan menjumlahkan dua suku tepat di depannya ($U_n = U_{n-1} + U_{n-2}$).",
+      "Variasi tiga suku (Tribonacci) membentuk suku baru dengan menjumlahkan tiga suku tepat di depannya ($U_n = U_{n-1} + U_{n-2} + U_{n-3}$).",
+      "Curigai pola ini jika dua suku awal cukup kecil dan suku-suku berikutnya selalu tepat sama dengan jumlah dua atau tiga angka di kirinya."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 7: Pola Operasi Campuran (Kombinasi Perkalian dan Penjumlahan)",
+    "content": "Bagaimana jika selisih bertingkat tidak menghasilkan angka tetap, dan lonjakan angkanya tampak hampir dua kali lipat tetapi selalu sedikit meleset? Contohnya pada barisan $2, 5, 11, 23, 47$. Jika Anda menguji perkalian $2$, maka $2 \\times 2 = 4$ (kurang $1$ untuk menjadi $5$), lalu $5 \\times 2 = 10$ (kurang $1$ untuk menjadi $11$), dan $11 \\times 2 = 22$ (kurang $1$ untuk menjadi $23$).\n\nPola seperti ini menggunakan aturan **operasi campuran**, yaitu menggabungkan dua jenis operasi hitung pada setiap langkah perpindahan. Pada contoh di atas, aturan tetapnya adalah **dikali $2$, lalu ditambah $1$** ($\\times 2 + 1$). Contoh lain dalam keseharian adalah perhitungan harga barang grosir yang selalu dikali dua lipat lalu ditambah biaya tetap pengiriman.\n\nSelain pola campuran yang sama di setiap langkah (seperti $\\times 2 + 1$ berulang), ada pula pola operasi campuran yang **bergantian** antara dua langkah, misalnya langkah pertama dikali $2$ ($\\times 2$), langkah kedua ditambah $3$ ($+3$), langkah ketiga dikali $2$ lagi, dan langkah keempat ditambah $3$ lagi. Untuk menemukannya dengan cepat, perhatikan angka-angka yang besarannya mendekati kelipatan $2$ atau $3$, lalu hitung sisa selisihnya.",
+    "keyPoints": [
+      "Operasi campuran menggabungkan perkalian/pembagian dengan penjumlahan/pengurangan dalam satu langkah atau secara bergantian.",
+      "Jika suku berikutnya selalu sedikit lebih besar atau sedikit lebih kecil dari kelipatan suku sebelumnya, uji pola seperti $\\times 2 + c$ atau $\\times 2 - c$.",
+      "Periksa juga pola bergantian dua operasi, misalnya $\\times 2$, lalu $+3$, lalu $\\times 2$, lalu $+3$ secara berulang."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 8: Modal Kecepatan (Bilangan Kuadrat 1²–30² dan Kubik 1³–12³)",
+    "content": "Setelah menguasai pola-pola dasar barisan, Anda memerlukan satu bekal penting agar dapat membaca soal deret dalam hitungan detik: **mengenali bilangan kuadrat dan bilangan kubik secara langsung**. Tanpa hafalan ini, Anda akan membuang banyak waktu mencoba mencari selisih pada barisan seperti $169, 225, 289, 361$, padahal barisan itu hanyalah $13^2, 15^2, 17^2, 19^2$.\n\nDaftar bilangan kuadrat yang wajib akrab di mata Anda adalah $1^2$ sampai $30^2$: $1^2=1$, $2^2=4$, $3^2=9$, $4^2=16$, $5^2=25$, $6^2=36$, $7^2=49$, $8^2=64$, $9^2=81$, $10^2=100$; lanjut ke belasan: $11^2=121$, $12^2=144$, $13^2=169$, $14^2=196$, $15^2=225$, $16^2=256$, $17^2=289$, $18^2=324$, $19^2=361$, $20^2=400$; dan dua puluhan: $21^2=441$, $22^2=484$, $23^2=529$, $24^2=576$, $25^2=625$, $26^2=676$, $27^2=729$, $28^2=784$, $29^2=841$, $30^2=900$.\n\nSelain kuadrat, kenali juga bilangan kubik $1^3$ sampai $12^3$: $1^3=1$, $2^3=8$, $3^3=27$, $4^3=64$, $5^3=125$, $6^3=216$, $7^3=343$, $8^3=512$, $9^3=729$, $10^3=1000$, $11^3=1331$, dan $12^3=1728$. Cara mengingat yang praktis adalah mengaitkannya dengan angka ekor (satuan) dan mengenali **angka berdekatan**, misalnya $12^2=144$ berkebalikan dua digit belakangnya dengan $13^2=169$ dan $14^2=196$, serta $24^2=576$ dan $26^2=676$ sama-sama berakhir dengan $76$.",
+    "keyPoints": [
+      "Menguasai kuadrat $1^2$–$30^2$ dan kubik $1^3$–$12^3$ membuat pola pangkat langsung terlihat tanpa perlu menghitung selisih bertingkat.",
+      "Hafalkan kelompok unik agar cepat: $13^2=169$, $14^2=196$, $21^2=441$, $22^2=484$, $23^2=529$, $24^2=576$, $26^2=676$, $27^2=729$, $28^2=784$, $29^2=841$.",
+      "Untuk kubik, perhatikan bilangan kunci: $6^3=216$, $7^3=343$, $8^3=512$, $9^3=729$, $11^3=1331$, dan $12^3=1728$.",
+      "Hafalan ini juga otomatis mempercepat soal akar kuadrat ($\\sqrt{\\dots}$) dan akar kubik ($\\sqrt[3]{\\dots}$)."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 9: Modal Kecepatan (Pangkat Basis 2, Basis 3, dan Tripel Pythagoras)",
+    "content": "Selain kuadrat dan kubik, soal numerik TIU SKD sangat sering memakai bilangan **pangkat berbasis $2$** (angka $2$ dikalikan berulang-ulang) dan **pangkat berbasis $3$** (angka $3$ dikalikan berulang-ulang). Nilai pangkat basis $2$ yang sering muncul adalah $2^1=2$, $2^2=4$, $2^3=8$, $2^4=16$, $2^5=32$, $2^6=64$, $2^7=128$, $2^8=256$, $2^9=512$, dan $2^{10}=1024$. Sedangkan pangkat basis $3$ yang wajib dikenali adalah $3^1=3$, $3^2=9$, $3^3=27$, $3^4=81$, $3^5=243$, dan $3^6=729$.\n\nDi samping deret pangkat, soal numerik cepat juga sering menguji **tripel Pythagoras**, yaitu tiga bilangan bulat yang selalu membentuk sisi-sisi segitiga siku-siku (dua sisi tegak lurus dan satu sisi miring terpanjang, memenuhi aturan $a^2 + b^2 = c^2$). Contoh nyatanya dalam kehidupan sehari-hari adalah menentukan jarak lurus terdekat seseorang yang berjalan ke utara lalu berbelok tegak lurus ke timur, atau panjang tangga yang bersandar pada dinding.\n\nEnam kelompok dasar tripel Pythagoras yang wajib Anda hafal beserta kelipatannya adalah: $(3, 4, 5)$, $(5, 12, 13)$, $(7, 24, 25)$, $(8, 15, 17)$, $(9, 40, 41)$, dan $(20, 21, 29)$. Jika angka di soal terlihat lebih besar, misalnya $10$ dan $24$, cukup bagi keduanya dengan $2$ menjadi $5$ dan $12$, lalu pasangkan dengan $13$, kemudian kalikan kembali dengan $2$ menjadi $26$. Untuk sudut khusus segitiga siku-siku sama kaki ($45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$), perbandingan sisinya selalu tetap yaitu $1 : 1 : \\sqrt{2}$.",
+    "keyPoints": [
+      "Hafalkan pangkat basis 2 hingga $2^{10}=1024$ dan pangkat basis 3 hingga $3^6=729$ untuk soal pertumbuhan dan persamaan pangkat.",
+      "Enam kelompok dasar tripel Pythagoras adalah $(3,4,5)$, $(5,12,13)$, $(7,24,25)$, $(8,15,17)$, $(9,40,41)$, dan $(20,21,29)$.",
+      "Seluruh kelipatan tripel Pythagoras juga berlaku, misalnya $(3,4,5) \\times 4 = (12,16,20)$.",
+      "Diagonal persegi membentuk sudut $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ sehingga panjang diagonalnya selalu $\\text{sisi} \\times \\sqrt{2}$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 10: Deret Tabel Model 1 — Tabel Indeks n Melompat",
+    "content": "Dalam format terbaru soal SKD CPNS, deret angka tidak hanya ditulis memanjang ke samping, tetapi juga disajikan dalam bentuk **tabel dua baris**. Baris paling atas berisi huruf **$n$** (nomor urut atau posisi suku), sedangkan baris bawahnya berisi **$U_n$** (nilai angka pada posisi ke-$n$ tersebut). Pada **Model 1 (Tabel Indeks $n$ Melompat)**, angka pada baris $n$ tidak berurutan $1, 2, 3, 4$, melainkan melompat-lompat, misalnya $n = 3, 7, 12, 30$.\n\nMengapa kita tidak boleh langsung menghitung selisih $U_n$ seperti deret biasa? Bayangkan Anda mencatat jumlah halaman buku yang selesai dibaca: pada hari ke-3 selesai 14 halaman, hari ke-7 selesai 30 halaman, dan hari ke-12 selesai 50 halaman. Jarak antara hari ke-3 ke hari ke-7 adalah $4$ hari, sedangkan hari ke-7 ke hari ke-12 adalah $5$ hari. Karena jarak waktunya tidak sama, wajar jika tambahan halamannya berbeda. Kita harus mencari **laju pertambahan per $1$ langkah ($b$)**.\n\nRumus langkah kerjanya sangat jelas: hitung selisih nilai bawah ($\\Delta U_n$), lalu bagi dengan selisih indeks atas ($\\Delta n$), ditulis $b = \\frac{\\Delta U_n}{\\Delta n}$. Setelah angka laju $b$ ditemukan dan terbukti cocok pada kolom lain, untuk mencari $U_n$ yang ditanyakan pada indeks jauh (misalnya $n = 30$), cukup hitung jarak lompatan indeks dari kolom terakhir yang diketahui, kalikan dengan $b$, lalu tambahkan ke nilai $U_n$ kolom terakhir tersebut.",
+    "keyPoints": [
+      "Model 1 menyajikan tabel baris atas ($n$) yang melompat dengan jarak tidak sama dan baris bawah ($U_n$) yang berubah dengan laju tetap.",
+      "Hitung laju perubahan per satu langkah indeks: $b = \\frac{\\Delta U_n}{\\Delta n} = \\frac{U_{\\text{kanan}} - U_{\\text{kiri}}}{n_{\\text{kanan}} - n_{\\text{kiri}}}$.",
+      "Uji nilai $b$ ke kolom berikutnya untuk memastikan tabel benar-benar memakai laju tetap.",
+      "Hitung nilai yang ditanyakan dengan rumus lompatan: $U_{\\text{target}} = U_{\\text{terakhir}} + (n_{\\text{target}} - n_{\\text{terakhir}}) \\times b$."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 11: Deret Tabel Model 2 — Hubungan Vertikal dari Atas ke Bawah",
+    "content": "Jika Anda menguji tabel dua baris memakai cara Model 1 (mencari laju tetap $b$) tetapi hasilnya ternyata **berbeda-beda antar-kolom**, berarti tabel tersebut bukan Model 1. Di situlah berlaku **Deret Tabel Model 2**, yaitu **hubungan vertikal** (dari atas ke bawah dalam satu kolom yang sama). Artinya, nilai $U_n$ di baris bawah dihitung langsung dari nilai $n$ di baris atasnya menggunakan aturan yang **non-linear** (pertambahannya tidak lurus merata, melainkan melibatkan kuadrat $n^2$, kubik $n^3$, atau perkalian tertentu).\n\nSebagai gambaran sehari-hari, bayangkan biaya pembuatan lantai keramik persegi: jika panjang sisinya $2$ meter butuh $4$ keramik, sisi $4$ meter butuh $16$ keramik, dan sisi $6$ meter butuh $36$ keramik. Jumlah keramik di baris bawah bergantung langsung pada angka sisi di atasnya lewat rumus kuadrat ($n^2$), ditambah atau dikurangi sejumlah angka tetap (misalnya $U_n = n^2 + 3$ atau $U_n = n^3 - 2$).\n\nCara menemukan polanya sangat praktis: tutup kolom lain dan fokus hanya pada hubungan atas-bawah di kolom pertama, lalu cek apakah aturan yang sama cocok di kolom kedua dan ketiga. Gunakan hafalan bilangan kuadrat dan kubik Anda untuk melihat apakah angka bawah berada tepat di dekat nilai $n^2$ atau $n^3$.",
+    "keyPoints": [
+      "Gunakan Model 2 jika uji laju tetap Model 1 menghasilkan nilai $b$ yang tidak sama antar-kolom.",
+      "Baca setiap kolom secara vertikal dari atas ke bawah: bagaimana angka $n$ berubah menjadi $U_n$.",
+      "Pola yang paling sering keluar pada Model 2 adalah $U_n = n^2 \\pm c$ atau $U_n = n^3 \\pm c$.",
+      "Pastikan rumus vertikal yang Anda temukan berlaku sama persis untuk semua kolom yang sudah terisi."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 12: Deret Tabel Model 3 — Matriks Angka Antar-Baris dan Antar-Kolom",
+    "content": "Selain tabel $n$ dan $U_n$, soal SKD terbaru juga memunculkan **Deret Tabel Model 3** berbentuk **matriks angka** (susunan angka dalam kotak persegi berukuran $3 \\times 3$, yaitu $3$ baris mendatar dan $3$ kolom menurun, atau ukuran $3 \\times 4$). Di dalam matriks ini tidak ada baris $n$ atau $U_n$; seluruh kotak berisi bilangan yang saling berhubungan secara seragam pada setiap baris atau setiap kolom.\n\nBayangkan sebuah tabel catatan penjualan di toko: kolom 1 adalah jumlah kotak terjual, kolom 2 adalah isi per kotak, kolom 3 adalah jumlah barang rusak, dan kolom 4 adalah total barang bagus yang terjual, dengan aturan $(A \\times B) - C = D$. Aturan yang sama berlaku persis untuk baris pertama, baris kedua, dan baris ketiga.\n\nUntuk membaca matriks angka secara sistematis, periksa dulu posisi tanda tanya (`?`). Jika tanda tanya berada di kolom paling kanan, berarti pola bergerak **mendatar dari kiri ke kanan** pada tiap baris. Jika tanda tanya berada di baris paling bawah, periksa pola **menurun dari atas ke bawah** pada tiap kolom. Uji operasi hitung pada baris atau kolom pertama (misalnya penjumlahan, pengurangan, perkalian dua angka pertama lalu ditambah/dikurangi angka ketiga), lalu buktikan pada baris atau kolom kedua sebelum menghitung kotak tanda tanya.",
+    "keyPoints": [
+      "Matriks angka terdiri atas kotak berukuran $3 \\times 3$ atau $3 \\times 4$ tanpa judul baris $n$ dan $U_n$.",
+      "Letak tanda tanya menentukan arah pembacaan awal: di paling kanan berarti baca mendatar per baris; di paling bawah berarti baca menurun per kolom.",
+      "Temukan satu rumus operasi (misalnya $(A \\times B) - C = D$ atau $(A + B) \\times 2 = C$) yang berlaku konsisten di semua baris atau kolom lengkap.",
+      "Jangan langsung memakai pola pada baris ketiga sebelum membuktikan rumus tersebut benar di baris kesatu dan kedua."
+    ]
+  },
+  {
+    "type": "summary",
+    "title": "Bagian 13: Strategi Soal Tingkat Lanjut (HOTS) dan Jebakan yang Sering Mengecoh",
+    "content": "Pada soal SKD tingkat lanjut (HOTS), pembuat soal sering menggabungkan dua konsep yang sudah Anda pelajari sebelumnya ke dalam satu soal, atau menyelipkan jebakan agar peserta yang terburu-buru memilih jawaban pengecoh. Dengan mengenali gabungan pola dan jebakan ini sejak awal, Anda tidak akan mudah tertipu oleh angka-angka yang sekilas tampak meyakinkan.\n\nJebakan pertama terjadi pada **Tabel Model 1 (Indeks $n$ Melompat)**. Peserta yang terburu-buru sering hanya melihat baris bawah $U_n$ dan mengabaikan jarak loncatan di baris atas $n$. Misalnya jika $U_n$ tertulis $11, 20, 38$, peserta langsung menebak selisihnya $+9$ lalu $+18$, sehingga mengira selisih berikutnya $+27$ atau $+36$. Padahal jika baris atasnya $n = 2, 5, 11, 25$, kenaikan $+9$ terjadi dalam $3$ langkah dan $+18$ dalam $6$ langkah, sehingga laju sebenarnya tetap $+3$ per langkah indeks.\n\nSementara itu, bentuk **soal HOTS gabungan** pada deret angka sering menggabungkan pola **banyak larik dengan pola bertingkat atau bilangan kuadrat**. Misalnya larik ganjil memiliki pola bertingkat ($+3, +5, +7$), sedangkan larik genap memiliki pola kuadrat atau bertingkat dengan beda angka lain. Kunci mengalahkan soal HOTS adalah tetap tenang mengikuti alur pemeriksaan berurutan: cek satu larik dulu, jika naik-turun pecah menjadi larik terpisah, dan selalu cocokkan angka-angka besar dengan hafalan kuadrat atau kubik.",
+    "keyPoints": [
+      "Jebakan terbesar tabel indeks melompat adalah menghitung selisih baris bawah $U_n$ tanpa membagi jarak indeks baris atas $n$.",
+      "Jebakan deret angka adalah mengira deret dua larik sebagai satu larik, atau berhenti terlalu cepat tanpa mengecek suku terakhir.",
+      "Soal HOTS deret angka sering menggabungkan larik ganda dengan selisih bertingkat atau bilangan kuadrat yang digeser ($n^2 \\pm c$).",
+      "Selalu verifikasi aturan yang Anda temukan minimal pada dua langkah perpindahan sebelum menghitung hasil akhir."
+    ]
+  },
+  {
+    "type": "comparison_table",
+    "title": "Bagian 14: Peta Perbandingan Pola Deret Angka dan Deret Tabel",
+    "headers": [
+      "Jenis Pola atau Model",
+      "Ciri Utama yang Terlihat",
+      "Langkah Cepat Menyelesaikan",
+      "Contoh Kunci"
+    ],
+    "rows": [
+      [
+        "Satu Larik Selisih Tetap",
+        "Angka naik atau turun perlahan dan jarak antarangka selalu sama",
+        "Hitung selisih $U_2 - U_1$, lalu tambahkan ke suku terakhir",
+        "$17, 26, 35, 44 \\to +9$"
       ],
-      rows: [
-        [
-          'Model 1: Tabel Indeks $n$ Melompat',
-          'Baris atas berlabel $n$ (posisi suku) dengan angka tidak berurutan (mis. $2, 5, 9, 14, 40$), baris bawah berlabel $U_n$.',
-          'Hitung laju perubahan per satu indeks: $b = \\frac{\\Delta U_n}{\\Delta n}$. Jika $b$ konstan, langsung lompat dari suku terdekat: $U_{\\text{target}} = U_{\\text{dekat}} + (n_{\\text{target}} - n_{\\text{dekat}}) \\times b$.',
-        ],
-        [
-          'Model 2: Tabel Hubungan Vertikal Non-Linear',
-          'Laju $\\frac{\\Delta U_n}{\\Delta n}$ tidak konstan karena $U_n$ merupakan fungsi kuadrat/kubik dari kolom $n$ di atasnya.',
-          'Baca secara vertikal (atas ke bawah) pada tiap kolom: uji pola $U_n = n^2 \\pm k$, $U_n = n(n+1)$, atau $U_n = an^2 + b$.',
-        ],
-        [
-          'Model 3: Matriks Angka ($3 \\times 3$ atau $3 \\times 4$)',
-          'Kotak angka tanpa label $n$ dan $U_n$, satu sel kosong berisi tanda tanya (?).',
-          'Uji operasi aritmetika konsisten antar-baris (kiri ke kanan) atau antar-kolom (atas ke bawah), misalnya $(A \\times B) - C = \\text{konstan}$ atau $(A \\div B) + C = D$.',
-        ],
+      [
+        "Satu Larik Rasio Tetap",
+        "Angka membesar atau mengecil sangat cepat secara berlipat",
+        "Bagi dua suku berdekatan ($U_2 \\div U_1$) untuk mencari pengali/pembagi tetap",
+        "$4, 12, 36, 108 \\to \\times 3$"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '3. Tabel Bilangan Kuadrat (1²–30²) & Kubik (1³–12³)',
-      headers: ['Basis ($n$)', 'Kuadrat ($n^2$)', 'Basis ($n$)', 'Kuadrat ($n^2$) & Kubik ($n^3$)'],
-      rows: [
-        ['$1$ / $11$', '$1^2 = 1$ ; $11^2 = 121$', '$21$ / $1^3$', '$21^2 = 441$ ; $1^3 = 1$'],
-        ['$2$ / $12$', '$2^2 = 4$ ; $12^2 = 144$', '$22$ / $2^3$', '$22^2 = 484$ ; $2^3 = 8$'],
-        ['$3$ / $13$', '$3^2 = 9$ ; $13^2 = 169$', '$23$ / $3^3$', '$23^2 = 529$ ; $3^3 = 27$'],
-        ['$4$ / $14$', '$4^2 = 16$ ; $14^2 = 196$', '$24$ / $4^3$', '$24^2 = 576$ ; $4^3 = 64$'],
-        ['$5$ / $15$', '$5^2 = 25$ ; $15^2 = 225$', '$25$ / $5^3$', '$25^2 = 625$ ; $5^3 = 125$'],
-        ['$6$ / $16$', '$6^2 = 36$ ; $16^2 = 256$', '$26$ / $6^3$', '$26^2 = 676$ ; $6^3 = 216$'],
-        ['$7$ / $17$', '$7^2 = 49$ ; $17^2 = 289$', '$27$ / $7^3$', '$27^2 = 729$ ; $7^3 = 343$'],
-        ['$8$ / $18$', '$8^2 = 64$ ; $18^2 = 324$', '$28$ / $8^3$', '$28^2 = 784$ ; $8^3 = 512$'],
-        ['$9$ / $19$', '$9^2 = 81$ ; $19^2 = 361$', '$29$ / $9^3$', '$29^2 = 841$ ; $9^3 = 729$'],
-        ['$10$ / $20$', '$10^2 = 100$ ; $20^2 = 400$', '$30$ / $10^3$', '$30^2 = 900$ ; $10^3 = 1000$'],
-        ['$11^3$', '$11^3 = 1331$ (simetris Pascal)', '$12^3$', '$12^3 = 1728$ (1 lusin kubik)'],
+      [
+        "Deret Bertingkat",
+        "Selisih pertama berbeda-beda, namun masih teratur naik atau turun",
+        "Hitung selisih tingkat kedua hingga muncul angka perubahan tetap",
+        "$5, 8, 13, 20, 29 \\to +3,+5,+7,+9$"
       ],
-    },
-    {
-      type: 'comparison_table',
-      title: '4. Pangkat Basis 2 (2¹–2¹⁰), Basis 3 (3¹–3⁶) & Tripel Pythagoras',
-      headers: ['Kategori', 'Ekspresi / Pasangan', 'Nilai / Kelipatan Umum', 'Kegunaan di Soal SKD'],
-      rows: [
-        ['Basis $2$ ($1$–$5$)', '$2^1, 2^2, 2^3, 2^4, 2^5$', '$2, 4, 8, 16, 32$', 'Pola deret geometri & pembelahan sel'],
-        ['Basis $2$ ($6$–$10$)', '$2^6, 2^7, 2^8, 2^9, 2^{10}$', '$64, 128, 256, 512, 1024$', 'Persamaan eksponen $2^x = 1024 \\Rightarrow x=10$'],
-        ['Basis $3$ ($1$–$6$)', '$3^1, 3^2, 3^3, 3^4, 3^5, 3^6$', '$3, 9, 27, 81, 243, 729$', 'Perhatikan $729 = 3^6 = 9^3 = 27^2$'],
-        ['Pythagoras I', '$(3, 4, 5)$', '$(6, 8, 10); (9, 12, 15); (12, 16, 20); (15, 20, 25)$', 'Paling sering muncul di jarak arah mata angin (Utara-Timur)'],
-        ['Pythagoras II', '$(5, 12, 13)$', '$(10, 24, 26); (15, 36, 39)$', 'Jarak kapal/pesawat & tangga bersandar'],
-        ['Pythagoras III', '$(7, 24, 25)$', '$(14, 48, 50)$', 'Variasi segitiga tinggi dan diagonal'],
-        ['Pythagoras IV', '$(8, 15, 17)$', '$(16, 30, 34)$', 'Jebakan umum: selisih sisi miring & alas hanya 2'],
-        ['Pythagoras V', '$(9, 40, 41)$ & $(11, 60, 61)$', 'Pola ganjil: $a^2 = b + c$ ($9^2=40+41$)', 'Hitung cepat sisi miring tanpa akar manual'],
-        ['Pythagoras VI', '$(12, 35, 37)$ & $(20, 21, 29)$', 'Tripel primitif lanjutan', 'Soal HOTS geometri & perpindahan'],
-        ['Sudut Istimewa', '$45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ & $30^\\circ\\text{-}60^\\circ\\text{-}90^\\circ$', 'Rasio sisi $1:1:\\sqrt{2}$ dan $1:\\sqrt{3}:2$', 'Diagonal persegi $= s\\sqrt{2}$; tinggi sama sisi $= \\frac{s}{2}\\sqrt{3}$'],
+      [
+        "Deret Banyak Larik",
+        "Barisan panjang, angka naik-turun tidak searah, atau dua angka ditanyakan",
+        "Pisahkan posisi ganjil dan genap (2 larik) atau lompati 2 posisi (3 larik)",
+        "$2, 30, 6, 25, 10, 20$"
       ],
-    },
-    {
-      type: 'summary',
-      title: '5. Daftar Pola Deret Dasar yang Wajib Dihafal',
-      content:
-        'Semua soal deret pada tes SKD CPNS, Sekolah Kedinasan, dan TKD BUMN berasal dari gabungan **pola dasar** dan **trik hitung** berikut:',
-      keyPoints: [
-        '**Deret Bertingkat**: Selisih antarangka baru terlihat selalu sama pada tingkat ke-2 atau ke-3. Contohnya selisih $+2, +4, +6, +8$ yang sama-sama bertambah $+2$.',
-        '**Deret Fibonacci dan Ubahannya**: **Deret Fibonacci** (penjumlahan dua angka sebelumnya) memakai rumus $U_n = U_{n-1} + U_{n-2}$. Untuk bentuk ubahannya, hasil penjumlahan itu ditambah atau dikurangi angka tetap ($U_n = U_{n-1} + U_{n-2} \\pm c$).',
-        '**Deret Larik Ganda (2–3 Larik)**: Dua atau tiga barisan angka yang berdiri sendiri digabung secara selang-seling dalam satu deret.',
-        '**Deret Operasi Campuran**: Cara hitungnya berganti secara berulang. Contohnya $\\times 2, -1, \\times 2, -1$ atau $\\times 1 + 1, \\times 2 + 2, \\times 3 + 3$.',
-        '**Deret Bilangan Khusus**: Deret ini memakai angka tertentu, yaitu **bilangan prima** ($2, 3, 5, 7, 11, 13, 17, 19$), **bilangan kuadrat** atau pangkat dua ($n^2 \\pm 1$), dan **bilangan kubik** atau pangkat tiga ($n^3 \\pm 1$).',
-        '**Trik Kuadrat Angka Berakhiran 5**: Gunakan rumus $(a5)^2 = [a(a+1)]25$. Contoh: $25^2 = (2\\times 3)25 = 625$, $65^2 = (6\\times 7)25 = 4225$, dan $115^2 = (11\\times 12)25 = 13225$.',
-        '**Ciri Bilangan Kuadrat (Pangkat Dua Bulat)**: Angka satuannya **tidak pernah** berakhir dengan $2, 3, 7, 8$. Jika angka terakhirnya $2, 3, 7,$ atau $8$, angka itu pasti bukan hasil kuadrat bilangan bulat.',
-        '**Pola Selisih Kuadrat Berurutan**: Gunakan rumus $(n+1)^2 - n^2 = 2n + 1$ (jumlahkan kedua bilangan dasarnya). Contoh: $26^2 - 25^2 = 25 + 26 = 51$, sehingga $26^2 = 625 + 51 = 676$.',
+      [
+        "Deret Fibonacci",
+        "Dua angka awal kecil dan suku baru tepat hasil jumlah suku di kirinya",
+        "Jumlahkan 2 suku berdekatan (atau 3 suku untuk variasi Tribonacci)",
+        "$3, 5, 8, 13, 21, 34$"
       ],
-    },
-  ],
+      [
+        "Operasi Campuran",
+        "Suku berikutnya mendekati kelipatan suku sebelumnya, lalu selisih sedikit",
+        "Uji pola $\\times a \\pm c$ berulang atau dua operasi yang bergantian",
+        "$2, 5, 11, 23, 47 \\to \\times 2 + 1$"
+      ],
+      [
+        "Pola Kuadrat, Kubik, dan Pangkat",
+        "Muncul bilangan khas seperti $169, 225, 343, 512, 729, 1024$",
+        "Cocokkan langsung dengan hafalan $1^2$–$30^2$, $1^3$–$12^3$, basis $2$, dan basis $3$",
+        "$0, 7, 26, 63, 124 \\to n^3 - 1$"
+      ],
+      [
+        "Tabel Model 1 (Indeks Melompat)",
+        "Tabel $n$ dan $U_n$ dengan indeks $n$ melompat tidak sama rata",
+        "Hitung laju tetap $b = \\frac{\\Delta U_n}{\\Delta n}$, lalu kalikan jarak lompatan ke target",
+        "$n: 3, 7, 12, 30$"
+      ],
+      [
+        "Tabel Model 2 (Vertikal Non-Linear)",
+        "Tabel $n$ dan $U_n$ dengan laju $b$ berbeda jika diuji cara Model 1",
+        "Baca vertikal atas ke bawah tiap kolom, cek $n^2 \\pm c$ atau $n^3 \\pm c$",
+        "$n=4 \\to U_4=19$ ($4^2+3$)"
+      ],
+      [
+        "Tabel Model 3 (Matriks Angka)",
+        "Kotak $3 \\times 3$ atau $3 \\times 4$ tanpa label $n$ dan $U_n$",
+        "Cek letak `?`, cari satu rumus seragam antar-kolom atau antar-baris",
+        "$(5 \\times 4) - 6 = 14$"
+      ]
+    ]
+  }
+],
   microDrills: [
     {
       id: 'TIU-N02-MD-01',

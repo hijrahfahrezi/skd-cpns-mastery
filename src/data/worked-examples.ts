@@ -4818,6 +4818,7 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
   "TIU-N02": {
     "0": [
       {
+        "pattern": "Penjumlahan Tetap",
         "question": "Tentukan bilangan berikutnya pada barisan angka berikut: $17, 26, 35, 44, 53, \\dots$",
         "options": [
           "A. $59$",
@@ -4827,9 +4828,10 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $65$"
         ],
         "answer": "C",
-        "explanation": "Periksa selisih antarangka berurutan: $26 - 17 = 9$, $35 - 26 = 9$, $44 - 35 = 9$, dan $53 - 44 = 9$. Karena **selisihnya tetap** $+9$, suku berikutnya adalah $53 + 9 = 62$."
+        "explanation": "Setiap suku berubah perlahan dari kiri ke kanan. Periksa selisih antarangka berurutan: $26 - 17 = 9$, $35 - 26 = 9$, $44 - 35 = 9$, dan $53 - 44 = 9$. Karena **perubahan selisihnya selalu tetap** $+9$, suku berikutnya adalah $53 + 9 = 62$."
       },
       {
+        "pattern": "Perkalian Tetap",
         "question": "Bilangan yang tepat untuk melengkapi barisan $4, 12, 36, 108, \\dots$ adalah ....",
         "options": [
           "A. $216$",
@@ -4839,329 +4841,68 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $432$"
         ],
         "answer": "D",
-        "explanation": "Lonjakan angka membesar cepat dengan rasio tetap: $12 \\div 4 = 3$, $36 \\div 12 = 3$, dan $108 \\div 36 = 3$. Karena polanya **perkalian tetap** $\\times 3$, suku berikutnya adalah $108 \\times 3 = 324$."
+        "explanation": "Angka membesar sangat cepat dari $4$ langsung ke $108$ hanya dalam empat suku. Uji pembagian berurutan: $12 \\div 4 = 3$, $36 \\div 12 = 3$, dan $108 \\div 36 = 3$. Karena **pengalinya selalu tetap** $\\times 3$, suku berikutnya adalah $108 \\times 3 = 324$."
       }
     ],
     "1": [
       {
-        "pattern": "Model 1: Tabel Indeks $n$ Melompat",
-        "question": "Perhatikan tabel barisan aritmetika berikut:\n\n| $n$ | $3$ | $7$ | $12$ | $30$ |\n|---|---|---|---|---|\n| $U_n$ | $14$ | $30$ | $50$ | ? |\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ....",
+        "pattern": "Membaca Simbol Suku dan Selisih",
+        "question": "Diketahui suatu barisan bilangan memiliki suku pertama ($U_1$) bernilai $8$ dan selisih perubahan tetap ($\\Delta U$) sebesar $+5$ untuk setiap kenaikan satu urutan. Nilai suku keempat ($U_4$) adalah ....",
         "options": [
-          "A. $114$",
-          "B. $118$",
-          "C. $122$",
-          "D. $126$",
-          "E. $130$"
+          "A. $18$",
+          "B. $21$",
+          "C. $23$",
+          "D. $25$",
+          "E. $28$"
         ],
         "answer": "C",
-        "explanation": "Hitung **laju perubahan per indeks** $b = \\frac{\\Delta U_n}{\\Delta n} = \\frac{30 - 14}{7 - 3} = \\frac{16}{4} = 4$. Cek kolom ketiga: $30 + (12 - 7) \\times 4 = 50$ (cocok). Untuk $n = 30$, lompat dari $n = 12$: $U_{30} = 50 + (30 - 12) \\times 4 = 50 + 72 = 122$."
+        "explanation": "Simbol $U_1 = 8$ berarti angka pada urutan ke-1 adalah $8$, dan $\\Delta U = +5$ berarti setiap berpindah ke urutan berikutnya nilainya bertambah $5$. Hitung berturut-turut: $U_2 = 8 + 5 = 13$, $U_3 = 13 + 5 = 18$, dan $U_4 = 18 + 5 = 23$."
       },
       {
-        "pattern": "Model 2: Tabel Hubungan Vertikal Non-Linear",
-        "question": "Perhatikan tabel hubungan nilai $n$ dan $U_n$ berikut:\n\n| $n$ | $2$ | $4$ | $6$ | $9$ |\n|---|---|---|---|---|\n| $U_n$ | $7$ | $19$ | $39$ | ? |\n\nBilangan yang tepat untuk mengisi tanda tanya adalah ....",
+        "pattern": "Membaca Simbol Pangkat dan Akar",
+        "question": "Hasil dari operasi bilangan $\\sqrt{144} + 5^2 - 2^3$ adalah ....",
         "options": [
-          "A. $78$",
-          "B. $81$",
-          "C. $84$",
-          "D. $87$",
-          "E. $90$"
+          "A. $27$",
+          "B. $29$",
+          "C. $31$",
+          "D. $33$",
+          "E. $35$"
         ],
-        "answer": "C",
-        "explanation": "Baca secara **vertikal dari atas ke bawah** pada tiap kolom: $2^2 + 3 = 7$, $4^2 + 3 = 19$, dan $6^2 + 3 = 39$. Pola yang berlaku adalah $U_n = n^2 + 3$. Maka untuk $n = 9$, nilai $U_9 = 9^2 + 3 = 81 + 3 = 84$."
-      },
-      {
-        "pattern": "Model 3: Matriks Angka ($3 \\times 3$ atau $3 \\times 4$)",
-        "question": "Perhatikan pola bilangan pada matriks $3 \\times 4$ berikut:\n\n| $5$ | $4$ | $6$ | $14$ |\n|---|---|---|---|\n| $7$ | $3$ | $5$ | $16$ |\n| $6$ | $8$ | $9$ | ? |\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ....",
-        "options": [
-          "A. $35$",
-          "B. $37$",
-          "C. $39$",
-          "D. $41$",
-          "E. $43$"
-        ],
-        "answer": "C",
-        "explanation": "Uji operasi **antar-kolom dari kiri ke kanan** pada baris pertama dan kedua: $(5 \\times 4) - 6 = 20 - 6 = 14$ dan $(7 \\times 3) - 5 = 21 - 5 = 16$. Pola konsisten adalah $(A \\times B) - C = D$. Pada baris ketiga: $(6 \\times 8) - 9 = 48 - 9 = 39$."
+        "answer": "B",
+        "explanation": "Baca tiap simbol secara berurutan: $\\sqrt{144}$ adalah akar kuadrat dari $144$ yaitu $12$ (karena $12 \\times 12 = 144$), $5^2$ adalah $5 \\times 5 = 25$, dan $2^3$ adalah $2 \\times 2 \\times 2 = 8$. Hitung hasilnya: $12 + 25 - 8 = 37 - 8 = 29$."
       }
     ],
     "2": [
       {
-        "pattern": "$1$ / $11$",
-        "question": "Hasil dari $\\sqrt{121} + 11^2 - 1^3$ adalah ....",
+        "pattern": "Satu Larik Pengurangan Tetap",
+        "question": "Tentukan bilangan berikutnya pada barisan angka berikut: $125, 113, 101, 89, 77, \\dots$",
         "options": [
-          "A. $129$",
-          "B. $130$",
-          "C. $131$",
-          "D. $132$",
-          "E. $133$"
+          "A. $61$",
+          "B. $63$",
+          "C. $65$",
+          "D. $67$",
+          "E. $69$"
         ],
         "answer": "C",
-        "explanation": "Gunakan hafalan kuadrat dan kubik: $\\sqrt{121} = 11$, $11^2 = 121$, dan $1^3 = 1$. Maka hasilnya adalah $11 + 121 - 1 = 131$."
+        "explanation": "Angka mengecil secara perlahan dan merata dari kiri ke kanan. Hitung selisihnya: $113 - 125 = -12$, $101 - 113 = -12$, $89 - 101 = -12$, dan $77 - 89 = -12$. Karena **pengurangannya tetap** $-12$, suku berikutnya adalah $77 - 12 = 65$."
       },
       {
-        "pattern": "$2$ / $12$",
-        "question": "Nilai dari $\\sqrt{484} - \\sqrt{144} + 2^3$ adalah ....",
+        "pattern": "Satu Larik Pembagian Tetap",
+        "question": "Bilangan yang tepat untuk melengkapi barisan $640, 320, 160, 80, 40, \\dots$ adalah ....",
         "options": [
-          "A. $14$",
-          "B. $16$",
-          "C. $18$",
-          "D. $20$",
-          "E. $22$"
+          "A. $10$",
+          "B. $15$",
+          "C. $20$",
+          "D. $25$",
+          "E. $30$"
         ],
         "answer": "C",
-        "explanation": "Diketahui $22^2 = 484$, $12^2 = 144$, dan $2^3 = 8$. Substitusikan nilainya: $22 - 12 + 8 = 18$."
-      },
-      {
-        "pattern": "$3$ / $13$",
-        "question": "Hasil dari $\\sqrt{529} + \\sqrt{169} - 3^3$ adalah ....",
-        "options": [
-          "A. $7$",
-          "B. $9$",
-          "C. $11$",
-          "D. $13$",
-          "E. $15$"
-        ],
-        "answer": "B",
-        "explanation": "Diketahui $23^2 = 529$, $13^2 = 169$, dan $3^3 = 27$. Hitung secara berurutan: $23 + 13 - 27 = 36 - 27 = 9$."
-      },
-      {
-        "pattern": "$4$ / $14$",
-        "question": "Hasil dari $\\sqrt{576} - \\sqrt{196} + \\sqrt[3]{64}$ adalah ....",
-        "options": [
-          "A. $12$",
-          "B. $14$",
-          "C. $16$",
-          "D. $18$",
-          "E. $20$"
-        ],
-        "answer": "B",
-        "explanation": "Diketahui $24^2 = 576$, $14^2 = 196$, dan $4^3 = 64$. Maka $\\sqrt{576} - \\sqrt{196} + \\sqrt[3]{64} = 24 - 14 + 4 = 14$."
-      },
-      {
-        "pattern": "$5$ / $15$",
-        "question": "Hasil dari $\\sqrt{625} + \\sqrt{225} - \\sqrt[3]{125}$ adalah ....",
-        "options": [
-          "A. $30$",
-          "B. $35$",
-          "C. $40$",
-          "D. $45$",
-          "E. $50$"
-        ],
-        "answer": "B",
-        "explanation": "Diketahui $25^2 = 625$, $15^2 = 225$, dan $5^3 = 125$. Hitung nilainya: $25 + 15 - 5 = 35$."
-      },
-      {
-        "pattern": "$6$ / $16$",
-        "question": "Nilai dari $\\sqrt{676} - \\sqrt{256} + \\sqrt[3]{216}$ adalah ....",
-        "options": [
-          "A. $12$",
-          "B. $14$",
-          "C. $16$",
-          "D. $18$",
-          "E. $20$"
-        ],
-        "answer": "C",
-        "explanation": "Diketahui $26^2 = 676$, $16^2 = 256$, dan $6^3 = 216$. Substitusikan langsung: $26 - 16 + 6 = 16$."
-      },
-      {
-        "pattern": "$7$ / $17$",
-        "question": "Hasil dari $\\sqrt{729} + \\sqrt{289} - \\sqrt[3]{343}$ adalah ....",
-        "options": [
-          "A. $33$",
-          "B. $35$",
-          "C. $37$",
-          "D. $39$",
-          "E. $41$"
-        ],
-        "answer": "C",
-        "explanation": "Diketahui $27^2 = 729$, $17^2 = 289$, dan $7^3 = 343$. Hitung hasilnya: $27 + 17 - 7 = 37$."
-      },
-      {
-        "pattern": "$8$ / $18$",
-        "question": "Nilai dari $\\sqrt{784} - \\sqrt{324} + \\sqrt[3]{512}$ adalah ....",
-        "options": [
-          "A. $14$",
-          "B. $16$",
-          "C. $18$",
-          "D. $20$",
-          "E. $22$"
-        ],
-        "answer": "C",
-        "explanation": "Diketahui $28^2 = 784$, $18^2 = 324$, dan $8^3 = 512$. Maka hasilnya adalah $28 - 18 + 8 = 18$."
-      },
-      {
-        "pattern": "$9$ / $19$",
-        "question": "Hasil dari $\\sqrt{841} + \\sqrt{361} - \\sqrt[3]{729}$ adalah ....",
-        "options": [
-          "A. $35$",
-          "B. $37$",
-          "C. $39$",
-          "D. $41$",
-          "E. $43$"
-        ],
-        "answer": "C",
-        "explanation": "Diketahui $29^2 = 841$, $19^2 = 361$, dan $9^3 = 729$. Hitung nilainya: $29 + 19 - 9 = 39$."
-      },
-      {
-        "pattern": "$10$ / $20$",
-        "question": "Nilai dari $\\sqrt{900} + \\sqrt{400} - \\sqrt[3]{1000}$ adalah ....",
-        "options": [
-          "A. $30$",
-          "B. $35$",
-          "C. $40$",
-          "D. $45$",
-          "E. $50$"
-        ],
-        "answer": "C",
-        "explanation": "Diketahui $30^2 = 900$, $20^2 = 400$, dan $10^3 = 1000$. Maka $30 + 20 - 10 = 40$."
-      },
-      {
-        "pattern": "$11^3$",
-        "question": "Selisih antara $12^3$ dan $11^3$ adalah ....",
-        "options": [
-          "A. $387$",
-          "B. $397$",
-          "C. $407$",
-          "D. $417$",
-          "E. $427$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan nilai kubik yang wajib dihafal: $12^3 = 1728$ dan $11^3 = 1331$. Selisihnya adalah $1728 - 1331 = 397$."
+        "explanation": "Angka mengecil dengan sangat cepat. Uji rasio pembagian antarangka bersebelahan: $640 \\div 2 = 320$, $320 \\div 2 = 160$, $160 \\div 2 = 80$, dan $80 \\div 2 = 40$. Karena **pembaginya tetap** $\\div 2$, angka berikutnya adalah $40 \\div 2 = 20$."
       }
     ],
     "3": [
       {
-        "pattern": "Basis $2$ ($1$–$5$)",
-        "question": "Sebuah bakteri membelah diri menjadi $2$ setiap $15$ menit. Jika mula-mula ada $3$ bakteri, jumlah bakteri setelah $1$ jam $15$ menit adalah ....",
-        "options": [
-          "A. $48$",
-          "B. $64$",
-          "C. $96$",
-          "D. $128$",
-          "E. $192$"
-        ],
-        "answer": "C",
-        "explanation": "Total waktu adalah $1\\text{ jam } 15\\text{ menit} = 75\\text{ menit}$, sehingga terjadi $75 \\div 15 = 5$ kali pembelahan. Karena $2^5 = 32$, jumlah akhir bakteri adalah $3 \\times 32 = 96$."
-      },
-      {
-        "pattern": "Basis $2$ ($6$–$10$)",
-        "question": "Jika diketahui $2^{x + 2} = 1024$, maka nilai $x$ yang memenuhi persamaan tersebut adalah ....",
-        "options": [
-          "A. $6$",
-          "B. $7$",
-          "C. $8$",
-          "D. $9$",
-          "E. $10$"
-        ],
-        "answer": "C",
-        "explanation": "Ubah $1024$ ke bentuk pangkat basis $2$, yaitu $1024 = 2^{10}$. Samakan pangkatnya: $x + 2 = 10$, sehingga $x = 10 - 2 = 8$."
-      },
-      {
-        "pattern": "Basis $3$ ($1$–$6$)",
-        "question": "Jika $3^{2n} = 729$, maka nilai dari $n + 4$ adalah ....",
-        "options": [
-          "A. $5$",
-          "B. $6$",
-          "C. $7$",
-          "D. $8$",
-          "E. $9$"
-        ],
-        "answer": "C",
-        "explanation": "Ingat bahwa $729 = 3^6$. Persamaan menjadi $3^{2n} = 3^6$, sehingga $2n = 6$ dan $n = 3$. Dengan demikian, nilai $n + 4 = 3 + 4 = 7$."
-      },
-      {
-        "pattern": "Pythagoras I",
-        "question": "Seorang kurir berkendara ke arah utara sejauh $12$ km, lalu berbelok ke timur sejauh $16$ km. Jarak terpendek kurir dari titik awal adalah ....",
-        "options": [
-          "A. $18\\text{ km}$",
-          "B. $20\\text{ km}$",
-          "C. $22\\text{ km}$",
-          "D. $24\\text{ km}$",
-          "E. $28\\text{ km}$"
-        ],
-        "answer": "B",
-        "explanation": "Arah utara dan timur membentuk sudut siku-siku. Gunakan **tripel Pythagoras** $(3, 4, 5)$ yang dikalikan $4$, yaitu $(12, 16, 20)$. Jadi jarak terpendeknya adalah $20\\text{ km}$."
-      },
-      {
-        "pattern": "Pythagoras II",
-        "question": "Sebuah tangga sepanjang $26$ meter disandarkan pada dinding vertikal. Jika jarak ujung bawah tangga ke dinding adalah $10$ meter, tinggi dinding yang dicapai tangga adalah ....",
-        "options": [
-          "A. $18\\text{ meter}$",
-          "B. $20\\text{ meter}$",
-          "C. $22\\text{ meter}$",
-          "D. $24\\text{ meter}$",
-          "E. $25\\text{ meter}$"
-        ],
-        "answer": "D",
-        "explanation": "Gunakan **tripel Pythagoras** $(5, 12, 13)$ yang dikalikan $2$, menjadi $(10, 24, 26)$. Karena sisi miring $26\\text{ meter}$ dan alas $10\\text{ meter}$, tinggi dindingnya adalah $24\\text{ meter}$."
-      },
-      {
-        "pattern": "Pythagoras III",
-        "question": "Sebuah layar monitor berbentuk persegi panjang memiliki panjang $48$ cm dan tinggi $14$ cm. Panjang diagonal layar monitor tersebut adalah ....",
-        "options": [
-          "A. $49\\text{ cm}$",
-          "B. $50\\text{ cm}$",
-          "C. $52\\text{ cm}$",
-          "D. $54\\text{ cm}$",
-          "E. $56\\text{ cm}$"
-        ],
-        "answer": "B",
-        "explanation": "Gunakan **tripel Pythagoras** $(7, 24, 25)$ yang dikalikan $2$, sehingga menjadi $(14, 48, 50)$. Jadi panjang diagonal layar adalah $50\\text{ cm}$."
-      },
-      {
-        "pattern": "Pythagoras IV",
-        "question": "Sebuah segitiga siku-siku memiliki panjang sisi miring $34$ cm dan salah satu sisi penyikunya $16$ cm. Panjang sisi penyiku lainnya adalah ....",
-        "options": [
-          "A. $26\\text{ cm}$",
-          "B. $28\\text{ cm}$",
-          "C. $30\\text{ cm}$",
-          "D. $32\\text{ cm}$",
-          "E. $33\\text{ cm}$"
-        ],
-        "answer": "C",
-        "explanation": "Gunakan **tripel Pythagoras** $(8, 15, 17)$ yang dikalikan $2$, menghasilkan $(16, 30, 34)$. Dengan demikian, panjang sisi penyiku lainnya adalah $30\\text{ cm}$."
-      },
-      {
-        "pattern": "Pythagoras V",
-        "question": "Sebuah lahan berbentuk segitiga siku-siku memiliki sisi miring $41$ meter dan alas $9$ meter. Luas lahan tersebut adalah ....",
-        "options": [
-          "A. $160\\text{ m}^2$",
-          "B. $170\\text{ m}^2$",
-          "C. $180\\text{ m}^2$",
-          "D. $190\\text{ m}^2$",
-          "E. $200\\text{ m}^2$"
-        ],
-        "answer": "C",
-        "explanation": "Berdasarkan **tripel Pythagoras** $(9, 40, 41)$, tinggi segitiga adalah $40\\text{ meter}$. Luas lahan = $\\frac{1}{2} \\times \\text{alas} \\times \\text{tinggi} = \\frac{1}{2} \\times 9 \\times 40 = 180\\text{ m}^2$."
-      },
-      {
-        "pattern": "Pythagoras VI",
-        "question": "Dua kapal berlayar dari pelabuhan yang sama; kapal A ke selatan sejauh $20$ km dan kapal B ke barat sejauh $21$ km. Jarak kedua kapal sekarang adalah ....",
-        "options": [
-          "A. $25\\text{ km}$",
-          "B. $27\\text{ km}$",
-          "C. $29\\text{ km}$",
-          "D. $31\\text{ km}$",
-          "E. $33\\text{ km}$"
-        ],
-        "answer": "C",
-        "explanation": "Lintasan selatan dan barat membentuk sudut siku-siku. Berdasarkan **tripel Pythagoras** $(20, 21, 29)$, jarak lurus kedua kapal adalah $29\\text{ km}$."
-      },
-      {
-        "pattern": "Sudut Istimewa",
-        "question": "Sebuah taman berbentuk persegi memiliki panjang sisi $10$ meter. Panjang lintasan diagonal taman tersebut adalah ....",
-        "options": [
-          "A. $5\\sqrt{2}\\text{ meter}$",
-          "B. $5\\sqrt{3}\\text{ meter}$",
-          "C. $10\\sqrt{2}\\text{ meter}$",
-          "D. $10\\sqrt{3}\\text{ meter}$",
-          "E. $20\\sqrt{2}\\text{ meter}$"
-        ],
-        "answer": "C",
-        "explanation": "Diagonal persegi membentuk segitiga siku-siku sama kaki bersudut $45^\\circ\\text{-}45^\\circ\\text{-}90^\\circ$ dengan perbandingan sisi $1 : 1 : \\sqrt{2}$. Maka panjang diagonalnya adalah $s\\sqrt{2} = 10\\sqrt{2}\\text{ meter}$."
-      }
-    ],
-    "4": [
-      {
+        "pattern": "Deret Bertingkat Dua",
         "question": "Tentukan bilangan yang tepat untuk melengkapi deret berikut: $5, 8, 13, 20, 29, \\dots$",
         "options": [
           "A. $38$",
@@ -5171,9 +4912,25 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $42$"
         ],
         "answer": "C",
-        "explanation": "Ini adalah **deret bertingkat**. Selisih tingkat pertama adalah $+3, +5, +7, +9$, yang selalu bertambah $+2$ pada tingkat kedua. Selisih berikutnya adalah $9 + 2 = +11$, sehingga suku selanjutnya adalah $29 + 11 = 40$."
+        "explanation": "Hitung selisih tingkat pertama: $8 - 5 = +3$, $13 - 8 = +5$, $20 - 13 = +7$, dan $29 - 20 = +9$. Selisih tingkat pertama belum sama, maka hitung selisih tingkat kedua: $+3 \\to +5 \\to +7 \\to +9$ selalu bertambah $+2$. Jadi selisih berikutnya adalah $9 + 2 = +11$, sehingga suku selanjutnya adalah $29 + 11 = 40$."
       },
       {
+        "pattern": "Deret Bertingkat dengan Selisih Tingkat Kedua Berubah Teratur",
+        "question": "Bilangan berikutnya pada barisan $3, 4, 7, 13, 23, 38, \\dots$ adalah ....",
+        "options": [
+          "A. $55$",
+          "B. $57$",
+          "C. $59$",
+          "D. $61$",
+          "E. $63$"
+        ],
+        "answer": "C",
+        "explanation": "Selisih tingkat pertama secara berurutan adalah $+1, +3, +6, +10, +15$. Perhatikan selisih tingkat keduanya: $3 - 1 = +2$, $6 - 3 = +3$, $10 - 6 = +4$, dan $15 - 10 = +5$. Selisih tingkat kedua naik $+1$ setiap langkah, sehingga berikutnya adalah $+6$. Maka selisih pertama berikutnya adalah $15 + 6 = +21$, dan suku selanjutnya adalah $38 + 21 = 59$."
+      }
+    ],
+    "4": [
+      {
+        "pattern": "Deret Dua Larik",
         "question": "Tentukan dua bilangan berikutnya pada barisan: $2, 30, 6, 25, 10, 20, \\dots, \\dots$",
         "options": [
           "A. $12\\text{ dan }15$",
@@ -5183,9 +4940,53 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $16\\text{ dan }15$"
         ],
         "answer": "B",
-        "explanation": "Gunakan pola **deret larik ganda** (selang-seling). Larik ganjil: $2, 6, 10$ (selalu $+4$) $\\to 10 + 4 = 14$. Larik genap: $30, 25, 20$ (selalu $-5$) $\\to 20 - 5 = 15$."
+        "explanation": "Karena terdapat dua angka yang ditanyakan dan nilainya naik-turun, pisahkan menjadi **dua larik selang-seling**. Larik ganjil ($U_1, U_3, U_5$): $2, 6, 10$ selalu bertambah $+4$, sehingga suku berikutnya adalah $10 + 4 = 14$. Larik genap ($U_2, U_4, U_6$): $30, 25, 20$ selalu berkurang $-5$, sehingga suku berikutnya adalah $20 - 5 = 15$."
       },
       {
+        "pattern": "Deret Tiga Larik",
+        "question": "Bilangan yang tepat untuk melengkapi barisan $3, 10, 100, 6, 15, 90, 9, 20, 80, \\dots, \\dots$ adalah ....",
+        "options": [
+          "A. $11\\text{ dan }25$",
+          "B. $12\\text{ dan }24$",
+          "C. $12\\text{ dan }25$",
+          "D. $12\\text{ dan }70$",
+          "E. $15\\text{ dan }25$"
+        ],
+        "answer": "C",
+        "explanation": "Kelompokkan dengan melompati dua posisi menjadi **tiga larik**. Larik pertama ($U_1, U_4, U_7, U_{10}$): $3, 6, 9, \\dots$ bertambah $+3 \\to 9 + 3 = 12$. Larik kedua ($U_2, U_5, U_8, U_{11}$): $10, 15, 20, \\dots$ bertambah $+5 \\to 20 + 5 = 25$. Larik ketiga ($U_3, U_6, U_9$): $100, 90, 80$ berkurang $-10$. Jadi dua bilangan berikutnya adalah $12\\text{ dan }25$."
+      }
+    ],
+    "5": [
+      {
+        "pattern": "Deret Fibonacci Dasar",
+        "question": "Tentukan bilangan berikutnya pada barisan: $3, 5, 8, 13, 21, 34, \\dots$",
+        "options": [
+          "A. $47$",
+          "B. $51$",
+          "C. $55$",
+          "D. $58$",
+          "E. $61$"
+        ],
+        "answer": "C",
+        "explanation": "Perhatikan penjumlahan dua angka tepat di sebelah kiri: $3 + 5 = 8$, $5 + 8 = 13$, $8 + 13 = 21$, dan $13 + 21 = 34$. Ini adalah pola **Fibonacci** penjumlahan dua suku sebelumnya. Maka suku berikutnya adalah $21 + 34 = 55$."
+      },
+      {
+        "pattern": "Variasi Tiga Suku (Tribonacci)",
+        "question": "Bilangan yang tepat untuk melanjutkan barisan $1, 2, 4, 7, 13, 24, \\dots$ adalah ....",
+        "options": [
+          "A. $39$",
+          "B. $41$",
+          "C. $44$",
+          "D. $46$",
+          "E. $48$"
+        ],
+        "answer": "C",
+        "explanation": "Penjumlahan dua suku ($1 + 2 = 3 \\neq 4$) tidak cocok, jadi uji penjumlahan **tiga suku sebelumnya**: $1 + 2 + 4 = 7$, $2 + 4 + 7 = 13$, dan $4 + 7 + 13 = 24$. Karena terbukti konsisten, suku berikutnya adalah $7 + 13 + 24 = 44$."
+      }
+    ],
+    "6": [
+      {
+        "pattern": "Operasi Campuran Tetap",
         "question": "Bilangan yang tepat untuk melanjutkan barisan $2, 5, 11, 23, 47, \\dots$ adalah ....",
         "options": [
           "A. $71$",
@@ -5195,7 +4996,216 @@ export const WORKED_EXAMPLES: Record<string, Record<number, WorkedExampleItem[]>
           "E. $96$"
         ],
         "answer": "D",
-        "explanation": "Gunakan pola **operasi campuran** $\\times 2 + 1$ secara berulang: $2 \\times 2 + 1 = 5$, $5 \\times 2 + 1 = 11$, $11 \\times 2 + 1 = 23$, dan $23 \\times 2 + 1 = 47$. Maka suku berikutnya adalah $47 \\times 2 + 1 = 95$."
+        "explanation": "Setiap angka selalu sedikit lebih besar dari dua kali lipat angka sebelumnya. Uji pola **$\times 2 + 1$**: $2 \\times 2 + 1 = 5$, $5 \\times 2 + 1 = 11$, $11 \\times 2 + 1 = 23$, dan $23 \\times 2 + 1 = 47$. Maka suku berikutnya adalah $47 \\times 2 + 1 = 94 + 1 = 95$."
+      },
+      {
+        "pattern": "Operasi Campuran Bergantian",
+        "question": "Tentukan bilangan berikutnya pada barisan $4, 8, 11, 22, 25, 50, \\dots$",
+        "options": [
+          "A. $53$",
+          "B. $56$",
+          "C. $75$",
+          "D. $100$",
+          "E. $103$"
+        ],
+        "answer": "A",
+        "explanation": "Perhatikan pasangan operasi yang bergantian: $4 \\times 2 = 8$, lalu $8 + 3 = 11$; berikutnya $11 \\times 2 = 22$, lalu $22 + 3 = 25$; selanjutnya $25 \\times 2 = 50$. Karena langkah terakhir adalah $\\times 2$, langkah berikutnya adalah $+3$, yaitu $50 + 3 = 53$."
+      }
+    ],
+    "7": [
+      {
+        "pattern": "Deret Bilangan Kuadrat",
+        "question": "Tentukan bilangan yang tepat untuk melengkapi barisan $169, 225, 289, 361, 441, \\dots$",
+        "options": [
+          "A. $484$",
+          "B. $512$",
+          "C. $529$",
+          "D. $576$",
+          "E. $625$"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan hafalan bilangan kuadrat $1^2$–$30^2$ untuk membaca barisan secara langsung: $169 = 13^2$, $225 = 15^2$, $289 = 17^2$, $361 = 19^2$, dan $441 = 21^2$. Bilangan dasarnya adalah bilangan ganjil berurutan $13, 15, 17, 19, 21$, sehingga berikutnya adalah $23^2 = 529$."
+      },
+      {
+        "pattern": "Operasi Akar Kuadrat dan Akar Kubik",
+        "question": "Nilai dari $\\sqrt{784} - \\sqrt{324} + \\sqrt[3]{512}$ adalah ....",
+        "options": [
+          "A. $14$",
+          "B. $16$",
+          "C. $18$",
+          "D. $20$",
+          "E. $22$"
+        ],
+        "answer": "C",
+        "explanation": "Berdasarkan hafalan kuadrat dan kubik: $28^2 = 784$ sehingga $\\sqrt{784} = 28$; $18^2 = 324$ sehingga $\\sqrt{324} = 18$; dan $8^3 = 512$ sehingga $\\sqrt[3]{512} = 8$. Hitung secara berurutan: $28 - 18 + 8 = 10 + 8 = 18$."
+      }
+    ],
+    "8": [
+      {
+        "pattern": "Pangkat Basis 2 dan Basis 3",
+        "question": "Jika diketahui $2^{x + 2} = 1024$ dan $3^{y} = 243$, maka nilai dari $x + y$ adalah ....",
+        "options": [
+          "A. $11$",
+          "B. $12$",
+          "C. $13$",
+          "D. $14$",
+          "E. $15$"
+        ],
+        "answer": "C",
+        "explanation": "Gunakan hafalan pangkat basis $2$ dan basis $3$: $1024 = 2^{10}$ dan $243 = 3^5$. Dari persamaan pertama, $x + 2 = 10$ menghasilkan $x = 8$. Dari persamaan kedua, diperoleh $y = 5$. Jadi nilai $x + y = 8 + 5 = 13$."
+      },
+      {
+        "pattern": "Tripel Pythagoras",
+        "question": "Sebuah tangga sepanjang $26$ meter disandarkan pada dinding tegak. Jika jarak ujung bawah tangga ke dinding adalah $10$ meter, tinggi dinding yang dicapai tangga adalah ....",
+        "options": [
+          "A. $18\\text{ meter}$",
+          "B. $20\\text{ meter}$",
+          "C. $22\\text{ meter}$",
+          "D. $24\\text{ meter}$",
+          "E. $25\\text{ meter}$"
+        ],
+        "answer": "D",
+        "explanation": "Dinding, lantai, dan tangga membentuk segitiga siku-siku dengan sisi miring $26$ meter dan alas $10$ meter. Gunakan **tripel Pythagoras** $(5, 12, 13)$ yang dikalikan $2$, menjadi $(10, 24, 26)$. Jadi tinggi dinding yang dicapai tangga adalah $24\\text{ meter}$."
+      }
+    ],
+    "9": [
+      {
+        "pattern": "Model 1: Tabel Indeks n Melompat",
+        "question": "Perhatikan tabel barisan aritmetika berikut:\n\n| $n$ | $3$ | $7$ | $12$ | $30$ |\n|---|---|---|---|---|\n| $U_n$ | $14$ | $30$ | $50$ | ? |\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ....",
+        "options": [
+          "A. $114$",
+          "B. $118$",
+          "C. $122$",
+          "D. $126$",
+          "E. $130$"
+        ],
+        "answer": "C",
+        "explanation": "Hitung **laju perubahan per indeks** dari kolom ke-1 ke kolom ke-2: $b = \\frac{\\Delta U_n}{\\Delta n} = \\frac{30 - 14}{7 - 3} = \\frac{16}{4} = 4$. Cek ke kolom ke-3: $30 + (12 - 7) \\times 4 = 30 + 20 = 50$ (cocok). Untuk $n = 30$, lompat dari $n = 12$: $U_{30} = 50 + (30 - 12) \\times 4 = 50 + 72 = 122$."
+      },
+      {
+        "pattern": "Model 1: Tabel Indeks Jauh",
+        "question": "Perhatikan tabel barisan dengan laju perubahan tetap berikut:\n\n| $n$ | $4$ | $9$ | $15$ | $25$ |\n|---|---|---|---|---|\n| $U_n$ | $19$ | $44$ | $74$ | ? |\n\nBilangan yang tepat untuk menggantikan tanda tanya adalah ....",
+        "options": [
+          "A. $114$",
+          "B. $119$",
+          "C. $124$",
+          "D. $129$",
+          "E. $134$"
+        ],
+        "answer": "C",
+        "explanation": "Cari laju perubahan per satu indeks: $b = \\frac{44 - 19}{9 - 4} = \\frac{25}{5} = 5$. Uji pada kolom ketiga: $44 + (15 - 9) \\times 5 = 44 + 30 = 74$ (cocok). Hitung nilai pada $n = 25$ dari kolom terakhir ($n = 15$): $U_{25} = 74 + (25 - 15) \\times 5 = 74 + 50 = 124$."
+      }
+    ],
+    "10": [
+      {
+        "pattern": "Model 2: Hubungan Vertikal Kuadrat",
+        "question": "Perhatikan tabel hubungan nilai $n$ dan $U_n$ berikut:\n\n| $n$ | $2$ | $4$ | $6$ | $9$ |\n|---|---|---|---|---|\n| $U_n$ | $7$ | $19$ | $39$ | ? |\n\nBilangan yang tepat untuk mengisi tanda tanya adalah ....",
+        "options": [
+          "A. $78$",
+          "B. $81$",
+          "C. $84$",
+          "D. $87$",
+          "E. $90$"
+        ],
+        "answer": "C",
+        "explanation": "Jika diuji cara Model 1, $\\frac{19 - 7}{4 - 2} = 6$, sedangkan $\\frac{39 - 19}{6 - 4} = 10$ (tidak tetap). Maka baca secara **vertikal dari atas ke bawah** pada tiap kolom: $2^2 + 3 = 7$, $4^2 + 3 = 19$, dan $6^2 + 3 = 39$. Pola yang berlaku adalah $U_n = n^2 + 3$, sehingga untuk $n = 9$ hasilnya $9^2 + 3 = 81 + 3 = 84$."
+      },
+      {
+        "pattern": "Model 2: Hubungan Vertikal Kubik",
+        "question": "Perhatikan tabel hubungan nilai $n$ dan $U_n$ berikut:\n\n| $n$ | $2$ | $3$ | $5$ | $7$ |\n|---|---|---|---|---|\n| $U_n$ | $6$ | $25$ | $123$ | ? |\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ....",
+        "options": [
+          "A. $339$",
+          "B. $341$",
+          "C. $343$",
+          "D. $345$",
+          "E. $347$"
+        ],
+        "answer": "B",
+        "explanation": "Angka pada baris $U_n$ membesar mendekati bilangan kubik: $2^3 = 8$, $3^3 = 27$, dan $5^3 = 125$. Perhatikan hubungan vertikal tiap kolom: $2^3 - 2 = 6$, $3^3 - 2 = 25$, dan $5^3 - 2 = 123$. Maka aturannya adalah $U_n = n^3 - 2$. Untuk $n = 7$, nilai $U_7 = 7^3 - 2 = 343 - 2 = 341$."
+      }
+    ],
+    "11": [
+      {
+        "pattern": "Model 3: Matriks Angka Mendatar 3x4",
+        "question": "Perhatikan pola bilangan pada matriks $3 \\times 4$ berikut:\n\n| $5$ | $4$ | $6$ | $14$ |\n|---|---|---|---|\n| $7$ | $3$ | $5$ | $16$ |\n| $6$ | $8$ | $9$ | ? |\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ....",
+        "options": [
+          "A. $35$",
+          "B. $37$",
+          "C. $39$",
+          "D. $41$",
+          "E. $43$"
+        ],
+        "answer": "C",
+        "explanation": "Karena tanda tanya di kolom paling kanan, uji operasi **mendatar dari kiri ke kanan** pada baris pertama dan kedua: $(5 \\times 4) - 6 = 20 - 6 = 14$ dan $(7 \\times 3) - 5 = 21 - 5 = 16$. Pola seragamnya adalah $(A \\times B) - C = D$. Maka pada baris ketiga: $(6 \\times 8) - 9 = 48 - 9 = 39$."
+      },
+      {
+        "pattern": "Model 3: Matriks Angka Menurun 3x3",
+        "question": "Perhatikan pola bilangan pada matriks $3 \\times 3$ berikut:\n\n| $3$ | $9$ | $6$ |\n|---|---|---|\n| $8$ | $4$ | $11$ |\n| $22$ | $26$ | ? |\n\nBilangan yang tepat untuk mengisi tanda tanya adalah ....",
+        "options": [
+          "A. $30$",
+          "B. $32$",
+          "C. $34$",
+          "D. $36$",
+          "E. $38$"
+        ],
+        "answer": "C",
+        "explanation": "Karena tanda tanya berada di baris paling bawah, periksa pola **menurun dari atas ke bawah** pada tiap kolom. Kolom pertama: $(3 + 8) \\times 2 = 11 \\times 2 = 22$. Kolom kedua: $(9 + 4) \\times 2 = 13 \\times 2 = 26$. Aturan seragamnya adalah $(A + B) \\times 2 = C$. Maka pada kolom ketiga: $(6 + 11) \\times 2 = 17 \\times 2 = 34$."
+      }
+    ],
+    "12": [
+      {
+        "pattern": "HOTS Gabungan Larik Ganda dan Bertingkat",
+        "question": "Tentukan bilangan yang tepat untuk melengkapi barisan berikut: $3, 10, 6, 17, 11, 26, 18, \\dots$",
+        "options": [
+          "A. $33$",
+          "B. $35$",
+          "C. $37$",
+          "D. $39$",
+          "E. $41$"
+        ],
+        "answer": "C",
+        "explanation": "Barisan tampak naik-turun, jadi pisahkan menjadi **dua larik** dan perhatikan bahwa masing-masing larik memiliki **selisih bertingkat**. Larik ganjil ($U_1, U_3, U_5, U_7$): $3, 6, 11, 18$ memiliki selisih $+3, +5, +7$. Larik genap ($U_2, U_4, U_6, U_8$): $10, 17, 26, \\dots$ memiliki selisih $+7$, lalu $+9$ (bertambah $+2$). Maka selisih berikutnya adalah $9 + 2 = +11$, sehingga suku ke-8 adalah $26 + 11 = 37$."
+      },
+      {
+        "pattern": "Jebakan Tabel Indeks Melompat",
+        "question": "Perhatikan tabel barisan aritmetika berikut:\n\n| $n$ | $2$ | $5$ | $11$ | $25$ |\n|---|---|---|---|---|\n| $U_n$ | $11$ | $20$ | $38$ | ? |\n\nNilai yang tepat untuk menggantikan tanda tanya adalah ....",
+        "options": [
+          "A. $65$",
+          "B. $74$",
+          "C. $77$",
+          "D. $80$",
+          "E. $83$"
+        ],
+        "answer": "D",
+        "explanation": "Hati-hati terhadap jebakan menghitung selisih baris bawah saja ($+9$, $+18$, lalu mengira $+27$ atau $+36$ sehingga memilih $65$ atau $74$). Hitung **laju per indeks $n$**: $\\frac{20 - 11}{5 - 2} = \\frac{9}{3} = 3$ dan $\\frac{38 - 20}{11 - 5} = \\frac{18}{6} = 3$. Karena laju tetap $+3$ tiap kenaikan $1$ indeks, maka untuk $n = 25$: $U_{25} = 38 + (25 - 11) \\times 3 = 38 + 42 = 80$."
+      }
+    ],
+    "13": [
+      {
+        "pattern": "Identifikasi Pola Kubik Bergeser",
+        "question": "Bilangan yang tepat untuk melengkapi barisan $0, 7, 26, 63, 124, \\dots$ adalah ....",
+        "options": [
+          "A. $195$",
+          "B. $214$",
+          "C. $215$",
+          "D. $216$",
+          "E. $217$"
+        ],
+        "answer": "C",
+        "explanation": "Berdasarkan peta perbandingan pola, angka $7, 26, 63, 124$ berada tepat $1$ angka di bawah bilangan kubik $8, 27, 64, 125$. Polanya adalah $n^3 - 1$: $1^3 - 1 = 0$, $2^3 - 1 = 7$, $3^3 - 1 = 26$, $4^3 - 1 = 63$, dan $5^3 - 1 = 124$. Suku keenam adalah $6^3 - 1 = 216 - 1 = 215$."
+      },
+      {
+        "pattern": "Identifikasi Model Tabel yang Tepat",
+        "question": "Perhatikan tabel hubungan nilai $n$ dan $U_n$ berikut:\n\n| $n$ | $1$ | $3$ | $5$ | $8$ |\n|---|---|---|---|---|\n| $U_n$ | $3$ | $11$ | $27$ | ? |\n\nBilangan yang tepat untuk menggantikan tanda tanya adalah ....",
+        "options": [
+          "A. $51$",
+          "B. $62$",
+          "C. $64$",
+          "D. $66$",
+          "E. $68$"
+        ],
+        "answer": "D",
+        "explanation": "Uji Model 1 terlebih dahulu: laju kolom ke-1 ke ke-2 adalah $\\frac{11 - 3}{3 - 1} = 4$, namun kolom ke-2 ke ke-3 adalah $\\frac{27 - 11}{5 - 3} = 8$ (tidak tetap). Berarti ini **Model 2 (vertikal atas-bawah)**: $1^2 + 2 = 3$, $3^2 + 2 = 11$, dan $5^2 + 2 = 27$. Dengan aturan $U_n = n^2 + 2$, nilai pada $n = 8$ adalah $8^2 + 2 = 64 + 2 = 66$."
       }
     ]
   },
